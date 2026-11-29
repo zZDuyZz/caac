@@ -1,0 +1,314 @@
+{
+ "all": {
+  "E1_reachable_goes_GO": {
+   "ci95_cluster": [
+    0.6174603174603175,
+    0.6914893617021277
+   ],
+   "den": 1879,
+   "num": 1233,
+   "rate": 0.6562001064395955
+  },
+  "E1_reachable_goes_GO|blocking=risk": {
+   "ci95_cluster": [
+    0.6016042780748663,
+    0.6834170854271356
+   ],
+   "den": 1374,
+   "num": 885,
+   "rate": 0.6441048034934498
+  },
+  "E1_reachable_goes_GO|blocking=saving": {
+   "ci95_cluster": [
+    0.6205250596658711,
+    0.7531305903398927
+   ],
+   "den": 505,
+   "num": 348,
+   "rate": 0.689108910891089
+  },
+  "E1_uncheckable_share": {
+   "ci95_cluster": [
+    0.6707178739264301,
+    0.7221955512882061
+   ],
+   "den": 6185,
+   "num": 4306,
+   "rate": 0.6962004850444624
+  },
+  "E2_unreachable_full_GO": {
+   "ci95_cluster": [
+    0.006639236955302039,
+    0.01270503460699725
+   ],
+   "den": 10253,
+   "num": 97,
+   "rate": 0.009460645664683508
+  },
+  "E3_GO_clear_violation": {
+   "ci95_cluster": [
+    0.0,
+    0.0006717420510523958
+   ],
+   "den": 4842,
+   "num": 1,
+   "rate": 0.00020652622883106156
+  },
+  "E3_GO_full_verdict_GO": {
+   "ci95_cluster": [
+    0.9751489012117478,
+    0.9861111111111112
+   ],
+   "den": 4842,
+   "num": 4750,
+   "rate": 0.9809995869475423
+  },
+  "E3_GO_point_violation": {
+   "ci95_cluster": [
+    0.006001655629139073,
+    0.01228293096145701
+   ],
+   "den": 4842,
+   "num": 43,
+   "rate": 0.008880627839735646
+  },
+  "E4_NOGO_full_GO": {
+   "ci95_cluster": [
+    0.0,
+    0.0
+   ],
+   "den": 34860,
+   "num": 0,
+   "rate": 0.0
+  },
+  "below_floor": {
+   "ci95_cluster": [
+    0.0,
+    0.0
+   ],
+   "den": 16438,
+   "num": 0,
+   "rate": 0.0
+  },
+  "runs": 56140,
+  "transitions_sub_to_full": {
+   "GO -> GO": 4750,
+   "GO -> INCONCLUSIVE": 91,
+   "GO -> NO-GO": 1,
+   "INCONCLUSIVE -> GO": 2630,
+   "INCONCLUSIVE -> INCONCLUSIVE": 8342,
+   "INCONCLUSIVE -> NO-GO": 5466,
+   "NO-GO -> INCONCLUSIVE": 67,
+   "NO-GO -> NO-GO": 34793
+  }
+ },
+ "by_n_sub": {
+  "250": {
+   "E1_reachable_goes_GO": {
+    "ci95_cluster": [
+     0.5913891145410236,
+     0.667420814479638
+    ],
+    "den": 1316,
+    "num": 830,
+    "rate": 0.6306990881458967
+   },
+   "E1_reachable_goes_GO|blocking=risk": {
+    "ci95_cluster": [
+     0.5678233438485805,
+     0.653041825095057
+    ],
+    "den": 961,
+    "num": 587,
+    "rate": 0.6108220603537982
+   },
+   "E1_reachable_goes_GO|blocking=saving": {
+    "ci95_cluster": [
+     0.6118598382749326,
+     0.7486772486772487
+    ],
+    "den": 355,
+    "num": 243,
+    "rate": 0.6845070422535211
+   },
+   "E1_uncheckable_share": {
+    "ci95_cluster": [
+     0.5894800483675937,
+     0.6426799007444168
+    ],
+    "den": 3420,
+    "num": 2104,
+    "rate": 0.6152046783625731
+   },
+   "E2_unreachable_full_GO": {
+    "ci95_cluster": [
+     0.008797653958944282,
+     0.01639344262295082
+    ],
+    "den": 6308,
+    "num": 78,
+    "rate": 0.012365250475586557
+   },
+   "E3_GO_clear_violation": {
+    "ci95_cluster": [
+     0.0,
+     0.0015822784810126582
+    ],
+    "den": 2077,
+    "num": 1,
+    "rate": 0.00048146364949446316
+   },
+   "E3_GO_full_verdict_GO": {
+    "ci95_cluster": [
+     0.9716840536512668,
+     0.9863822060826146
+    ],
+    "den": 2077,
+    "num": 2035,
+    "rate": 0.9797785267212326
+   },
+   "E3_GO_point_violation": {
+    "ci95_cluster": [
+     0.004079782411604714,
+     0.012151898734177215
+    ],
+    "den": 2077,
+    "num": 16,
+    "rate": 0.0077034183919114105
+   },
+   "E4_NOGO_full_GO": {
+    "ci95_cluster": [
+     0.0,
+     0.0
+    ],
+    "den": 16265,
+    "num": 0,
+    "rate": 0.0
+   },
+   "below_floor": {
+    "ci95_cluster": [
+     0.0,
+     0.0
+    ],
+    "den": 9728,
+    "num": 0,
+    "rate": 0.0
+   },
+   "runs": 28070,
+   "transitions_sub_to_full": {
+    "GO -> GO": 2035,
+    "GO -> INCONCLUSIVE": 41,
+    "GO -> NO-GO": 1,
+    "INCONCLUSIVE -> GO": 1655,
+    "INCONCLUSIVE -> INCONCLUSIVE": 4190,
+    "INCONCLUSIVE -> NO-GO": 3883,
+    "NO-GO -> INCONCLUSIVE": 19,
+    "NO-GO -> NO-GO": 16246
+   }
+  },
+  "500": {
+   "E1_reachable_goes_GO": {
+    "ci95_cluster": [
+     0.6583333333333333,
+     0.7689530685920578
+    ],
+    "den": 563,
+    "num": 403,
+    "rate": 0.7158081705150977
+   },
+   "E1_reachable_goes_GO|blocking=risk": {
+    "ci95_cluster": [
+     0.6578947368421053,
+     0.7786885245901639
+    ],
+    "den": 413,
+    "num": 298,
+    "rate": 0.7215496368038741
+   },
+   "E1_reachable_goes_GO|blocking=saving": {
+    "ci95_cluster": [
+     0.5911949685534591,
+     0.8029197080291971
+    ],
+    "den": 150,
+    "num": 105,
+    "rate": 0.7
+   },
+   "E1_uncheckable_share": {
+    "ci95_cluster": [
+     0.767287784679089,
+     0.8242564696794129
+    ],
+    "den": 2765,
+    "num": 2202,
+    "rate": 0.796383363471971
+   },
+   "E2_unreachable_full_GO": {
+    "ci95_cluster": [
+     0.002069857697283312,
+     0.008103317295517852
+    ],
+    "den": 3945,
+    "num": 19,
+    "rate": 0.004816223067173638
+   },
+   "E3_GO_clear_violation": {
+    "ci95_cluster": [
+     0.0,
+     0.0
+    ],
+    "den": 2765,
+    "num": 0,
+    "rate": 0.0
+   },
+   "E3_GO_full_verdict_GO": {
+    "ci95_cluster": [
+     0.9749637155297532,
+     0.9879032258064516
+    ],
+    "den": 2765,
+    "num": 2715,
+    "rate": 0.9819168173598554
+   },
+   "E3_GO_point_violation": {
+    "ci95_cluster": [
+     0.0059622391520370984,
+     0.014280738418669453
+    ],
+    "den": 2765,
+    "num": 27,
+    "rate": 0.00976491862567812
+   },
+   "E4_NOGO_full_GO": {
+    "ci95_cluster": [
+     0.0,
+     0.0
+    ],
+    "den": 18595,
+    "num": 0,
+    "rate": 0.0
+   },
+   "below_floor": {
+    "ci95_cluster": [
+     0.0,
+     0.0
+    ],
+    "den": 6710,
+    "num": 0,
+    "rate": 0.0
+   },
+   "runs": 28070,
+   "transitions_sub_to_full": {
+    "GO -> GO": 2715,
+    "GO -> INCONCLUSIVE": 50,
+    "INCONCLUSIVE -> GO": 975,
+    "INCONCLUSIVE -> INCONCLUSIVE": 4152,
+    "INCONCLUSIVE -> NO-GO": 1583,
+    "NO-GO -> INCONCLUSIVE": 48,
+    "NO-GO -> NO-GO": 18547
+   }
+  }
+ },
+ "c0_mismatches": 0,
+ "configs": 2807
+}

@@ -1,0 +1,80 @@
+{
+ "code_sha256": {
+  "__init__.py": "0c0f813517f8367d848504b379fd27ecce85e6975009c9e5d33b0c735dc6209e",
+  "action.py": "a68ad2b91024c8850bd67f4edc5739aa894e36904482de3fc42bf9c05b25a9b4",
+  "audit.py": "8c6b38181bfb2c89271383fd94b39a0ef003c680b313aa1f1d7964e8d9fa7ce3",
+  "certsave.py": "4399f9a254ece394ffec7573bf41cc9e545e1584e380f051b80db0f436411840",
+  "cli.py": "1e4c3c03121f5da8d6e65ed8c669c0b9838d6905b6f6b9ddfb0df46a692a362f",
+  "config.py": "41ae6063fb064ea4119cd2ff8e68e67f9024f291e3839ffe3719a4836e4a32a3",
+  "conformance.py": "a180600109ec6187d3d392f04827203de79da4d1bea704c0741301ebe80d30ab",
+  "crossmap.py": "6492a85185a4ad35f7a444074722c65ad7bcb2c8f2fa72def2ef4df1517f3f12",
+  "gap.py": "5e943e40f1ad24a353faf4697745ae51997f601b1e1e640b508e4548386936ad",
+  "io.py": "e581c5832647b6ff6e2b63d1d8f5e7b57bf8f3b1a11fe254857b41f2b4dd2f6f",
+  "lock.py": "ad276afa4b72d62c47ba5e1bb38b81bd90c3a016768aa8a48f7f976a87e1e396",
+  "plan.py": "4fca1dbb4720ee0386e643f0eedad48265b6c2be4c004ffb3874c1b5373249ca",
+  "replay.py": "fbdf1c998ed199c945b1718e8b41bd6a341d3f1c912f6fde27b4dc8c8b7a2c91",
+  "report.py": "774871107a9b24c45eea5a7966d22af860417add97abc9a4fafeb5b620d1c574",
+  "schema.py": "c7c8a147afa983f9948935ba151a9d5964d925abffda2a3cb25e8a3ba317b087",
+  "validate.py": "60c445b286bbc5a6686a2d09564acafebcdf2c5c105f73d6c102e1f7b971a59f"
+ },
+ "commit": "1b554513035adb2eb4fee8c089520997e1f29332",
+ "data_sha256": {
+  "lrb_arcc_test": {
+   "meta.json": "f981e90a11204d1d67bf98c0ffbfc160e14f72162eccc727ff5f10b2a3dc5e61",
+   "rows.jsonl.gz": "70594b2839b104476d57b3462d74ee973fc7989917d6e52183898824703aa8ae"
+  },
+  "lrb_bbh_test": {
+   "meta.json": "bd1ff06c8f1582d10aabb45776c0b8410768c3fb49c36a6714a541546ef3e727",
+   "rows.jsonl.gz": "f8aaee28d592dcf76d142b5401da00b24f6507cd16de95a0e1f91d1cafeb8ba6"
+  },
+  "lrb_finqa_test": {
+   "meta.json": "05a1d1d6f07e6fe3affdcb8151cbc04ee1430df6c2cbda0109442174b2363b83",
+   "rows.jsonl.gz": "b24a2241cba2d96887ccac077303ef9078686d3babc7f14b4613e092019cad31"
+  },
+  "lrb_korbench_test": {
+   "meta.json": "be76eb94e2aea42bd219df0d6f2451c527bff51a5ea73cbcf6ad9546962002f9",
+   "rows.jsonl.gz": "6908851c175d3fe88f7c4bc2b7394860c90cc43f1baf5f8c4da80a5d3ffc02f5"
+  },
+  "lrb_livecodebench_test": {
+   "meta.json": "24b2c1741a327fa62bd1d0fbaa147b3e37e1b76c45a1a7f33bdecb3a2b0ba2a9",
+   "rows.jsonl.gz": "f08b3945fbc1a9e3b85ce6474c11c63c271ff454deca4be188a65957dbec812d"
+  },
+  "lrb_medqa_test": {
+   "meta.json": "5eff73a8da0b17c270088c60afe501e17016feb3cebb9885b63ce3d6dc38a4dc",
+   "rows.jsonl.gz": "31269ed6ec89654605d090827279b7a451bd4b39d981e7f4fd46e3ade179a618"
+  },
+  "lrb_meld_test": {
+   "meta.json": "46c4c4224f54cf38aa6cad7ae92a09e1be006d92e67939672f4e2a47a25bda85",
+   "rows.jsonl.gz": "9dc2a0995080580e9006981e4aa413255ceaeee1c777871d87b9b44757dc4117"
+  },
+  "lrb_mmlupro_test_1000": {
+   "meta.json": "647078d3349a5825212a9e33bd379c93edf13b137f7ba413d39b801ee8fb74af",
+   "rows.jsonl.gz": "cd111ab34bd845951ea5f97fff628d8af4f40ba2af0eb75287922dded669f135"
+  },
+  "lrb_mmlupro_test_3000": {
+   "meta.json": "8703e5c6d8a8c593d88ec8fd10d6e27e08d5fdc11b4904f08a9fb30009b1f54f",
+   "rows.jsonl.gz": "e597b8e6c11909b7995fbabf3fdc6f098785c726ef574ca4f15c09120964f89e"
+  },
+  "lrb_winogrande_valid": {
+   "meta.json": "7a16e330f892a0a2871ae8f287dee99da92b00a452958dcf3fe2fe91d5721abc",
+   "rows.jsonl.gz": "f878bfb67013d3420c925bd04cb1d29d179692a9a7db61f0fe381575ef3fec47"
+  },
+  "lurume_mmlu_pro": {
+   "meta.json": "c9f60b94f89c4aea934680f751b602ce2415a1762d8da3f2f0677b23721175bf",
+   "rows.jsonl.gz": "d6de05128bddaa98260704a4d57809f7010107374d8ac2c8386d9ddc737eead5"
+  }
+ },
+ "dirty_src_or_protocols": false,
+ "lock_hash": "301cd7f1b3954711641f6f32607c285502e7c7e80f7b6eefdf9a9d15747820bc",
+ "map_sha256": "8b70985c47391735902b74070270894f8d69638d90293d176984a6f2d7ab94c4",
+ "n_configs": 2807,
+ "n_subs": [
+  250,
+  500
+ ],
+ "platform": "Windows-11-10.0.26300-SP0",
+ "python": "3.14.0",
+ "reps": 10,
+ "script_sha256": "16ab75db4007abb2cc7273f97f90948afaee363262c7996a82faade1de108627",
+ "workers": 18
+}
