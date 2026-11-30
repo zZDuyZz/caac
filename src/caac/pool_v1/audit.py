@@ -497,6 +497,31 @@ def rel_quality_go_p(D: list[int], eps: float, order: list[int], level: float, m
     return _betting_p([eps - v for v in D], eps - 1.0, eps + 1.0, order)        # anytime: betting only (Ville)
 
 
+def rel_quality_floor(eps: float, level: float, mode: str, n_max: int = 1_000_000) -> int | None:
+    """Smallest n at which the GO quality test of the declared mode rejects at `level` when the two models never
+    disagree (D = 0 on every question). With fewer questions GO needs D = -1 (small model right, large model wrong)
+    on enough of them. Uses the test itself, so it matches rel_quality_go_p exactly. None if eps <= 0."""
+    if eps <= 0:
+        return None
+
+    def ok(n: int) -> bool:
+        return rel_quality_go_p([0] * n, eps, list(range(n)), level, mode) <= level
+
+    hi = 2
+    while not ok(hi):
+        hi *= 2
+        if hi > n_max:
+            return None
+    lo = hi // 2
+    while hi - lo > 1:
+        mid = (lo + hi) // 2
+        if ok(mid):
+            hi = mid
+        else:
+            lo = mid
+    return hi
+
+
 def rel_legs(D: list[int], d: list[float], eps: float, order: list[int], level: float, lo_pol: float,
              lo: float, hi: float, mode: str) -> tuple[float, float, float, float]:
     """The four p-values of one policy for the relative claim (v3-10 / v3-11).

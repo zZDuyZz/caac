@@ -12,7 +12,8 @@ import copy
 import json
 import math
 
-from caac.pool_v1.audit import audit, audit3, binom_cdf, certified_frontier, in_half_a, served_needed, structural_range
+from caac.pool_v1.audit import (audit, audit3, binom_cdf, certified_frontier, in_half_a, rel_quality_floor, served_needed,
+                                 structural_range)
 from caac.pool_v1.certsave import certified_saving
 from caac.pool_v1.gap import gap as evidence_gap, gap_relative
 from caac.pool_v1.action import action_from_report
@@ -296,11 +297,12 @@ def make_report(rows: list[Row], meta: Meta | None, cfg: Config, *, row_errors=(
         r4["certification"] = cert
     if v3 and cfg.claim == "relative":
         m = len(rr.policies)
-        floor = certification_floor(cfg.eps, cfg.delta / m) if cfg.eps > 0 else None
+        floor = rel_quality_floor(cfg.eps, cfg.delta / m, cfg.rel_mode) if cfg.eps > 0 else None
         r4["minimum_questions_zero_errors"] = floor
-        r4["minimum_note"] = (f"even with zero harm (the policy never wrong where big-only is right), GO needs >= "
-                              f"{floor} questions with the exact harm-count test (more with the betting test) at "
-                              f"level delta/{m}" if floor else "eps = 0: GO needs the policy to be strictly better")
+        r4["minimum_note"] = (f"with no disagreement between the two models (D = 0 on every question), the quality test "
+                              f"of the {cfg.rel_mode} mode needs >= {floor} questions for GO at level delta/{m}; with "
+                              "fewer, GO needs the small model to be right where the large one is wrong on enough "
+                              "questions" if floor else "eps = 0: GO needs the policy to be strictly better")
         r4["certified_frontier"] = None
     elif v3:
         m = len(rr.policies)

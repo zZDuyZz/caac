@@ -104,8 +104,13 @@ def action_from_report(rep: dict) -> dict:
             text.append(f"More questions of the same kind are not expected to give GO: {why}. In practice, "
                         "do not deploy these candidates; NO-GO is not certified either.")
         if out["below_floor"]:
-            text.append(f"This pool has {n} questions, below the minimum {floor} at which even perfect data "
-                        "could give GO.")
+            if claim == "relative":
+                text.append(f"This pool has {n} questions, fewer than the {floor} the quality test needs when the two "
+                            "models never disagree; with fewer, GO needs the small model to be right where the large "
+                            "one is wrong on enough questions.")
+            else:
+                text.append(f"This pool has {n} questions, below the minimum {floor} at which even perfect data "
+                            "could give GO.")
     if cs.get("value") is not None and cs["value"] > 0:
         out["smaller_saving_certified"] = {"value": cs["value"], "policy": cs.get("policy")}
         text.append(f"A smaller saving is already certified: at least {_pct(cs['value'])} with "
