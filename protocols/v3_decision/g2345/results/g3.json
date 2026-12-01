@@ -1,0 +1,266 @@
+{
+ "part": "g3",
+ "cells": [
+  {
+   "world": "quality_boundary",
+   "n": 150,
+   "reps": 20000,
+   "kind": "uniform",
+   "policies": [
+    [
+     1,
+     0.7,
+     0.03,
+     0.05857145714285714
+    ]
+   ],
+   "repeat": false,
+   "claim_true": false,
+   "F2": {
+    "go": 1118,
+    "wrong": 1118,
+    "correct": 0
+   },
+   "H1": {
+    "go": 112,
+    "wrong": 112,
+    "correct": 0
+   }
+  },
+  {
+   "world": "quality_boundary",
+   "n": 300,
+   "reps": 20000,
+   "kind": "uniform",
+   "policies": [
+    [
+     1,
+     0.7,
+     0.03,
+     0.05857145714285714
+    ]
+   ],
+   "repeat": false,
+   "claim_true": false,
+   "F2": {
+    "go": 1185,
+    "wrong": 1185,
+    "correct": 0
+   },
+   "H1": {
+    "go": 338,
+    "wrong": 338,
+    "correct": 0
+   }
+  },
+  {
+   "world": "quality_boundary",
+   "n": 600,
+   "reps": 20000,
+   "kind": "uniform",
+   "policies": [
+    [
+     1,
+     0.7,
+     0.03,
+     0.05857145714285714
+    ]
+   ],
+   "repeat": false,
+   "claim_true": false,
+   "F2": {
+    "go": 1159,
+    "wrong": 1159,
+    "correct": 0
+   },
+   "H1": {
+    "go": 456,
+    "wrong": 456,
+    "correct": 0
+   }
+  },
+  {
+   "world": "quality_boundary",
+   "n": 1200,
+   "reps": 20000,
+   "kind": "uniform",
+   "policies": [
+    [
+     1,
+     0.7,
+     0.03,
+     0.05857145714285714
+    ]
+   ],
+   "repeat": false,
+   "claim_true": false,
+   "F2": {
+    "go": 1274,
+    "wrong": 1274,
+    "correct": 0
+   },
+   "H1": {
+    "go": 544,
+    "wrong": 544,
+    "correct": 0
+   }
+  },
+  {
+   "world": "quality_boundary",
+   "n": 2400,
+   "reps": 20000,
+   "kind": "uniform",
+   "policies": [
+    [
+     1,
+     0.7,
+     0.03,
+     0.05857145714285714
+    ]
+   ],
+   "repeat": false,
+   "claim_true": false,
+   "F2": {
+    "go": 1236,
+    "wrong": 1236,
+    "correct": 0
+   },
+   "H1": {
+    "go": 546,
+    "wrong": 546,
+    "correct": 0
+   }
+  },
+  {
+   "world": "saving_boundary",
+   "n": 150,
+   "reps": 20000,
+   "kind": "uniform",
+   "policies": [
+    [
+     1,
+     0.5330336142011194,
+     0.03,
+     0.03
+    ]
+   ],
+   "repeat": false,
+   "claim_true": false,
+   "F2": {
+    "go": 297,
+    "wrong": 297,
+    "correct": 0
+   },
+   "H1": {
+    "go": 36,
+    "wrong": 36,
+    "correct": 0
+   }
+  },
+  {
+   "world": "saving_boundary",
+   "n": 300,
+   "reps": 20000,
+   "kind": "uniform",
+   "policies": [
+    [
+     1,
+     0.5330336142011194,
+     0.03,
+     0.03
+    ]
+   ],
+   "repeat": false,
+   "claim_true": false,
+   "F2": {
+    "go": 519,
+    "wrong": 519,
+    "correct": 0
+   },
+   "H1": {
+    "go": 239,
+    "wrong": 239,
+    "correct": 0
+   }
+  },
+  {
+   "world": "saving_boundary",
+   "n": 600,
+   "reps": 20000,
+   "kind": "uniform",
+   "policies": [
+    [
+     1,
+     0.5330336142011194,
+     0.03,
+     0.03
+    ]
+   ],
+   "repeat": false,
+   "claim_true": false,
+   "F2": {
+    "go": 878,
+    "wrong": 878,
+    "correct": 0
+   },
+   "H1": {
+    "go": 577,
+    "wrong": 577,
+    "correct": 0
+   }
+  },
+  {
+   "world": "saving_boundary",
+   "n": 1200,
+   "reps": 20000,
+   "kind": "uniform",
+   "policies": [
+    [
+     1,
+     0.5330336142011194,
+     0.03,
+     0.03
+    ]
+   ],
+   "repeat": false,
+   "claim_true": false,
+   "F2": {
+    "go": 1223,
+    "wrong": 1223,
+    "correct": 0
+   },
+   "H1": {
+    "go": 949,
+    "wrong": 949,
+    "correct": 0
+   }
+  },
+  {
+   "world": "saving_boundary",
+   "n": 2400,
+   "reps": 20000,
+   "kind": "uniform",
+   "policies": [
+    [
+     1,
+     0.5330336142011194,
+     0.03,
+     0.03
+    ]
+   ],
+   "repeat": false,
+   "claim_true": false,
+   "F2": {
+    "go": 1225,
+    "wrong": 1225,
+    "correct": 0
+   },
+   "H1": {
+    "go": 1152,
+    "wrong": 1152,
+    "correct": 0
+   }
+  }
+ ],
+ "seconds": 2382
+}

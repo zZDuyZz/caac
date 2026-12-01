@@ -1,0 +1,442 @@
+[
+ {
+  "id": "lc_go_100",
+  "tex": "sections/07_map.tex",
+  "text": "a subsample of 100 questions says GO in 31\\%",
+  "source": "cpu1130/lc/lc_summary.json",
+  "expr": "d['by_full']['GO']['100']['GO']*100",
+  "fmt": "{:.0f}",
+  "expect": "31",
+  "sha256": "f803c8560b88339fffc85f8e2ada9e4816cd012819049702c2b4ee829ddb420d"
+ },
+ {
+  "id": "lc_go_1000",
+  "tex": "sections/07_map.tex",
+  "text": "of 1{,}000 questions in 93\\%",
+  "source": "cpu1130/lc/lc_summary.json",
+  "expr": "d['by_full']['GO']['1000']['GO']*100",
+  "fmt": "{:.0f}",
+  "expect": "93",
+  "sha256": "f803c8560b88339fffc85f8e2ada9e4816cd012819049702c2b4ee829ddb420d"
+ },
+ {
+  "id": "lc_nogo_100",
+  "tex": "sections/07_map.tex",
+  "text": "the rates are 55\\% and 99\\%",
+  "source": "cpu1130/lc/lc_summary.json",
+  "expr": "(round(d['by_full']['NO-GO']['100']['NO-GO']*100),round(d['by_full']['NO-GO']['1000']['NO-GO']*100))",
+  "fmt": "{}",
+  "expect": "(55, 99)",
+  "sha256": "f803c8560b88339fffc85f8e2ada9e4816cd012819049702c2b4ee829ddb420d"
+ },
+ {
+  "id": "g6_go",
+  "tex": "sections/06_trust.tex",
+  "text": "the audit said GO 272 times and NO-GO 1{,}905 times",
+  "source": "cpu1130/g6/g6_summary.json",
+  "expr": "(d['both']['GO'],d['both']['NO-GO'],d['both']['wrong_go'],d['both']['wrong_nogo'])",
+  "fmt": "{}",
+  "expect": "(272, 1905, 0, 0)",
+  "sha256": "4a78f462b5d1f51bfe2c320952bab08f1f285c3c1bfe5086a30a4ce66f0a37b4"
+ },
+ {
+  "id": "g6_cp",
+  "tex": "sections/06_trust.tex",
+  "text": "at most 1.3\\%",
+  "source": "cpu1130/g6/g6_summary.json",
+  "expr": "d['both']['wrong_go_cp'][1]*100",
+  "fmt": "{:.1f}",
+  "expect": "1.3",
+  "sha256": "4a78f462b5d1f51bfe2c320952bab08f1f285c3c1bfe5086a30a4ce66f0a37b4"
+ },
+ {
+  "id": "g6_ext",
+  "tex": "tables/tab_g6.tex",
+  "text": "204 & 116 (57\\%)",
+  "source": "cpu1130/g6/g6_summary.json",
+  "expr": "(d['both']['ext_run'],d['both']['ext_go'],round(d['both']['ext_go_rate']*100))",
+  "fmt": "{}",
+  "expect": "(204, 116, 57)",
+  "sha256": "4a78f462b5d1f51bfe2c320952bab08f1f285c3c1bfe5086a30a4ce66f0a37b4"
+ },
+ {
+  "id": "g6_ext3",
+  "tex": "tables/tab_g6.tex",
+  "text": "98 & 90 (92\\%)",
+  "source": "cpu1130/g6/g6_summary.json",
+  "expr": "(d['both']['ext_by_true_margin_at_Q']['[3,inf)']['runs'],d['both']['ext_by_true_margin_at_Q']['[3,inf)']['go'])",
+  "fmt": "{}",
+  "expect": "(98, 90)",
+  "sha256": "4a78f462b5d1f51bfe2c320952bab08f1f285c3c1bfe5086a30a4ce66f0a37b4"
+ },
+ {
+  "id": "g1_k01_m20",
+  "tex": "sections/06_trust.tex",
+  "text": "it reaches 20\\% and 45\\%",
+  "source": "cpu1130/g1/g1_summary.json",
+  "expr": "[round(x['max_false_go']*100) for x in d['A_clustered_worlds'] if x['m']==20 and x['kappa'] in (0.1,0.2) and x['mode']=='F2']",
+  "fmt": "{}",
+  "expect": "[20, 45]",
+  "sha256": "721ea2b55a149a33a01291087b0ef3faa678c3c6f0298d39f28f50c521ac63c6"
+ },
+ {
+  "id": "g1_b_verdicts",
+  "tex": "sections/10_appendix.tex",
+  "text": "the 20 configurations reproduce their map verdicts",
+  "source": "cpu1130/g1/g1_summary.json",
+  "expr": "(d['B_lurume_mmlu_pro']['configs'],d['B_lurume_mmlu_pro']['verdict_equals_map'])",
+  "fmt": "{}",
+  "expect": "(20, 20)",
+  "sha256": "721ea2b55a149a33a01291087b0ef3faa678c3c6f0298d39f28f50c521ac63c6"
+ },
+ {
+  "id": "g1_b_saving",
+  "tex": "sections/10_appendix.tex",
+  "text": "by more than two standard errors in 7 of them, in 2 configurations",
+  "source": "cpu1130/g1/g1_summary.json",
+  "expr": "(sum(x.get('subjects_saving_fail_2se',0) for x in d['B_lurume_mmlu_pro']['by_config']), sum(1 for x in d['B_lurume_mmlu_pro']['by_config'] if x.get('subjects_saving_fail_2se',0)>0))",
+  "fmt": "{}",
+  "expect": "(7, 2)",
+  "sha256": "721ea2b55a149a33a01291087b0ef3faa678c3c6f0298d39f28f50c521ac63c6"
+ },
+ {
+  "id": "b4_easy_n",
+  "tex": "sections/07_map.tex",
+  "text": "none of 206 configurations is GO",
+  "source": "cpu1130/b4/b4_strata.json",
+  "expr": "d['lin|all|easy']['configs']",
+  "fmt": "{}",
+  "expect": "206",
+  "sha256": "4c7360525364d0d14e32f7de81c89ed426559363c6d506ad79f3e479ea9bc508"
+ },
+ {
+  "id": "b4_easy_go",
+  "tex": "sections/07_map.tex",
+  "text": "none of 206 configurations is GO",
+  "source": "cpu1130/b4/b4_strata.json",
+  "expr": "d['lin|all|easy']['GO']",
+  "fmt": "{}",
+  "expect": "0",
+  "sha256": "4c7360525364d0d14e32f7de81c89ed426559363c6d506ad79f3e479ea9bc508"
+ },
+ {
+  "id": "b4_hard_go",
+  "tex": "sections/07_map.tex",
+  "text": "above 30\\% error, 15\\% are",
+  "source": "cpu1130/b4/b4_strata.json",
+  "expr": "100*d['lin|all|hard']['GO']/d['lin|all|hard']['configs']",
+  "fmt": "{:.0f}",
+  "expect": "15",
+  "sha256": "4c7360525364d0d14e32f7de81c89ed426559363c6d506ad79f3e479ea9bc508"
+ },
+ {
+  "id": "b4_lin_same",
+  "tex": "sections/07_map.tex",
+  "text": "Same-family pairs give 17\\% GO against 10\\%",
+  "source": "cpu1130/b4/b4_strata.json",
+  "expr": "100*d['lin|same|all']['GO']/d['lin|same|all']['configs']",
+  "fmt": "{:.0f}",
+  "expect": "17",
+  "sha256": "4c7360525364d0d14e32f7de81c89ed426559363c6d506ad79f3e479ea9bc508"
+ },
+ {
+  "id": "b4_lin_diff",
+  "tex": "sections/07_map.tex",
+  "text": "Same-family pairs give 17\\% GO against 10\\%",
+  "source": "cpu1130/b4/b4_strata.json",
+  "expr": "100*d['lin|different|all']['GO']/d['lin|different|all']['configs']",
+  "fmt": "{:.0f}",
+  "expect": "10",
+  "sha256": "4c7360525364d0d14e32f7de81c89ed426559363c6d506ad79f3e479ea9bc508"
+ },
+ {
+  "id": "b4_ven_same",
+  "tex": "sections/07_map.tex",
+  "text": "but 8\\% against 12\\% when it follows the vendor",
+  "source": "cpu1130/b4/b4_strata.json",
+  "expr": "100*d['ven|same|all']['GO']/d['ven|same|all']['configs']",
+  "fmt": "{:.0f}",
+  "expect": "8",
+  "sha256": "4c7360525364d0d14e32f7de81c89ed426559363c6d506ad79f3e479ea9bc508"
+ },
+ {
+  "id": "b4_ven_diff",
+  "tex": "sections/07_map.tex",
+  "text": "but 8\\% against 12\\% when it follows the vendor",
+  "source": "cpu1130/b4/b4_strata.json",
+  "expr": "100*d['ven|different|all']['GO']/d['ven|different|all']['configs']",
+  "fmt": "{:.0f}",
+  "expect": "12",
+  "sha256": "4c7360525364d0d14e32f7de81c89ed426559363c6d506ad79f3e479ea9bc508"
+ },
+ {
+  "id": "b4_no_reversal",
+  "tex": "sections/07_map.tex",
+  "text": "In no stratum did a subsample of 500 questions reverse",
+  "source": "cpu1130/b4/b4_strata.json",
+  "expr": "d['lin|all|all']['m4_sub_go_full_nogo']+d['lin|all|all']['m4_sub_nogo_full_go']",
+  "fmt": "{}",
+  "expect": "0",
+  "sha256": "4c7360525364d0d14e32f7de81c89ed426559363c6d506ad79f3e479ea9bc508"
+ },
+ {
+  "id": "b4_total",
+  "tex": "sections/07_map.tex",
+  "text": "none of 206",
+  "source": "cpu1130/b4/b4_strata.json",
+  "expr": "d['lin|all|all']['configs']",
+  "fmt": "{}",
+  "expect": "6031",
+  "sha256": "4c7360525364d0d14e32f7de81c89ed426559363c6d506ad79f3e479ea9bc508"
+ },
+ {
+  "id": "g6_lim",
+  "tex": "sections/09_limitations.tex",
+  "text": "none of 272 GO and none of 1{,}905 NO-GO verdicts of the audit was wrong",
+  "source": "cpu1130/g6/g6_summary.json",
+  "expr": "(d['both']['GO'],d['both']['NO-GO'],d['both']['wrong_go'],d['both']['wrong_nogo'])",
+  "fmt": "{}",
+  "expect": "(272, 1905, 0, 0)",
+  "sha256": "4a78f462b5d1f51bfe2c320952bab08f1f285c3c1bfe5086a30a4ce66f0a37b4"
+ },
+ {
+  "id": "g2_cells",
+  "tex": "sections/06_trust.tex",
+  "text": "Across 456 near-miss worlds",
+  "source": "cpu1130/g2345/g2345_summary.json",
+  "expr": "d['G2_stage1']['cells']",
+  "fmt": "{}",
+  "expect": "456",
+  "sha256": "4cef1776e4fb60e288685c10545e97146aa27edceb10dd91aaf3944db400de05"
+ },
+ {
+  "id": "g2_over",
+  "tex": "sections/06_trust.tex",
+  "text": "no cell exceeded $\\delta$; rerun",
+  "source": "cpu1130/g2345/g2345_summary.json",
+  "expr": "d['G2_stage1']['cells_over_delta_F2']+d['G2_stage1']['cells_over_delta_H1']",
+  "fmt": "{}",
+  "expect": "0",
+  "sha256": "4cef1776e4fb60e288685c10545e97146aa27edceb10dd91aaf3944db400de05"
+ },
+ {
+  "id": "g2_f2",
+  "tex": "sections/06_trust.tex",
+  "text": "the five worst gave at most 7.7\\% for F2",
+  "source": "cpu1130/g2345/g2345_summary.json",
+  "expr": "100*d['G2_worst']['F2']['rate']",
+  "fmt": "{:.1f}",
+  "expect": "7.7",
+  "sha256": "4cef1776e4fb60e288685c10545e97146aa27edceb10dd91aaf3944db400de05"
+ },
+ {
+  "id": "g2_ci",
+  "tex": "sections/06_trust.tex",
+  "text": "(95\\% interval 7.3--8.1\\%)",
+  "source": "cpu1130/g2345/g2345_summary.json",
+  "expr": "'%.1f--%.1f'%(100*d['G2_worst']['F2']['cp95'][0],100*d['G2_worst']['F2']['cp95'][1])",
+  "fmt": "{}",
+  "expect": "7.3--8.1",
+  "sha256": "4cef1776e4fb60e288685c10545e97146aa27edceb10dd91aaf3944db400de05"
+ },
+ {
+  "id": "g2_h1",
+  "tex": "sections/06_trust.tex",
+  "text": "and 2.9\\% for H1",
+  "source": "cpu1130/g2345/g2345_summary.json",
+  "expr": "100*d['G2_worst']['H1']['rate']",
+  "fmt": "{:.1f}",
+  "expect": "2.9",
+  "sha256": "4cef1776e4fb60e288685c10545e97146aa27edceb10dd91aaf3944db400de05"
+ },
+ {
+  "id": "g3_range",
+  "tex": "sections/06_trust.tex",
+  "text": "F2 says GO wrongly in 5.6--6.4\\% of runs",
+  "source": "cpu1130/g2345/g2345_summary.json",
+  "expr": "'%.1f--%.1f'%(100*min(r['F2']['rate'] for r in d['G3'] if r['world']=='quality_boundary'),100*max(r['F2']['rate'] for r in d['G3'] if r['world']=='quality_boundary'))",
+  "fmt": "{}",
+  "expect": "5.6--6.4",
+  "sha256": "4cef1776e4fb60e288685c10545e97146aa27edceb10dd91aaf3944db400de05"
+ },
+ {
+  "id": "g4_maxwrong",
+  "tex": "sections/06_trust.tex",
+  "text": "With up to 100 candidates the rate stays below",
+  "source": "cpu1130/g2345/g2345_summary.json",
+  "expr": "max(r[m]['rate'] for r in d['G4'] if r['measure']=='wrong' for m in ('F2','H1'))<0.10",
+  "fmt": "{}",
+  "expect": "True",
+  "sha256": "4cef1776e4fb60e288685c10545e97146aa27edceb10dd91aaf3944db400de05"
+ },
+ {
+  "id": "g4_p100",
+  "tex": "sections/06_trust.tex",
+  "text": "found in 2\\% of runs at $n=1{,}200$, against 42\\%",
+  "source": "cpu1130/g2345/g2345_summary.json",
+  "expr": "'%.0f/%.0f'%(100*[r for r in d['G4'] if r['world']=='power_P100' and r['n']==1200][0]['F2']['rate'],100*[r for r in d['G4'] if r['world']=='power_P1' and r['n']==1200][0]['F2']['rate'])",
+  "fmt": "{}",
+  "expect": "2/42",
+  "sha256": "4cef1776e4fb60e288685c10545e97146aa27edceb10dd91aaf3944db400de05"
+ },
+ {
+  "id": "g5_a",
+  "tex": "sections/06_trust.tex",
+  "text": "F2 as declared says GO wrongly in 0.25\\%",
+  "source": "cpu1130/g2345/g2345_summary.json",
+  "expr": "100*d['G5']['a_F2']['pooled_false_worlds']['rate']",
+  "fmt": "{:.2f}",
+  "expect": "0.25",
+  "sha256": "4cef1776e4fb60e288685c10545e97146aa27edceb10dd91aaf3944db400de05"
+ },
+ {
+  "id": "g5_b",
+  "tex": "sections/06_trust.tex",
+  "text": "0.33\\% when the mode is picked afterwards",
+  "source": "cpu1130/g2345/g2345_summary.json",
+  "expr": "100*d['G5']['b_mode']['pooled_false_worlds']['rate']",
+  "fmt": "{:.2f}",
+  "expect": "0.33",
+  "sha256": "4cef1776e4fb60e288685c10545e97146aa27edceb10dd91aaf3944db400de05"
+ },
+ {
+  "id": "g5_d",
+  "tex": "sections/06_trust.tex",
+  "text": "0.67\\% when F2 is run on each half",
+  "source": "cpu1130/g2345/g2345_summary.json",
+  "expr": "100*d['G5']['d_peek']['pooled_false_worlds']['rate']",
+  "fmt": "{:.2f}",
+  "expect": "0.67",
+  "sha256": "4cef1776e4fb60e288685c10545e97146aa27edceb10dd91aaf3944db400de05"
+ },
+ {
+  "id": "g5_c",
+  "tex": "sections/06_trust.tex",
+  "text": "gives 4.0\\%, and up to 27\\%",
+  "source": "cpu1130/g2345/g2345_summary.json",
+  "expr": "'%.1f/%.0f'%(100*d['G5']['c_select']['pooled_false_worlds']['rate'],100*d['G5']['c_select']['max'])",
+  "fmt": "{}",
+  "expect": "4.0/27",
+  "sha256": "4cef1776e4fb60e288685c10545e97146aa27edceb10dd91aaf3944db400de05"
+ },
+ {
+  "id": "g5_c_cells",
+  "tex": "sections/06_trust.tex",
+  "text": "where 5 of 70 cells exceed",
+  "source": "cpu1130/g2345/g2345_summary.json",
+  "expr": "d['G5']['c_select']['cells_over_delta']",
+  "fmt": "{}",
+  "expect": "5",
+  "sha256": "4cef1776e4fb60e288685c10545e97146aa27edceb10dd91aaf3944db400de05"
+ },
+ {
+  "id": "b3_go",
+  "tex": "sections/10_appendix.tex",
+  "text": "stayed GO in 78--100\\% of the resamples (93.5\\% on average)",
+  "source": "cpu1130/g1/g1_b3_summary.json",
+  "expr": "'%.0f/%.1f'%(100*d['by_full_verdict']['GO']['min_same'],100*d['by_full_verdict']['GO']['mean_same'])",
+  "fmt": "{}",
+  "expect": "78/93.5",
+  "sha256": "221c1e184948d42b62a6a553e8541a41fb7374e0bc0bce2625038b4a53761dd1"
+ },
+ {
+  "id": "b3_opp",
+  "tex": "sections/10_appendix.tex",
+  "text": "never turned a GO into a NO-GO or the reverse",
+  "source": "cpu1130/g1/g1_b3_summary.json",
+  "expr": "max(v['max_opposite'] for v in d['by_full_verdict'].values())",
+  "fmt": "{}",
+  "expect": "0.0",
+  "sha256": "221c1e184948d42b62a6a553e8541a41fb7374e0bc0bce2625038b4a53761dd1"
+ },
+ {
+  "id": "b3_nogo",
+  "tex": "sections/10_appendix.tex",
+  "text": "the 6 NO-GO in all of them",
+  "source": "cpu1130/g1/g1_b3_summary.json",
+  "expr": "(d['by_full_verdict']['NO-GO']['configs'],d['by_full_verdict']['NO-GO']['min_same'])",
+  "fmt": "{}",
+  "expect": "(6, 1.0)",
+  "sha256": "221c1e184948d42b62a6a553e8541a41fb7374e0bc0bce2625038b4a53761dd1"
+ },
+ {
+  "id": "b3_inc",
+  "tex": "sections/10_appendix.tex",
+  "text": "moved to GO in up to 42\\%",
+  "source": "cpu1130/g1/g1_b3_summary.json",
+  "expr": "100*max(p['GO'] for p in d['per_config'].values() if p['full']=='INCONCLUSIVE')",
+  "fmt": "{:.0f}",
+  "expect": "42",
+  "sha256": "221c1e184948d42b62a6a553e8541a41fb7374e0bc0bce2625038b4a53761dd1"
+ },
+ {
+  "id": "r4_conf_js10",
+  "tex": "tables/tab_r4.tex",
+  "text": "\\textbf{.930} (.872--.968) & 4{,}800",
+  "source": "cpu1130/r4c/r4c_confirm_summary.json",
+  "expr": "(d['cands']['JS10']['share'],d['cands']['JS10']['share_cp95'],d['cands']['JS10']['median_Q'],d['cands']['JS10']['reachable'],d['cands']['JS10']['ext_GO'])",
+  "fmt": "{}",
+  "expect": "(0.9302, [0.8717, 0.9676], 4800, 129, 120)",
+  "sha256": "14b7c26e3cff1a1b6aff4115d7e8f9c8ddc029f8ddc4b7f88f47801bbb1ccf4c"
+ },
+ {
+  "id": "r4_conf_v0",
+  "tex": "tables/tab_r4.tex",
+  "text": ".587 (.524--.648) & 1{,}800",
+  "source": "cpu1130/r4c/r4c_confirm_summary.json",
+  "expr": "(d['cands']['V0']['share'],d['cands']['V0']['share_cp95'],d['cands']['V0']['median_Q'],d['cands']['V0']['reachable'],d['cands']['V0']['ext_GO'])",
+  "fmt": "{}",
+  "expect": "(0.5869, [0.5243, 0.6475], 1800, 259, 152)",
+  "sha256": "14b7c26e3cff1a1b6aff4115d7e8f9c8ddc029f8ddc4b7f88f47801bbb1ccf4c"
+ },
+ {
+  "id": "r4_dev_all",
+  "tex": "tables/tab_r4.tex",
+  "text": ".560 (.485--.634) & 2{,}450",
+  "source": "cpu1130/r4c/r4c_dev_summary.json",
+  "expr": "[(d['cands'][v]['reachable'],d['cands'][v]['ext_GO'],d['cands'][v]['share'],d['cands'][v]['median_Q'],d['cands'][v]['ext_wrong_GO']+d['cands'][v]['ext_wrong_NOGO']) for v in ('V0','J','JS05','JS10')]",
+  "fmt": "{}",
+  "expect": "[(182, 102, 0.5604, 2450.0, 1), (175, 102, 0.5829, 3000, 1), (121, 93, 0.7686, 4000, 0), (70, 60, 0.8571, 4700.0, 0)]",
+  "sha256": "6bc809d130dc57efb1f2a2ee91e9d7792e48a68c915108458f39aa690b52c53f"
+ },
+ {
+  "id": "r4_conf_inc",
+  "tex": "sections/10_appendix.tex",
+  "text": "of 895 INCONCLUSIVE pilots, 129 against 259",
+  "source": "cpu1130/r4c/r4c_confirm_summary.json",
+  "expr": "(d['pilot_INC'],d['cands']['JS10']['reachable'],d['cands']['V0']['reachable'])",
+  "fmt": "{}",
+  "expect": "(895, 129, 259)",
+  "sha256": "14b7c26e3cff1a1b6aff4115d7e8f9c8ddc029f8ddc4b7f88f47801bbb1ccf4c"
+ },
+ {
+  "id": "r4_swap",
+  "tex": "sections/10_appendix.tex",
+  "text": "Of the 130 pilots that V0 could plan and JS10 could not, 62 reached GO under the V0 number",
+  "source": "cpu1130/r4c/r4c_confirm.jsonl",
+  "expr": "(sum(1 for r in d for o in r['runs'] if o['verdict']=='INCONCLUSIVE' and o['Q']['V0'] is not None and o['Q']['V0']<=20000 and not (o['Q']['JS10'] is not None and o['Q']['JS10']<=20000)), sum(1 for r in d for o in r['runs'] if o['verdict']=='INCONCLUSIVE' and o['Q']['V0'] is not None and o['Q']['V0']<=20000 and not (o['Q']['JS10'] is not None and o['Q']['JS10']<=20000) and o['ext']['V0']['verdict']=='GO'))",
+  "fmt": "{}",
+  "expect": "(130, 62)",
+  "sha256": "c83fe20e8a96845b81a7dbabe1a58423610b057854aca595cd35baa7369207eb"
+ },
+ {
+  "id": "r4_true",
+  "tex": "sections/10_appendix.tex",
+  "text": "V0 reaches GO in 152 and JS10 in 120",
+  "source": "cpu1130/r4c/r4c_confirm_summary.json",
+  "expr": "(d['cands']['V0']['claim_true_among_reachable'],d['cands']['V0']['GO_when_claim_true'],d['cands']['JS10']['GO_when_claim_true'])",
+  "fmt": "{}",
+  "expect": "(221, 152, 120)",
+  "sha256": "14b7c26e3cff1a1b6aff4115d7e8f9c8ddc029f8ddc4b7f88f47801bbb1ccf4c"
+ },
+ {
+  "id": "r4_true318",
+  "tex": "sections/10_appendix.tex",
+  "text": "Among the 318 INCONCLUSIVE pilots whose claim is true",
+  "source": "cpu1130/r4c/r4c_confirm.jsonl",
+  "expr": "sum(1 for r in d for o in r['runs'] if o['verdict']=='INCONCLUSIVE' and r['claim_true'])",
+  "fmt": "{}",
+  "expect": "318",
+  "sha256": "c83fe20e8a96845b81a7dbabe1a58423610b057854aca595cd35baa7369207eb"
+ }
+]

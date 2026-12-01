@@ -1,0 +1,10125 @@
+{
+ "cells": [
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 1,
+    "false_go": 0,
+    "go": 1
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 2,
+    "false_go": 0,
+    "go": 2
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 2,
+    "false_go": 0,
+    "go": 2
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 98,
+    "false_go": 0,
+    "go": 98
+   },
+   "H1": {
+    "correct_go": 1,
+    "false_go": 0,
+    "go": 1
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 460,
+    "false_go": 0,
+    "go": 460
+   },
+   "H1": {
+    "correct_go": 33,
+    "false_go": 0,
+    "go": 33
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 2,
+    "false_go": 0,
+    "go": 2
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 20,
+    "false_go": 0,
+    "go": 20
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 1,
+    "go": 1
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 1,
+    "go": 1
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 3,
+    "go": 3
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 1,
+    "false_go": 0,
+    "go": 1
+   },
+   "H1": {
+    "correct_go": 1,
+    "false_go": 0,
+    "go": 1
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 6,
+    "false_go": 0,
+    "go": 6
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 9,
+    "false_go": 0,
+    "go": 9
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 66,
+    "false_go": 0,
+    "go": 66
+   },
+   "H1": {
+    "correct_go": 1,
+    "false_go": 0,
+    "go": 1
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 421,
+    "false_go": 0,
+    "go": 421
+   },
+   "H1": {
+    "correct_go": 36,
+    "false_go": 0,
+    "go": 36
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 1,
+    "false_go": 0,
+    "go": 1
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 1,
+    "false_go": 0,
+    "go": 1
+   },
+   "H1": {
+    "correct_go": 2,
+    "false_go": 0,
+    "go": 2
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 26,
+    "false_go": 0,
+    "go": 26
+   },
+   "H1": {
+    "correct_go": 8,
+    "false_go": 0,
+    "go": 8
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 63,
+    "false_go": 0,
+    "go": 63
+   },
+   "H1": {
+    "correct_go": 6,
+    "false_go": 0,
+    "go": 6
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 156,
+    "false_go": 0,
+    "go": 156
+   },
+   "H1": {
+    "correct_go": 40,
+    "false_go": 0,
+    "go": 40
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 3,
+    "false_go": 0,
+    "go": 3
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 10,
+    "false_go": 0,
+    "go": 10
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 1,
+    "false_go": 0,
+    "go": 1
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 47,
+    "false_go": 0,
+    "go": 47
+   },
+   "H1": {
+    "correct_go": 1,
+    "false_go": 0,
+    "go": 1
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 791,
+    "false_go": 0,
+    "go": 791
+   },
+   "H1": {
+    "correct_go": 19,
+    "false_go": 0,
+    "go": 19
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 1,
+    "false_go": 0,
+    "go": 1
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 4,
+    "false_go": 0,
+    "go": 4
+   },
+   "H1": {
+    "correct_go": 2,
+    "false_go": 0,
+    "go": 2
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 98,
+    "false_go": 0,
+    "go": 98
+   },
+   "H1": {
+    "correct_go": 3,
+    "false_go": 0,
+    "go": 3
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 388,
+    "false_go": 0,
+    "go": 388
+   },
+   "H1": {
+    "correct_go": 47,
+    "false_go": 0,
+    "go": 47
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 3,
+    "false_go": 0,
+    "go": 3
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 20,
+    "false_go": 0,
+    "go": 20
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 1,
+    "go": 1
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 1,
+    "go": 1
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 2,
+    "false_go": 0,
+    "go": 2
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 5,
+    "false_go": 0,
+    "go": 5
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 23,
+    "false_go": 0,
+    "go": 23
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 82,
+    "false_go": 0,
+    "go": 82
+   },
+   "H1": {
+    "correct_go": 2,
+    "false_go": 0,
+    "go": 2
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 388,
+    "false_go": 0,
+    "go": 388
+   },
+   "H1": {
+    "correct_go": 43,
+    "false_go": 0,
+    "go": 43
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 3,
+    "false_go": 0,
+    "go": 3
+   },
+   "H1": {
+    "correct_go": 2,
+    "false_go": 0,
+    "go": 2
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 19,
+    "false_go": 0,
+    "go": 19
+   },
+   "H1": {
+    "correct_go": 1,
+    "false_go": 0,
+    "go": 1
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 59,
+    "false_go": 0,
+    "go": 59
+   },
+   "H1": {
+    "correct_go": 13,
+    "false_go": 0,
+    "go": 13
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 122,
+    "false_go": 0,
+    "go": 122
+   },
+   "H1": {
+    "correct_go": 39,
+    "false_go": 0,
+    "go": 39
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 10,
+    "false_go": 0,
+    "go": 10
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 1,
+    "false_go": 0,
+    "go": 1
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 8,
+    "false_go": 0,
+    "go": 8
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 2,
+    "go": 2
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 1,
+    "false_go": 0,
+    "go": 1
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 52,
+    "false_go": 0,
+    "go": 52
+   },
+   "H1": {
+    "correct_go": 5,
+    "false_go": 0,
+    "go": 5
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 757,
+    "false_go": 0,
+    "go": 757
+   },
+   "H1": {
+    "correct_go": 23,
+    "false_go": 0,
+    "go": 23
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 9,
+    "false_go": 0,
+    "go": 9
+   },
+   "H1": {
+    "correct_go": 6,
+    "false_go": 0,
+    "go": 6
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 101,
+    "false_go": 0,
+    "go": 101
+   },
+   "H1": {
+    "correct_go": 1,
+    "false_go": 0,
+    "go": 1
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 311,
+    "false_go": 0,
+    "go": 311
+   },
+   "H1": {
+    "correct_go": 44,
+    "false_go": 0,
+    "go": 44
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 6,
+    "false_go": 0,
+    "go": 6
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 22,
+    "false_go": 0,
+    "go": 22
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 2,
+    "go": 2
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 1,
+    "go": 1
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 1,
+    "false_go": 0,
+    "go": 1
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 6,
+    "false_go": 0,
+    "go": 6
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 12,
+    "false_go": 0,
+    "go": 12
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 1,
+    "go": 1
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 70,
+    "false_go": 0,
+    "go": 70
+   },
+   "H1": {
+    "correct_go": 2,
+    "false_go": 0,
+    "go": 2
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 338,
+    "false_go": 0,
+    "go": 338
+   },
+   "H1": {
+    "correct_go": 60,
+    "false_go": 0,
+    "go": 60
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 1,
+    "false_go": 0,
+    "go": 1
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 5,
+    "false_go": 0,
+    "go": 5
+   },
+   "H1": {
+    "correct_go": 5,
+    "false_go": 0,
+    "go": 5
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 21,
+    "false_go": 0,
+    "go": 21
+   },
+   "H1": {
+    "correct_go": 4,
+    "false_go": 0,
+    "go": 4
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 51,
+    "false_go": 0,
+    "go": 51
+   },
+   "H1": {
+    "correct_go": 8,
+    "false_go": 0,
+    "go": 8
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 101,
+    "false_go": 0,
+    "go": 101
+   },
+   "H1": {
+    "correct_go": 39,
+    "false_go": 0,
+    "go": 39
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 1,
+    "false_go": 0,
+    "go": 1
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 13,
+    "false_go": 0,
+    "go": 13
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 6,
+    "false_go": 0,
+    "go": 6
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 2,
+    "go": 2
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 38,
+    "false_go": 0,
+    "go": 38
+   },
+   "H1": {
+    "correct_go": 1,
+    "false_go": 0,
+    "go": 1
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 675,
+    "false_go": 0,
+    "go": 675
+   },
+   "H1": {
+    "correct_go": 39,
+    "false_go": 0,
+    "go": 39
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 1,
+    "false_go": 0,
+    "go": 1
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 6,
+    "false_go": 0,
+    "go": 6
+   },
+   "H1": {
+    "correct_go": 1,
+    "false_go": 0,
+    "go": 1
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 106,
+    "false_go": 0,
+    "go": 106
+   },
+   "H1": {
+    "correct_go": 2,
+    "false_go": 0,
+    "go": 2
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 256,
+    "false_go": 0,
+    "go": 256
+   },
+   "H1": {
+    "correct_go": 62,
+    "false_go": 0,
+    "go": 62
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 6,
+    "false_go": 0,
+    "go": 6
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 33,
+    "false_go": 0,
+    "go": 33
+   },
+   "H1": {
+    "correct_go": 3,
+    "false_go": 0,
+    "go": 3
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 1,
+    "go": 1
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 4,
+    "go": 4
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 2,
+    "go": 2
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 2,
+    "false_go": 0,
+    "go": 2
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 3,
+    "false_go": 0,
+    "go": 3
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 8,
+    "false_go": 0,
+    "go": 8
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 17,
+    "false_go": 0,
+    "go": 17
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 1,
+    "false_go": 0,
+    "go": 1
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 49,
+    "false_go": 0,
+    "go": 49
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 234,
+    "false_go": 0,
+    "go": 234
+   },
+   "H1": {
+    "correct_go": 38,
+    "false_go": 0,
+    "go": 38
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 2,
+    "false_go": 0,
+    "go": 2
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 9,
+    "false_go": 0,
+    "go": 9
+   },
+   "H1": {
+    "correct_go": 5,
+    "false_go": 0,
+    "go": 5
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 24,
+    "false_go": 0,
+    "go": 24
+   },
+   "H1": {
+    "correct_go": 11,
+    "false_go": 0,
+    "go": 11
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 49,
+    "false_go": 0,
+    "go": 49
+   },
+   "H1": {
+    "correct_go": 13,
+    "false_go": 0,
+    "go": 13
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 79,
+    "false_go": 0,
+    "go": 79
+   },
+   "H1": {
+    "correct_go": 22,
+    "false_go": 0,
+    "go": 22
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 2,
+    "false_go": 0,
+    "go": 2
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 15,
+    "false_go": 0,
+    "go": 15
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 2,
+    "false_go": 0,
+    "go": 2
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 18,
+    "false_go": 0,
+    "go": 18
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 3,
+    "go": 3
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 1,
+    "false_go": 0,
+    "go": 1
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 60,
+    "false_go": 0,
+    "go": 60
+   },
+   "H1": {
+    "correct_go": 2,
+    "false_go": 0,
+    "go": 2
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 575,
+    "false_go": 1,
+    "go": 576
+   },
+   "H1": {
+    "correct_go": 42,
+    "false_go": 0,
+    "go": 42
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 5,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 1,
+    "false_go": 0,
+    "go": 1
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 4,
+    "false_go": 0,
+    "go": 4
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 3,
+    "false_go": 0,
+    "go": 3
+   },
+   "H1": {
+    "correct_go": 5,
+    "false_go": 0,
+    "go": 5
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 1,
+    "false_go": 0,
+    "go": 1
+   },
+   "claim_true": true,
+   "kappa": 0.0,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 2,
+    "false_go": 0,
+    "go": 2
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 1,
+    "false_go": 0,
+    "go": 1
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 2,
+    "false_go": 0,
+    "go": 2
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 5,
+    "false_go": 0,
+    "go": 5
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 5,
+    "false_go": 0,
+    "go": 5
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 3,
+    "false_go": 0,
+    "go": 3
+   },
+   "claim_true": true,
+   "kappa": 0.05,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 2,
+    "false_go": 0,
+    "go": 2
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 2,
+    "false_go": 0,
+    "go": 2
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 1,
+    "false_go": 0,
+    "go": 1
+   },
+   "H1": {
+    "correct_go": 2,
+    "false_go": 0,
+    "go": 2
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 19,
+    "false_go": 0,
+    "go": 19
+   },
+   "H1": {
+    "correct_go": 2,
+    "false_go": 0,
+    "go": 2
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 2,
+    "false_go": 0,
+    "go": 2
+   },
+   "claim_true": true,
+   "kappa": 0.1,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 5,
+    "false_go": 0,
+    "go": 5
+   },
+   "H1": {
+    "correct_go": 1,
+    "false_go": 0,
+    "go": 1
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 2,
+    "false_go": 0,
+    "go": 2
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 1,
+    "false_go": 0,
+    "go": 1
+   },
+   "H1": {
+    "correct_go": 1,
+    "false_go": 0,
+    "go": 1
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 4,
+    "false_go": 0,
+    "go": 4
+   },
+   "H1": {
+    "correct_go": 5,
+    "false_go": 0,
+    "go": 5
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 27,
+    "false_go": 0,
+    "go": 27
+   },
+   "H1": {
+    "correct_go": 2,
+    "false_go": 0,
+    "go": 2
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": false,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 150,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 300,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 600,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 1200,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "F2": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "H1": {
+    "correct_go": 0,
+    "false_go": 0,
+    "go": 0
+   },
+   "claim_true": true,
+   "kappa": 0.2,
+   "m": 20,
+   "n": 2400,
+   "reps": 1000,
+   "scenario": "S14_one_feasible_in_grid"
+  }
+ ],
+ "grid": [
+  [
+   0.0,
+   5
+  ],
+  [
+   0.05,
+   5
+  ],
+  [
+   0.1,
+   5
+  ],
+  [
+   0.2,
+   5
+  ],
+  [
+   0.0,
+   20
+  ],
+  [
+   0.05,
+   20
+  ],
+  [
+   0.1,
+   20
+  ],
+  [
+   0.2,
+   20
+  ]
+ ],
+ "modes": [
+  "F2",
+  "H1"
+ ],
+ "reps": 1000,
+ "seconds": 1578,
+ "unit": "cluster mean"
+}

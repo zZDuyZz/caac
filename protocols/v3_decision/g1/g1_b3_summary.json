@@ -1,0 +1,211 @@
+{
+ "by_full_verdict": {
+  "GO": {
+   "configs": 7,
+   "max_opposite": 0.0,
+   "mean_opposite": 0.0,
+   "mean_same": 0.935,
+   "min_same": 0.775
+  },
+  "INCONCLUSIVE": {
+   "configs": 7,
+   "max_opposite": 0.0,
+   "mean_opposite": 0.0,
+   "mean_same": 0.736,
+   "min_same": 0.58
+  },
+  "NO-GO": {
+   "configs": 6,
+   "max_opposite": 0.0,
+   "mean_opposite": 0.0,
+   "mean_same": 1.0,
+   "min_same": 1.0
+  }
+ },
+ "inputs": {
+  "/tmp/claude-0/-home-claude/ea3093a1-4783-5016-9a13-3026a74f11f9/scratchpad/s3out/g1_real_b12.json": "7f89947c48c084381906303b4f8d2c37853bcb1442e50f256a79baff1a78400b",
+  "/tmp/claude-0/-home-claude/ea3093a1-4783-5016-9a13-3026a74f11f9/scratchpad/s3out/g1_real_b3.jsonl": "bb4a2e724d342ffa1ba7b288eae0513760223e541ccbfd863c50fa3c34ff7938"
+ },
+ "per_config": {
+  "lurume_mmlu_pro|deepseek-v4-flash|deepseek-v4-pro|tokens_lambda1": {
+   "GO": 0.045,
+   "INCONCLUSIVE": 0.945,
+   "NO-GO": 0.01,
+   "chosen_same": 1.0,
+   "full": "INCONCLUSIVE",
+   "opposite": 0.0,
+   "same_as_full": 0.945
+  },
+  "lurume_mmlu_pro|deepseek-v4-flash|deepseek-v4-pro|usd": {
+   "GO": 1.0,
+   "INCONCLUSIVE": 0.0,
+   "NO-GO": 0.0,
+   "chosen_same": 0.84,
+   "full": "GO",
+   "opposite": 0.0,
+   "same_as_full": 1.0
+  },
+  "lurume_mmlu_pro|deepseek-v4-flash|glm-5-3-flash|tokens_lambda1": {
+   "GO": 0.0,
+   "INCONCLUSIVE": 0.0,
+   "NO-GO": 1.0,
+   "chosen_same": null,
+   "full": "NO-GO",
+   "opposite": 0.0,
+   "same_as_full": 1.0
+  },
+  "lurume_mmlu_pro|deepseek-v4-flash|glm-5-3-flash|usd": {
+   "GO": 0.0,
+   "INCONCLUSIVE": 0.0,
+   "NO-GO": 1.0,
+   "chosen_same": null,
+   "full": "NO-GO",
+   "opposite": 0.0,
+   "same_as_full": 1.0
+  },
+  "lurume_mmlu_pro|deepseek-v4-flash|glm-5.3|tokens_lambda1": {
+   "GO": 0.0,
+   "INCONCLUSIVE": 0.0,
+   "NO-GO": 1.0,
+   "chosen_same": null,
+   "full": "NO-GO",
+   "opposite": 0.0,
+   "same_as_full": 1.0
+  },
+  "lurume_mmlu_pro|deepseek-v4-flash|glm-5.3|usd": {
+   "GO": 1.0,
+   "INCONCLUSIVE": 0.0,
+   "NO-GO": 0.0,
+   "chosen_same": 0.995,
+   "full": "GO",
+   "opposite": 0.0,
+   "same_as_full": 1.0
+  },
+  "lurume_mmlu_pro|deepseek-v4-flash|kimi-k2.7-code|tokens_lambda1": {
+   "GO": 0.0,
+   "INCONCLUSIVE": 0.0,
+   "NO-GO": 1.0,
+   "chosen_same": null,
+   "full": "NO-GO",
+   "opposite": 0.0,
+   "same_as_full": 1.0
+  },
+  "lurume_mmlu_pro|deepseek-v4-flash|kimi-k2.7-code|usd": {
+   "GO": 1.0,
+   "INCONCLUSIVE": 0.0,
+   "NO-GO": 0.0,
+   "chosen_same": 0.95,
+   "full": "GO",
+   "opposite": 0.0,
+   "same_as_full": 1.0
+  },
+  "lurume_mmlu_pro|deepseek-v4-pro|glm-5.3|tokens_lambda1": {
+   "GO": 0.0,
+   "INCONCLUSIVE": 0.0,
+   "NO-GO": 1.0,
+   "chosen_same": null,
+   "full": "NO-GO",
+   "opposite": 0.0,
+   "same_as_full": 1.0
+  },
+  "lurume_mmlu_pro|deepseek-v4-pro|glm-5.3|usd": {
+   "GO": 0.775,
+   "INCONCLUSIVE": 0.225,
+   "NO-GO": 0.0,
+   "chosen_same": 0.7032258064516129,
+   "full": "GO",
+   "opposite": 0.0,
+   "same_as_full": 0.775
+  },
+  "lurume_mmlu_pro|deepseek-v4-pro|kimi-k2.7-code|tokens_lambda1": {
+   "GO": 0.0,
+   "INCONCLUSIVE": 0.0,
+   "NO-GO": 1.0,
+   "chosen_same": null,
+   "full": "NO-GO",
+   "opposite": 0.0,
+   "same_as_full": 1.0
+  },
+  "lurume_mmlu_pro|deepseek-v4-pro|kimi-k2.7-code|usd": {
+   "GO": 1.0,
+   "INCONCLUSIVE": 0.0,
+   "NO-GO": 0.0,
+   "chosen_same": 0.995,
+   "full": "GO",
+   "opposite": 0.0,
+   "same_as_full": 1.0
+  },
+  "lurume_mmlu_pro|glm-5-3-flash|deepseek-v4-pro|tokens_lambda1": {
+   "GO": 0.395,
+   "INCONCLUSIVE": 0.59,
+   "NO-GO": 0.015,
+   "chosen_same": 0.6835443037974683,
+   "full": "INCONCLUSIVE",
+   "opposite": 0.0,
+   "same_as_full": 0.59
+  },
+  "lurume_mmlu_pro|glm-5-3-flash|deepseek-v4-pro|usd": {
+   "GO": 0.38,
+   "INCONCLUSIVE": 0.585,
+   "NO-GO": 0.035,
+   "chosen_same": 0.631578947368421,
+   "full": "INCONCLUSIVE",
+   "opposite": 0.0,
+   "same_as_full": 0.585
+  },
+  "lurume_mmlu_pro|glm-5-3-flash|glm-5.3|tokens_lambda1": {
+   "GO": 0.78,
+   "INCONCLUSIVE": 0.22,
+   "NO-GO": 0.0,
+   "chosen_same": 0.5064102564102564,
+   "full": "GO",
+   "opposite": 0.0,
+   "same_as_full": 0.78
+  },
+  "lurume_mmlu_pro|glm-5-3-flash|glm-5.3|usd": {
+   "GO": 0.99,
+   "INCONCLUSIVE": 0.01,
+   "NO-GO": 0.0,
+   "chosen_same": 0.43434343434343436,
+   "full": "GO",
+   "opposite": 0.0,
+   "same_as_full": 0.99
+  },
+  "lurume_mmlu_pro|glm-5-3-flash|kimi-k2.7-code|tokens_lambda1": {
+   "GO": 0.0,
+   "INCONCLUSIVE": 0.92,
+   "NO-GO": 0.08,
+   "chosen_same": null,
+   "full": "INCONCLUSIVE",
+   "opposite": 0.0,
+   "same_as_full": 0.92
+  },
+  "lurume_mmlu_pro|glm-5-3-flash|kimi-k2.7-code|usd": {
+   "GO": 0.025,
+   "INCONCLUSIVE": 0.895,
+   "NO-GO": 0.08,
+   "chosen_same": 1.0,
+   "full": "INCONCLUSIVE",
+   "opposite": 0.0,
+   "same_as_full": 0.895
+  },
+  "lurume_mmlu_pro|glm-5.3|kimi-k2.7-code|tokens_lambda1": {
+   "GO": 0.42,
+   "INCONCLUSIVE": 0.58,
+   "NO-GO": 0.0,
+   "chosen_same": 0.7857142857142857,
+   "full": "INCONCLUSIVE",
+   "opposite": 0.0,
+   "same_as_full": 0.58
+  },
+  "lurume_mmlu_pro|glm-5.3|kimi-k2.7-code|usd": {
+   "GO": 0.36,
+   "INCONCLUSIVE": 0.64,
+   "NO-GO": 0.0,
+   "chosen_same": 0.9583333333333334,
+   "full": "INCONCLUSIVE",
+   "opposite": 0.0,
+   "same_as_full": 0.64
+  }
+ }
+}
