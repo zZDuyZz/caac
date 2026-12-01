@@ -89,7 +89,7 @@ def action_from_report(rep: dict) -> dict:
                        questions_needed=c.get("questions_needed"))
             text.append(f"Not decided yet. About {c.get('more_questions_needed')} more questions of the same kind "
                         f"({c.get('questions_needed')} in total) would likely give GO with {c.get('policy')} "
-                        f"(planning estimate, power 0.8); the {c.get('blocking')} leg needs them.")
+                        f"(planning estimate); the {c.get('blocking')} leg needs them.")
             text.append("Collect them, then run the whole audit once on all questions under the same lock.")
         else:
             qok = [p for p in pols if _quality_ok(p, claim, alpha, eps)]

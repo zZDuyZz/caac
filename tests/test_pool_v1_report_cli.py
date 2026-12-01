@@ -127,3 +127,34 @@ def test_example_files_run(tmp_path):
     assert main(["audit", str(pool), "--config", str(ex / "config_example.json"),
                  "--out", str(tmp_path / "r.json")]) == 0
     assert json.loads((tmp_path / "r.json").read_text(encoding="utf-8"))["R1_verdict"]["verdict"] == "INCONCLUSIVE"
+
+
+def test_cli_validate_uses_design_v3_floor(tmp_path, capsys):
+    """`caac validate` states the floor of design v3 (tests on all questions), not the half-data floor of v2."""
+    rows, meta = synth(15, seed=3)
+    pool = tmp_path / "pool"
+    pool.mkdir()
+    write_rows(rows, pool / "rows.jsonl.gz")
+    (pool / "meta.json").write_text(json.dumps({"format": "caac-pool", "version": "1", "source": meta.source,
+                                                "grader": meta.grader, "answer_equivalence": "exact",
+                                                "answer_keys": True, "caps": meta.caps}))
+    assert main(["validate", str(pool)]) == 0
+    out = capsys.readouterr().out
+    assert "W_N_FLOOR" in out and "on all questions" in out and "half the data" not in out
+
+
+def test_r4_relative_plan_is_calibrated_v3_13():
+    """v3-13: the relative-claim evidence gap plans each leg at power sqrt(0.8) on the pilot shifted by one
+    standard error; it needs more questions than the old plan and never changes the verdict."""
+    from caac.pool_v1 import report as rp
+    import math
+    assert rp.R4_SHIFT_SD == 1.0 and abs(rp.R4_LEG_POWER - math.sqrt(0.8)) < 1e-12
+    from caac.pool_v1.gap import gap_relative
+    D = [0] * 247 + [1] * 3
+    d = [2.0] * 250
+    old = gap_relative(D, 250, d, -4.0, 0.02, 0.1, 0.8, mode="fixed_n", hi_d=4.0)
+    import numpy as np
+    Da, da = np.asarray(D, float), np.asarray(d, float)
+    sh = gap_relative(list(Da + Da.std() / math.sqrt(250)), 250, list(da - da.std() / math.sqrt(250)), -4.0, 0.02,
+                      0.1, rp.R4_LEG_POWER, mode="fixed_n", hi_d=4.0)
+    assert old["reachable"] and (not sh["reachable"] or sh["questions_needed"] > old["questions_needed"])

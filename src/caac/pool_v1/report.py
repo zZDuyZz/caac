@@ -16,6 +16,11 @@ from caac.pool_v1.audit import (audit, audit3, binom_cdf, certified_frontier, in
                                  structural_range)
 from caac.pool_v1.certsave import certified_saving
 from caac.pool_v1.gap import gap as evidence_gap, gap_relative
+
+import numpy as np
+
+R4_SHIFT_SD = 1.0               # v3-13 (JS10): shift of the pilot against the claim, in standard errors
+R4_LEG_POWER = math.sqrt(0.8)   # v3-13: power of each leg, so that both legs together reach about 0.8
 from caac.pool_v1.action import action_from_report
 from caac.pool_v1.config import Config
 from caac.pool_v1.replay import replay
@@ -375,18 +380,27 @@ def _evidence_gap_relative(inp, cfg: Config, lo: float) -> dict:
         d = [(1 - cfg.s) * inp.big_cost[i] - p.cost[i] for i in range(n)]
         if sum(D) / n >= cfg.eps or sum(d) <= 0:
             continue
+        # v3-13: each leg planned at power sqrt(0.8) on the observed data moved by R4_SHIFT_SD standard errors
+        # of the pilot against the claim (population sd of the pilot, n = pilot size).
+        Da = np.asarray(D, float)
+        da = np.asarray(d, float)
+        Ds = Da + R4_SHIFT_SD * Da.std() / math.sqrt(n)
+        ds = da - R4_SHIFT_SD * da.std() / math.sqrt(n)
+        if Ds.mean() >= cfg.eps or ds.mean() <= 0:
+            seen_any = True
+            continue
         seen_any = True
-        g = gap_relative(D, n, d, policy_lo(inp, p, cfg.s), cfg.eps, cfg.delta / m, 0.8, mode=cfg.rel_mode,
-                         hi_d=(1.0 - cfg.s) * inp.big_max)
+        g = gap_relative(list(Ds), n, list(ds), policy_lo(inp, p, cfg.s), cfg.eps, cfg.delta / m, R4_LEG_POWER,
+                         mode=cfg.rel_mode, hi_d=(1.0 - cfg.s) * inp.big_max)
         if g["reachable"] and (best is None or g["questions_needed"] < best["questions_needed"]):
             best = dict(g, policy=p.name)
-    out = {"basis": "best-looking candidate (R_pi - R_big < eps and mean d > 0), power 0.8, tests at level "
-                    "delta/|Pi|", "questions_available": n, "claim": "relative", "eps": cfg.eps, "rel_mode": cfg.rel_mode}
+    out = {"basis": "best-looking candidate (R_pi - R_big < eps and mean d > 0), each leg at power "
+                    "sqrt(0.8) on the pilot moved 1 standard error against the claim, tests at level delta/|Pi|", "questions_available": n, "claim": "relative", "eps": cfg.eps, "rel_mode": cfg.rel_mode}
     if best is None:
         out.update(reachable=False, questions_needed=None,
                    reason=("no candidate has an observed error within eps of big-only and a positive mean of d: "
                            "more questions of the same kind will not give GO" if not seen_any else
-                           "no such candidate reaches power 0.8 within 200000 questions"))
+                           "no such candidate reaches the planned power within 200000 questions on the shifted pilot"))
     else:
         out.update(reachable=True, policy=best["policy"], questions_needed=best["questions_needed"],
                    more_questions_needed=max(0, best["questions_needed"] - n), blocking=best["blocking"],

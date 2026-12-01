@@ -38,7 +38,7 @@ def _input_info(d: Path) -> dict:
 
 def cmd_validate(a) -> int:
     rows, rerr, meta, merr = load_pool_v1(a.pool)
-    rep = validate(rows, meta, row_errors=rerr, meta_errors=merr)
+    rep = validate(rows, meta, row_errors=rerr, meta_errors=merr, design="v3")
     out = rep.to_dict()
     print(json.dumps(out, indent=1, sort_keys=True, ensure_ascii=False))
     return 0 if rep.ok else 1
