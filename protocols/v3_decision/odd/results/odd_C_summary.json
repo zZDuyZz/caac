@@ -1,0 +1,32 @@
+{
+ "C0_base_matches_map": 24,
+ "C1_shuffle_rows": {
+  "expected": "report hash identical",
+  "n": 24,
+  "pass": true
+ },
+ "C2_rename_qids": {
+  "expected": "verdict and R4 numbers identical",
+  "n": 24,
+  "pass": false,
+  "same_brief": 19
+ },
+ "C3_cost_x1000": {
+  "expected": "verdict and R4 numbers identical",
+  "n": 5,
+  "pass": true,
+  "same_brief": 5
+ },
+ "C4_extra_model": {
+  "expected": "verdict and R4 numbers identical",
+  "n": 24,
+  "pass": true,
+  "same_brief": 24
+ },
+ "C5_duplicate_questions": {
+  "expected": "descriptive (independence is assumed; reported, not judged)",
+  "n": 24,
+  "pass": null,
+  "same_verdict": 21
+ }
+}

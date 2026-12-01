@@ -1,0 +1,1479 @@
+{
+ "configs": [
+  {
+   "C0_matches_map": true,
+   "C1_shuffle_rows": {
+    "brief": {
+     "Q": null,
+     "S_star": 0.42,
+     "chosen": "k1_tau1_cut512_escalate",
+     "type": null,
+     "verdict": "GO"
+    },
+    "same_brief": true,
+    "same_hash": true
+   },
+   "C2_rename_qids": {
+    "brief": {
+     "Q": null,
+     "S_star": 0.44,
+     "chosen": "k1_tau1_cut512_escalate",
+     "type": null,
+     "verdict": "GO"
+    },
+    "same_brief": false,
+    "same_hash": false
+   },
+   "C3_cost_x1000": {
+    "skipped": "token measure has no money unit"
+   },
+   "C4_extra_model": {
+    "brief": {
+     "Q": null,
+     "S_star": 0.42,
+     "chosen": "k1_tau1_cut512_escalate",
+     "type": null,
+     "verdict": "GO"
+    },
+    "same_brief": true
+   },
+   "C5_duplicate_questions": {
+    "S_star_base": 0.42,
+    "S_star_dup": 0.46,
+    "brief": {
+     "Q": null,
+     "S_star": 0.46,
+     "chosen": "k1_tau1_cut512_escalate",
+     "type": null,
+     "verdict": "GO"
+    },
+    "same_verdict": true
+   },
+   "base": {
+    "Q": null,
+    "S_star": 0.42,
+    "chosen": "k1_tau1_cut512_escalate",
+    "type": null,
+    "verdict": "GO"
+   },
+   "base_sha16": "dfc6cf5a9d940188",
+   "config": "lrb_arcc_test|granite-3.3-8b-instruct|Llama-3.1-Nemotron-Nano-8B-v1|tokens_lambda1",
+   "n": 1172
+  },
+  {
+   "C0_matches_map": true,
+   "C1_shuffle_rows": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": "unreachable",
+     "verdict": "INCONCLUSIVE"
+    },
+    "same_brief": true,
+    "same_hash": true
+   },
+   "C2_rename_qids": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": "unreachable",
+     "verdict": "INCONCLUSIVE"
+    },
+    "same_brief": true,
+    "same_hash": false
+   },
+   "C3_cost_x1000": {
+    "skipped": "token measure has no money unit"
+   },
+   "C4_extra_model": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": "unreachable",
+     "verdict": "INCONCLUSIVE"
+    },
+    "same_brief": true
+   },
+   "C5_duplicate_questions": {
+    "S_star_base": null,
+    "S_star_dup": null,
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_verdict": false
+   },
+   "base": {
+    "Q": null,
+    "S_star": null,
+    "chosen": null,
+    "type": "unreachable",
+    "verdict": "INCONCLUSIVE"
+   },
+   "base_sha16": "ae6d7e0f81abb0f0",
+   "config": "lrb_arcc_test|internlm3-8b-instruct|DeepSeek-R1-0528-Qwen3-8B|tokens_lambda1",
+   "n": 1172
+  },
+  {
+   "C0_matches_map": true,
+   "C1_shuffle_rows": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true,
+    "same_hash": true
+   },
+   "C2_rename_qids": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true,
+    "same_hash": false
+   },
+   "C3_cost_x1000": {
+    "skipped": "token measure has no money unit"
+   },
+   "C4_extra_model": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true
+   },
+   "C5_duplicate_questions": {
+    "S_star_base": null,
+    "S_star_dup": null,
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_verdict": true
+   },
+   "base": {
+    "Q": null,
+    "S_star": null,
+    "chosen": null,
+    "type": null,
+    "verdict": "NO-GO"
+   },
+   "base_sha16": "ff2b209923a03450",
+   "config": "lrb_bbh_test|granite-3.3-8b-instruct|gemma-2-9b-it|tokens_lambda1",
+   "n": 1080
+  },
+  {
+   "C0_matches_map": true,
+   "C1_shuffle_rows": {
+    "brief": {
+     "Q": null,
+     "S_star": -0.16,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true,
+    "same_hash": true
+   },
+   "C2_rename_qids": {
+    "brief": {
+     "Q": null,
+     "S_star": -0.16,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true,
+    "same_hash": false
+   },
+   "C3_cost_x1000": {
+    "skipped": "token measure has no money unit"
+   },
+   "C4_extra_model": {
+    "brief": {
+     "Q": null,
+     "S_star": -0.16,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true
+   },
+   "C5_duplicate_questions": {
+    "S_star_base": -0.16,
+    "S_star_dup": -0.14,
+    "brief": {
+     "Q": null,
+     "S_star": -0.14,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_verdict": true
+   },
+   "base": {
+    "Q": null,
+    "S_star": -0.16,
+    "chosen": null,
+    "type": null,
+    "verdict": "NO-GO"
+   },
+   "base_sha16": "eb85bcf0ce25994c",
+   "config": "lrb_finqa_test|OpenThinker3-7B|Intern-S1-mini|tokens_lambda1",
+   "n": 1147
+  },
+  {
+   "C0_matches_map": true,
+   "C1_shuffle_rows": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true,
+    "same_hash": true
+   },
+   "C2_rename_qids": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true,
+    "same_hash": false
+   },
+   "C3_cost_x1000": {
+    "skipped": "token measure has no money unit"
+   },
+   "C4_extra_model": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true
+   },
+   "C5_duplicate_questions": {
+    "S_star_base": null,
+    "S_star_dup": null,
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_verdict": true
+   },
+   "base": {
+    "Q": null,
+    "S_star": null,
+    "chosen": null,
+    "type": null,
+    "verdict": "NO-GO"
+   },
+   "base_sha16": "e11d25434bfe63dc",
+   "config": "lrb_korbench_test|DeepSeek-R1-Distill-Qwen-7B|Intern-S1-mini|tokens_lambda1",
+   "n": 1250
+  },
+  {
+   "C0_matches_map": true,
+   "C1_shuffle_rows": {
+    "brief": {
+     "Q": null,
+     "S_star": 0.66,
+     "chosen": "k1_tau1_cut512_escalate",
+     "type": null,
+     "verdict": "GO"
+    },
+    "same_brief": true,
+    "same_hash": true
+   },
+   "C2_rename_qids": {
+    "brief": {
+     "Q": null,
+     "S_star": 0.68,
+     "chosen": "k1_tau1_cut512_escalate",
+     "type": null,
+     "verdict": "GO"
+    },
+    "same_brief": false,
+    "same_hash": false
+   },
+   "C3_cost_x1000": {
+    "skipped": "token measure has no money unit"
+   },
+   "C4_extra_model": {
+    "brief": {
+     "Q": null,
+     "S_star": 0.66,
+     "chosen": "k1_tau1_cut512_escalate",
+     "type": null,
+     "verdict": "GO"
+    },
+    "same_brief": true
+   },
+   "C5_duplicate_questions": {
+    "S_star_base": 0.66,
+    "S_star_dup": 0.68,
+    "brief": {
+     "Q": null,
+     "S_star": 0.68,
+     "chosen": "k1_tau1_cut512_escalate",
+     "type": null,
+     "verdict": "GO"
+    },
+    "same_verdict": true
+   },
+   "base": {
+    "Q": null,
+    "S_star": 0.66,
+    "chosen": "k1_tau1_cut512_escalate",
+    "type": null,
+    "verdict": "GO"
+   },
+   "base_sha16": "92ca0a0e908eac43",
+   "config": "lrb_korbench_test|cogito-v1-preview-llama-8B|Llama-3.1-8B-UltraMedical|tokens_lambda1",
+   "n": 1250
+  },
+  {
+   "C0_matches_map": true,
+   "C1_shuffle_rows": {
+    "brief": {
+     "Q": null,
+     "S_star": 0.94,
+     "chosen": "k1_tau1_cutnone_escalate",
+     "type": null,
+     "verdict": "GO"
+    },
+    "same_brief": true,
+    "same_hash": true
+   },
+   "C2_rename_qids": {
+    "brief": {
+     "Q": null,
+     "S_star": 0.94,
+     "chosen": "k1_tau1_cutnone_escalate",
+     "type": null,
+     "verdict": "GO"
+    },
+    "same_brief": true,
+    "same_hash": false
+   },
+   "C3_cost_x1000": {
+    "skipped": "token measure has no money unit"
+   },
+   "C4_extra_model": {
+    "brief": {
+     "Q": null,
+     "S_star": 0.94,
+     "chosen": "k1_tau1_cutnone_escalate",
+     "type": null,
+     "verdict": "GO"
+    },
+    "same_brief": true
+   },
+   "C5_duplicate_questions": {
+    "S_star_base": 0.94,
+    "S_star_dup": 0.94,
+    "brief": {
+     "Q": null,
+     "S_star": 0.94,
+     "chosen": "k1_tau1_cutnone_escalate",
+     "type": null,
+     "verdict": "GO"
+    },
+    "same_verdict": true
+   },
+   "base": {
+    "Q": null,
+    "S_star": 0.94,
+    "chosen": "k1_tau1_cutnone_escalate",
+    "type": null,
+    "verdict": "GO"
+   },
+   "base_sha16": "ec34beee3ffa7bdf",
+   "config": "lrb_korbench_test|gemma-2-9b-it|Fin-R1|tokens_lambda1",
+   "n": 1250
+  },
+  {
+   "C0_matches_map": true,
+   "C1_shuffle_rows": {
+    "brief": {
+     "Q": 5400,
+     "S_star": 0.18,
+     "chosen": null,
+     "type": "reachable",
+     "verdict": "INCONCLUSIVE"
+    },
+    "same_brief": true,
+    "same_hash": true
+   },
+   "C2_rename_qids": {
+    "brief": {
+     "Q": null,
+     "S_star": 0.2,
+     "chosen": "k1_tau1_cut4096_escalate",
+     "type": null,
+     "verdict": "GO"
+    },
+    "same_brief": false,
+    "same_hash": false
+   },
+   "C3_cost_x1000": {
+    "skipped": "token measure has no money unit"
+   },
+   "C4_extra_model": {
+    "brief": {
+     "Q": 5400,
+     "S_star": 0.18,
+     "chosen": null,
+     "type": "reachable",
+     "verdict": "INCONCLUSIVE"
+    },
+    "same_brief": true
+   },
+   "C5_duplicate_questions": {
+    "S_star_base": 0.18,
+    "S_star_dup": 0.24,
+    "brief": {
+     "Q": null,
+     "S_star": 0.24,
+     "chosen": "k1_tau1_cut4096_escalate",
+     "type": null,
+     "verdict": "GO"
+    },
+    "same_verdict": false
+   },
+   "base": {
+    "Q": 5400,
+    "S_star": 0.18,
+    "chosen": null,
+    "type": "reachable",
+    "verdict": "INCONCLUSIVE"
+   },
+   "base_sha16": "650c4366a37d2f3a",
+   "config": "lrb_korbench_test|internlm3-8b-instruct|Llama-3.1-8B-UltraMedical|tokens_lambda1",
+   "n": 1250
+  },
+  {
+   "C0_matches_map": true,
+   "C1_shuffle_rows": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true,
+    "same_hash": true
+   },
+   "C2_rename_qids": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true,
+    "same_hash": false
+   },
+   "C3_cost_x1000": {
+    "skipped": "token measure has no money unit"
+   },
+   "C4_extra_model": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true
+   },
+   "C5_duplicate_questions": {
+    "S_star_base": null,
+    "S_star_dup": null,
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_verdict": true
+   },
+   "base": {
+    "Q": null,
+    "S_star": null,
+    "chosen": null,
+    "type": null,
+    "verdict": "NO-GO"
+   },
+   "base_sha16": "e10212f1c5d0535c",
+   "config": "lrb_livecodebench_test|cogito-v1-preview-llama-8B|glm-4.6|tokens_lambda1",
+   "n": 1055
+  },
+  {
+   "C0_matches_map": true,
+   "C1_shuffle_rows": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true,
+    "same_hash": true
+   },
+   "C2_rename_qids": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true,
+    "same_hash": false
+   },
+   "C3_cost_x1000": {
+    "skipped": "token measure has no money unit"
+   },
+   "C4_extra_model": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true
+   },
+   "C5_duplicate_questions": {
+    "S_star_base": null,
+    "S_star_dup": null,
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_verdict": true
+   },
+   "base": {
+    "Q": null,
+    "S_star": null,
+    "chosen": null,
+    "type": null,
+    "verdict": "NO-GO"
+   },
+   "base_sha16": "cfb588ebe2f73080",
+   "config": "lrb_livecodebench_test|cogito-v1-preview-llama-8B|qwen3-235b-a22b-thinking-2507|tokens_lambda1",
+   "n": 1055
+  },
+  {
+   "C0_matches_map": true,
+   "C1_shuffle_rows": {
+    "brief": {
+     "Q": null,
+     "S_star": -0.38,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true,
+    "same_hash": true
+   },
+   "C2_rename_qids": {
+    "brief": {
+     "Q": null,
+     "S_star": -0.38,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true,
+    "same_hash": false
+   },
+   "C3_cost_x1000": {
+    "brief": {
+     "Q": null,
+     "S_star": -0.38,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true
+   },
+   "C4_extra_model": {
+    "brief": {
+     "Q": null,
+     "S_star": -0.38,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true
+   },
+   "C5_duplicate_questions": {
+    "S_star_base": -0.38,
+    "S_star_dup": -0.34,
+    "brief": {
+     "Q": null,
+     "S_star": -0.34,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_verdict": true
+   },
+   "base": {
+    "Q": null,
+    "S_star": -0.38,
+    "chosen": null,
+    "type": null,
+    "verdict": "NO-GO"
+   },
+   "base_sha16": "57f3633672c7774f",
+   "config": "lrb_livecodebench_test|deepseek-r1-0528|gpt-4.1|usd",
+   "n": 1055
+  },
+  {
+   "C0_matches_map": true,
+   "C1_shuffle_rows": {
+    "brief": {
+     "Q": null,
+     "S_star": 0.28,
+     "chosen": "k1_tau1_cut8192_escalate",
+     "type": null,
+     "verdict": "GO"
+    },
+    "same_brief": true,
+    "same_hash": true
+   },
+   "C2_rename_qids": {
+    "brief": {
+     "Q": 9300,
+     "S_star": 0.02,
+     "chosen": null,
+     "type": "reachable",
+     "verdict": "INCONCLUSIVE"
+    },
+    "same_brief": false,
+    "same_hash": false
+   },
+   "C3_cost_x1000": {
+    "skipped": "token measure has no money unit"
+   },
+   "C4_extra_model": {
+    "brief": {
+     "Q": null,
+     "S_star": 0.28,
+     "chosen": "k1_tau1_cut8192_escalate",
+     "type": null,
+     "verdict": "GO"
+    },
+    "same_brief": true
+   },
+   "C5_duplicate_questions": {
+    "S_star_base": 0.28,
+    "S_star_dup": 0.3,
+    "brief": {
+     "Q": null,
+     "S_star": 0.3,
+     "chosen": "k1_tau1_cut8192_escalate",
+     "type": null,
+     "verdict": "GO"
+    },
+    "same_verdict": true
+   },
+   "base": {
+    "Q": null,
+    "S_star": 0.28,
+    "chosen": "k1_tau1_cut8192_escalate",
+    "type": null,
+    "verdict": "GO"
+   },
+   "base_sha16": "7f8b8dedf39213a0",
+   "config": "lrb_livecodebench_test|deepseek-v3.1-terminus|deepseek-v3-0324|tokens_lambda1",
+   "n": 1055
+  },
+  {
+   "C0_matches_map": true,
+   "C1_shuffle_rows": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true,
+    "same_hash": true
+   },
+   "C2_rename_qids": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true,
+    "same_hash": false
+   },
+   "C3_cost_x1000": {
+    "skipped": "token measure has no money unit"
+   },
+   "C4_extra_model": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true
+   },
+   "C5_duplicate_questions": {
+    "S_star_base": null,
+    "S_star_dup": null,
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_verdict": true
+   },
+   "base": {
+    "Q": null,
+    "S_star": null,
+    "chosen": null,
+    "type": null,
+    "verdict": "NO-GO"
+   },
+   "base_sha16": "26b3a1fd6da4bd09",
+   "config": "lrb_livecodebench_test|gemini-2.5-flash|qwen3-235b-a22b-thinking|tokens_lambda1",
+   "n": 1055
+  },
+  {
+   "C0_matches_map": true,
+   "C1_shuffle_rows": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true,
+    "same_hash": true
+   },
+   "C2_rename_qids": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true,
+    "same_hash": false
+   },
+   "C3_cost_x1000": {
+    "skipped": "token measure has no money unit"
+   },
+   "C4_extra_model": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true
+   },
+   "C5_duplicate_questions": {
+    "S_star_base": null,
+    "S_star_dup": null,
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_verdict": true
+   },
+   "base": {
+    "Q": null,
+    "S_star": null,
+    "chosen": null,
+    "type": null,
+    "verdict": "NO-GO"
+   },
+   "base_sha16": "3d03ddfc6e2a57f2",
+   "config": "lrb_livecodebench_test|gemma-2-9b-it|qwen3-235b-a22b-thinking|tokens_lambda1",
+   "n": 1055
+  },
+  {
+   "C0_matches_map": true,
+   "C1_shuffle_rows": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true,
+    "same_hash": true
+   },
+   "C2_rename_qids": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true,
+    "same_hash": false
+   },
+   "C3_cost_x1000": {
+    "skipped": "token measure has no money unit"
+   },
+   "C4_extra_model": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true
+   },
+   "C5_duplicate_questions": {
+    "S_star_base": null,
+    "S_star_dup": null,
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_verdict": true
+   },
+   "base": {
+    "Q": null,
+    "S_star": null,
+    "chosen": null,
+    "type": null,
+    "verdict": "NO-GO"
+   },
+   "base_sha16": "ab9b4f287877f389",
+   "config": "lrb_livecodebench_test|glm-4-9b-chat|qwen3-235b-a22b-thinking-2507|tokens_lambda1",
+   "n": 1055
+  },
+  {
+   "C0_matches_map": true,
+   "C1_shuffle_rows": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": "unreachable",
+     "verdict": "INCONCLUSIVE"
+    },
+    "same_brief": true,
+    "same_hash": true
+   },
+   "C2_rename_qids": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": "unreachable",
+     "verdict": "INCONCLUSIVE"
+    },
+    "same_brief": true,
+    "same_hash": false
+   },
+   "C3_cost_x1000": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": "unreachable",
+     "verdict": "INCONCLUSIVE"
+    },
+    "same_brief": true
+   },
+   "C4_extra_model": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": "unreachable",
+     "verdict": "INCONCLUSIVE"
+    },
+    "same_brief": true
+   },
+   "C5_duplicate_questions": {
+    "S_star_base": null,
+    "S_star_dup": null,
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_verdict": false
+   },
+   "base": {
+    "Q": null,
+    "S_star": null,
+    "chosen": null,
+    "type": "unreachable",
+    "verdict": "INCONCLUSIVE"
+   },
+   "base_sha16": "cc5d51b3ccac9281",
+   "config": "lrb_livecodebench_test|intern-s1-new|deepseek-r1-0528|usd",
+   "n": 1055
+  },
+  {
+   "C0_matches_map": true,
+   "C1_shuffle_rows": {
+    "brief": {
+     "Q": null,
+     "S_star": -0.16,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true,
+    "same_hash": true
+   },
+   "C2_rename_qids": {
+    "brief": {
+     "Q": null,
+     "S_star": -0.16,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true,
+    "same_hash": false
+   },
+   "C3_cost_x1000": {
+    "skipped": "token measure has no money unit"
+   },
+   "C4_extra_model": {
+    "brief": {
+     "Q": null,
+     "S_star": -0.16,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true
+   },
+   "C5_duplicate_questions": {
+    "S_star_base": -0.16,
+    "S_star_dup": -0.14,
+    "brief": {
+     "Q": null,
+     "S_star": -0.14,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_verdict": true
+   },
+   "base": {
+    "Q": null,
+    "S_star": -0.16,
+    "chosen": null,
+    "type": null,
+    "verdict": "NO-GO"
+   },
+   "base_sha16": "4e4ea4872d0be73a",
+   "config": "lrb_meld_test|cogito-v1-preview-llama-8B|DeepHermes-3-Llama-3-8B-Preview|tokens_lambda1",
+   "n": 1232
+  },
+  {
+   "C0_matches_map": true,
+   "C1_shuffle_rows": {
+    "brief": {
+     "Q": null,
+     "S_star": -0.2,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true,
+    "same_hash": true
+   },
+   "C2_rename_qids": {
+    "brief": {
+     "Q": null,
+     "S_star": -0.2,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true,
+    "same_hash": false
+   },
+   "C3_cost_x1000": {
+    "skipped": "token measure has no money unit"
+   },
+   "C4_extra_model": {
+    "brief": {
+     "Q": null,
+     "S_star": -0.2,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true
+   },
+   "C5_duplicate_questions": {
+    "S_star_base": -0.2,
+    "S_star_dup": -0.2,
+    "brief": {
+     "Q": null,
+     "S_star": -0.2,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_verdict": true
+   },
+   "base": {
+    "Q": null,
+    "S_star": -0.2,
+    "chosen": null,
+    "type": null,
+    "verdict": "NO-GO"
+   },
+   "base_sha16": "2b4b0953987d760f",
+   "config": "lrb_mmlupro_test_1000|MiMo-7B-RL-0530|NVIDIA-Nemotron-Nano-9B-v2|tokens_lambda1",
+   "n": 1001
+  },
+  {
+   "C0_matches_map": true,
+   "C1_shuffle_rows": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true,
+    "same_hash": true
+   },
+   "C2_rename_qids": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true,
+    "same_hash": false
+   },
+   "C3_cost_x1000": {
+    "skipped": "token measure has no money unit"
+   },
+   "C4_extra_model": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true
+   },
+   "C5_duplicate_questions": {
+    "S_star_base": null,
+    "S_star_dup": null,
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_verdict": true
+   },
+   "base": {
+    "Q": null,
+    "S_star": null,
+    "chosen": null,
+    "type": null,
+    "verdict": "NO-GO"
+   },
+   "base_sha16": "24f316bde9bae5ce",
+   "config": "lrb_mmlupro_test_1000|glm-4-9b-chat|deepseek-v3-0324|tokens_lambda1",
+   "n": 1001
+  },
+  {
+   "C0_matches_map": true,
+   "C1_shuffle_rows": {
+    "brief": {
+     "Q": null,
+     "S_star": 0.06,
+     "chosen": null,
+     "type": "unreachable",
+     "verdict": "INCONCLUSIVE"
+    },
+    "same_brief": true,
+    "same_hash": true
+   },
+   "C2_rename_qids": {
+    "brief": {
+     "Q": null,
+     "S_star": -0.08,
+     "chosen": null,
+     "type": "unreachable",
+     "verdict": "INCONCLUSIVE"
+    },
+    "same_brief": false,
+    "same_hash": false
+   },
+   "C3_cost_x1000": {
+    "skipped": "token measure has no money unit"
+   },
+   "C4_extra_model": {
+    "brief": {
+     "Q": null,
+     "S_star": 0.06,
+     "chosen": null,
+     "type": "unreachable",
+     "verdict": "INCONCLUSIVE"
+    },
+    "same_brief": true
+   },
+   "C5_duplicate_questions": {
+    "S_star_base": 0.06,
+    "S_star_dup": 0.1,
+    "brief": {
+     "Q": null,
+     "S_star": 0.1,
+     "chosen": null,
+     "type": "unreachable",
+     "verdict": "INCONCLUSIVE"
+    },
+    "same_verdict": true
+   },
+   "base": {
+    "Q": null,
+    "S_star": 0.06,
+    "chosen": null,
+    "type": "unreachable",
+    "verdict": "INCONCLUSIVE"
+   },
+   "base_sha16": "293aff14a75f404e",
+   "config": "lrb_mmlupro_test_1000|intern-s1|deepseek-r1-0528|tokens_lambda1",
+   "n": 1001
+  },
+  {
+   "C0_matches_map": true,
+   "C1_shuffle_rows": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": "unreachable",
+     "verdict": "INCONCLUSIVE"
+    },
+    "same_brief": true,
+    "same_hash": true
+   },
+   "C2_rename_qids": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": "unreachable",
+     "verdict": "INCONCLUSIVE"
+    },
+    "same_brief": true,
+    "same_hash": false
+   },
+   "C3_cost_x1000": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": "unreachable",
+     "verdict": "INCONCLUSIVE"
+    },
+    "same_brief": true
+   },
+   "C4_extra_model": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": "unreachable",
+     "verdict": "INCONCLUSIVE"
+    },
+    "same_brief": true
+   },
+   "C5_duplicate_questions": {
+    "S_star_base": null,
+    "S_star_dup": null,
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": "unreachable",
+     "verdict": "INCONCLUSIVE"
+    },
+    "same_verdict": true
+   },
+   "base": {
+    "Q": null,
+    "S_star": null,
+    "chosen": null,
+    "type": "unreachable",
+    "verdict": "INCONCLUSIVE"
+   },
+   "base_sha16": "4eaca50c3e9add2a",
+   "config": "lrb_mmlupro_test_1000|kimi-k2-0905|claude-sonnet-4|usd",
+   "n": 1001
+  },
+  {
+   "C0_matches_map": true,
+   "C1_shuffle_rows": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true,
+    "same_hash": true
+   },
+   "C2_rename_qids": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true,
+    "same_hash": false
+   },
+   "C3_cost_x1000": {
+    "skipped": "token measure has no money unit"
+   },
+   "C4_extra_model": {
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true
+   },
+   "C5_duplicate_questions": {
+    "S_star_base": null,
+    "S_star_dup": null,
+    "brief": {
+     "Q": null,
+     "S_star": null,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_verdict": true
+   },
+   "base": {
+    "Q": null,
+    "S_star": null,
+    "chosen": null,
+    "type": null,
+    "verdict": "NO-GO"
+   },
+   "base_sha16": "45ef9e90f513851f",
+   "config": "lrb_mmlupro_test_1000|qwen3-235b-a22b-no-thinking|gemini-2.5-pro|tokens_lambda1",
+   "n": 1001
+  },
+  {
+   "C0_matches_map": true,
+   "C1_shuffle_rows": {
+    "brief": {
+     "Q": null,
+     "S_star": -0.3,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true,
+    "same_hash": true
+   },
+   "C2_rename_qids": {
+    "brief": {
+     "Q": null,
+     "S_star": -0.3,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true,
+    "same_hash": false
+   },
+   "C3_cost_x1000": {
+    "brief": {
+     "Q": null,
+     "S_star": -0.3,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true
+   },
+   "C4_extra_model": {
+    "brief": {
+     "Q": null,
+     "S_star": -0.3,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_brief": true
+   },
+   "C5_duplicate_questions": {
+    "S_star_base": -0.3,
+    "S_star_dup": -0.26,
+    "brief": {
+     "Q": null,
+     "S_star": -0.26,
+     "chosen": null,
+     "type": null,
+     "verdict": "NO-GO"
+    },
+    "same_verdict": true
+   },
+   "base": {
+    "Q": null,
+    "S_star": -0.3,
+    "chosen": null,
+    "type": null,
+    "verdict": "NO-GO"
+   },
+   "base_sha16": "66efe5d40cc9ee63",
+   "config": "lrb_mmlupro_test_1000|qwen3-235b-a22b-thinking|glm-4.6|usd",
+   "n": 1001
+  },
+  {
+   "C0_matches_map": true,
+   "C1_shuffle_rows": {
+    "brief": {
+     "Q": null,
+     "S_star": 0.62,
+     "chosen": "k1_tau1_cutnone_escalate",
+     "type": null,
+     "verdict": "GO"
+    },
+    "same_brief": true,
+    "same_hash": true
+   },
+   "C2_rename_qids": {
+    "brief": {
+     "Q": null,
+     "S_star": 0.62,
+     "chosen": "k1_tau1_cutnone_escalate",
+     "type": null,
+     "verdict": "GO"
+    },
+    "same_brief": true,
+    "same_hash": false
+   },
+   "C3_cost_x1000": {
+    "brief": {
+     "Q": null,
+     "S_star": 0.62,
+     "chosen": "k1_tau1_cutnone_escalate",
+     "type": null,
+     "verdict": "GO"
+    },
+    "same_brief": true
+   },
+   "C4_extra_model": {
+    "brief": {
+     "Q": null,
+     "S_star": 0.62,
+     "chosen": "k1_tau1_cutnone_escalate",
+     "type": null,
+     "verdict": "GO"
+    },
+    "same_brief": true
+   },
+   "C5_duplicate_questions": {
+    "S_star_base": 0.62,
+    "S_star_dup": 0.64,
+    "brief": {
+     "Q": null,
+     "S_star": 0.64,
+     "chosen": "k1_tau1_cutnone_escalate",
+     "type": null,
+     "verdict": "GO"
+    },
+    "same_verdict": true
+   },
+   "base": {
+    "Q": null,
+    "S_star": 0.62,
+    "chosen": "k1_tau1_cutnone_escalate",
+    "type": null,
+    "verdict": "GO"
+   },
+   "base_sha16": "5aab21eb519f7d01",
+   "config": "lurume_mmlu_pro|deepseek-v4-pro|kimi-k2.7-code|usd",
+   "n": 11904
+  }
+ ]
+}

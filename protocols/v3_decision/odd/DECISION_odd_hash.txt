@@ -1,0 +1,11 @@
+0f652a90e95d0d59e44dcc43a115e7f3edff86595e09566d686676ae7334c81a  DECISION_odd_before_run.md
+486c88b65e9ec10800f618e15d511429b1fcf314beb0189da8dd5e906677de40  odd_suite.py
+Tue Dec  1 11:24:25 UTC 2026
+--- after the harness smoke (before the full run) ---
+Harness changes only (expectations EXPECT_A/B/C unchanged except as noted): (1) Meta object instead of a dict for in-memory pools;
+(2) case B07b (heavy tail clipped at the caps) added because B07's tokens exceeded the caps and the tool rejects costs above c_max;
+B07 itself stays and is reported as it comes; (3) C4 filters to the pair's common questions as the official path does;
+(4) ODD_REPS environment variable. Smoke findings read before the full run: empty rows pass validation (A01); question ids change
+verdicts in 5 of 24 real configurations (C2, the split is a salted hash of the id); B05 under tokens_params has a saving by construction.
+These are reported in the results as findings; the declared rules are not edited.
+1e85bd697e4dc480167d237ad0a7c95faae6dd7d0a29b166cbfe9ca5f22466ae  odd_suite.py

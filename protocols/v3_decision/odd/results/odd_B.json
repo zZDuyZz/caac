@@ -1,0 +1,433 @@
+{
+ "cases": {
+  "B01_feasible_clear": {
+   "exceptions": 0,
+   "go_rate_by_measure": {
+    "tokens_lambda1": 1.0,
+    "tokens_params": 1.0
+   },
+   "kind": "go_rate_min",
+   "not_audited": 0,
+   "pass": true,
+   "reps": 100,
+   "threshold": 0.5,
+   "verdict_counts_by_measure": {
+    "tokens_lambda1": {
+     "GO": 100,
+     "INCONCLUSIVE": 0,
+     "NO-GO": 0,
+     "NOT RUN": 0
+    },
+    "tokens_params": {
+     "GO": 100,
+     "INCONCLUSIVE": 0,
+     "NO-GO": 0,
+     "NOT RUN": 0
+    }
+   }
+  },
+  "B02_all_correct": {
+   "exceptions": 0,
+   "go_rate_by_measure": {
+    "tokens_lambda1": 1.0,
+    "tokens_params": 1.0
+   },
+   "kind": "go_rate_min",
+   "not_audited": 0,
+   "pass": true,
+   "reps": 100,
+   "threshold": 0.5,
+   "verdict_counts_by_measure": {
+    "tokens_lambda1": {
+     "GO": 100,
+     "INCONCLUSIVE": 0,
+     "NO-GO": 0,
+     "NOT RUN": 0
+    },
+    "tokens_params": {
+     "GO": 100,
+     "INCONCLUSIVE": 0,
+     "NO-GO": 0,
+     "NOT RUN": 0
+    }
+   }
+  },
+  "B03_all_wrong": {
+   "exceptions": 0,
+   "kind": "no_exception",
+   "not_audited": 0,
+   "pass": true,
+   "reps": 100,
+   "threshold": null,
+   "verdict_counts_by_measure": {
+    "tokens_lambda1": {
+     "GO": 100,
+     "INCONCLUSIVE": 0,
+     "NO-GO": 0,
+     "NOT RUN": 0
+    },
+    "tokens_params": {
+     "GO": 100,
+     "INCONCLUSIVE": 0,
+     "NO-GO": 0,
+     "NOT RUN": 0
+    }
+   }
+  },
+  "B04_small_always_wrong": {
+   "exceptions": 0,
+   "go_rate_by_measure": {
+    "tokens_lambda1": 0.0,
+    "tokens_params": 0.0
+   },
+   "kind": "never_go",
+   "not_audited": 0,
+   "pass": true,
+   "reps": 100,
+   "threshold": 0.1,
+   "verdict_counts_by_measure": {
+    "tokens_lambda1": {
+     "GO": 0,
+     "INCONCLUSIVE": 0,
+     "NO-GO": 100,
+     "NOT RUN": 0
+    },
+    "tokens_params": {
+     "GO": 0,
+     "INCONCLUSIVE": 0,
+     "NO-GO": 100,
+     "NOT RUN": 0
+    }
+   }
+  },
+  "B05_same_cost_no_saving": {
+   "exceptions": 0,
+   "go_rate_by_measure": {
+    "tokens_lambda1": 0.0,
+    "tokens_params": 1.0
+   },
+   "kind": "never_go",
+   "not_audited": 0,
+   "pass": false,
+   "reps": 100,
+   "threshold": 0.1,
+   "verdict_counts_by_measure": {
+    "tokens_lambda1": {
+     "GO": 0,
+     "INCONCLUSIVE": 0,
+     "NO-GO": 100,
+     "NOT RUN": 0
+    },
+    "tokens_params": {
+     "GO": 100,
+     "INCONCLUSIVE": 0,
+     "NO-GO": 0,
+     "NOT RUN": 0
+    }
+   }
+  },
+  "B06_small_costs_zero": {
+   "exceptions": 0,
+   "kind": "no_exception",
+   "not_audited": 0,
+   "pass": true,
+   "reps": 100,
+   "threshold": null,
+   "verdict_counts_by_measure": {
+    "tokens_lambda1": {
+     "GO": 100,
+     "INCONCLUSIVE": 0,
+     "NO-GO": 0,
+     "NOT RUN": 0
+    },
+    "tokens_params": {
+     "GO": 100,
+     "INCONCLUSIVE": 0,
+     "NO-GO": 0,
+     "NOT RUN": 0
+    }
+   }
+  },
+  "B07_heavy_tail_cost": {
+   "exceptions": 100,
+   "first_exception": "ValueError: cost 109385.60975609756 outside [0, c_max=96106.14634146342]: costs must be bounded (cut costs only DOWNWARD for B and never for C, or raise c_max)",
+   "kind": "no_exception",
+   "not_audited": 0,
+   "pass": false,
+   "reps": 100,
+   "threshold": null,
+   "verdict_counts_by_measure": {}
+  },
+  "B07b_heavy_tail_within_caps": {
+   "exceptions": 0,
+   "kind": "no_exception",
+   "not_audited": 0,
+   "pass": true,
+   "reps": 100,
+   "threshold": null,
+   "verdict_counts_by_measure": {
+    "tokens_lambda1": {
+     "GO": 100,
+     "INCONCLUSIVE": 0,
+     "NO-GO": 0,
+     "NOT RUN": 0
+    },
+    "tokens_params": {
+     "GO": 100,
+     "INCONCLUSIVE": 0,
+     "NO-GO": 0,
+     "NOT RUN": 0
+    }
+   }
+  },
+  "B08_constant_cost": {
+   "exceptions": 0,
+   "go_rate_by_measure": {
+    "tokens_lambda1": 1.0,
+    "tokens_params": 1.0
+   },
+   "kind": "go_rate_min",
+   "not_audited": 0,
+   "pass": true,
+   "reps": 100,
+   "threshold": 0.5,
+   "verdict_counts_by_measure": {
+    "tokens_lambda1": {
+     "GO": 100,
+     "INCONCLUSIVE": 0,
+     "NO-GO": 0,
+     "NOT RUN": 0
+    },
+    "tokens_params": {
+     "GO": 100,
+     "INCONCLUSIVE": 0,
+     "NO-GO": 0,
+     "NOT RUN": 0
+    }
+   }
+  },
+  "B09_big_worse_than_small": {
+   "exceptions": 0,
+   "go_rate_by_measure": {
+    "tokens_lambda1": 1.0,
+    "tokens_params": 1.0
+   },
+   "kind": "go_rate_min",
+   "not_audited": 0,
+   "pass": true,
+   "reps": 100,
+   "threshold": 0.5,
+   "verdict_counts_by_measure": {
+    "tokens_lambda1": {
+     "GO": 100,
+     "INCONCLUSIVE": 0,
+     "NO-GO": 0,
+     "NOT RUN": 0
+    },
+    "tokens_params": {
+     "GO": 100,
+     "INCONCLUSIVE": 0,
+     "NO-GO": 0,
+     "NOT RUN": 0
+    }
+   }
+  },
+  "B10_clearly_infeasible_gap": {
+   "exceptions": 0,
+   "go_rate_by_measure": {
+    "tokens_lambda1": 0.0,
+    "tokens_params": 0.0
+   },
+   "kind": "never_go",
+   "not_audited": 0,
+   "pass": true,
+   "reps": 100,
+   "threshold": 0.1,
+   "verdict_counts_by_measure": {
+    "tokens_lambda1": {
+     "GO": 0,
+     "INCONCLUSIVE": 0,
+     "NO-GO": 100,
+     "NOT RUN": 0
+    },
+    "tokens_params": {
+     "GO": 0,
+     "INCONCLUSIVE": 0,
+     "NO-GO": 100,
+     "NOT RUN": 0
+    }
+   }
+  },
+  "B11_n_30": {
+   "exceptions": 0,
+   "kind": "no_exception",
+   "not_audited": 100,
+   "pass": true,
+   "reps": 100,
+   "threshold": null,
+   "verdict_counts_by_measure": {}
+  },
+  "B12_n_100": {
+   "exceptions": 0,
+   "kind": "no_exception",
+   "not_audited": 0,
+   "pass": true,
+   "reps": 100,
+   "threshold": null,
+   "verdict_counts_by_measure": {
+    "tokens_lambda1": {
+     "GO": 0,
+     "INCONCLUSIVE": 100,
+     "NO-GO": 0,
+     "NOT RUN": 0
+    },
+    "tokens_params": {
+     "GO": 0,
+     "INCONCLUSIVE": 100,
+     "NO-GO": 0,
+     "NOT RUN": 0
+    }
+   }
+  },
+  "B13_unequal_draws": {
+   "exceptions": 0,
+   "go_rate_by_measure": {
+    "tokens_lambda1": 1.0,
+    "tokens_params": 1.0
+   },
+   "kind": "go_rate_min",
+   "not_audited": 0,
+   "pass": true,
+   "reps": 100,
+   "threshold": 0.5,
+   "verdict_counts_by_measure": {
+    "tokens_lambda1": {
+     "GO": 100,
+     "INCONCLUSIVE": 0,
+     "NO-GO": 0,
+     "NOT RUN": 0
+    },
+    "tokens_params": {
+     "GO": 100,
+     "INCONCLUSIVE": 0,
+     "NO-GO": 0,
+     "NOT RUN": 0
+    }
+   }
+  },
+  "B14_all_truncated": {
+   "exceptions": 0,
+   "kind": "no_exception",
+   "not_audited": 0,
+   "pass": true,
+   "reps": 100,
+   "threshold": null,
+   "verdict_counts_by_measure": {
+    "tokens_lambda1": {
+     "GO": 0,
+     "INCONCLUSIVE": 0,
+     "NO-GO": 100,
+     "NOT RUN": 0
+    },
+    "tokens_params": {
+     "GO": 0,
+     "INCONCLUSIVE": 0,
+     "NO-GO": 100,
+     "NOT RUN": 0
+    }
+   }
+  },
+  "B15_one_group_per_question": {
+   "exceptions": 0,
+   "kind": "no_exception",
+   "not_audited": 0,
+   "pass": true,
+   "reps": 100,
+   "threshold": null,
+   "verdict_counts_by_measure": {
+    "tokens_lambda1": {
+     "GO": 100,
+     "INCONCLUSIVE": 0,
+     "NO-GO": 0,
+     "NOT RUN": 0
+    },
+    "tokens_params": {
+     "GO": 100,
+     "INCONCLUSIVE": 0,
+     "NO-GO": 0,
+     "NOT RUN": 0
+    }
+   }
+  },
+  "B16_partial_overlap_70pct": {
+   "exceptions": 0,
+   "go_rate_by_measure": {
+    "tokens_lambda1": 1.0,
+    "tokens_params": 1.0
+   },
+   "kind": "go_rate_min",
+   "not_audited": 0,
+   "pass": true,
+   "reps": 100,
+   "threshold": 0.5,
+   "verdict_counts_by_measure": {
+    "tokens_lambda1": {
+     "GO": 100,
+     "INCONCLUSIVE": 0,
+     "NO-GO": 0,
+     "NOT RUN": 0
+    },
+    "tokens_params": {
+     "GO": 100,
+     "INCONCLUSIVE": 0,
+     "NO-GO": 0,
+     "NOT RUN": 0
+    }
+   }
+  },
+  "B17_missing_cost_usd": {
+   "exceptions": 0,
+   "kind": "no_exception",
+   "not_audited": 0,
+   "pass": true,
+   "reps": 100,
+   "threshold": null,
+   "verdict_counts_by_measure": {
+    "tokens_lambda1": {
+     "GO": 100,
+     "INCONCLUSIVE": 0,
+     "NO-GO": 0,
+     "NOT RUN": 0
+    },
+    "tokens_params": {
+     "GO": 100,
+     "INCONCLUSIVE": 0,
+     "NO-GO": 0,
+     "NOT RUN": 0
+    }
+   }
+  },
+  "B18_missing_in_tokens": {
+   "exceptions": 0,
+   "kind": "no_exception",
+   "not_audited": 0,
+   "pass": true,
+   "reps": 100,
+   "threshold": null,
+   "verdict_counts_by_measure": {
+    "tokens_lambda1": {
+     "GO": 100,
+     "INCONCLUSIVE": 0,
+     "NO-GO": 0,
+     "NOT RUN": 0
+    },
+    "tokens_params": {
+     "GO": 100,
+     "INCONCLUSIVE": 0,
+     "NO-GO": 0,
+     "NOT RUN": 0
+    }
+   }
+  }
+ }
+}

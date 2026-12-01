@@ -1,0 +1,170 @@
+{
+ "cases": {
+  "A01_empty_rows": {
+   "expected": "handled",
+   "got": {
+    "error_codes": [],
+    "ok": true
+   },
+   "pass": false
+  },
+  "A02_duplicate_row": {
+   "expected": "E_DUP",
+   "got": {
+    "error_codes": [
+     "E_DUP"
+    ],
+    "ok": false
+   },
+   "pass": true
+  },
+  "A03_negative_cost": {
+   "expected": "E_NEG",
+   "got": {
+    "error_codes": [
+     "E_NEG"
+    ],
+    "ok": false
+   },
+   "pass": true
+  },
+  "A04_correct_maybe": {
+   "expected": "E_PARSE",
+   "got": {
+    "error_codes": [
+     "E_PARSE"
+    ],
+    "ok": false
+   },
+   "pass": true
+  },
+  "A05_correct_as_true_1_1.0_yes": {
+   "expected": "ok",
+   "got": {
+    "error_codes": [],
+    "ok": true
+   },
+   "pass": true
+  },
+  "A06_unicode_whitespace_long_qids": {
+   "expected": "ok",
+   "got": {
+    "error_codes": [],
+    "ok": true
+   },
+   "pass": true
+  },
+  "A07_meta_missing": {
+   "expected": "E_META",
+   "got": {
+    "error_codes": [
+     "E_META"
+    ],
+    "ok": false
+   },
+   "pass": true
+  },
+  "A08_unequal_draws": {
+   "expected": "ok",
+   "got": {
+    "error_codes": [],
+    "ok": true
+   },
+   "pass": true
+  },
+  "A09_split_leak": {
+   "expected": "E_LEAK",
+   "got": {
+    "error_codes": [
+     "E_LEAK"
+    ],
+    "ok": false
+   },
+   "pass": true
+  },
+  "A10_csv_equals_jsonl": {
+   "expected": "ok",
+   "got": {
+    "error_codes": [],
+    "ok": true
+   },
+   "pass": true
+  },
+  "A11_unknown_extra_field": {
+   "expected": "ok",
+   "got": {
+    "error_codes": [],
+    "ok": true
+   },
+   "pass": true
+  },
+  "A12_missing_required_field": {
+   "expected": "E_PARSE",
+   "got": {
+    "error_codes": [
+     "E_PARSE"
+    ],
+    "ok": false
+   },
+   "pass": true
+  },
+  "A13_bad_split_value": {
+   "expected": "E_SPLIT",
+   "got": {
+    "error_codes": [
+     "E_SPLIT"
+    ],
+    "ok": false
+   },
+   "pass": true
+  },
+  "A14_float_draw": {
+   "expected": "E_PARSE",
+   "got": {
+    "error_codes": [
+     "E_PARSE"
+    ],
+    "ok": false
+   },
+   "pass": true
+  },
+  "A15_model_only_one_question": {
+   "expected": "ok",
+   "got": {
+    "error_codes": [],
+    "ok": true
+   },
+   "pass": true
+  }
+ },
+ "equalities": {
+  "A06_unicode_qids_vs_plain": {
+   "odd": {
+    "tokens_lambda1": "GO",
+    "tokens_params": "GO"
+   },
+   "plain": {
+    "tokens_lambda1": "GO",
+    "tokens_params": "GO"
+   },
+   "same_report_hash": {
+    "tokens_lambda1": false,
+    "tokens_params": false
+   }
+  },
+  "A10_csv_equals_jsonl": {
+   "csv": {
+    "tokens_lambda1": "GO",
+    "tokens_params": "GO"
+   },
+   "jsonl": {
+    "tokens_lambda1": "GO",
+    "tokens_params": "GO"
+   },
+   "same_report_hash": {
+    "tokens_lambda1": true,
+    "tokens_params": true
+   }
+  }
+ }
+}
