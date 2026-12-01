@@ -1,0 +1,95 @@
+WARNING: the lock is a DRAFT: results are NOT pre-registered
+qwen_gsm8k: done
+qwen_math500: done
+{
+ "claim": "absolute",
+ "lock_hash": "57cb9bb53e9d8147f5aaccb2bf834f46377cf91a83c79b7cf51148138c2716a2",
+ "lock_status": "draft",
+ "note": "counts are of configurations (pool x pair x measure); they share models and questions",
+ "pre_registered": false,
+ "primary": {
+  "a_share_go": 0.0,
+  "b_naive_go_but_audit_not": 0,
+  "b_naive_go_total": 0,
+  "benchmarks": 2,
+  "c_pairs_whose_verdict_changes_with_measure": 2,
+  "c_pairs_with_several_measures": 2,
+  "configurations": 4,
+  "d_questions_needed_inconclusive": {
+   "inconclusive": 2,
+   "max": null,
+   "median": null,
+   "min": null,
+   "n": 0,
+   "unreachable_with_these_candidates": 2
+  },
+  "models": 2,
+  "nogo_where_big_only_error_above_alpha": 0,
+  "pairs_big_only_error_above_alpha": 0,
+  "sensitivity": {
+   "alpha=0.05,s=0.1": {
+    "INCONCLUSIVE": 1,
+    "NO-GO": 3,
+    "naive_go_but_audit_not": 0
+   },
+   "alpha=0.05,s=0.2": {
+    "NO-GO": 4,
+    "naive_go_but_audit_not": 0
+   },
+   "alpha=0.05,s=0.3": {
+    "NO-GO": 4,
+    "naive_go_but_audit_not": 0
+   },
+   "alpha=0.1,s=0.1": {
+    "INCONCLUSIVE": 2,
+    "NO-GO": 2,
+    "naive_go_but_audit_not": 1
+   },
+   "alpha=0.1,s=0.3": {
+    "INCONCLUSIVE": 1,
+    "NO-GO": 3,
+    "naive_go_but_audit_not": 0
+   },
+   "alpha=0.2,s=0.1": {
+    "GO": 1,
+    "INCONCLUSIVE": 1,
+    "NO-GO": 2,
+    "naive_go_but_audit_not": 1
+   },
+   "alpha=0.2,s=0.2": {
+    "GO": 1,
+    "INCONCLUSIVE": 1,
+    "NO-GO": 2,
+    "naive_go_but_audit_not": 1
+   },
+   "alpha=0.2,s=0.3": {
+    "INCONCLUSIVE": 2,
+    "NO-GO": 2,
+    "naive_go_but_audit_not": 1
+   }
+  },
+  "verdicts": {
+   "GO": 0,
+   "INCONCLUSIVE": 2,
+   "NO-GO": 2
+  },
+  "verdicts_by_source": {
+   "qwen": {
+    "INCONCLUSIVE": 2,
+    "NO-GO": 2
+   }
+  }
+ },
+ "reporting": {
+  "action": "every v3 report gives an action (deploy / keep_big / collect_or_stop / check_data / fix_data) derived only from report fields; it never changes the verdict",
+  "certified_saving": "every v3 report gives S* (certified saving) beside the verdict; same guarantee as the verdict; reported for all configurations",
+  "claims": "relative = the paper's answer to 'is small-first worth deploying instead of big-only'; absolute = SLA option; each verdict controls its own error at delta (no joint guarantee)",
+  "dry_run_25_11": "structure-only listing before freezing: 13,126 configurations = 80 primary (10 pairs, 40 pair-pool cells, 2 measures each), 9,666 secondary, 3,380 excluded; lurume_aime dropped (22 questions < n_min)",
+  "excluded": "LLM-judged benchmarks: listed with configuration counts; not audited in the main run (optional exploratory run, labelled as such)",
+  "multiplicity": "each verdict carries its own guarantee at level delta; no family-wise correction across configurations; the number of configurations is always reported next to any count of GO",
+  "primary": "one row per configuration (pool x pair x cost measure): verdict, chosen policy, naive verdict, questions needed; plus the sensitivity grid",
+  "secondary": "aggregate only: verdict shares per source and overall, criteria a-d; descriptive (pairs share models and questions); never quoted as a single-pair claim",
+  "v1_and_v2": "v1 = the run registered first (reported in full, as is); v2 = amended after v1 was seen, reported beside it with the amendment list; claims of the paper rest on v2 for public sources and on the single opening of our test split",
+  "v1_v2_v3": "v1 = registered first, v2 = amended after v1, v3 = amended after v2 (see amendments v3-1..v3-4); all three reported side by side; claims of the paper rest on v3 for public sources and on the single opening of our test split"
+ }
+}

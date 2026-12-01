@@ -728,5 +728,395 @@
   "fmt": "{:.0f}",
   "expect": "19",
   "sha256": "b539d216ac7cc3162c61c3f6483da6278dc1d1fb0dfdb0d8f9c11bb6a478a667"
+ },
+ {
+  "id": "q_rel_nogo",
+  "tex": "sections/07_map.tex",
+  "text": "NO-GO in all four configurations (0/0/4",
+  "source": "paper_v3/caac-paper/results/qwen/summary_rel.json",
+  "expr": "d['primary']['verdicts']['NO-GO']",
+  "fmt": "{}",
+  "expect": "4",
+  "sha256": "b21decd564357da603a0ba26ab78b9150489703fa82c13c5dc07b0827443ce90"
+ },
+ {
+  "id": "q_rel_go",
+  "tex": "sections/07_map.tex",
+  "text": "NO-GO in all four configurations (0/0/4",
+  "source": "paper_v3/caac-paper/results/qwen/summary_rel.json",
+  "expr": "d['primary']['verdicts'].get('GO',0)+d['primary']['verdicts'].get('INCONCLUSIVE',0)",
+  "fmt": "{}",
+  "expect": "0",
+  "sha256": "b21decd564357da603a0ba26ab78b9150489703fa82c13c5dc07b0827443ce90"
+ },
+ {
+  "id": "q_big_math",
+  "tex": "sections/07_map.tex",
+  "text": "The 9B alone errs on 3.0\\% (MATH-500)",
+  "source": "paper_v3/caac-paper/results/qwen/frontier_rel.json",
+  "expr": "d['qwen_math500__tokens_params']['big_only_error']*100",
+  "fmt": "{:.1f}",
+  "expect": "3.0",
+  "sha256": "f3633ede719da3346112b75c72c457e02743f892261f3372e956abf5d0038d01"
+ },
+ {
+  "id": "q_big_gsm",
+  "tex": "sections/07_map.tex",
+  "text": "4.6\\% (GSM8K) of the questions",
+  "source": "paper_v3/caac-paper/results/qwen/frontier_rel.json",
+  "expr": "d['qwen_gsm8k__tokens_params']['big_only_error']*100",
+  "fmt": "{:.1f}",
+  "expect": "4.6",
+  "sha256": "f3633ede719da3346112b75c72c457e02743f892261f3372e956abf5d0038d01"
+ },
+ {
+  "id": "q_2b_math",
+  "tex": "sections/07_map.tex",
+  "text": "the 2B alone on 17.2\\% and 17.4\\%",
+  "source": "paper_v3/caac-paper/results/qwen/frontier_rel.json",
+  "expr": "d['qwen_math500__tokens_params']['small_only']['risk']*100",
+  "fmt": "{:.1f}",
+  "expect": "17.2",
+  "sha256": "f3633ede719da3346112b75c72c457e02743f892261f3372e956abf5d0038d01"
+ },
+ {
+  "id": "q_2b_gsm",
+  "tex": "sections/07_map.tex",
+  "text": "the 2B alone on 17.2\\% and 17.4\\%",
+  "source": "paper_v3/caac-paper/results/qwen/frontier_rel.json",
+  "expr": "d['qwen_gsm8k__tokens_params']['small_only']['risk']*100",
+  "fmt": "{:.1f}",
+  "expect": "17.4",
+  "sha256": "f3633ede719da3346112b75c72c457e02743f892261f3372e956abf5d0038d01"
+ },
+ {
+  "id": "q_tok_m2",
+  "tex": "sections/07_map.tex",
+  "text": "(4{,}578 against 1{,}801, and 797 against 451)",
+  "source": "paper_v3/caac-paper/results/qwen/x4_summary.json",
+  "expr": "d['qwen_math500|Qwen3.5-2B']['greedy_mean']",
+  "fmt": "{:,.0f}",
+  "expect": "4,578",
+  "sha256": "58b40c2f6e9f96500c153d7924c955bd5b6947d0030bae931be992ec402592c3"
+ },
+ {
+  "id": "q_tok_m9",
+  "tex": "sections/07_map.tex",
+  "text": "(4{,}578 against 1{,}801, and 797 against 451)",
+  "source": "paper_v3/caac-paper/results/qwen/x4_summary.json",
+  "expr": "d['qwen_math500|Qwen3.5-9B']['greedy_mean']",
+  "fmt": "{:,.0f}",
+  "expect": "1,801",
+  "sha256": "58b40c2f6e9f96500c153d7924c955bd5b6947d0030bae931be992ec402592c3"
+ },
+ {
+  "id": "q_tok_g2",
+  "tex": "sections/07_map.tex",
+  "text": "(4{,}578 against 1{,}801, and 797 against 451)",
+  "source": "paper_v3/caac-paper/results/qwen/x4_summary.json",
+  "expr": "d['qwen_gsm8k|Qwen3.5-2B']['greedy_mean']",
+  "fmt": "{:,.0f}",
+  "expect": "797",
+  "sha256": "58b40c2f6e9f96500c153d7924c955bd5b6947d0030bae931be992ec402592c3"
+ },
+ {
+  "id": "q_tok_g9",
+  "tex": "sections/07_map.tex",
+  "text": "(4{,}578 against 1{,}801, and 797 against 451)",
+  "source": "paper_v3/caac-paper/results/qwen/x4_summary.json",
+  "expr": "d['qwen_gsm8k|Qwen3.5-9B']['greedy_mean']",
+  "fmt": "{:,.0f}",
+  "expect": "451",
+  "sha256": "58b40c2f6e9f96500c153d7924c955bd5b6947d0030bae931be992ec402592c3"
+ },
+ {
+  "id": "q_sav_m",
+  "tex": "sections/07_map.tex",
+  "text": "the 2B alone would save 19\\% and 56\\%",
+  "source": "paper_v3/caac-paper/results/qwen/frontier_rel.json",
+  "expr": "d['qwen_math500__tokens_params']['small_only']['saving']*100",
+  "fmt": "{:.0f}",
+  "expect": "19",
+  "sha256": "f3633ede719da3346112b75c72c457e02743f892261f3372e956abf5d0038d01"
+ },
+ {
+  "id": "q_sav_g",
+  "tex": "sections/07_map.tex",
+  "text": "the 2B alone would save 19\\% and 56\\%",
+  "source": "paper_v3/caac-paper/results/qwen/frontier_rel.json",
+  "expr": "d['qwen_gsm8k__tokens_params']['small_only']['saving']*100",
+  "fmt": "{:.0f}",
+  "expect": "56",
+  "sha256": "f3633ede719da3346112b75c72c457e02743f892261f3372e956abf5d0038d01"
+ },
+ {
+  "id": "q_dpt_m",
+  "tex": "sections/07_map.tex",
+  "text": "it is 14 and 13 points worse",
+  "source": "paper_v3/caac-paper/results/qwen/frontier_rel.json",
+  "expr": "d['qwen_math500__tokens_params']['small_only']['delta_hat']*100",
+  "fmt": "{:.0f}",
+  "expect": "14",
+  "sha256": "f3633ede719da3346112b75c72c457e02743f892261f3372e956abf5d0038d01"
+ },
+ {
+  "id": "q_dpt_g",
+  "tex": "sections/07_map.tex",
+  "text": "it is 14 and 13 points worse",
+  "source": "paper_v3/caac-paper/results/qwen/frontier_rel.json",
+  "expr": "d['qwen_gsm8k__tokens_params']['small_only']['delta_hat']*100",
+  "fmt": "{:.0f}",
+  "expect": "13",
+  "sha256": "f3633ede719da3346112b75c72c457e02743f892261f3372e956abf5d0038d01"
+ },
+ {
+  "id": "q_best_m",
+  "tex": "sections/07_map.tex",
+  "text": "$-2$\\% and $-17$\\%",
+  "source": "paper_v3/caac-paper/results/qwen/frontier_rel.json",
+  "expr": "d['qwen_math500__tokens_params']['best_saving_among_within_eps']*100",
+  "fmt": "{:.0f}",
+  "expect": "-2",
+  "sha256": "f3633ede719da3346112b75c72c457e02743f892261f3372e956abf5d0038d01"
+ },
+ {
+  "id": "q_best_g",
+  "tex": "sections/07_map.tex",
+  "text": "$-2$\\% and $-17$\\%",
+  "source": "paper_v3/caac-paper/results/qwen/frontier_rel.json",
+  "expr": "d['qwen_gsm8k__tokens_params']['best_saving_among_within_eps']*100",
+  "fmt": "{:.0f}",
+  "expect": "-17",
+  "sha256": "f3633ede719da3346112b75c72c457e02743f892261f3372e956abf5d0038d01"
+ },
+ {
+  "id": "q_nobothobs",
+  "tex": "sections/07_map.tex",
+  "text": "no candidate has both an observed excess error of at most 0.02 and an observed saving of at least 20\\%",
+  "source": "paper_v3/caac-paper/results/qwen/frontier_rel.json",
+  "expr": "sum(v['n_obs_both'] for v in d.values())",
+  "fmt": "{}",
+  "expect": "0",
+  "sha256": "f3633ede719da3346112b75c72c457e02743f892261f3372e956abf5d0038d01"
+ },
+ {
+  "id": "q_rej_m",
+  "tex": "sections/07_map.tex",
+  "text": "rejects 74 of 90 candidates",
+  "source": "paper_v3/caac-paper/results/qwen/reports_rel/qwen_math500__Qwen3.5-2B__Qwen3.5-9B__tokens_params.json",
+  "expr": "d['R1_verdict']['action']['rejected_by_saving']",
+  "fmt": "{}",
+  "expect": "74",
+  "sha256": "b7fa525b7566c0939469b6328b4637515186adf9e7fb9b89dd6b4b330ae5a907"
+ },
+ {
+  "id": "q_rej_m_n",
+  "tex": "sections/07_map.tex",
+  "text": "rejects 74 of 90 candidates",
+  "source": "paper_v3/caac-paper/results/qwen/reports_rel/qwen_math500__Qwen3.5-2B__Qwen3.5-9B__tokens_params.json",
+  "expr": "d['R1_verdict']['n_policies']",
+  "fmt": "{}",
+  "expect": "90",
+  "sha256": "b7fa525b7566c0939469b6328b4637515186adf9e7fb9b89dd6b4b330ae5a907"
+ },
+ {
+  "id": "q_rej_g",
+  "tex": "sections/07_map.tex",
+  "text": "39 of 50 on GSM8K",
+  "source": "paper_v3/caac-paper/results/qwen/reports_rel/qwen_gsm8k__Qwen3.5-2B__Qwen3.5-9B__tokens_params.json",
+  "expr": "d['R1_verdict']['action']['rejected_by_saving']",
+  "fmt": "{}",
+  "expect": "39",
+  "sha256": "a919afc7a063ac39a5a9d4b84e6f50a9c17f0fb808c847437048b30d85642dca"
+ },
+ {
+  "id": "q_rej_g_n",
+  "tex": "sections/07_map.tex",
+  "text": "39 of 50 on GSM8K",
+  "source": "paper_v3/caac-paper/results/qwen/reports_rel/qwen_gsm8k__Qwen3.5-2B__Qwen3.5-9B__tokens_params.json",
+  "expr": "d['R1_verdict']['n_policies']",
+  "fmt": "{}",
+  "expect": "50",
+  "sha256": "a919afc7a063ac39a5a9d4b84e6f50a9c17f0fb808c847437048b30d85642dca"
+ },
+ {
+  "id": "q_cut_g",
+  "tex": "sections/07_map.tex",
+  "text": "5.0\\% of the 2B generations on GSM8K",
+  "source": "paper_v3/caac-paper/results/qwen/x4_summary.json",
+  "expr": "d['qwen_gsm8k|Qwen3.5-2B']['share_generations_truncated']*100",
+  "fmt": "{:.1f}",
+  "expect": "5.0",
+  "sha256": "58b40c2f6e9f96500c153d7924c955bd5b6947d0030bae931be992ec402592c3"
+ },
+ {
+  "id": "q_cb_m",
+  "tex": "sections/07_map.tex",
+  "text": "the cost bound is 38 and 50 times",
+  "source": "paper_v3/caac-paper/results/qwen/reports_rel/qwen_math500__Qwen3.5-2B__Qwen3.5-9B__tokens_params.json",
+  "expr": "d['R5_data_quality']['cost_bound_ratio']",
+  "fmt": "{:.0f}",
+  "expect": "38",
+  "sha256": "b7fa525b7566c0939469b6328b4637515186adf9e7fb9b89dd6b4b330ae5a907"
+ },
+ {
+  "id": "q_cb_g",
+  "tex": "sections/07_map.tex",
+  "text": "the cost bound is 38 and 50 times",
+  "source": "paper_v3/caac-paper/results/qwen/reports_rel/qwen_gsm8k__Qwen3.5-2B__Qwen3.5-9B__tokens_params.json",
+  "expr": "d['R5_data_quality']['cost_bound_ratio']",
+  "fmt": "{:.0f}",
+  "expect": "50",
+  "sha256": "a919afc7a063ac39a5a9d4b84e6f50a9c17f0fb808c847437048b30d85642dca"
+ },
+ {
+  "id": "q_sens_inc",
+  "tex": "sections/07_map.tex",
+  "text": "two configurations are INCONCLUSIVE and two NO-GO",
+  "source": "paper_v3/caac-paper/results/qwen/summary_rel.json",
+  "expr": "d['primary']['sensitivity']['eps=0.05,s=0.1']['INCONCLUSIVE']",
+  "fmt": "{}",
+  "expect": "2",
+  "sha256": "b21decd564357da603a0ba26ab78b9150489703fa82c13c5dc07b0827443ce90"
+ },
+ {
+  "id": "q_sens_go",
+  "tex": "sections/07_map.tex",
+  "text": "None of the 12 cells of the relative sensitivity grid is GO",
+  "source": "paper_v3/caac-paper/results/qwen/summary_rel.json",
+  "expr": "sum(v.get('GO',0) for v in d['primary']['sensitivity'].values())",
+  "fmt": "{}",
+  "expect": "0",
+  "sha256": "b21decd564357da603a0ba26ab78b9150489703fa82c13c5dc07b0827443ce90"
+ },
+ {
+  "id": "q_leg_rel_inc",
+  "tex": "sections/07_map.tex",
+  "text": "the relative claim is 0/1/3 and the absolute claim 0/0/4",
+  "source": "paper_v3/caac-paper/results/qwen/summary_legacy_rel.json",
+  "expr": "d['primary']['verdicts']['INCONCLUSIVE']",
+  "fmt": "{}",
+  "expect": "1",
+  "sha256": "0a5a13a5237a2f12d51367fba8cbe8a031e5f79c499342d87fe41b6273d5a50f"
+ },
+ {
+  "id": "q_leg_abs",
+  "tex": "sections/07_map.tex",
+  "text": "the relative claim is 0/1/3 and the absolute claim 0/0/4",
+  "source": "paper_v3/caac-paper/results/qwen/summary_legacy_abs.json",
+  "expr": "d['primary']['verdicts']['NO-GO']",
+  "fmt": "{}",
+  "expect": "4",
+  "sha256": "65331dc8f4a293590aca84a0b9e10c4d8979b41ed70066dd40e342c1d2dd175f"
+ },
+ {
+  "id": "q_leg_big",
+  "tex": "sections/07_map.tex",
+  "text": "errs on 12.6\\% of MATH-500",
+  "source": "paper_v3/caac-paper/results/qwen/reports_legacy_rel/qwen_math500__Qwen3.5-2B__Qwen3.5-9B__tokens_params.json",
+  "expr": "d['R1_verdict']['big_only_error']*100",
+  "fmt": "{:.1f}",
+  "expect": "12.6",
+  "sha256": "8c68844a9e3a3bc03cd7f46afb4536adc6ddea4cd3e7e67ca61a5925bcd045f3"
+ },
+ {
+  "id": "q_abs_inc",
+  "tex": "tables/tab_results.tex",
+  "text": "Qwen abs.\\ primary & 4 & 0 & 2 & 2",
+  "source": "paper_v3/caac-paper/results/qwen/summary_abs.json",
+  "expr": "d['primary']['verdicts']['INCONCLUSIVE']",
+  "fmt": "{}",
+  "expect": "2",
+  "sha256": "5180bce196dbcbd7d4a976a695d87c668a72cd9df92f81a114345a8c8aab0bba"
+ },
+ {
+  "id": "q_abs_nogo",
+  "tex": "tables/tab_results.tex",
+  "text": "Qwen abs.\\ primary & 4 & 0 & 2 & 2",
+  "source": "paper_v3/caac-paper/results/qwen/summary_abs.json",
+  "expr": "d['primary']['verdicts']['NO-GO']",
+  "fmt": "{}",
+  "expect": "2",
+  "sha256": "5180bce196dbcbd7d4a976a695d87c668a72cd9df92f81a114345a8c8aab0bba"
+ },
+ {
+  "id": "q_abs_c",
+  "tex": "tables/tab_results.tex",
+  "text": "Qwen abs.\\ primary & 4 & 0 & 2 & 2 & 0 of 0 & 2 / 2",
+  "source": "paper_v3/caac-paper/results/qwen/summary_abs.json",
+  "expr": "d['primary']['c_pairs_whose_verdict_changes_with_measure']",
+  "fmt": "{}",
+  "expect": "2",
+  "sha256": "5180bce196dbcbd7d4a976a695d87c668a72cd9df92f81a114345a8c8aab0bba"
+ },
+ {
+  "id": "q_abs_d",
+  "tex": "tables/tab_results.tex",
+  "text": "2 / 2 & 0 / 2",
+  "source": "paper_v3/caac-paper/results/qwen/summary_abs.json",
+  "expr": "d['primary']['d_questions_needed_inconclusive']['unreachable_with_these_candidates']",
+  "fmt": "{}",
+  "expect": "2",
+  "sha256": "5180bce196dbcbd7d4a976a695d87c668a72cd9df92f81a114345a8c8aab0bba"
+ },
+ {
+  "id": "q_trunc_app",
+  "tex": "sections/10_appendix.tex",
+  "text": "On GSM8K 23\\% of the 2B's tokens sit in generations cut by the cap, against 1.4\\% for the 9B",
+  "source": "paper_v3/caac-paper/results/qwen/x4_summary.json",
+  "expr": "d['qwen_gsm8k|Qwen3.5-2B']['share_tokens_in_truncated']*100",
+  "fmt": "{:.0f}",
+  "expect": "23",
+  "sha256": "58b40c2f6e9f96500c153d7924c955bd5b6947d0030bae931be992ec402592c3"
+ },
+ {
+  "id": "q_trunc_app9",
+  "tex": "sections/10_appendix.tex",
+  "text": "against 1.4\\% for the 9B",
+  "source": "paper_v3/caac-paper/results/qwen/x4_summary.json",
+  "expr": "d['qwen_gsm8k|Qwen3.5-9B']['share_tokens_in_truncated']*100",
+  "fmt": "{:.1f}",
+  "expect": "1.4",
+  "sha256": "58b40c2f6e9f96500c153d7924c955bd5b6947d0030bae931be992ec402592c3"
+ },
+ {
+  "id": "q_gap_lo",
+  "tex": "sections/10_appendix.tex",
+  "text": "12.7 to 14.2 points worse",
+  "source": "paper_v3/caac-paper/results/qwen/frontier_rel.json",
+  "expr": "d['qwen_gsm8k__tokens_params']['small_only']['delta_hat']*100",
+  "fmt": "{:.1f}",
+  "expect": "12.7",
+  "sha256": "f3633ede719da3346112b75c72c457e02743f892261f3372e956abf5d0038d01"
+ },
+ {
+  "id": "q_gap_hi",
+  "tex": "sections/10_appendix.tex",
+  "text": "12.7 to 14.2 points worse",
+  "source": "paper_v3/caac-paper/results/qwen/frontier_rel.json",
+  "expr": "d['qwen_math500__tokens_params']['small_only']['delta_hat']*100",
+  "fmt": "{:.1f}",
+  "expect": "14.2",
+  "sha256": "f3633ede719da3346112b75c72c457e02743f892261f3372e956abf5d0038d01"
+ },
+ {
+  "id": "q_abs_go02",
+  "tex": "sections/10_appendix.tex",
+  "text": "(one of four configurations, under both grades)",
+  "source": "paper_v3/caac-paper/results/qwen/summary_abs.json",
+  "expr": "d['primary']['sensitivity']['alpha=0.2,s=0.2']['GO']",
+  "fmt": "{}",
+  "expect": "1",
+  "sha256": "5180bce196dbcbd7d4a976a695d87c668a72cd9df92f81a114345a8c8aab0bba"
+ },
+ {
+  "id": "q_intro_m",
+  "tex": "sections/01_intro.tex",
+  "text": "the 2B alone on 17.2\\%",
+  "source": "paper_v3/caac-paper/results/qwen/frontier_rel.json",
+  "expr": "d['qwen_math500__tokens_params']['small_only']['risk']*100",
+  "fmt": "{:.1f}",
+  "expect": "17.2",
+  "sha256": "f3633ede719da3346112b75c72c457e02743f892261f3372e956abf5d0038d01"
  }
 ]

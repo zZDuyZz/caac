@@ -167,3 +167,8 @@ def test_report_dict_is_deterministic():
     a = json.dumps(validate(pool(), meta(), pair=("small", "big")).to_dict(), sort_keys=True)
     b = json.dumps(validate(list(reversed(pool())), meta(), pair=("small", "big")).to_dict(), sort_keys=True)
     assert a == b
+
+
+def test_empty_pool_is_an_error():
+    rep = validate([], meta())
+    assert "E_EMPTY" in set(codes(rep, "error")) and not rep.ok

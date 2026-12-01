@@ -92,5 +92,15 @@ One row per change. Before / After / Reason. The paper's table lists only the ch
 - After: each leg is planned at power sqrt(0.8) on the pilot moved by 1 standard error against the claim (candidate JS10); verdicts, tests and the lock are unchanged
 - Reason: Planning output only. Chosen on 200 development configurations (positions 301-500), confirmed on 300 fresh ones (positions 501-800; design hashed before the run, protocols/v3_decision/r4c/): GO after extension 0.930 (95% CI 0.872 to 0.968) against 0.587 for the old plan; no wrong GO or NO-GO after extension in 3,000 pilots; the median size needed rises from 1,800 to 4,800 questions and fewer pilots have a plan of at most 20,000 questions (129 against 259 of 895 INCONCLUSIVE).
 
+## 3-14
+- Before: `caac validate` accepted a pool with no rows (ok, no error)
+- After: error E_EMPTY for a pool with no rows; nothing else changes
+- Reason: Found by the odd-input suite (protocols/v3_decision/odd/, case A01: the one of 15 reader cases that failed its declared rule). Validator only: no verdict, test, report field or lock change; the lock hash is unchanged (57cb9bb5...).
+
+## 3-15
+- Before: the freeze rule of the lock: status "frozen" and the tag audit-lock-v3 before our Qwen test split is opened
+- After: the Qwen test split is opened once under the DRAFT lock (hash 57cb9bb5...); the freeze is not made
+- Reason: Decision of the author (2026-12-01) not to freeze for now. Code, lock, pair, benchmarks, measures, candidate grid and the decision file (protocols/v3_decision/qwen/DECISION_qwen_before_run.md) were fixed and hashed before any pool was audited. Every Qwen result says "draft lock, not pre-registered". No threshold, grid or code path is changed by this entry.
+
 ## Notes
 Deviations from the first registered protocol. An ID k-j is change j of Lock k (written vk-j in the lock files): Lock 1 is the registered protocol, Lock 2 the split design, Lock 3 the final design. Changes 2-1 to 2-7 were made after the Lock 1 primary results were seen (80 configurations, 0 GO, 6 INCONCLUSIVE, 74 NO-GO); 3-1 to 3-8 after the Lock 2 results (3-5 to 3-7 also after the first Lock 3 results and the count of big-only errors; 3-7 and 3-8 also after the relative results); 3-9 to 3-11 after the relative map and the baseline comparison (paper, section on the baseline comparison), each selected on development data and confirmed on fresh draws (paper, appendix "How the relative tests were chosen"); 3-12 after the check of the report's predictions (paper, section on the map). The Lock 1 secondary run stopped on the data defect of 2-3 and is not reported. Thresholds (alpha,delta,s,eps), the salt, the candidate grid and the primary pairs are unchanged; the cost test changed only in 3-10 and 3-11. The paper's claims rest on Lock 3 for public sources.

@@ -1,0 +1,38 @@
+{
+  "adapter": {
+    "draw0": "greedy",
+    "name": "research_pool"
+  },
+  "answer_equivalence": "math",
+  "answer_keys": true,
+  "caps": {
+    "Qwen3.5-2B": 24576,
+    "Qwen3.5-9B": 24576
+  },
+  "format": "caac-pool",
+  "grader": {
+    "kind": "math-verify",
+    "name": "math-verify 0.9.0 (primary)"
+  },
+  "notes": "primary grade; TAG v4, H200, vLLM 0.32.0; greedy + 16 samples (2B), greedy + 8 samples (9B); thinking off",
+  "source": {
+    "files": [
+      {
+        "file": "math500_qs.jsonl.gz",
+        "records": 500,
+        "sha256": "2a19ef59b1b83f1855212f7ab1e68c87d2bd89004f9cb00df662d4ddc13ec842",
+        "split": "test"
+      },
+      {
+        "file": "math500_qb.jsonl.gz",
+        "records": 500,
+        "sha256": "272a3bc2d81dfa0a7ec271803deb74d65029f6919395000a44a14a3c4d30b7dd",
+        "split": "test"
+      }
+    ],
+    "name": "Qwen3.5-2B/9B Day-2a pools (ours)",
+    "url": "",
+    "version_or_sha": "2a19ef59b1b83f18,272a3bc2d81dfa0a"
+  },
+  "version": "1"
+}

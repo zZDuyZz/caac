@@ -169,6 +169,8 @@ def validate(rows: list[Row], meta: Meta | None = None, *, row_errors=(), meta_e
     rep.issues += [Issue("error", "E_PARSE", "*", f"line {ln}: {msg}") for ln, msg in row_errors]
 
     # ---- whole-pool checks
+    if not rows and not row_errors:
+        rep.issues.append(Issue("error", "E_EMPTY", "*", "the pool has no rows: there is nothing to audit"))
     seen = Counter((r.qid, r.model, r.draw) for r in rows)
     dups = [k for k, c in seen.items() if c > 1]
     if dups:
