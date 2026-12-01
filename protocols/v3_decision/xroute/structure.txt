@@ -1,0 +1,88 @@
+candidates (18, 7)
+                      model_name    size  input_price_per_1m  output_price_per_1m   service
+0            qwen2.5-7b-instruct      7B                0.20                 0.20    NVIDIA
+1                  gemma-2-9b-it      9B                0.10                 0.10    NVIDIA
+2       llama-3-8b-instruct-lite      8B                0.10                 0.10  Together
+3      qwen2.5-7b-instruct-turbo      7B                0.30                 0.30  Together
+4       mistral-7b-instruct-v0.3      7B                0.20                 0.20    NVIDIA
+5    qwen3-next-80b-a3b-instruct     80B                0.15                 1.50  Together
+6            llama3-70b-instruct     70B                0.90                 0.90    NVIDIA
+7     mixtral-8x7b-instruct-v0.1   46.7B                0.60                 0.60    NVIDIA
+8    mixtral-8x22b-instruct-v0.1  140.6B                1.20                 1.20    NVIDIA
+9                    gpt-oss-20b     20B                0.05                 0.20  Together
+10  mistral-small-3-24b-instruct     24B                0.10                 0.30  Together
+11              llama-4-maverick    402B                0.27                 0.85  Together
+12                rnj-1-instruct     15B                0.15                 0.15  Together
+13                  gpt-oss-120b    120B                0.15                 0.60  Together
+14              qwen3-coder-next    200B                0.50                 1.20  Together
+15                 deepseek-v3.1    671B                0.60                 1.70  Together
+16  llama-3.3-70b-instruct-turbo     70B                0.88                 0.88  Together
+17              cogito-v2-1-671b    671B                1.25                 1.25  Together
+
+== train: rows 80802, columns ['task_name', 'query', 'ground_truth', 'metric', 'choices', 'task_id', 'model_name', 'response', 'token_num', 'input_tokens', 'output_tokens', 'response_time', 'performance', 'embedding_id']
+queries 1402 models 18
+models per query: min 18 max 18 share complete 1.0
+duplicate (qid, model): 55548
+                queries     metric
+task_name                         
+aime_2020_2024       70      GSM8K
+arc_challenge         0      em_mc
+boolq                 0      em_mc
+commonsense_qa        0      em_mc
+gsm8k                 0      GSM8K
+hellaswag           400      em_mc
+human_eval          132  code_eval
+math                  0       MATH
+mbpp                337  code_eval
+mmlu                  0      em_mc
+mmlu_pro             63      em_mc
+openbook_qa           0      em_mc
+squad               400   f1_score
+performance values by metric (value counts, all models pooled):
+  GSM8K: n_values 2 {0.0: 3541, 1.0: 6485} 
+  MATH: n_values 2 {0.0: 4428, 1.0: 3672} 
+  code_eval: n_values 2 {0.0: 4720, 1.0: 3722} 
+  em_mc: n_values 2 {0.0: 12393, 1.0: 34641} 
+  f1_score: n_values 621 {0.0: 359, 0.0059: 1, 0.0065: 1, 0.0074: 1, 0.0099: 1, 0.0103: 2, 0.0109: 2, 0.0111: 1} ...
+input_tokens: min 32 max 1047 zero 0 null 0
+output_tokens: min 0 max 901 zero 948 null 0
+token_num: min 38 max 1638 zero 0 null 0
+response_time: min 0.114 max 91.295 zero 0 null 0
+token_num == in+out: 1.0
+null response: 0 empty response: 948
+models not in candidates: []
+
+== test: rows 67122, columns ['task_name', 'query', 'ground_truth', 'metric', 'choices', 'task_id', 'model_name', 'response', 'token_num', 'input_tokens', 'output_tokens', 'response_time', 'performance', 'embedding_id']
+queries 1128 models 18
+models per query: min 18 max 18 share complete 1.0
+duplicate (qid, model): 46800
+                queries     metric
+task_name                         
+aime_2020_2024       12      GSM8K
+arc_challenge         0      em_mc
+boolq                 0      em_mc
+commonsense_qa        0      em_mc
+gsm8k                 0      GSM8K
+hellaswag            50      em_mc
+human_eval           16  code_eval
+math                  0       MATH
+mbpp                500  code_eval
+mmlu                  0      em_mc
+mmlu_pro            500      em_mc
+openbook_qa           0      em_mc
+squad                50   f1_score
+performance values by metric (value counts, all models pooled):
+  GSM8K: n_values 2 {0.0: 2461, 1.0: 6773} 
+  MATH: n_values 2 {0.0: 5396, 1.0: 3604} 
+  code_eval: n_values 2 {0.0: 4653, 1.0: 4635} 
+  em_mc: n_values 2 {0.0: 12207, 1.0: 26493} 
+  f1_score: n_values 207 {0.0: 86, 0.0114: 1, 0.0144: 1, 0.0156: 1, 0.0164: 1, 0.0169: 1, 0.0194: 2, 0.0197: 1} ...
+input_tokens: min 33 max 2370 zero 0 null 0
+output_tokens: min 0 max 1095 zero 1120 null 0
+token_num: min 39 max 3344 zero 0 null 0
+response_time: min 0.123 max 90.574 zero 0 null 0
+token_num == in+out: 1.0
+null response: 0 empty response: 1120
+models not in candidates: []
+
+query ids in both train and test: 12

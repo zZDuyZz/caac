@@ -1,0 +1,6 @@
+34420e522d8f6fdb8c31003aa88585b30c13c87df6ee035e4ee702015757b43e  DECISION_xroute_before_run.md
+Tue Dec  1 12:39:44 UTC 2026
+--- note before the run (adapter writing) ---
+embedding_id restarts in each split (341 (task, id) pairs occur in both train and test with different queries), so the question key is
+(task_name, split, embedding_id), i.e. qid = task_name:split:embedding_id. This refines the key in the conversion rule; it is a structural
+correction found before any audit, and the rest of the design is unchanged. No (task_name, query text) occurs in both splits.

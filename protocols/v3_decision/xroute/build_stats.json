@@ -1,0 +1,137 @@
+{
+ "excluded_tasks": {
+  "squad": {
+   "metrics": [
+    "f1_score"
+   ],
+   "reason": "metric not binary"
+  }
+ },
+ "files_sha256": {
+  "candidates": "ba72146533ae68641e382759c90ff5bc53eb903956d4e748b7f3c0111907541f",
+  "test": "cc7f33f03298c734c1f4b3c380d8d9b84dc8723eb0d08f850de033d2645778f4",
+  "train": "6ae53d6b619396271e345a242bd32c253fc9796a45a75d3c122ad74843f8a7ef"
+ },
+ "pools": {
+  "xroute_aime_2020_2024": {
+   "duplicates_dropped": 0,
+   "empty_responses": 230,
+   "metric": [
+    "GSM8K"
+   ],
+   "models": 18,
+   "questions": 120,
+   "rows": 2160
+  },
+  "xroute_arc_challenge": {
+   "duplicates_dropped": 1,
+   "empty_responses": 26,
+   "metric": [
+    "em_mc"
+   ],
+   "models": 18,
+   "questions": 949,
+   "rows": 17082
+  },
+  "xroute_boolq": {
+   "duplicates_dropped": 0,
+   "empty_responses": 3,
+   "metric": [
+    "em_mc"
+   ],
+   "models": 18,
+   "questions": 450,
+   "rows": 8100
+  },
+  "xroute_commonsense_qa": {
+   "duplicates_dropped": 0,
+   "empty_responses": 61,
+   "metric": [
+    "em_mc"
+   ],
+   "models": 18,
+   "questions": 450,
+   "rows": 8100
+  },
+  "xroute_gsm8k": {
+   "duplicates_dropped": 0,
+   "empty_responses": 87,
+   "metric": [
+    "GSM8K"
+   ],
+   "models": 18,
+   "questions": 950,
+   "rows": 17100
+  },
+  "xroute_hellaswag": {
+   "duplicates_dropped": 0,
+   "empty_responses": 68,
+   "metric": [
+    "em_mc"
+   ],
+   "models": 18,
+   "questions": 450,
+   "rows": 8100
+  },
+  "xroute_human_eval": {
+   "duplicates_dropped": 0,
+   "empty_responses": 40,
+   "metric": [
+    "code_eval"
+   ],
+   "models": 18,
+   "questions": 148,
+   "rows": 2664
+  },
+  "xroute_math": {
+   "duplicates_dropped": 0,
+   "empty_responses": 672,
+   "metric": [
+    "MATH"
+   ],
+   "models": 18,
+   "questions": 950,
+   "rows": 17100
+  },
+  "xroute_mbpp": {
+   "duplicates_dropped": 0,
+   "empty_responses": 286,
+   "metric": [
+    "code_eval"
+   ],
+   "models": 18,
+   "questions": 837,
+   "rows": 15066
+  },
+  "xroute_mmlu": {
+   "duplicates_dropped": 0,
+   "empty_responses": 200,
+   "metric": [
+    "em_mc"
+   ],
+   "models": 18,
+   "questions": 950,
+   "rows": 17100
+  },
+  "xroute_mmlu_pro": {
+   "duplicates_dropped": 0,
+   "empty_responses": 339,
+   "metric": [
+    "em_mc"
+   ],
+   "models": 18,
+   "questions": 563,
+   "rows": 10134
+  },
+  "xroute_openbook_qa": {
+   "duplicates_dropped": 0,
+   "empty_responses": 49,
+   "metric": [
+    "em_mc"
+   ],
+   "models": 18,
+   "questions": 950,
+   "rows": 17100
+  }
+ }
+}

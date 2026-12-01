@@ -438,5 +438,295 @@
   "fmt": "{}",
   "expect": "318",
   "sha256": "c83fe20e8a96845b81a7dbabe1a58423610b057854aca595cd35baa7369207eb"
+ },
+ {
+  "id": "s5_prim_reach",
+  "tex": "sections/07_map.tex",
+  "text": "4 are \\emph{reachable}",
+  "source": "paper_v3/caac-paper/results/map_v3_rel/analysis.json",
+  "expr": "(d['primary']['rel_gap_with_number'],d['primary']['rel_unreachable'])",
+  "fmt": "{}",
+  "expect": "(4, 18)",
+  "sha256": "4f9bd444dbd0ac036ddbbc0db3dbf85f8bf85f5366f09933666e972c9228739c"
+ },
+ {
+  "id": "s5_prim_range",
+  "tex": "sections/07_map.tex",
+  "text": "median of 2350 questions in total (range 320--10{,}000",
+  "source": "paper_v3/caac-paper/results/map_v3_rel/analysis.json",
+  "expr": "(d['primary']['rel_gap_median'],d['primary']['rel_gap_range'])",
+  "fmt": "{}",
+  "expect": "(2350.0, [320, 10000])",
+  "sha256": "4f9bd444dbd0ac036ddbbc0db3dbf85f8bf85f5366f09933666e972c9228739c"
+ },
+ {
+  "id": "s5_split",
+  "tex": "sections/07_map.tex",
+  "text": "the split becomes 4 and 26; the 4 reachable ones need a median of 2{,}200 more questions, and the risk leg blocks in 2 of them",
+  "source": "paper_v3/caac-paper/results/action/uc_summary_relative.json",
+  "expr": "(d['primary']['inc:reachable'],d['primary']['inc:unreachable'],round(d['primary']['reachable_more_questions_median'],-2),d['primary']['inc:reachable:blocking=risk'])",
+  "fmt": "{}",
+  "expect": "(4, 26, 2200.0, 2)",
+  "sha256": "b3bc33b164285db972fe43ccfa0505a91d908f255569ee888488e1c91881a164"
+ },
+ {
+  "id": "s5_reasons",
+  "tex": "sections/07_map.tex",
+  "text": "In 9, the policies within $\\varepsilon$",
+  "source": "paper_v3/caac-paper/results/action/uc_summary_relative.json",
+  "expr": "(d['primary']['inc:unreachable:blocking=trade_off'],d['primary']['inc:unreachable:blocking=risk'],d['primary']['inc:unreachable:blocking=saving'],d['primary']['inc:unreachable:blocking=power'])",
+  "fmt": "{}",
+  "expect": "(9, 4, 4, 9)",
+  "sha256": "b3bc33b164285db972fe43ccfa0505a91d908f255569ee888488e1c91881a164"
+ },
+ {
+  "id": "s5_sec",
+  "tex": "sections/07_map.tex",
+  "text": "297 INCONCLUSIVE are reachable, with a median of 8{,}600 more questions (interquartile range 2{,}300--27{,}800), and 1{,}196 are unreachable",
+  "source": "paper_v3/caac-paper/results/action/uc_summary_relative.json",
+  "expr": "(d['secondary']['inc:reachable'],round(d['secondary']['reachable_more_questions_median'],-2),[round(x,-2) for x in (d['secondary']['reachable_more_questions_quartiles'][0],d['secondary']['reachable_more_questions_quartiles'][2])],d['secondary']['inc:unreachable'])",
+  "fmt": "{}",
+  "expect": "(297, 8600, [2300.0, 27800.0], 1196)",
+  "sha256": "b3bc33b164285db972fe43ccfa0505a91d908f255569ee888488e1c91881a164"
+ },
+ {
+  "id": "s5_action_tab",
+  "tex": "tables/tab_action.tex",
+  "text": "INC., below the floor & 22 & 710",
+  "source": "paper_v3/caac-paper/results/action/uc_summary_relative.json",
+  "expr": "(d['primary']['inc:below_floor'],d['secondary']['inc:below_floor'])",
+  "fmt": "{}",
+  "expect": "(22, 710)",
+  "sha256": "b3bc33b164285db972fe43ccfa0505a91d908f255569ee888488e1c91881a164"
+ },
+ {
+  "id": "odd_A",
+  "tex": "tables/tab_odd.tex",
+  "text": "odd files and fields (reader and validator) & 15 & 14",
+  "source": "paper_v3/caac-paper/results/odd/odd_A.json",
+  "expr": "(len(d['cases']),sum(v['pass'] for v in d['cases'].values()))",
+  "fmt": "{}",
+  "expect": "(15, 14)",
+  "sha256": "48b52c0b7ee75879338baf0cc7e8f8ca1173b96a56418112a73a2f04e76674ee"
+ },
+ {
+  "id": "odd_B",
+  "tex": "tables/tab_odd.tex",
+  "text": "truth known; $\\ge$100 draws each & 19 & 17",
+  "source": "paper_v3/caac-paper/results/odd/odd_B.json",
+  "expr": "(len(d['cases']),sum(v['pass'] for v in d['cases'].values()))",
+  "fmt": "{}",
+  "expect": "(19, 17)",
+  "sha256": "2a4745b417510ca2f3614592784e417568a0c2c12a774ae49cca071a34d8abea"
+ },
+ {
+  "id": "odd_C1_shuffle_rows",
+  "tex": "tables/tab_odd.tex",
+  "text": "shuffle the rows: report identical & 24 & 24",
+  "source": "paper_v3/caac-paper/results/odd/odd_C.json",
+  "expr": "(len([c for c in d['configs'] if 'skipped' not in c['C1_shuffle_rows']]),sum(1 for c in d['configs'] if 'skipped' not in c['C1_shuffle_rows'] and (c['C1_shuffle_rows'].get('same_hash') or c['C1_shuffle_rows'].get('same_brief'))))",
+  "fmt": "{}",
+  "expect": "(24, 24)",
+  "sha256": "49bb0b3b281a4225d692c44561305ee77e35c2a929907770a16f79af4dc8d4b8"
+ },
+ {
+  "id": "odd_C4_extra_model",
+  "tex": "tables/tab_odd.tex",
+  "text": "add a third model: report unchanged & 24 & 24",
+  "source": "paper_v3/caac-paper/results/odd/odd_C.json",
+  "expr": "(len([c for c in d['configs'] if 'skipped' not in c['C4_extra_model']]),sum(1 for c in d['configs'] if 'skipped' not in c['C4_extra_model'] and (c['C4_extra_model'].get('same_hash') or c['C4_extra_model'].get('same_brief'))))",
+  "fmt": "{}",
+  "expect": "(24, 24)",
+  "sha256": "49bb0b3b281a4225d692c44561305ee77e35c2a929907770a16f79af4dc8d4b8"
+ },
+ {
+  "id": "odd_C3_cost_x1000",
+  "tex": "tables/tab_odd.tex",
+  "text": "multiply costs by 1{,}000: verdict and saving unchanged & 5 & 5",
+  "source": "paper_v3/caac-paper/results/odd/odd_C.json",
+  "expr": "(len([c for c in d['configs'] if 'skipped' not in c['C3_cost_x1000']]),sum(1 for c in d['configs'] if 'skipped' not in c['C3_cost_x1000'] and (c['C3_cost_x1000'].get('same_hash') or c['C3_cost_x1000'].get('same_brief'))))",
+  "fmt": "{}",
+  "expect": "(5, 5)",
+  "sha256": "49bb0b3b281a4225d692c44561305ee77e35c2a929907770a16f79af4dc8d4b8"
+ },
+ {
+  "id": "odd_C2",
+  "tex": "tables/tab_odd.tex",
+  "text": "rename the question ids: verdict and saving unchanged & 24 & 19",
+  "source": "paper_v3/caac-paper/results/odd/odd_C.json",
+  "expr": "(len(d['configs']),sum(c['C2_rename_qids']['same_brief'] for c in d['configs']))",
+  "fmt": "{}",
+  "expect": "(24, 19)",
+  "sha256": "49bb0b3b281a4225d692c44561305ee77e35c2a929907770a16f79af4dc8d4b8"
+ },
+ {
+  "id": "odd_C2b",
+  "tex": "sections/10_appendix.tex",
+  "text": "the verdict changed in 2 of 24 configurations and the certified saving in 5",
+  "source": "paper_v3/caac-paper/results/odd/odd_C.json",
+  "expr": "(sum(c['C2_rename_qids']['brief']['verdict']!=c['base']['verdict'] for c in d['configs']),sum((c['C2_rename_qids']['brief']['S_star']!=c['base']['S_star']) for c in d['configs']))",
+  "fmt": "{}",
+  "expect": "(2, 5)",
+  "sha256": "49bb0b3b281a4225d692c44561305ee77e35c2a929907770a16f79af4dc8d4b8"
+ },
+ {
+  "id": "odd_C5",
+  "tex": "tables/tab_odd.tex",
+  "text": "duplicate every question: verdict unchanged & 24 & 21",
+  "source": "paper_v3/caac-paper/results/odd/odd_C.json",
+  "expr": "(len(d['configs']),sum(c['C5_duplicate_questions']['same_verdict'] for c in d['configs']))",
+  "fmt": "{}",
+  "expect": "(24, 21)",
+  "sha256": "49bb0b3b281a4225d692c44561305ee77e35c2a929907770a16f79af4dc8d4b8"
+ },
+ {
+  "id": "odd_B_never",
+  "tex": "sections/10_appendix.tex",
+  "text": "none of 100 runs said GO",
+  "source": "paper_v3/caac-paper/results/odd/odd_B.json",
+  "expr": "(d['cases']['B04_small_always_wrong']['verdict_counts_by_measure']['tokens_lambda1']['GO'],d['cases']['B10_clearly_infeasible_gap']['verdict_counts_by_measure']['tokens_lambda1']['GO'])",
+  "fmt": "{}",
+  "expect": "(0, 0)",
+  "sha256": "2a4745b417510ca2f3614592784e417568a0c2c12a774ae49cca071a34d8abea"
+ },
+ {
+  "id": "odd_B_n100",
+  "tex": "sections/10_appendix.tex",
+  "text": "At $n=100$ all 100 runs were INCONCLUSIVE",
+  "source": "paper_v3/caac-paper/results/odd/odd_B.json",
+  "expr": "d['cases']['B12_n_100']['verdict_counts_by_measure']['tokens_lambda1']['INCONCLUSIVE']",
+  "fmt": "{}",
+  "expect": "100",
+  "sha256": "2a4745b417510ca2f3614592784e417568a0c2c12a774ae49cca071a34d8abea"
+ },
+ {
+  "id": "odd_B03",
+  "tex": "sections/10_appendix.tex",
+  "text": "the verdict is GO in 100 of 100 runs",
+  "source": "paper_v3/caac-paper/results/odd/odd_B.json",
+  "expr": "d['cases']['B03_all_wrong']['verdict_counts_by_measure']['tokens_lambda1']['GO']",
+  "fmt": "{}",
+  "expect": "100",
+  "sha256": "2a4745b417510ca2f3614592784e417568a0c2c12a774ae49cca071a34d8abea"
+ },
+ {
+  "id": "m4_E1",
+  "tex": "sections/07_map.tex",
+  "text": "gave GO in 90\\% of the checkable cases",
+  "source": "paper_v3/caac-paper/results/m4/m4_summary_313.json",
+  "expr": "d['all']['E1_reachable_goes_GO']['rate']*100",
+  "fmt": "{:.0f}",
+  "expect": "90",
+  "sha256": "724ea96169e5ce18362347f4d3654ce4aa0df01d49fd43e67f685e3d6ecac195"
+ },
+ {
+  "id": "m4_E1_ci",
+  "tex": "sections/07_map.tex",
+  "text": "CI 84--94\\%",
+  "source": "paper_v3/caac-paper/results/m4/m4_summary_313.json",
+  "expr": "'%d--%d'%(round(d['all']['E1_reachable_goes_GO']['ci95_cluster'][0]*100),round(d['all']['E1_reachable_goes_GO']['ci95_cluster'][1]*100))",
+  "fmt": "{}",
+  "expect": "84--94",
+  "sha256": "724ea96169e5ce18362347f4d3654ce4aa0df01d49fd43e67f685e3d6ecac195"
+ },
+ {
+  "id": "m4_uncheck",
+  "tex": "sections/07_map.tex",
+  "text": "91\\% ask for more questions",
+  "source": "paper_v3/caac-paper/results/m4/m4_summary_313.json",
+  "expr": "d['all']['E1_uncheckable_share']['rate']*100",
+  "fmt": "{:.0f}",
+  "expect": "91",
+  "sha256": "724ea96169e5ce18362347f4d3654ce4aa0df01d49fd43e67f685e3d6ecac195"
+ },
+ {
+  "id": "m4_E2",
+  "tex": "sections/07_map.tex",
+  "text": "gave GO in 4.7\\% of cases",
+  "source": "paper_v3/caac-paper/results/m4/m4_summary_313.json",
+  "expr": "d['all']['E2_unreachable_full_GO']['rate']*100",
+  "fmt": "{:.1f}",
+  "expect": "4.7",
+  "sha256": "724ea96169e5ce18362347f4d3654ce4aa0df01d49fd43e67f685e3d6ecac195"
+ },
+ {
+  "id": "xr_go",
+  "tex": "sections/07_map.tex",
+  "text": "799 are GO",
+  "source": "paper_v3/caac-paper/results/xroute/aggregate.json",
+  "expr": "d['all']['GO']",
+  "fmt": "{}",
+  "expect": "799",
+  "sha256": "b539d216ac7cc3162c61c3f6483da6278dc1d1fb0dfdb0d8f9c11bb6a478a667"
+ },
+ {
+  "id": "xr_nogo",
+  "tex": "sections/07_map.tex",
+  "text": "1{,}939 NO-GO",
+  "source": "paper_v3/caac-paper/results/xroute/aggregate.json",
+  "expr": "d['all']['NO-GO']",
+  "fmt": "{}",
+  "expect": "1939",
+  "sha256": "b539d216ac7cc3162c61c3f6483da6278dc1d1fb0dfdb0d8f9c11bb6a478a667"
+ },
+ {
+  "id": "xr_inc",
+  "tex": "sections/07_map.tex",
+  "text": "884 INCONCLUSIVE",
+  "source": "paper_v3/caac-paper/results/xroute/aggregate.json",
+  "expr": "d['all']['INCONCLUSIVE']",
+  "fmt": "{}",
+  "expect": "884",
+  "sha256": "b539d216ac7cc3162c61c3f6483da6278dc1d1fb0dfdb0d8f9c11bb6a478a667"
+ },
+ {
+  "id": "xr_naive",
+  "tex": "sections/07_map.tex",
+  "text": "1{,}254, of which 455",
+  "source": "paper_v3/caac-paper/results/xroute/aggregate.json",
+  "expr": "d['all']['naive_GO']",
+  "fmt": "{}",
+  "expect": "1254",
+  "sha256": "b539d216ac7cc3162c61c3f6483da6278dc1d1fb0dfdb0d8f9c11bb6a478a667"
+ },
+ {
+  "id": "xr_naive_nc",
+  "tex": "sections/07_map.tex",
+  "text": "1{,}254, of which 455",
+  "source": "paper_v3/caac-paper/results/xroute/aggregate.json",
+  "expr": "d['all']['naive_GO_not_certified']",
+  "fmt": "{}",
+  "expect": "455",
+  "sha256": "b539d216ac7cc3162c61c3f6483da6278dc1d1fb0dfdb0d8f9c11bb6a478a667"
+ },
+ {
+  "id": "xr_mc",
+  "tex": "sections/10_appendix.tex",
+  "text": "(24\\%, 515 of 2{,}114)",
+  "source": "paper_v3/caac-paper/results/xroute/aggregate.json",
+  "expr": "d['groups']['multiple_choice']['go_share']*100",
+  "fmt": "{:.0f}",
+  "expect": "24",
+  "sha256": "b539d216ac7cc3162c61c3f6483da6278dc1d1fb0dfdb0d8f9c11bb6a478a667"
+ },
+ {
+  "id": "xr_mc_n",
+  "tex": "sections/10_appendix.tex",
+  "text": "(24\\%, 515 of 2{,}114)",
+  "source": "paper_v3/caac-paper/results/xroute/aggregate.json",
+  "expr": "d['groups']['multiple_choice']['GO']",
+  "fmt": "{}",
+  "expect": "515",
+  "sha256": "b539d216ac7cc3162c61c3f6483da6278dc1d1fb0dfdb0d8f9c11bb6a478a667"
+ },
+ {
+  "id": "xr_mathcode",
+  "tex": "sections/10_appendix.tex",
+  "text": "(19\\%, 284 of 1{,}508)",
+  "source": "paper_v3/caac-paper/results/xroute/aggregate.json",
+  "expr": "d['groups']['math_code']['go_share']*100",
+  "fmt": "{:.0f}",
+  "expect": "19",
+  "sha256": "b539d216ac7cc3162c61c3f6483da6278dc1d1fb0dfdb0d8f9c11bb6a478a667"
  }
 ]
