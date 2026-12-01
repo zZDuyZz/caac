@@ -1,0 +1,167 @@
+{
+ "claim": "relative",
+ "eps": 0.02,
+ "lock_hash": "57cb9bb53e9d8147f5aaccb2bf834f46377cf91a83c79b7cf51148138c2716a2",
+ "lock_status": "draft",
+ "note": "counts are of configurations (pool x pair x measure); they share models and questions",
+ "pre_registered": false,
+ "primary": {
+  "a_share_go": 0.07894736842105263,
+  "b_naive_go_but_audit_not": 13,
+  "b_naive_go_total": 19,
+  "benchmarks": 13,
+  "c_pairs_whose_verdict_changes_with_measure": 16,
+  "c_pairs_with_several_measures": 38,
+  "configurations": 76,
+  "d_questions_needed_inconclusive": {
+   "inconclusive": 30,
+   "max": 10000,
+   "median": 2350.0,
+   "min": 320,
+   "n": 4,
+   "unreachable_with_these_candidates": 26
+  },
+  "models": 19,
+  "sensitivity": {
+   "eps=0.0,s=0.1": {
+    "GO": 3,
+    "INCONCLUSIVE": 26,
+    "NO-GO": 47,
+    "naive_go_but_audit_not": 10
+   },
+   "eps=0.0,s=0.2": {
+    "GO": 2,
+    "INCONCLUSIVE": 20,
+    "NO-GO": 54,
+    "naive_go_but_audit_not": 8
+   },
+   "eps=0.0,s=0.3": {
+    "GO": 2,
+    "INCONCLUSIVE": 17,
+    "NO-GO": 57,
+    "naive_go_but_audit_not": 8
+   },
+   "eps=0.01,s=0.1": {
+    "GO": 5,
+    "INCONCLUSIVE": 39,
+    "NO-GO": 32,
+    "naive_go_but_audit_not": 12
+   },
+   "eps=0.01,s=0.2": {
+    "GO": 3,
+    "INCONCLUSIVE": 32,
+    "NO-GO": 41,
+    "naive_go_but_audit_not": 9
+   },
+   "eps=0.01,s=0.3": {
+    "GO": 3,
+    "INCONCLUSIVE": 26,
+    "NO-GO": 47,
+    "naive_go_but_audit_not": 9
+   },
+   "eps=0.02,s=0.1": {
+    "GO": 10,
+    "INCONCLUSIVE": 36,
+    "NO-GO": 30,
+    "naive_go_but_audit_not": 13
+   },
+   "eps=0.02,s=0.3": {
+    "GO": 6,
+    "INCONCLUSIVE": 24,
+    "NO-GO": 46,
+    "naive_go_but_audit_not": 12
+   },
+   "eps=0.05,s=0.1": {
+    "GO": 15,
+    "INCONCLUSIVE": 33,
+    "NO-GO": 28,
+    "naive_go_but_audit_not": 16
+   },
+   "eps=0.05,s=0.2": {
+    "GO": 12,
+    "INCONCLUSIVE": 29,
+    "NO-GO": 35,
+    "naive_go_but_audit_not": 14
+   },
+   "eps=0.05,s=0.3": {
+    "GO": 11,
+    "INCONCLUSIVE": 25,
+    "NO-GO": 40,
+    "naive_go_but_audit_not": 13
+   }
+  },
+  "verdicts": {
+   "GO": 6,
+   "INCONCLUSIVE": 30,
+   "NO-GO": 40
+  },
+  "verdicts_by_source": {
+   "lrb": {
+    "GO": 2,
+    "INCONCLUSIVE": 17,
+    "NO-GO": 33
+   },
+   "lurume": {
+    "GO": 4,
+    "INCONCLUSIVE": 5,
+    "NO-GO": 3
+   },
+   "monkey": {
+    "INCONCLUSIVE": 8,
+    "NO-GO": 4
+   }
+  }
+ },
+ "reporting": {
+  "action": "every v3 report gives an action (deploy / keep_big / collect_or_stop / check_data / fix_data) derived only from report fields; it never changes the verdict",
+  "certified_saving": "every v3 report gives S* (certified saving) beside the verdict; same guarantee as the verdict; reported for all configurations",
+  "claims": "relative = the paper's answer to 'is small-first worth deploying instead of big-only'; absolute = SLA option; each verdict controls its own error at delta (no joint guarantee)",
+  "dry_run_25_11": "structure-only listing before freezing: 13,126 configurations = 80 primary (10 pairs, 40 pair-pool cells, 2 measures each), 9,666 secondary, 3,380 excluded; lurume_aime dropped (22 questions < n_min)",
+  "excluded": "LLM-judged benchmarks: listed with configuration counts; not audited in the main run (optional exploratory run, labelled as such)",
+  "multiplicity": "each verdict carries its own guarantee at level delta; no family-wise correction across configurations; the number of configurations is always reported next to any count of GO",
+  "primary": "one row per configuration (pool x pair x cost measure): verdict, chosen policy, naive verdict, questions needed; plus the sensitivity grid",
+  "secondary": "aggregate only: verdict shares per source and overall, criteria a-d; descriptive (pairs share models and questions); never quoted as a single-pair claim",
+  "v1_and_v2": "v1 = the run registered first (reported in full, as is); v2 = amended after v1 was seen, reported beside it with the amendment list; claims of the paper rest on v2 for public sources and on the single opening of our test split",
+  "v1_v2_v3": "v1 = registered first, v2 = amended after v1, v3 = amended after v2 (see amendments v3-1..v3-4); all three reported side by side; claims of the paper rest on v3 for public sources and on the single opening of our test split"
+ },
+ "secondary": {
+  "a_share_go": 0.11519731318219983,
+  "b_naive_go_but_audit_not": 606,
+  "b_naive_go_total": 1292,
+  "benchmarks": 26,
+  "c_pairs_whose_verdict_changes_with_measure": 352,
+  "c_pairs_with_several_measures": 4811,
+  "configurations": 5955,
+  "d_questions_needed_inconclusive": {
+   "inconclusive": 1493,
+   "max": 140000,
+   "median": 9300,
+   "min": 340,
+   "n": 297,
+   "unreachable_with_these_candidates": 1196
+  },
+  "models": 56,
+  "verdicts": {
+   "GO": 686,
+   "INCONCLUSIVE": 1493,
+   "NO-GO": 3776
+  },
+  "verdicts_by_source": {
+   "lrb": {
+    "GO": 671,
+    "INCONCLUSIVE": 1395,
+    "NO-GO": 3677
+   },
+   "lurume": {
+    "GO": 13,
+    "INCONCLUSIVE": 19,
+    "NO-GO": 16
+   },
+   "monkey": {
+    "GO": 2,
+    "INCONCLUSIVE": 79,
+    "NO-GO": 83
+   }
+  }
+ }
+}
