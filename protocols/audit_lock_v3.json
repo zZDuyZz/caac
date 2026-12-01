@@ -425,8 +425,26 @@
    "seen_v3_results": true,
    "seen_relative_results": true,
    "evidence": "B1 on the v3-10 confirmation draws (fresh seeds bl2/BL2, not used to choose B1): W2 power .314/.436/.551 vs v3-8 .248/.393/.517, largest per-configuration false GO .04, none failing, W1 gain 0.000, no v3-8 GO lost; peeking experiment planned"
+  },
+  {
+   "id": "v3-12",
+   "what": "R4 floor of the relative claim: the number reported is the floor of the quality test of the declared mode with no disagreement (D = 0 throughout), and the action line quotes it correctly; wording of the report only",
+   "why": "the earlier number (114 / 283 at eps = 0.02, |Pi| = 1 / 30) was not the floor of the tests in use (135 / 321 fixed-n; 228 / 563 anytime); no verdict changes",
+   "seen_v2_results": true,
+   "seen_v3_results": true,
+   "seen_relative_results": true,
+   "evidence": "protocols/v3_decision/deviations.md (3-12); tests/test_pool_v1_floor.py; verdicts of the relative map unchanged"
+  },
+  {
+   "id": "v3-13",
+   "what": "R4 evidence gap of the relative claim: each leg is planned at power sqrt(0.8) on the pilot moved 1 standard error against the claim (plan JS10); planning output only, the tests and every verdict are unchanged",
+   "why": "calibration: extending INCONCLUSIVE pilots to the stated size gave GO in 56% of 558 development cases against a planned 0.8",
+   "seen_v2_results": true,
+   "seen_v3_results": true,
+   "seen_relative_results": true,
+   "evidence": "protocols/v3_decision/r4c/ (design sha256 23ceb6a9..., hashed before any run): chosen by the rule written beforehand on 200 development configurations (JS10 0.857), adopted on 300 fresh configurations (GO after extension 0.930, 95% CI 0.872-0.968, against 0.587 for the earlier plan; no wrong verdict in 3,000 pilots; median size 4,800 against 1,800 questions; 129 against 259 of 895 INCONCLUSIVE pilots with a plan of at most 20,000 questions)"
   }
  ],
- "revision": 1,
+ "revision": 2,
  "freeze_rule": "status becomes 'frozen' and frozen_on is set in the commit tagged audit-lock-v3, before our Qwen test split is opened"
 }
