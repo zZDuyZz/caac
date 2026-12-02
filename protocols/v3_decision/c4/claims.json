@@ -442,7 +442,7 @@
  {
   "id": "s5_prim_reach",
   "tex": "sections/07_map.tex",
-  "text": "4 are \\emph{reachable}",
+  "text": "4 are predicted \\emph{reachable}",
   "source": "paper_v3/caac-paper/results/map_v3_rel/analysis.json",
   "expr": "(d['primary']['rel_gap_with_number'],d['primary']['rel_unreachable'])",
   "fmt": "{}",
@@ -1118,5 +1118,305 @@
   "fmt": "{:.1f}",
   "expect": "17.2",
   "sha256": "f3633ede719da3346112b75c72c457e02743f892261f3372e956abf5d0038d01"
+ },
+ {
+  "id": "salt_p_const",
+  "tex": "sections/09_limitations.tex",
+  "text": "in 60 of the 64 primary configurations",
+  "source": "cpu1130/salt/primary64/salt_stability_summary.json",
+  "expr": "d['by_tier']['primary']['constant']",
+  "fmt": "{}",
+  "expect": "60",
+  "sha256": "a15f400aff5cf76775bcb5130b36596967cd59b66e5426445d0c292867ca7712"
+ },
+ {
+  "id": "salt_s_const",
+  "tex": "sections/09_limitations.tex",
+  "text": "in 892 of 1{,}000 secondary configurations",
+  "source": "cpu1130/salt/secondary1000/salt_stability_summary.json",
+  "expr": "d['by_tier']['secondary']['constant']",
+  "fmt": "{}",
+  "expect": "892",
+  "sha256": "2da6b0c4b8b41f149891e77451ed31de8b0b08e89312511589f02d3ce881697c"
+ },
+ {
+  "id": "salt_s_go0",
+  "tex": "sections/09_limitations.tex",
+  "text": "Of the 115 secondary GO at the registered salt",
+  "source": "cpu1130/salt/secondary1000/salt_stability_summary.json",
+  "expr": "d['by_tier']['secondary']['salt0_GO']",
+  "fmt": "{}",
+  "expect": "115",
+  "sha256": "2da6b0c4b8b41f149891e77451ed31de8b0b08e89312511589f02d3ce881697c"
+ },
+ {
+  "id": "salt_s_stableGO",
+  "tex": "sections/09_limitations.tex",
+  "text": "101 stay GO under all 20 labellings",
+  "source": "cpu1130/salt/secondary1000/salt_stability.json",
+  "expr": "sum(1 for c in d['configs'] if all(s['verdict']=='GO' for s in c['salts']))",
+  "fmt": "{}",
+  "expect": "101",
+  "sha256": "0bd1da2a3bda5d6976276464c73414bf5efa12bc39758df10ecf6be3c06c20ef"
+ },
+ {
+  "id": "salt_s_any",
+  "tex": "sections/09_limitations.tex",
+  "text": "would give 150 GO instead of 115",
+  "source": "cpu1130/salt/secondary1000/salt_stability_summary.json",
+  "expr": "d['by_tier']['secondary']['any_salt_GO']",
+  "fmt": "{}",
+  "expect": "150",
+  "sha256": "2da6b0c4b8b41f149891e77451ed31de8b0b08e89312511589f02d3ce881697c"
+ },
+ {
+  "id": "salt_p_any",
+  "tex": "sections/09_limitations.tex",
+  "text": "(primary: 8 instead of 6)",
+  "source": "cpu1130/salt/primary64/salt_stability_summary.json",
+  "expr": "str(d['by_tier']['primary']['any_salt_GO'])+'/'+str(d['by_tier']['primary']['salt0_GO'])",
+  "fmt": "{}",
+  "expect": "8/6",
+  "sha256": "a15f400aff5cf76775bcb5130b36596967cd59b66e5426445d0c292867ca7712"
+ },
+ {
+  "id": "salt_p_flips",
+  "tex": "sections/10_appendix.tex",
+  "text": "2 change between GO and INCONCLUSIVE, 2 between INCONCLUSIVE and NO-GO",
+  "source": "cpu1130/salt/primary64/salt_stability_summary.json",
+  "expr": "str(d['by_tier']['primary']['flip_types']['GO+INCONCLUSIVE'])+'/'+str(d['by_tier']['primary']['flip_types']['INCONCLUSIVE+NO-GO'])",
+  "fmt": "{}",
+  "expect": "2/2",
+  "sha256": "a15f400aff5cf76775bcb5130b36596967cd59b66e5426445d0c292867ca7712"
+ },
+ {
+  "id": "salt_s_flips",
+  "tex": "sections/10_appendix.tex",
+  "text": "49 change between GO and INCONCLUSIVE, 59 between INCONCLUSIVE and NO-GO",
+  "source": "cpu1130/salt/secondary1000/salt_stability_summary.json",
+  "expr": "str(d['by_tier']['secondary']['flip_types']['GO+INCONCLUSIVE'])+'/'+str(d['by_tier']['secondary']['flip_types']['INCONCLUSIVE+NO-GO'])",
+  "fmt": "{}",
+  "expect": "49/59",
+  "sha256": "2da6b0c4b8b41f149891e77451ed31de8b0b08e89312511589f02d3ce881697c"
+ },
+ {
+  "id": "salt_p_range",
+  "tex": "sections/10_appendix.tex",
+  "text": "(maximum 0.44 primary, 0.84 secondary)",
+  "source": "cpu1130/salt/secondary1000/salt_stability_summary.json",
+  "expr": "str(round(d['by_tier']['secondary']['max_S_star_range'],2))",
+  "fmt": "{}",
+  "expect": "0.84",
+  "sha256": "2da6b0c4b8b41f149891e77451ed31de8b0b08e89312511589f02d3ce881697c"
+ },
+ {
+  "id": "salt_p_range2",
+  "tex": "sections/10_appendix.tex",
+  "text": "(maximum 0.44 primary, 0.84 secondary)",
+  "source": "cpu1130/salt/primary64/salt_stability_summary.json",
+  "expr": "str(round(d['by_tier']['primary']['max_S_star_range'],2))",
+  "fmt": "{}",
+  "expect": "0.44",
+  "sha256": "a15f400aff5cf76775bcb5130b36596967cd59b66e5426445d0c292867ca7712"
+ },
+ {
+  "id": "salt_map",
+  "tex": "sections/10_appendix.tex",
+  "text": "(64 of 64, 1{,}000 of 1{,}000)",
+  "source": "cpu1130/salt/secondary1000/salt_stability_summary.json",
+  "expr": "str(d['by_tier']['secondary']['salt0_matches_map'])+'/'+str(d['by_tier']['secondary']['salt0_same_report_hash'])",
+  "fmt": "{}",
+  "expect": "1000/1000",
+  "sha256": "2da6b0c4b8b41f149891e77451ed31de8b0b08e89312511589f02d3ce881697c"
+ },
+ {
+  "id": "salt_p_map",
+  "tex": "sections/10_appendix.tex",
+  "text": "(64 of 64, 1{,}000 of 1{,}000)",
+  "source": "cpu1130/salt/primary64/salt_stability_summary.json",
+  "expr": "str(d['by_tier']['primary']['salt0_matches_map'])+'/'+str(d['by_tier']['primary']['salt0_same_report_hash'])",
+  "fmt": "{}",
+  "expect": "64/64",
+  "sha256": "a15f400aff5cf76775bcb5130b36596967cd59b66e5426445d0c292867ca7712"
+ },
+ {
+  "id": "salt_agree_s",
+  "tex": "sections/10_appendix.tex",
+  "text": "98.4\\% (primary) and 97.4\\% (secondary)",
+  "source": "cpu1130/salt/secondary1000/salt_stability.json",
+  "expr": "'%.1f'%(100*sum(sum(s['verdict']==c['salts'][0]['verdict'] for s in c['salts'])/20 for c in d['configs'])/len(d['configs']))",
+  "fmt": "{}",
+  "expect": "97.4",
+  "sha256": "0bd1da2a3bda5d6976276464c73414bf5efa12bc39758df10ecf6be3c06c20ef"
+ },
+ {
+  "id": "salt_agree_p",
+  "tex": "sections/10_appendix.tex",
+  "text": "98.4\\% (primary) and 97.4\\% (secondary)",
+  "source": "cpu1130/salt/primary64/salt_stability.json",
+  "expr": "'%.1f'%(100*sum(sum(s['verdict']==c['salts'][0]['verdict'] for s in c['salts'])/20 for c in d['configs'])/len(d['configs']))",
+  "fmt": "{}",
+  "expect": "98.4",
+  "sha256": "375dc3e7cbaaf9e15991ad0abd8cbe05f880dbfc09e36f15fcfe91eb639c3448"
+ },
+ {
+  "id": "salt_s_other",
+  "tex": "sections/10_appendix.tex",
+  "text": "35 further configurations are GO under some salts only",
+  "source": "cpu1130/salt/secondary1000/salt_stability.json",
+  "expr": "sum(1 for c in d['configs'] if c['salts'][0]['verdict']!='GO' and any(s['verdict']=='GO' for s in c['salts']))",
+  "fmt": "{}",
+  "expect": "35",
+  "sha256": "0bd1da2a3bda5d6976276464c73414bf5efa12bc39758df10ecf6be3c06c20ef"
+ },
+ {
+  "id": "salt_p_other_share",
+  "tex": "sections/10_appendix.tex",
+  "text": "(median 48\\% of the salts, at most 90\\%)",
+  "source": "cpu1130/salt/primary64/salt_stability.json",
+  "expr": "str(round(100*__import__('statistics').median([sum(s['verdict']=='GO' for s in c['salts'])/20 for c in d['configs'] if c['salts'][0]['verdict']!='GO' and any(s['verdict']=='GO' for s in c['salts'])])))",
+  "fmt": "{}",
+  "expect": "48",
+  "sha256": "375dc3e7cbaaf9e15991ad0abd8cbe05f880dbfc09e36f15fcfe91eb639c3448"
+ },
+ {
+  "id": "noise_sym_go_f20",
+  "tex": "sections/10_appendix.tex",
+  "text": "at or below 6.3\\% for $f$ up to 0.20",
+  "source": "cpu1130/noise/noise_results.json",
+  "expr": "'%.1f'%(100*next(x for x in d if x['kind']=='S' and x['delta']==0.025 and x['a']==0.2)['GO']/300)",
+  "fmt": "{}",
+  "expect": "6.3",
+  "sha256": "a420436ddd02ce8a6fe33a3524a613799cb85ec28972f039619888e4404d3758"
+ },
+ {
+  "id": "noise_sym_go_max",
+  "tex": "sections/10_appendix.tex",
+  "text": "at or below 6.3\\% for $f$ up to 0.20",
+  "source": "cpu1130/noise/noise_results.json",
+  "expr": "'%.1f'%(100*max(x['GO'] for x in d if x['kind']=='S')/300)",
+  "fmt": "{}",
+  "expect": "6.3",
+  "sha256": "a420436ddd02ce8a6fe33a3524a613799cb85ec28972f039619888e4404d3758"
+ },
+ {
+  "id": "noise_none_go",
+  "tex": "sections/10_appendix.tex",
+  "text": "(2.0\\% wrong GO without noise",
+  "source": "cpu1130/noise/noise_results.json",
+  "expr": "'%.1f'%(100*next(x for x in d if x['kind']=='S' and x['delta']==0.025 and x['a']==0.0)['GO']/300)",
+  "fmt": "{}",
+  "expect": "2.0",
+  "sha256": "a420436ddd02ce8a6fe33a3524a613799cb85ec28972f039619888e4404d3758"
+ },
+ {
+  "id": "noise_nogo_d4_0",
+  "tex": "sections/10_appendix.tex",
+  "text": "falls from 24.3\\% to 4.3\\%",
+  "source": "cpu1130/noise/noise_results.json",
+  "expr": "'%.1f'%(100*next(x for x in d if x['kind']=='S' and x['delta']==0.04 and x['a']==0.0)['NOGO']/300)",
+  "fmt": "{}",
+  "expect": "24.3",
+  "sha256": "a420436ddd02ce8a6fe33a3524a613799cb85ec28972f039619888e4404d3758"
+ },
+ {
+  "id": "noise_nogo_d4_20",
+  "tex": "sections/10_appendix.tex",
+  "text": "falls from 24.3\\% to 4.3\\%",
+  "source": "cpu1130/noise/noise_results.json",
+  "expr": "'%.1f'%(100*next(x for x in d if x['kind']=='S' and x['delta']==0.04 and x['a']==0.2)['NOGO']/300)",
+  "fmt": "{}",
+  "expect": "4.3",
+  "sha256": "a420436ddd02ce8a6fe33a3524a613799cb85ec28972f039619888e4404d3758"
+ },
+ {
+  "id": "noise_lb_go_max",
+  "tex": "sections/10_appendix.tex",
+  "text": "wrong GO is at most 0.7\\%",
+  "source": "cpu1130/noise/noise_results.json",
+  "expr": "'%.1f'%(100*max(x['GO'] for x in d if x['kind']=='Lb')/300)",
+  "fmt": "{}",
+  "expect": "0.7",
+  "sha256": "a420436ddd02ce8a6fe33a3524a613799cb85ec28972f039619888e4404d3758"
+ },
+ {
+  "id": "noise_lb_nogo_lo",
+  "tex": "sections/10_appendix.tex",
+  "text": "76--95\\% at $a=0.20$",
+  "source": "cpu1130/noise/noise_results.json",
+  "expr": "str(round(100*min(x['NOGO'] for x in d if x['kind']=='Lb' and x['a']==0.2)/300))",
+  "fmt": "{}",
+  "expect": "76",
+  "sha256": "a420436ddd02ce8a6fe33a3524a613799cb85ec28972f039619888e4404d3758"
+ },
+ {
+  "id": "noise_lb_nogo_hi",
+  "tex": "sections/10_appendix.tex",
+  "text": "76--95\\% at $a=0.20$",
+  "source": "cpu1130/noise/noise_results.json",
+  "expr": "str(round(100*max(x['NOGO'] for x in d if x['kind']=='Lb' and x['a']==0.2)/300))",
+  "fmt": "{}",
+  "expect": "95",
+  "sha256": "a420436ddd02ce8a6fe33a3524a613799cb85ec28972f039619888e4404d3758"
+ },
+ {
+  "id": "noise_ls_05",
+  "tex": "sections/10_appendix.tex",
+  "text": "wrong GO is 10.7\\%, 32.0\\% and 79.7\\%",
+  "source": "cpu1130/noise/noise_results.json",
+  "expr": "'%.1f'%(100*next(x for x in d if x['kind']=='Ls' and x['delta']==0.025 and x['a']==0.05)['GO']/300)",
+  "fmt": "{}",
+  "expect": "10.7",
+  "sha256": "a420436ddd02ce8a6fe33a3524a613799cb85ec28972f039619888e4404d3758"
+ },
+ {
+  "id": "noise_ls_10",
+  "tex": "sections/10_appendix.tex",
+  "text": "wrong GO is 10.7\\%, 32.0\\% and 79.7\\%",
+  "source": "cpu1130/noise/noise_results.json",
+  "expr": "'%.1f'%(100*next(x for x in d if x['kind']=='Ls' and x['delta']==0.025 and x['a']==0.1)['GO']/300)",
+  "fmt": "{}",
+  "expect": "32.0",
+  "sha256": "a420436ddd02ce8a6fe33a3524a613799cb85ec28972f039619888e4404d3758"
+ },
+ {
+  "id": "noise_ls_20",
+  "tex": "sections/10_appendix.tex",
+  "text": "wrong GO is 10.7\\%, 32.0\\% and 79.7\\%",
+  "source": "cpu1130/noise/noise_results.json",
+  "expr": "'%.1f'%(100*next(x for x in d if x['kind']=='Ls' and x['delta']==0.025 and x['a']==0.2)['GO']/300)",
+  "fmt": "{}",
+  "expect": "79.7",
+  "sha256": "a420436ddd02ce8a6fe33a3524a613799cb85ec28972f039619888e4404d3758"
+ },
+ {
+  "id": "noise_ls_d4",
+  "tex": "sections/10_appendix.tex",
+  "text": "still 45.7\\% at $a=0.20$",
+  "source": "cpu1130/noise/noise_results.json",
+  "expr": "'%.1f'%(100*next(x for x in d if x['kind']=='Ls' and x['delta']==0.04 and x['a']==0.2)['GO']/300)",
+  "fmt": "{}",
+  "expect": "45.7",
+  "sha256": "a420436ddd02ce8a6fe33a3524a613799cb85ec28972f039619888e4404d3758"
+ },
+ {
+  "id": "noise_lim_32",
+  "tex": "sections/09_limitations.tex",
+  "text": "32\\% of the audits at a true excess error of 2.5 points",
+  "source": "cpu1130/noise/noise_results.json",
+  "expr": "str(round((100*next(x for x in d if x['kind']=='Ls' and x['delta']==0.025 and x['a']==0.1)['GO']/300)))",
+  "fmt": "{}",
+  "expect": "32",
+  "sha256": "a420436ddd02ce8a6fe33a3524a613799cb85ec28972f039619888e4404d3758"
+ },
+ {
+  "id": "noise_lim_63",
+  "tex": "sections/09_limitations.tex",
+  "text": "at or below 6.3\\% in our synthetic worlds",
+  "source": "cpu1130/noise/noise_results.json",
+  "expr": "'%.1f'%(100*max(x['GO'] for x in d if x['kind']=='S')/300)",
+  "fmt": "{}",
+  "expect": "6.3",
+  "sha256": "a420436ddd02ce8a6fe33a3524a613799cb85ec28972f039619888e4404d3758"
  }
 ]
