@@ -122,11 +122,12 @@ def test_modes_run_and_legacy_unchanged():
         audit3(inp, claim="relative", rel_mode="peek")
 
 
-def test_absolute_ignores_mode():
+def test_absolute_rejects_anytime_mode():
     inp = _inp()
     a = audit3(inp, claim="absolute").to_dict()
-    b = audit3(inp, claim="absolute", rel_mode="anytime").to_dict()
-    assert a == b
+    assert a == audit3(inp, claim="absolute", rel_mode="fixed_n").to_dict()
+    with pytest.raises(ValueError):
+        audit3(inp, claim="absolute", rel_mode="anytime")
 
 
 def test_policy_lo_and_guard():

@@ -607,6 +607,8 @@ def audit3(inp: AuditInput, *, alpha: float = 0.10, delta: float = 0.10, s: floa
         if not legacy and rel_mode not in REL_MODES:
             raise ValueError(f"rel_mode must be one of {REL_MODES}")
         _check_relative(inp)
+    elif rel_mode == "anytime":
+        raise ValueError("rel_mode 'anytime' applies to the relative claim only")
     n, m = len(inp.qids), len(inp.policies)
     lo, hi = structural_range(inp.small_max, inp.big_max, s)
     order = test_order(inp.qids, salt, rel and not legacy and rel_mode == "anytime")
