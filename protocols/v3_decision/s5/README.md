@@ -14,3 +14,6 @@ Result: 6,031 configurations (39 pools); 0 not in the old map; **0 verdict diffe
 | s5_map.py | d0cc9f1377aa72a48e5f867e5471a48402d1a8552ae37d87a2e50fbaeb637017 |
 
 The lock is a draft: results are not pre-registered. This map is the input of the M4 rerun (`../m4/`).
+
+Rerun with lock v3-17 (2026-12-02): the map regenerated with the fixed `gap.betting_pass_rate` (38 pools, 28 carrying configurations) is byte-identical:
+6,031 configurations, 0 verdict differences, 0 R4 differences, map.jsonl 933ee047...3330, summary.json cf24e203...e845. The fix changes no reported number.
