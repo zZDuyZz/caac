@@ -1,0 +1,44 @@
+3/33 5s
+6/33 9s
+9/33 12s
+12/33 15s
+15/33 19s
+18/33 23s
+21/33 26s
+24/33 30s
+27/33 35s
+30/33 38s
+33/33 42s
+Delta=0.025 S  a=0.00  wrong-GO=0.020  NO-GO=0.027
+Delta=0.025 S  a=0.02  wrong-GO=0.020  NO-GO=0.033
+Delta=0.025 S  a=0.05  wrong-GO=0.040  NO-GO=0.030
+Delta=0.025 S  a=0.10  wrong-GO=0.040  NO-GO=0.017
+Delta=0.025 S  a=0.20  wrong-GO=0.063  NO-GO=0.020
+Delta=0.025 Ls a=0.02  wrong-GO=0.033  NO-GO=0.007
+Delta=0.025 Ls a=0.05  wrong-GO=0.107  NO-GO=0.003
+Delta=0.025 Ls a=0.10  wrong-GO=0.320  NO-GO=0.000
+Delta=0.025 Ls a=0.20  wrong-GO=0.797  NO-GO=0.000
+Delta=0.025 Lb a=0.05  wrong-GO=0.007  NO-GO=0.117
+Delta=0.025 Lb a=0.20  wrong-GO=0.000  NO-GO=0.763
+Delta=0.030 S  a=0.00  wrong-GO=0.013  NO-GO=0.087
+Delta=0.030 S  a=0.02  wrong-GO=0.017  NO-GO=0.050
+Delta=0.030 S  a=0.05  wrong-GO=0.017  NO-GO=0.037
+Delta=0.030 S  a=0.10  wrong-GO=0.043  NO-GO=0.033
+Delta=0.030 S  a=0.20  wrong-GO=0.043  NO-GO=0.017
+Delta=0.030 Ls a=0.02  wrong-GO=0.023  NO-GO=0.053
+Delta=0.030 Ls a=0.05  wrong-GO=0.050  NO-GO=0.027
+Delta=0.030 Ls a=0.10  wrong-GO=0.143  NO-GO=0.007
+Delta=0.030 Ls a=0.20  wrong-GO=0.683  NO-GO=0.000
+Delta=0.030 Lb a=0.05  wrong-GO=0.003  NO-GO=0.197
+Delta=0.030 Lb a=0.20  wrong-GO=0.000  NO-GO=0.867
+Delta=0.040 S  a=0.00  wrong-GO=0.000  NO-GO=0.243
+Delta=0.040 S  a=0.02  wrong-GO=0.003  NO-GO=0.177
+Delta=0.040 S  a=0.05  wrong-GO=0.007  NO-GO=0.123
+Delta=0.040 S  a=0.10  wrong-GO=0.017  NO-GO=0.087
+Delta=0.040 S  a=0.20  wrong-GO=0.060  NO-GO=0.043
+Delta=0.040 Ls a=0.02  wrong-GO=0.003  NO-GO=0.160
+Delta=0.040 Ls a=0.05  wrong-GO=0.010  NO-GO=0.067
+Delta=0.040 Ls a=0.10  wrong-GO=0.090  NO-GO=0.013
+Delta=0.040 Ls a=0.20  wrong-GO=0.457  NO-GO=0.000
+Delta=0.040 Lb a=0.05  wrong-GO=0.000  NO-GO=0.450
+Delta=0.040 Lb a=0.20  wrong-GO=0.000  NO-GO=0.953
