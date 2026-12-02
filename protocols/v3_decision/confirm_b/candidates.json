@@ -1,0 +1,11 @@
+{"format":"caac-confirm-b-candidates","date":"2026-12-02","verified_on_hf_hub":"2026-12-02",
+"rule":{"family":"vendor family; Qwen excluded (the main study already uses Qwen3.5)",
+"pair":"one small and one larger instruct model of the same family, released text-only or text+vision instruct, no thinking mode",
+"hardware":"big model bf16 weights <= 100 GB (one H200); otherwise ineligible",
+"distinct":"the two drawn pairs come from two different families"},
+"candidates":[
+{"family":"Llama","small":"meta-llama/Llama-3.1-8B-Instruct","big":"meta-llama/Llama-3.3-70B-Instruct","big_params_b":70.6,"big_bf16_gb":141,"license":"llama3.1/llama3.3 (gated)","eligible":false,"why":"70B bf16 = 141 GB > 100 GB"},
+{"family":"Gemma","small":"google/gemma-3-4b-it","big":"google/gemma-3-27b-it","big_params_b":27.4,"big_bf16_gb":55,"license":"gemma (gated)","eligible":true},
+{"family":"Mistral","small":"mistralai/Mistral-7B-Instruct-v0.3","big":"mistralai/Mistral-Small-24B-Instruct-2501","big_params_b":23.6,"big_bf16_gb":47,"license":"apache-2.0","eligible":true},
+{"family":"Phi","small":"microsoft/Phi-4-mini-instruct","big":"microsoft/phi-4","big_params_b":14.7,"big_bf16_gb":29,"license":"mit","eligible":true}
+]}
