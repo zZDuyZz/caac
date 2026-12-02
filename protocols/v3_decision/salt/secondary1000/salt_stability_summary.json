@@ -1,0 +1,24 @@
+{
+ "K": 20,
+ "by_tier": {
+  "secondary": {
+   "GO_and_NOGO_both_seen": 0,
+   "any_salt_GO": 150,
+   "configs": 1000,
+   "constant": 892,
+   "flip": 108,
+   "flip_types": {
+    "GO+INCONCLUSIVE": 49,
+    "INCONCLUSIVE+NO-GO": 59
+   },
+   "flips_with_a_GO": 49,
+   "max_S_star_range": 0.84,
+   "median_S_star_range": 0.020000000000000018,
+   "salt0_GO": 115,
+   "salt0_matches_map": 1000,
+   "salt0_same_report_hash": 1000,
+   "wrong_GO_rate_if_salt_picked_best": null
+  }
+ },
+ "configs": 1000
+}
