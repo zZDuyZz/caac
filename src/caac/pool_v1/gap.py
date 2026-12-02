@@ -44,7 +44,9 @@ def betting_pass_rate(d, m: int, lo: float, delta: float, B: int = 300, seed: in
         else:
             lam = np.zeros(B)
         x = X[t]
-        logk += np.log1p(lam * x)
+        arg = lam * x
+        ok = arg > -1.0                       # a bet that loses the whole wealth leaves it at 0 (log = -inf), never NaN
+        logk += np.where(ok, np.log1p(np.where(ok, arg, 0.0)), -np.inf)
         np.maximum(best, logk, out=best)
         s1 += x; s2 += x * x
     return float(np.mean(best >= thr))

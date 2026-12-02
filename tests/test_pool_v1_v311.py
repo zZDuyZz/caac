@@ -185,3 +185,16 @@ def test_gap_modes():
     for mode in REL_MODES:
         g = gap_relative(D, 2000, d, -3.0, 0.02, 0.05, 0.8, mode=mode, hi_d=8.0)
         assert g["rel_test"] == mode and g["m_risk_questions"] is not None
+
+
+def test_gap_betting_wealth_goes_to_zero_not_nan():
+    """v3-17: a resampled d below the declared range (lam*x <= -1) ruins the bettor; the pass rate is a number, not NaN."""
+    import warnings
+    from caac.pool_v1.gap import betting_pass_rate
+    with warnings.catch_warnings():
+        warnings.simplefilter("error")
+        r = betting_pass_rate([-5.0, -5.0, -5.0], 20, -1.0, 0.1, B=50)
+        r2 = betting_pass_rate([-5.0, 1.0, 1.0, 1.0], 20, -1.0, 0.1, B=50)
+    assert r == 0.0 and 0.0 <= r2 <= 1.0
+    # unchanged where lam*x > -1: a clearly positive d still passes
+    assert betting_pass_rate([0.5] * 50, 200, -1.0, 0.1, B=50) == 1.0
