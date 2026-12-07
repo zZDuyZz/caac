@@ -1698,5 +1698,135 @@
   "fmt": "{}",
   "expect": "87.6, 23.2",
   "sha256": "26abfd32d3868d2956f19286b60dcc8ef87c350729355a8af8486a722792f991"
+ },
+ {
+  "id": "sa_sec",
+  "tex": "main.tex",
+  "text": "the cheaper model alone is \\emph{more} accurate in 94.2\\% of the secondary GO",
+  "source": "protocols/v3_decision/sel/small_alone.json",
+  "expr": "'%.1f'%(100*sum(r['small_alone_delta_hat']<0 for r in d if r['tier']=='secondary')/sum(r['tier']=='secondary' for r in d))",
+  "fmt": "{}",
+  "expect": "94.2",
+  "sha256": "adc6a22999007daa0e8da46ef88930b7755949b9148a9e9a5f4c12cb32f96022"
+ },
+ {
+  "id": "sa_prim",
+  "tex": "main.tex",
+  "text": "and in 3 of the 6 primary GO",
+  "source": "protocols/v3_decision/sel/small_alone.json",
+  "expr": "(sum(r['small_alone_delta_hat']<0 for r in d if r['tier']=='primary'),sum(r['tier']=='primary' for r in d))",
+  "fmt": "{}",
+  "expect": "(3, 6)",
+  "sha256": "adc6a22999007daa0e8da46ef88930b7755949b9148a9e9a5f4c12cb32f96022"
+ },
+ {
+  "id": "dec_66_83",
+  "tex": "main.tex",
+  "text": "reaches a decision in 66 to 83\\% of samples",
+  "source": "gh/caac/protocols/v3_decision/relative_rounds/v311/results/v311_w2_conf.jsonl.gz",
+  "expr": "'%d to %d'%(round(100*sum(r['w2']['250']['F2'][0]+r['w2']['250']['F2'][3] for r in d)/(200*len(d))),round(100*sum(r['w2']['1000']['F2'][0]+r['w2']['1000']['F2'][3] for r in d)/(200*len(d))))",
+  "fmt": "{}",
+  "expect": "66 to 83",
+  "sha256": "db9ae0c6a6f6473cb82ac041e9a801a3dcb8d5160a5662821d219a42986fb1cc"
+ },
+ {
+  "id": "clt_9_14",
+  "tex": "main.tex",
+  "text": "against 9 to 14\\%",
+  "source": "cpu1127/e0_bl_w2_bl3/bl_w2.jsonl",
+  "expr": "'%d to %d'%(round(100*sum(r['w2']['250']['clt_bonf'][0] for r in d)/(200*len(d))),round(100*sum(r['w2']['1000']['clt_bonf'][0] for r in d)/(200*len(d))))",
+  "fmt": "{}",
+  "expect": "9 to 14",
+  "sha256": "608b88d9a9d13fcbd7a801d4ade5bb4e4bbf724d3723893e11adb58226c02401"
+ },
+ {
+  "id": "clt_arc",
+  "tex": "main.tex",
+  "text": "CLT with Bonferroni says GO in 30\\% of the samples at $n=250$ and 20\\% at $n=500$, and \\CAAC\\ never",
+  "source": "cpu1127/e0_bl_w2_bl3/bl_w2.jsonl",
+  "expr": "[(round(100*r['w2']['250']['clt_bonf'][1]/200),round(100*r['w2']['500']['clt_bonf'][1]/200),r['w2']['250']['caac'][0]+r['w2']['500']['caac'][0]) for r in d if r['config']=='lrb_arcc_test|Llama-3.1-8B-Instruct|Llama-3.1-8B-UltraMedical|tokens_lambda1'][0]",
+  "fmt": "{}",
+  "expect": "(30, 20, 0)",
+  "sha256": "608b88d9a9d13fcbd7a801d4ade5bb4e4bbf724d3723893e11adb58226c02401"
+ },
+ {
+  "id": "wnogo_01",
+  "tex": "main.tex",
+  "text": "certifies NO-GO (wrong at most 0.1\\%)",
+  "source": "gh/caac/protocols/v3_decision/relative_rounds/v311/results/v311_conf_F2.json",
+  "expr": "'%.1f'%(100*max(d['all']['W2'][n]['chosen']['wrong_nogo'] for n in ('250','500','1000')))",
+  "fmt": "{}",
+  "expect": "0.1",
+  "sha256": "22f32fe4f0f6f8d3360760cf2e41a540cdff98659ed01a30df253a192ee6dfcf"
+ },
+ {
+  "id": "pow_49",
+  "tex": "main.tex",
+  "text": "(49\\% against 57\\% at $n=500$)",
+  "source": "gh/caac/protocols/v3_decision/relative_rounds/v311/results/v311_conf_F2.json",
+  "expr": "(int(100*d['all']['W2']['500']['chosen']['power']+0.5),)",
+  "fmt": "{}",
+  "expect": "(49,)",
+  "sha256": "22f32fe4f0f6f8d3360760cf2e41a540cdff98659ed01a30df253a192ee6dfcf"
+ },
+ {
+  "id": "pow_57",
+  "tex": "main.tex",
+  "text": "(49\\% against 57\\% at $n=500$)",
+  "source": "cpu1127/e0_bl_summary_bl3.json",
+  "expr": "(int(100*d['W2']['500']['clt_bonf|power']['rate']+0.5),)",
+  "fmt": "{}",
+  "expect": "(57,)",
+  "sha256": "ba3f2286ec006108051444709cdb7d6271d3005e9b93f3989b55dd7e4e9b18e6"
+ },
+ {
+  "id": "arc_noletter",
+  "tex": "main.tex",
+  "text": "On ARC, 3.7\\% of the small model's answers and 1.0\\% of the large model's carry no extractable letter",
+  "source": "send/regrade_report_arc_challenge_qs.json",
+  "expr": "'%.1f'%(100*(d['branches']['unmatched']+d['branches']['no_boxed'])/d['completions'])",
+  "fmt": "{}",
+  "expect": "3.7",
+  "sha256": "e943ad37023445689359684091bef2375a3fd6cfe623aaa967ad6a241a186432"
+ },
+ {
+  "id": "arc_noletter_b",
+  "tex": "main.tex",
+  "text": "On ARC, 3.7\\% of the small model's answers and 1.0\\% of the large model's carry no extractable letter",
+  "source": "send/regrade_report_arc_challenge_qb.json",
+  "expr": "'%.1f'%(100*(d['branches']['unmatched']+d['branches']['no_boxed'])/d['completions'])",
+  "fmt": "{}",
+  "expect": "1.0",
+  "sha256": "a0ab72170a63ab4b3b5825630083a82ca37786c6b4fb499244b138d1e0b496df"
+ },
+ {
+  "id": "cb_20_255",
+  "tex": "main.tex",
+  "text": "With cost bounds 20 to 255 times the mean large-model cost (Phi pools)",
+  "source": "sb1/map.jsonl",
+  "expr": "(round(min(r['cost_bound_ratio'] for r in d)),round(max(r['cost_bound_ratio'] for r in d)))",
+  "fmt": "{}",
+  "expect": "(20, 255)",
+  "sha256": "7d8b3690d85af14551f202e7b1c34e5de506705cd84fbcb6373dcbca4aef7880"
+ },
+ {
+  "id": "st_cluster_t2",
+  "tex": "main.tex",
+  "text": "With clusters of 20 and intra-cluster correlation 0.1, the wrong-GO rate reached 20\\% in our worlds",
+  "source": "cpu1130/g1/g1_summary.json",
+  "expr": "round(100*max(x['max_false_go'] for x in d['A_clustered_worlds'] if x['m']==20 and x['kappa']==0.1 and x['mode']=='F2'))",
+  "fmt": "{}",
+  "expect": "20",
+  "sha256": "721ea2b55a149a33a01291087b0ef3faa678c3c6f0298d39f28f50c521ac63c6"
+ },
+ {
+  "id": "w_need4",
+  "tex": "main.tex",
+  "text": "The quality claim for GSM8K would need about 36{,}000 questions",
+  "source": "sb1/reports/phi_gsm8k__Phi-4-mini-instruct__Phi-4__tokens_params.json",
+  "expr": "d['R4_break_even']['certification']['questions_needed']",
+  "fmt": "{}",
+  "expect": "36000",
+  "sha256": "c1e2633cf0a7bebd8bd89595d1760e59afdfefb09a17cbea224553419639a964"
  }
 ]
