@@ -1,0 +1,3452 @@
+[
+{
+"report": "lrb_arc_agi_v1__deepseek-v3-0324__gpt-5-chat__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.0375
+},
+{
+"report": "lrb_arc_agi_v1__deepseek-v3.1-terminus__gpt-5-chat__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.0575
+},
+{
+"report": "lrb_arc_agi_v1__gpt-5__gemini-2.5-pro__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.0925
+},
+{
+"report": "lrb_arc_agi_v1__gpt-5__gemini-2.5-pro__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.0925
+},
+{
+"report": "lrb_arc_agi_v1__intern-s1-new__intern-s1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.0325
+},
+{
+"report": "lrb_arc_agi_v1__intern-s1-new__intern-s1__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.0325
+},
+{
+"report": "lrb_arc_agi_v1__qwen3-235b-a22b-2507__glm-4.6__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.0825
+},
+{
+"report": "lrb_arc_agi_v1__qwen3-235b-a22b-2507__glm-4.6__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.0825
+},
+{
+"report": "lrb_arc_agi_v1__qwen3-235b-a22b-2507__glm-4.6__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.0825
+},
+{
+"report": "lrb_arc_agi_v1__qwen3-235b-a22b-2507__gpt-5-chat__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.1625
+},
+{
+"report": "lrb_arc_agi_v1__qwen3-235b-a22b-2507__intern-s1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.21
+},
+{
+"report": "lrb_arc_agi_v1__qwen3-235b-a22b-2507__intern-s1__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.21
+},
+{
+"report": "lrb_arc_agi_v1__qwen3-235b-a22b-2507__intern-s1__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.21
+},
+{
+"report": "lrb_arc_agi_v1__qwen3-235b-a22b-2507__intern-s1-new__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.1775
+},
+{
+"report": "lrb_arc_agi_v1__qwen3-235b-a22b-2507__intern-s1-new__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.1775
+},
+{
+"report": "lrb_arc_agi_v1__qwen3-235b-a22b-2507__kimi-k2-0905__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.165
+},
+{
+"report": "lrb_arc_agi_v1__qwen3-235b-a22b-2507__qwen3-235b-a22b-thinking__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.145
+},
+{
+"report": "lrb_arc_agi_v1__qwen3-235b-a22b-2507__qwen3-235b-a22b-thinking__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.145
+},
+{
+"report": "lrb_arc_agi_v1__qwen3-235b-a22b-thinking__gpt-5-chat__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.0175
+},
+{
+"report": "lrb_arc_agi_v1__qwen3-235b-a22b-thinking-2507__gpt-5-chat__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.0675
+},
+{
+"report": "lrb_arc_agi_v1__qwen3-235b-a22b-thinking-2507__intern-s1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.115
+},
+{
+"report": "lrb_arc_agi_v1__qwen3-235b-a22b-thinking-2507__intern-s1__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.115
+},
+{
+"report": "lrb_arc_agi_v1__qwen3-235b-a22b-thinking-2507__intern-s1__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.115
+},
+{
+"report": "lrb_arcc_test__DeepSeek-R1-0528-Qwen3-8B__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.047782
+},
+{
+"report": "lrb_arcc_test__DeepSeek-R1-0528-Qwen3-8B__Intern-S1-mini__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.047782
+},
+{
+"report": "lrb_arcc_test__Fin-R1__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.071672
+},
+{
+"report": "lrb_arcc_test__Fin-R1__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.004266
+},
+{
+"report": "lrb_arcc_test__GLM-Z1-9B-0414__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.100683
+},
+{
+"report": "lrb_arcc_test__Llama-3.1-8B-Instruct__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.036689
+},
+{
+"report": "lrb_arcc_test__Llama-3.1-8B-Instruct__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.06058
+},
+{
+"report": "lrb_arcc_test__MiniCPM4.1-8B__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.117747
+},
+{
+"report": "lrb_arcc_test__MiniCPM4.1-8B__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.041809
+},
+{
+"report": "lrb_arcc_test__Qwen2.5-Coder-7B-Instruct__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.00256
+},
+{
+"report": "lrb_arcc_test__Qwen2.5-Coder-7B-Instruct__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.026451
+},
+{
+"report": "lrb_arcc_test__Qwen2.5-Coder-7B-Instruct__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.064846
+},
+{
+"report": "lrb_arcc_test__Qwen3-8B__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.042662
+},
+{
+"report": "lrb_arcc_test__Qwen3-8B__Intern-S1-mini__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.042662
+},
+{
+"report": "lrb_arcc_test__cogito-v1-preview-llama-8B__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.062287
+},
+{
+"report": "lrb_arcc_test__cogito-v1-preview-llama-8B__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.025597
+},
+{
+"report": "lrb_arcc_test__cogito-v1-preview-llama-8B__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.086177
+},
+{
+"report": "lrb_arcc_test__cogito-v1-preview-llama-8B__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.124573
+},
+{
+"report": "lrb_arcc_test__gemma-2-9b-it__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.108362
+},
+{
+"report": "lrb_arcc_test__gemma-2-9b-it__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.063993
+},
+{
+"report": "lrb_arcc_test__glm-4-9b-chat__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.091297
+},
+{
+"report": "lrb_arcc_test__glm-4-9b-chat__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.019625
+},
+{
+"report": "lrb_arcc_test__glm-4-9b-chat__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.015358
+},
+{
+"report": "lrb_arcc_test__glm-4-9b-chat__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.115188
+},
+{
+"report": "lrb_arcc_test__glm-4-9b-chat__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.153584
+},
+{
+"report": "lrb_arcc_test__granite-3.3-8b-instruct__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.024744
+},
+{
+"report": "lrb_arcc_test__granite-3.3-8b-instruct__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.048635
+},
+{
+"report": "lrb_arcc_test__granite-3.3-8b-instruct__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.087031
+},
+{
+"report": "lrb_arcc_test__internlm3-8b-instruct__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.078498
+},
+{
+"report": "lrb_arcc_test__internlm3-8b-instruct__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.006826
+},
+{
+"report": "lrb_arcc_test__internlm3-8b-instruct__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.00256
+},
+{
+"report": "lrb_bbh_test__GLM-Z1-9B-0414__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.150926
+},
+{
+"report": "lrb_bbh_test__Intern-S1-mini__GLM-Z1-9B-0414__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.012037
+},
+{
+"report": "lrb_bbh_test__Llama-3.1-8B-Instruct__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.206481
+},
+{
+"report": "lrb_bbh_test__Llama-3.1-8B-Instruct__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.325
+},
+{
+"report": "lrb_bbh_test__Qwen2.5-Coder-7B-Instruct__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.189815
+},
+{
+"report": "lrb_bbh_test__Qwen2.5-Coder-7B-Instruct__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.308333
+},
+{
+"report": "lrb_bbh_test__cogito-v1-preview-llama-8B__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.078704
+},
+{
+"report": "lrb_bbh_test__cogito-v1-preview-llama-8B__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.107407
+},
+{
+"report": "lrb_bbh_test__cogito-v1-preview-llama-8B__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.313889
+},
+{
+"report": "lrb_bbh_test__cogito-v1-preview-llama-8B__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.432407
+},
+{
+"report": "lrb_bbh_test__glm-4-9b-chat__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.088889
+},
+{
+"report": "lrb_bbh_test__glm-4-9b-chat__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.207407
+},
+{
+"report": "lrb_bbh_test__granite-3.3-8b-instruct__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.051852
+},
+{
+"report": "lrb_bbh_test__internlm3-8b-instruct__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.357407
+},
+{
+"report": "lrb_emorynlp_test__DeepHermes-3-Llama-3-8B-Preview__DeepSeek-R1-0528-Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.005739
+},
+{
+"report": "lrb_emorynlp_test__DeepHermes-3-Llama-3-8B-Preview__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.106169
+},
+{
+"report": "lrb_emorynlp_test__DeepHermes-3-Llama-3-8B-Preview__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.034433
+},
+{
+"report": "lrb_emorynlp_test__Fin-R1__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.071736
+},
+{
+"report": "lrb_emorynlp_test__GLM-Z1-9B-0414__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.074605
+},
+{
+"report": "lrb_emorynlp_test__Llama-3.1-8B-Instruct__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.061693
+},
+{
+"report": "lrb_emorynlp_test__Llama-3.1-8B-UltraMedical__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.041607
+},
+{
+"report": "lrb_emorynlp_test__Llama-3.1-Nemotron-Nano-8B-v1__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.018651
+},
+{
+"report": "lrb_emorynlp_test__Qwen2.5-Coder-7B-Instruct__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.094692
+},
+{
+"report": "lrb_emorynlp_test__Qwen2.5-Coder-7B-Instruct__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.053085
+},
+{
+"report": "lrb_emorynlp_test__Qwen2.5-Coder-7B-Instruct__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.07604
+},
+{
+"report": "lrb_emorynlp_test__cogito-v1-preview-llama-8B__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.098996
+},
+{
+"report": "lrb_emorynlp_test__cogito-v1-preview-llama-8B__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.02726
+},
+{
+"report": "lrb_emorynlp_test__cogito-v1-preview-llama-8B__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.037303
+},
+{
+"report": "lrb_emorynlp_test__cogito-v1-preview-llama-8B__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.057389
+},
+{
+"report": "lrb_emorynlp_test__cogito-v1-preview-llama-8B__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.080344
+},
+{
+"report": "lrb_emorynlp_test__gemma-2-9b-it__DeepSeek-R1-0528-Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.010043
+},
+{
+"report": "lrb_emorynlp_test__gemma-2-9b-it__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.121951
+},
+{
+"report": "lrb_emorynlp_test__gemma-2-9b-it__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.050215
+},
+{
+"report": "lrb_emorynlp_test__gemma-2-9b-it__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.028694
+},
+{
+"report": "lrb_emorynlp_test__gemma-2-9b-it__Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.010043
+},
+{
+"report": "lrb_emorynlp_test__glm-4-9b-chat__DeepSeek-R1-0528-Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.002869
+},
+{
+"report": "lrb_emorynlp_test__glm-4-9b-chat__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.114778
+},
+{
+"report": "lrb_emorynlp_test__glm-4-9b-chat__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.043042
+},
+{
+"report": "lrb_emorynlp_test__glm-4-9b-chat__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.021521
+},
+{
+"report": "lrb_emorynlp_test__glm-4-9b-chat__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.053085
+},
+{
+"report": "lrb_emorynlp_test__glm-4-9b-chat__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.073171
+},
+{
+"report": "lrb_emorynlp_test__glm-4-9b-chat__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.096126
+},
+{
+"report": "lrb_emorynlp_test__granite-3.3-8b-instruct__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.090387
+},
+{
+"report": "lrb_emorynlp_test__granite-3.3-8b-instruct__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.028694
+},
+{
+"report": "lrb_emorynlp_test__granite-3.3-8b-instruct__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.04878
+},
+{
+"report": "lrb_emorynlp_test__granite-3.3-8b-instruct__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.071736
+},
+{
+"report": "lrb_emorynlp_test__internlm3-8b-instruct__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.093257
+},
+{
+"report": "lrb_finqa_test__Fin-R1__DeepSeek-R1-0528-Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.016565
+},
+{
+"report": "lrb_finqa_test__Fin-R1__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.054054
+},
+{
+"report": "lrb_finqa_test__NVIDIA-Nemotron-Nano-9B-v2__DeepSeek-R1-0528-Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.008718
+},
+{
+"report": "lrb_finqa_test__NVIDIA-Nemotron-Nano-9B-v2__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.008718
+},
+{
+"report": "lrb_finqa_test__Qwen2.5-Coder-7B-Instruct__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.000872
+},
+{
+"report": "lrb_finqa_test__Qwen2.5-Coder-7B-Instruct__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.102877
+},
+{
+"report": "lrb_finqa_test__Qwen2.5-Coder-7B-Instruct__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.086312
+},
+{
+"report": "lrb_finqa_test__Qwen2.5-Coder-7B-Instruct__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.320837
+},
+{
+"report": "lrb_finqa_test__cogito-v1-preview-llama-8B__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.087184
+},
+{
+"report": "lrb_finqa_test__cogito-v1-preview-llama-8B__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.070619
+},
+{
+"report": "lrb_finqa_test__cogito-v1-preview-llama-8B__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.305144
+},
+{
+"report": "lrb_finqa_test__gemma-2-9b-it__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.013078
+},
+{
+"report": "lrb_finqa_test__glm-4-9b-chat__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.043592
+},
+{
+"report": "lrb_finqa_test__glm-4-9b-chat__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.027027
+},
+{
+"report": "lrb_finqa_test__glm-4-9b-chat__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.261552
+},
+{
+"report": "lrb_finqa_test__granite-3.3-8b-instruct__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.094159
+},
+{
+"report": "lrb_finqa_test__granite-3.3-8b-instruct__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.312119
+},
+{
+"report": "lrb_finqa_test__internlm3-8b-instruct__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.090671
+},
+{
+"report": "lrb_finqa_test__internlm3-8b-instruct__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.308631
+},
+{
+"report": "lrb_gpqa_test__GLM-Z1-9B-0414__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.20202
+},
+{
+"report": "lrb_gpqa_test__Qwen2.5-Coder-7B-Instruct__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.090909
+},
+{
+"report": "lrb_gpqa_test__Qwen3-8B__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.085859
+},
+{
+"report": "lrb_gpqa_test__Qwen3-8B__Intern-S1-mini__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.085859
+},
+{
+"report": "lrb_gpqa_test__cogito-v1-preview-llama-8B__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.090909
+},
+{
+"report": "lrb_gpqa_test__cogito-v1-preview-llama-8B__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.121212
+},
+{
+"report": "lrb_gpqa_test__deepseek-v3.1-terminus__claude-sonnet-4__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.075758
+},
+{
+"report": "lrb_gpqa_test__deepseek-v3.1-terminus__gemini-2.5-flash__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.10101
+},
+{
+"report": "lrb_gpqa_test__deepseek-v3.1-terminus__gemini-2.5-flash__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.10101
+},
+{
+"report": "lrb_gpqa_test__deepseek-v3.1-terminus__gpt-4.1__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.090909
+},
+{
+"report": "lrb_gpqa_test__internlm3-8b-instruct__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.065657
+},
+{
+"report": "lrb_gpqa_test__qwen3-235b-a22b-2507__qwen3-235b-a22b-no-thinking__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.121212
+},
+{
+"report": "lrb_gpqa_test__qwen3-235b-a22b-thinking-2507__glm-4.6__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.050505
+},
+{
+"report": "lrb_gpqa_test__qwen3-235b-a22b-thinking-2507__glm-4.6__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.050505
+},
+{
+"report": "lrb_humaneval_test__DeepHermes-3-Llama-3-8B-Preview__DeepSeek-R1-0528-Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.262195
+},
+{
+"report": "lrb_humaneval_test__Fin-R1__DeepSeek-R1-0528-Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.52439
+},
+{
+"report": "lrb_humaneval_test__Fin-R1__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.323171
+},
+{
+"report": "lrb_humaneval_test__Fin-R1__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.341463
+},
+{
+"report": "lrb_humaneval_test__Fin-R1__NVIDIA-Nemotron-Nano-9B-v2__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.292683
+},
+{
+"report": "lrb_humaneval_test__Fin-R1__Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.152439
+},
+{
+"report": "lrb_humaneval_test__Llama-3.1-8B-Instruct__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.103659
+},
+{
+"report": "lrb_humaneval_test__Llama-3.1-8B-Instruct__DeepSeek-R1-0528-Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.365854
+},
+{
+"report": "lrb_humaneval_test__Llama-3.1-8B-Instruct__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.164634
+},
+{
+"report": "lrb_humaneval_test__Llama-3.1-8B-Instruct__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.182927
+},
+{
+"report": "lrb_humaneval_test__Llama-3.1-8B-Instruct__NVIDIA-Nemotron-Nano-9B-v2__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.134146
+},
+{
+"report": "lrb_humaneval_test__Llama-3.1-8B-UltraMedical__DeepSeek-R1-0528-Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.310976
+},
+{
+"report": "lrb_humaneval_test__Llama-3.1-8B-UltraMedical__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.109756
+},
+{
+"report": "lrb_humaneval_test__Llama-3.1-8B-UltraMedical__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.128049
+},
+{
+"report": "lrb_humaneval_test__Llama-3.1-8B-UltraMedical__NVIDIA-Nemotron-Nano-9B-v2__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.079268
+},
+{
+"report": "lrb_humaneval_test__Llama-3.1-Nemotron-Nano-8B-v1__DeepSeek-R1-0528-Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.378049
+},
+{
+"report": "lrb_humaneval_test__Llama-3.1-Nemotron-Nano-8B-v1__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.176829
+},
+{
+"report": "lrb_humaneval_test__Llama-3.1-Nemotron-Nano-8B-v1__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.195122
+},
+{
+"report": "lrb_humaneval_test__MiMo-7B-RL-0530__DeepSeek-R1-0528-Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.27439
+},
+{
+"report": "lrb_humaneval_test__Qwen2.5-Coder-7B-Instruct__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.262195
+},
+{
+"report": "lrb_humaneval_test__Qwen2.5-Coder-7B-Instruct__DeepSeek-R1-0528-Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.52439
+},
+{
+"report": "lrb_humaneval_test__Qwen2.5-Coder-7B-Instruct__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.323171
+},
+{
+"report": "lrb_humaneval_test__Qwen2.5-Coder-7B-Instruct__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.341463
+},
+{
+"report": "lrb_humaneval_test__Qwen2.5-Coder-7B-Instruct__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.146341
+},
+{
+"report": "lrb_humaneval_test__Qwen2.5-Coder-7B-Instruct__NVIDIA-Nemotron-Nano-9B-v2__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.292683
+},
+{
+"report": "lrb_humaneval_test__Qwen2.5-Coder-7B-Instruct__Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.152439
+},
+{
+"report": "lrb_humaneval_test__Qwen2.5-Coder-7B-Instruct__gemma-2-9b-it__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.128049
+},
+{
+"report": "lrb_humaneval_test__Qwen3-8B__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.189024
+},
+{
+"report": "lrb_humaneval_test__Qwen3-8B__Intern-S1-mini__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.189024
+},
+{
+"report": "lrb_humaneval_test__cogito-v1-preview-llama-8B__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.182927
+},
+{
+"report": "lrb_humaneval_test__cogito-v1-preview-llama-8B__DeepSeek-R1-0528-Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.445122
+},
+{
+"report": "lrb_humaneval_test__cogito-v1-preview-llama-8B__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.243902
+},
+{
+"report": "lrb_humaneval_test__cogito-v1-preview-llama-8B__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.262195
+},
+{
+"report": "lrb_humaneval_test__cogito-v1-preview-llama-8B__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.067073
+},
+{
+"report": "lrb_humaneval_test__cogito-v1-preview-llama-8B__NVIDIA-Nemotron-Nano-9B-v2__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.213415
+},
+{
+"report": "lrb_humaneval_test__cogito-v1-preview-llama-8B__Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.073171
+},
+{
+"report": "lrb_humaneval_test__gemma-2-9b-it__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.134146
+},
+{
+"report": "lrb_humaneval_test__gemma-2-9b-it__DeepSeek-R1-0528-Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.396341
+},
+{
+"report": "lrb_humaneval_test__gemma-2-9b-it__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.195122
+},
+{
+"report": "lrb_humaneval_test__gemma-2-9b-it__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.213415
+},
+{
+"report": "lrb_humaneval_test__gemma-2-9b-it__NVIDIA-Nemotron-Nano-9B-v2__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.164634
+},
+{
+"report": "lrb_humaneval_test__glm-4-9b-chat__DeepSeek-R1-0528-Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.493902
+},
+{
+"report": "lrb_humaneval_test__glm-4-9b-chat__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.292683
+},
+{
+"report": "lrb_humaneval_test__glm-4-9b-chat__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.310976
+},
+{
+"report": "lrb_humaneval_test__glm-4-9b-chat__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.115854
+},
+{
+"report": "lrb_humaneval_test__glm-4-9b-chat__NVIDIA-Nemotron-Nano-9B-v2__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.262195
+},
+{
+"report": "lrb_humaneval_test__glm-4-9b-chat__Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.121951
+},
+{
+"report": "lrb_humaneval_test__gpt-4.1__gpt-5-chat__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.121951
+},
+{
+"report": "lrb_humaneval_test__gpt-4.1__gpt-5-chat__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.121951
+},
+{
+"report": "lrb_humaneval_test__granite-3.3-8b-instruct__DeepSeek-R1-0528-Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.262195
+},
+{
+"report": "lrb_humaneval_test__internlm3-8b-instruct__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.146341
+},
+{
+"report": "lrb_humaneval_test__internlm3-8b-instruct__DeepSeek-R1-0528-Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.408537
+},
+{
+"report": "lrb_humaneval_test__internlm3-8b-instruct__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.207317
+},
+{
+"report": "lrb_humaneval_test__internlm3-8b-instruct__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.22561
+},
+{
+"report": "lrb_humaneval_test__internlm3-8b-instruct__NVIDIA-Nemotron-Nano-9B-v2__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.176829
+},
+{
+"report": "lrb_kandk_test__Llama-3.1-8B-UltraMedical__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.001429
+},
+{
+"report": "lrb_kandk_test__Qwen2.5-Coder-7B-Instruct__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.048571
+},
+{
+"report": "lrb_kandk_test__Qwen2.5-Coder-7B-Instruct__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.067143
+},
+{
+"report": "lrb_kandk_test__cogito-v1-preview-llama-8B__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.085714
+},
+{
+"report": "lrb_kandk_test__cogito-v1-preview-llama-8B__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.051429
+},
+{
+"report": "lrb_kandk_test__cogito-v1-preview-llama-8B__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.104286
+},
+{
+"report": "lrb_kandk_test__cogito-v1-preview-llama-8B__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.087143
+},
+{
+"report": "lrb_kandk_test__cogito-v1-preview-llama-8B__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.012857
+},
+{
+"report": "lrb_kandk_test__granite-3.3-8b-instruct__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.061429
+},
+{
+"report": "lrb_kandk_test__granite-3.3-8b-instruct__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.027143
+},
+{
+"report": "lrb_kandk_test__granite-3.3-8b-instruct__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.08
+},
+{
+"report": "lrb_kandk_test__granite-3.3-8b-instruct__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.011429
+},
+{
+"report": "lrb_kandk_test__internlm3-8b-instruct__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.102857
+},
+{
+"report": "lrb_kandk_test__internlm3-8b-instruct__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.068571
+},
+{
+"report": "lrb_kandk_test__internlm3-8b-instruct__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.121429
+},
+{
+"report": "lrb_korbench_test__Llama-3.1-8B-Instruct__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.0984
+},
+{
+"report": "lrb_korbench_test__Llama-3.1-Nemotron-Nano-8B-v1__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.0536
+},
+{
+"report": "lrb_korbench_test__Llama-3.1-Nemotron-Nano-8B-v1__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.152
+},
+{
+"report": "lrb_korbench_test__Qwen2.5-Coder-7B-Instruct__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.0232
+},
+{
+"report": "lrb_korbench_test__Qwen2.5-Coder-7B-Instruct__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.0104
+},
+{
+"report": "lrb_korbench_test__Qwen2.5-Coder-7B-Instruct__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.1008
+},
+{
+"report": "lrb_korbench_test__Qwen2.5-Coder-7B-Instruct__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.1992
+},
+{
+"report": "lrb_korbench_test__Qwen2.5-Coder-7B-Instruct__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.0472
+},
+{
+"report": "lrb_korbench_test__cogito-v1-preview-llama-8B__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.0976
+},
+{
+"report": "lrb_korbench_test__cogito-v1-preview-llama-8B__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.188
+},
+{
+"report": "lrb_korbench_test__cogito-v1-preview-llama-8B__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.2864
+},
+{
+"report": "lrb_korbench_test__cogito-v1-preview-llama-8B__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.1344
+},
+{
+"report": "lrb_korbench_test__gemma-2-9b-it__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.0272
+},
+{
+"report": "lrb_korbench_test__gemma-2-9b-it__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.0144
+},
+{
+"report": "lrb_korbench_test__glm-4-9b-chat__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.0536
+},
+{
+"report": "lrb_korbench_test__glm-4-9b-chat__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.0408
+},
+{
+"report": "lrb_korbench_test__glm-4-9b-chat__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.1312
+},
+{
+"report": "lrb_korbench_test__glm-4-9b-chat__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.2296
+},
+{
+"report": "lrb_korbench_test__glm-4-9b-chat__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.0776
+},
+{
+"report": "lrb_livecodebench_test__DeepHermes-3-Llama-3-8B-Preview__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.062559
+},
+{
+"report": "lrb_livecodebench_test__DeepSeek-R1-0528-Qwen3-8B__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.384834
+},
+{
+"report": "lrb_livecodebench_test__DeepSeek-R1-0528-Qwen3-8B__Intern-S1-mini__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.384834
+},
+{
+"report": "lrb_livecodebench_test__DeepSeek-R1-0528-Qwen3-8B__intern-s1__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.15545
+},
+{
+"report": "lrb_livecodebench_test__DeepSeek-R1-Distill-Qwen-7B__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.148815
+},
+{
+"report": "lrb_livecodebench_test__GLM-Z1-9B-0414__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.203791
+},
+{
+"report": "lrb_livecodebench_test__GLM-Z1-9B-0414__intern-s1__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.123223
+},
+{
+"report": "lrb_livecodebench_test__Llama-3.1-8B-Instruct__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.099526
+},
+{
+"report": "lrb_livecodebench_test__Llama-3.1-8B-UltraMedical__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.065403
+},
+{
+"report": "lrb_livecodebench_test__Llama-3.1-Nemotron-Nano-8B-v1__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.049289
+},
+{
+"report": "lrb_livecodebench_test__Llama-3.1-Nemotron-Nano-8B-v1__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.198104
+},
+{
+"report": "lrb_livecodebench_test__MiniCPM4.1-8B__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.374408
+},
+{
+"report": "lrb_livecodebench_test__OpenThinker3-7B__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.179147
+},
+{
+"report": "lrb_livecodebench_test__Qwen2.5-Coder-7B-Instruct__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.210427
+},
+{
+"report": "lrb_livecodebench_test__Qwen2.5-Coder-7B-Instruct__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.016114
+},
+{
+"report": "lrb_livecodebench_test__Qwen2.5-Coder-7B-Instruct__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.145024
+},
+{
+"report": "lrb_livecodebench_test__Qwen3-8B__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.414218
+},
+{
+"report": "lrb_livecodebench_test__Qwen3-8B__Intern-S1-mini__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.414218
+},
+{
+"report": "lrb_livecodebench_test__Qwen3-8B__intern-s1__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.184834
+},
+{
+"report": "lrb_livecodebench_test__cogito-v1-preview-llama-8B__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.104265
+},
+{
+"report": "lrb_livecodebench_test__cogito-v1-preview-llama-8B__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.038863
+},
+{
+"report": "lrb_livecodebench_test__deepseek-r1-0528__gemini-2.5-pro__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.009479
+},
+{
+"report": "lrb_livecodebench_test__deepseek-v3-0324__claude-sonnet-4__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.085308
+},
+{
+"report": "lrb_livecodebench_test__deepseek-v3-0324__glm-4.6__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.035071
+},
+{
+"report": "lrb_livecodebench_test__deepseek-v3-0324__gpt-4.1__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.120379
+},
+{
+"report": "lrb_livecodebench_test__deepseek-v3-0324__gpt-5-chat__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.04455
+},
+{
+"report": "lrb_livecodebench_test__deepseek-v3.1-terminus__claude-sonnet-4__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.091943
+},
+{
+"report": "lrb_livecodebench_test__deepseek-v3.1-terminus__deepseek-v3-0324__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.006635
+},
+{
+"report": "lrb_livecodebench_test__deepseek-v3.1-terminus__glm-4.6__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.041706
+},
+{
+"report": "lrb_livecodebench_test__deepseek-v3.1-terminus__gpt-4.1__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.127014
+},
+{
+"report": "lrb_livecodebench_test__deepseek-v3.1-terminus__gpt-5-chat__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.051185
+},
+{
+"report": "lrb_livecodebench_test__gemini-2.5-flash__claude-sonnet-4__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.018957
+},
+{
+"report": "lrb_livecodebench_test__gemini-2.5-flash__intern-s1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.108057
+},
+{
+"report": "lrb_livecodebench_test__gemini-2.5-flash__intern-s1__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.108057
+},
+{
+"report": "lrb_livecodebench_test__gemma-2-9b-it__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.104265
+},
+{
+"report": "lrb_livecodebench_test__glm-4-9b-chat__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.100474
+},
+{
+"report": "lrb_livecodebench_test__glm-4-9b-chat__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.035071
+},
+{
+"report": "lrb_livecodebench_test__glm-4.6__claude-sonnet-4__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.050237
+},
+{
+"report": "lrb_livecodebench_test__glm-4.6__gpt-4.1__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.085308
+},
+{
+"report": "lrb_livecodebench_test__glm-4.6__gpt-5-chat__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.009479
+},
+{
+"report": "lrb_livecodebench_test__gpt-5__gemini-2.5-pro__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.072986
+},
+{
+"report": "lrb_livecodebench_test__gpt-5__gemini-2.5-pro__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.072986
+},
+{
+"report": "lrb_livecodebench_test__gpt-5-chat__claude-sonnet-4__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.040758
+},
+{
+"report": "lrb_livecodebench_test__gpt-5-chat__claude-sonnet-4__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.040758
+},
+{
+"report": "lrb_livecodebench_test__granite-3.3-8b-instruct__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.073934
+},
+{
+"report": "lrb_livecodebench_test__intern-s1-new__claude-sonnet-4__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.175355
+},
+{
+"report": "lrb_livecodebench_test__intern-s1-new__intern-s1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.264455
+},
+{
+"report": "lrb_livecodebench_test__intern-s1-new__intern-s1__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.264455
+},
+{
+"report": "lrb_livecodebench_test__internlm3-8b-instruct__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.144076
+},
+{
+"report": "lrb_livecodebench_test__kimi-k2-0905__claude-sonnet-4__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.091943
+},
+{
+"report": "lrb_livecodebench_test__qwen3-235b-a22b-2507__claude-sonnet-4__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.060664
+},
+{
+"report": "lrb_livecodebench_test__qwen3-235b-a22b-2507__gemini-2.5-flash__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.041706
+},
+{
+"report": "lrb_livecodebench_test__qwen3-235b-a22b-2507__gemini-2.5-flash__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.041706
+},
+{
+"report": "lrb_livecodebench_test__qwen3-235b-a22b-2507__gpt-4.1__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.095735
+},
+{
+"report": "lrb_livecodebench_test__qwen3-235b-a22b-2507__gpt-5-chat__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.019905
+},
+{
+"report": "lrb_livecodebench_test__qwen3-235b-a22b-2507__intern-s1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.149763
+},
+{
+"report": "lrb_livecodebench_test__qwen3-235b-a22b-2507__intern-s1__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.149763
+},
+{
+"report": "lrb_livecodebench_test__qwen3-235b-a22b-2507__intern-s1__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.149763
+},
+{
+"report": "lrb_livecodebench_test__qwen3-235b-a22b-no-thinking__intern-s1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.010427
+},
+{
+"report": "lrb_livecodebench_test__qwen3-235b-a22b-no-thinking__intern-s1__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.010427
+},
+{
+"report": "lrb_livecodebench_test__qwen3-235b-a22b-thinking__claude-sonnet-4__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.2
+},
+{
+"report": "lrb_livecodebench_test__qwen3-235b-a22b-thinking__gemini-2.5-pro__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.010427
+},
+{
+"report": "lrb_livecodebench_test__qwen3-235b-a22b-thinking__qwen3-235b-a22b-thinking-2507__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.002844
+},
+{
+"report": "lrb_livecodebench_test__qwen3-235b-a22b-thinking-2507__intern-s1__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.291943
+},
+{
+"report": "lrb_livemathbench_test__GLM-Z1-9B-0414__glm-4.6__tokens_params.json",
+"tier": "primary",
+"small_alone_delta_hat": -0.099174
+},
+{
+"report": "lrb_livemathbench_test__gemini-2.5-flash__gemini-2.5-pro__usd.json",
+"tier": "primary",
+"small_alone_delta_hat": -0.231405
+},
+{
+"report": "lrb_livemathbench_test__Fin-R1__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.272727
+},
+{
+"report": "lrb_livemathbench_test__GLM-Z1-9B-0414__gemini-2.5-pro__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.231405
+},
+{
+"report": "lrb_livemathbench_test__Llama-3.1-Nemotron-Nano-8B-v1__gemini-2.5-pro__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.123967
+},
+{
+"report": "lrb_livemathbench_test__Qwen2.5-Coder-7B-Instruct__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.190083
+},
+{
+"report": "lrb_livemathbench_test__Qwen2.5-Coder-7B-Instruct__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.123967
+},
+{
+"report": "lrb_livemathbench_test__Qwen3-8B__glm-4.6__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.107438
+},
+{
+"report": "lrb_livemathbench_test__cogito-v1-preview-llama-8B__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.049587
+},
+{
+"report": "lrb_livemathbench_test__deepseek-r1-0528__gemini-2.5-pro__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.272727
+},
+{
+"report": "lrb_livemathbench_test__deepseek-v3-0324__gemini-2.5-pro__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.115702
+},
+{
+"report": "lrb_livemathbench_test__deepseek-v3-0324__gemini-2.5-pro__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.115702
+},
+{
+"report": "lrb_livemathbench_test__deepseek-v3.1-terminus__claude-sonnet-4__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.123967
+},
+{
+"report": "lrb_livemathbench_test__deepseek-v3.1-terminus__gemini-2.5-pro__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.231405
+},
+{
+"report": "lrb_livemathbench_test__deepseek-v3.1-terminus__gemini-2.5-pro__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.231405
+},
+{
+"report": "lrb_livemathbench_test__deepseek-v3.1-terminus__gpt-4.1__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.165289
+},
+{
+"report": "lrb_livemathbench_test__deepseek-v3.1-terminus__gpt-5-chat__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.157025
+},
+{
+"report": "lrb_livemathbench_test__deepseek-v3.1-terminus__qwen3-235b-a22b-thinking-2507__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.206612
+},
+{
+"report": "lrb_livemathbench_test__deepseek-v3.1-terminus__qwen3-235b-a22b-thinking-2507__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.206612
+},
+{
+"report": "lrb_livemathbench_test__gemini-2.5-flash__qwen3-235b-a22b-thinking-2507__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.206612
+},
+{
+"report": "lrb_livemathbench_test__gemma-2-9b-it__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.082645
+},
+{
+"report": "lrb_livemathbench_test__glm-4-9b-chat__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.07438
+},
+{
+"report": "lrb_livemathbench_test__glm-4.6__gemini-2.5-pro__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.132231
+},
+{
+"report": "lrb_livemathbench_test__gpt-5__gemini-2.5-pro__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.289256
+},
+{
+"report": "lrb_livemathbench_test__gpt-5__gemini-2.5-pro__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.289256
+},
+{
+"report": "lrb_livemathbench_test__gpt-5-chat__gemini-2.5-pro__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.07438
+},
+{
+"report": "lrb_livemathbench_test__gpt-5-chat__gemini-2.5-pro__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.07438
+},
+{
+"report": "lrb_livemathbench_test__granite-3.3-8b-instruct__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.190083
+},
+{
+"report": "lrb_livemathbench_test__granite-3.3-8b-instruct__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.123967
+},
+{
+"report": "lrb_livemathbench_test__intern-s1__claude-sonnet-4__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.07438
+},
+{
+"report": "lrb_livemathbench_test__intern-s1__gemini-2.5-pro__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.181818
+},
+{
+"report": "lrb_livemathbench_test__intern-s1__gpt-4.1__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.115702
+},
+{
+"report": "lrb_livemathbench_test__intern-s1__gpt-5-chat__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.107438
+},
+{
+"report": "lrb_livemathbench_test__internlm3-8b-instruct__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.165289
+},
+{
+"report": "lrb_livemathbench_test__internlm3-8b-instruct__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.099174
+},
+{
+"report": "lrb_livemathbench_test__kimi-k2-0905__claude-sonnet-4__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.107438
+},
+{
+"report": "lrb_livemathbench_test__kimi-k2-0905__gemini-2.5-pro__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.214876
+},
+{
+"report": "lrb_livemathbench_test__kimi-k2-0905__gemini-2.5-pro__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.214876
+},
+{
+"report": "lrb_livemathbench_test__kimi-k2-0905__gpt-4.1__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.14876
+},
+{
+"report": "lrb_livemathbench_test__kimi-k2-0905__gpt-5-chat__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.140496
+},
+{
+"report": "lrb_livemathbench_test__qwen3-235b-a22b-2507__claude-sonnet-4__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.14876
+},
+{
+"report": "lrb_livemathbench_test__qwen3-235b-a22b-2507__gemini-2.5-pro__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.256198
+},
+{
+"report": "lrb_livemathbench_test__qwen3-235b-a22b-2507__gemini-2.5-pro__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.256198
+},
+{
+"report": "lrb_livemathbench_test__qwen3-235b-a22b-2507__glm-4.6__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.123967
+},
+{
+"report": "lrb_livemathbench_test__qwen3-235b-a22b-2507__glm-4.6__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.123967
+},
+{
+"report": "lrb_livemathbench_test__qwen3-235b-a22b-2507__glm-4.6__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.123967
+},
+{
+"report": "lrb_livemathbench_test__qwen3-235b-a22b-2507__gpt-4.1__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.190083
+},
+{
+"report": "lrb_livemathbench_test__qwen3-235b-a22b-2507__gpt-5-chat__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.181818
+},
+{
+"report": "lrb_livemathbench_test__qwen3-235b-a22b-2507__kimi-k2-0905__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.041322
+},
+{
+"report": "lrb_math500_test__Llama-3.1-8B-UltraMedical__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.126
+},
+{
+"report": "lrb_math500_test__Qwen2.5-Coder-7B-Instruct__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.354
+},
+{
+"report": "lrb_math500_test__Qwen2.5-Coder-7B-Instruct__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.154
+},
+{
+"report": "lrb_math500_test__cogito-v1-preview-llama-8B__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.214
+},
+{
+"report": "lrb_math500_test__cogito-v1-preview-llama-8B__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.088
+},
+{
+"report": "lrb_math500_test__gemma-2-9b-it__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.184
+},
+{
+"report": "lrb_math500_test__glm-4-9b-chat__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.2
+},
+{
+"report": "lrb_math500_test__granite-3.3-8b-instruct__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.392
+},
+{
+"report": "lrb_math500_test__granite-3.3-8b-instruct__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.192
+},
+{
+"report": "lrb_math500_test__internlm3-8b-instruct__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.392
+},
+{
+"report": "lrb_math500_test__internlm3-8b-instruct__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.192
+},
+{
+"report": "lrb_mathbench_test__DeepSeek-R1-0528-Qwen3-8B__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.253333
+},
+{
+"report": "lrb_mathbench_test__DeepSeek-R1-0528-Qwen3-8B__Intern-S1-mini__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.253333
+},
+{
+"report": "lrb_mathbench_test__DeepSeek-R1-Distill-Qwen-7B__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.233333
+},
+{
+"report": "lrb_mathbench_test__Fin-R1__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.02
+},
+{
+"report": "lrb_mathbench_test__Llama-3.1-8B-Instruct__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.18
+},
+{
+"report": "lrb_mathbench_test__Llama-3.1-Nemotron-Nano-8B-v1__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.113333
+},
+{
+"report": "lrb_mathbench_test__Llama-3.1-Nemotron-Nano-8B-v1__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.246667
+},
+{
+"report": "lrb_mathbench_test__MiniCPM4.1-8B__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.306667
+},
+{
+"report": "lrb_mathbench_test__Qwen2.5-Coder-7B-Instruct__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.286667
+},
+{
+"report": "lrb_mathbench_test__Qwen2.5-Coder-7B-Instruct__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.026667
+},
+{
+"report": "lrb_mathbench_test__Qwen2.5-Coder-7B-Instruct__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.206667
+},
+{
+"report": "lrb_mathbench_test__Qwen2.5-Coder-7B-Instruct__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.173333
+},
+{
+"report": "lrb_mathbench_test__Qwen3-8B__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.306667
+},
+{
+"report": "lrb_mathbench_test__Qwen3-8B__Intern-S1-mini__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.306667
+},
+{
+"report": "lrb_mathbench_test__cogito-v1-preview-llama-8B__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.173333
+},
+{
+"report": "lrb_mathbench_test__cogito-v1-preview-llama-8B__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.306667
+},
+{
+"report": "lrb_mathbench_test__gemma-2-9b-it__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.16
+},
+{
+"report": "lrb_mathbench_test__glm-4-9b-chat__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.106667
+},
+{
+"report": "lrb_mathbench_test__granite-3.3-8b-instruct__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.053333
+},
+{
+"report": "lrb_mathbench_test__granite-3.3-8b-instruct__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.126667
+},
+{
+"report": "lrb_mathbench_test__internlm3-8b-instruct__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.213333
+},
+{
+"report": "lrb_mathbench_test__internlm3-8b-instruct__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.133333
+},
+{
+"report": "lrb_mbpp_test__DeepHermes-3-Llama-3-8B-Preview__DeepSeek-R1-0528-Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.189938
+},
+{
+"report": "lrb_mbpp_test__DeepHermes-3-Llama-3-8B-Preview__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.099589
+},
+{
+"report": "lrb_mbpp_test__DeepHermes-3-Llama-3-8B-Preview__NVIDIA-Nemotron-Nano-9B-v2__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.119097
+},
+{
+"report": "lrb_mbpp_test__DeepSeek-R1-Distill-Qwen-7B__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.095483
+},
+{
+"report": "lrb_mbpp_test__Fin-R1__DeepSeek-R1-0528-Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.339836
+},
+{
+"report": "lrb_mbpp_test__Fin-R1__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.154004
+},
+{
+"report": "lrb_mbpp_test__Fin-R1__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.249487
+},
+{
+"report": "lrb_mbpp_test__Fin-R1__NVIDIA-Nemotron-Nano-9B-v2__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.268994
+},
+{
+"report": "lrb_mbpp_test__Fin-R1__Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.14271
+},
+{
+"report": "lrb_mbpp_test__Llama-3.1-8B-Instruct__DeepSeek-R1-0528-Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.256674
+},
+{
+"report": "lrb_mbpp_test__Llama-3.1-8B-Instruct__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.070842
+},
+{
+"report": "lrb_mbpp_test__Llama-3.1-8B-Instruct__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.166324
+},
+{
+"report": "lrb_mbpp_test__Llama-3.1-8B-Instruct__NVIDIA-Nemotron-Nano-9B-v2__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.185832
+},
+{
+"report": "lrb_mbpp_test__Llama-3.1-8B-Instruct__Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.059548
+},
+{
+"report": "lrb_mbpp_test__Llama-3.1-8B-UltraMedical__DeepSeek-R1-0528-Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.188912
+},
+{
+"report": "lrb_mbpp_test__Llama-3.1-8B-UltraMedical__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.098563
+},
+{
+"report": "lrb_mbpp_test__Llama-3.1-8B-UltraMedical__NVIDIA-Nemotron-Nano-9B-v2__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.11807
+},
+{
+"report": "lrb_mbpp_test__Llama-3.1-Nemotron-Nano-8B-v1__DeepSeek-R1-0528-Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.264887
+},
+{
+"report": "lrb_mbpp_test__Llama-3.1-Nemotron-Nano-8B-v1__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.079055
+},
+{
+"report": "lrb_mbpp_test__Llama-3.1-Nemotron-Nano-8B-v1__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.174538
+},
+{
+"report": "lrb_mbpp_test__Llama-3.1-Nemotron-Nano-8B-v1__NVIDIA-Nemotron-Nano-9B-v2__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.194045
+},
+{
+"report": "lrb_mbpp_test__Llama-3.1-Nemotron-Nano-8B-v1__Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.067762
+},
+{
+"report": "lrb_mbpp_test__MiMo-7B-RL-0530__DeepSeek-R1-0528-Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.217659
+},
+{
+"report": "lrb_mbpp_test__MiMo-7B-RL-0530__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.031828
+},
+{
+"report": "lrb_mbpp_test__MiMo-7B-RL-0530__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.12731
+},
+{
+"report": "lrb_mbpp_test__MiMo-7B-RL-0530__NVIDIA-Nemotron-Nano-9B-v2__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.146817
+},
+{
+"report": "lrb_mbpp_test__Qwen2.5-Coder-7B-Instruct__DeepSeek-R1-0528-Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.409651
+},
+{
+"report": "lrb_mbpp_test__Qwen2.5-Coder-7B-Instruct__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.223819
+},
+{
+"report": "lrb_mbpp_test__Qwen2.5-Coder-7B-Instruct__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.069815
+},
+{
+"report": "lrb_mbpp_test__Qwen2.5-Coder-7B-Instruct__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.319302
+},
+{
+"report": "lrb_mbpp_test__Qwen2.5-Coder-7B-Instruct__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.144764
+},
+{
+"report": "lrb_mbpp_test__Qwen2.5-Coder-7B-Instruct__NVIDIA-Nemotron-Nano-9B-v2__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.338809
+},
+{
+"report": "lrb_mbpp_test__Qwen2.5-Coder-7B-Instruct__Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.212526
+},
+{
+"report": "lrb_mbpp_test__Qwen2.5-Coder-7B-Instruct__gemma-2-9b-it__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.135524
+},
+{
+"report": "lrb_mbpp_test__Qwen3-8B__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.106776
+},
+{
+"report": "lrb_mbpp_test__Qwen3-8B__Intern-S1-mini__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.106776
+},
+{
+"report": "lrb_mbpp_test__cogito-v1-preview-llama-8B__DeepSeek-R1-0528-Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.169405
+},
+{
+"report": "lrb_mbpp_test__cogito-v1-preview-llama-8B__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.079055
+},
+{
+"report": "lrb_mbpp_test__cogito-v1-preview-llama-8B__NVIDIA-Nemotron-Nano-9B-v2__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.098563
+},
+{
+"report": "lrb_mbpp_test__gemma-2-9b-it__DeepSeek-R1-0528-Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.274127
+},
+{
+"report": "lrb_mbpp_test__gemma-2-9b-it__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.088296
+},
+{
+"report": "lrb_mbpp_test__gemma-2-9b-it__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.183778
+},
+{
+"report": "lrb_mbpp_test__gemma-2-9b-it__NVIDIA-Nemotron-Nano-9B-v2__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.203285
+},
+{
+"report": "lrb_mbpp_test__gemma-2-9b-it__Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.077002
+},
+{
+"report": "lrb_mbpp_test__glm-4-9b-chat__DeepSeek-R1-0528-Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.278234
+},
+{
+"report": "lrb_mbpp_test__glm-4-9b-chat__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.092402
+},
+{
+"report": "lrb_mbpp_test__glm-4-9b-chat__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.187885
+},
+{
+"report": "lrb_mbpp_test__glm-4-9b-chat__NVIDIA-Nemotron-Nano-9B-v2__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.207392
+},
+{
+"report": "lrb_mbpp_test__glm-4-9b-chat__Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.081109
+},
+{
+"report": "lrb_mbpp_test__internlm3-8b-instruct__DeepSeek-R1-0528-Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.254882
+},
+{
+"report": "lrb_mbpp_test__internlm3-8b-instruct__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.068859
+},
+{
+"report": "lrb_mbpp_test__internlm3-8b-instruct__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.16444
+},
+{
+"report": "lrb_mbpp_test__internlm3-8b-instruct__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.065776
+},
+{
+"report": "lrb_mbpp_test__internlm3-8b-instruct__NVIDIA-Nemotron-Nano-9B-v2__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.183967
+},
+{
+"report": "lrb_mbpp_test__internlm3-8b-instruct__Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.057554
+},
+{
+"report": "lrb_medqa_test__DeepHermes-3-Llama-3-8B-Preview__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.227808
+},
+{
+"report": "lrb_medqa_test__DeepSeek-R1-0528-Qwen3-8B__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.131972
+},
+{
+"report": "lrb_medqa_test__DeepSeek-R1-0528-Qwen3-8B__Intern-S1-mini__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.131972
+},
+{
+"report": "lrb_medqa_test__Fin-R1__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.284368
+},
+{
+"report": "lrb_medqa_test__GLM-Z1-9B-0414__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.362137
+},
+{
+"report": "lrb_medqa_test__Llama-3.1-8B-Instruct__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.334643
+},
+{
+"report": "lrb_medqa_test__Llama-3.1-8B-Instruct__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.050275
+},
+{
+"report": "lrb_medqa_test__Llama-3.1-8B-UltraMedical__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.336999
+},
+{
+"report": "lrb_medqa_test__Llama-3.1-8B-UltraMedical__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.052632
+},
+{
+"report": "lrb_medqa_test__Llama-3.1-8B-UltraMedical__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.000786
+},
+{
+"report": "lrb_medqa_test__Llama-3.1-Nemotron-Nano-8B-v1__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.066771
+},
+{
+"report": "lrb_medqa_test__MiniCPM4.1-8B__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.305577
+},
+{
+"report": "lrb_medqa_test__Qwen2.5-Coder-7B-Instruct__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.139827
+},
+{
+"report": "lrb_medqa_test__Qwen2.5-Coder-7B-Instruct__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.073056
+},
+{
+"report": "lrb_medqa_test__Qwen3-8B__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.10762
+},
+{
+"report": "lrb_medqa_test__Qwen3-8B__Intern-S1-mini__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.10762
+},
+{
+"report": "lrb_medqa_test__cogito-v1-preview-llama-8B__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.309505
+},
+{
+"report": "lrb_medqa_test__cogito-v1-preview-llama-8B__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.025137
+},
+{
+"report": "lrb_medqa_test__cogito-v1-preview-llama-8B__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.242734
+},
+{
+"report": "lrb_medqa_test__gemma-2-9b-it__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.062058
+},
+{
+"report": "lrb_medqa_test__gemma-2-9b-it__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.289866
+},
+{
+"report": "lrb_medqa_test__gemma-2-9b-it__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.005499
+},
+{
+"report": "lrb_medqa_test__glm-4-9b-chat__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.27337
+},
+{
+"report": "lrb_medqa_test__glm-4-9b-chat__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.206599
+},
+{
+"report": "lrb_medqa_test__granite-3.3-8b-instruct__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.263943
+},
+{
+"report": "lrb_medqa_test__granite-3.3-8b-instruct__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.197172
+},
+{
+"report": "lrb_medqa_test__internlm3-8b-instruct__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.32443
+},
+{
+"report": "lrb_medqa_test__internlm3-8b-instruct__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.040063
+},
+{
+"report": "lrb_meld_test__DeepHermes-3-Llama-3-8B-Preview__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.122565
+},
+{
+"report": "lrb_meld_test__Fin-R1__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.155032
+},
+{
+"report": "lrb_meld_test__GLM-Z1-9B-0414__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.109578
+},
+{
+"report": "lrb_meld_test__Intern-S1-mini__GLM-Z1-9B-0414__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.045455
+},
+{
+"report": "lrb_meld_test__Intern-S1-mini__GLM-Z1-9B-0414__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.045455
+},
+{
+"report": "lrb_meld_test__Llama-3.1-8B-Instruct__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.131494
+},
+{
+"report": "lrb_meld_test__Llama-3.1-8B-Instruct__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.058442
+},
+{
+"report": "lrb_meld_test__Llama-3.1-8B-UltraMedical__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.073052
+},
+{
+"report": "lrb_meld_test__Llama-3.1-Nemotron-Nano-8B-v1__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.038961
+},
+{
+"report": "lrb_meld_test__MiMo-7B-RL-0530__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.04789
+},
+{
+"report": "lrb_meld_test__Qwen2.5-Coder-7B-Instruct__DeepSeek-R1-0528-Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.015422
+},
+{
+"report": "lrb_meld_test__Qwen2.5-Coder-7B-Instruct__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.176948
+},
+{
+"report": "lrb_meld_test__Qwen2.5-Coder-7B-Instruct__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.021916
+},
+{
+"report": "lrb_meld_test__Qwen2.5-Coder-7B-Instruct__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.021916
+},
+{
+"report": "lrb_meld_test__Qwen2.5-Coder-7B-Instruct__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.103896
+},
+{
+"report": "lrb_meld_test__Qwen2.5-Coder-7B-Instruct__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.137987
+},
+{
+"report": "lrb_meld_test__Qwen2.5-Coder-7B-Instruct__NVIDIA-Nemotron-Nano-9B-v2__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.058442
+},
+{
+"report": "lrb_meld_test__cogito-v1-preview-llama-8B__DeepSeek-R1-0528-Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.038961
+},
+{
+"report": "lrb_meld_test__cogito-v1-preview-llama-8B__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.200487
+},
+{
+"report": "lrb_meld_test__cogito-v1-preview-llama-8B__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.045455
+},
+{
+"report": "lrb_meld_test__cogito-v1-preview-llama-8B__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.045455
+},
+{
+"report": "lrb_meld_test__cogito-v1-preview-llama-8B__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.068994
+},
+{
+"report": "lrb_meld_test__cogito-v1-preview-llama-8B__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.127435
+},
+{
+"report": "lrb_meld_test__cogito-v1-preview-llama-8B__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.161526
+},
+{
+"report": "lrb_meld_test__cogito-v1-preview-llama-8B__NVIDIA-Nemotron-Nano-9B-v2__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.081981
+},
+{
+"report": "lrb_meld_test__cogito-v1-preview-llama-8B__Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.007305
+},
+{
+"report": "lrb_meld_test__gemma-2-9b-it__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.054383
+},
+{
+"report": "lrb_meld_test__gemma-2-9b-it__DeepSeek-R1-0528-Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.015422
+},
+{
+"report": "lrb_meld_test__gemma-2-9b-it__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.176948
+},
+{
+"report": "lrb_meld_test__gemma-2-9b-it__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.021916
+},
+{
+"report": "lrb_meld_test__gemma-2-9b-it__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.021916
+},
+{
+"report": "lrb_meld_test__gemma-2-9b-it__NVIDIA-Nemotron-Nano-9B-v2__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.058442
+},
+{
+"report": "lrb_meld_test__glm-4-9b-chat__DeepSeek-R1-0528-Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.042208
+},
+{
+"report": "lrb_meld_test__glm-4-9b-chat__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.203734
+},
+{
+"report": "lrb_meld_test__glm-4-9b-chat__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.048701
+},
+{
+"report": "lrb_meld_test__glm-4-9b-chat__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.048701
+},
+{
+"report": "lrb_meld_test__glm-4-9b-chat__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.07224
+},
+{
+"report": "lrb_meld_test__glm-4-9b-chat__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.130682
+},
+{
+"report": "lrb_meld_test__glm-4-9b-chat__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.164773
+},
+{
+"report": "lrb_meld_test__glm-4-9b-chat__NVIDIA-Nemotron-Nano-9B-v2__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.085227
+},
+{
+"report": "lrb_meld_test__glm-4-9b-chat__Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.010552
+},
+{
+"report": "lrb_meld_test__granite-3.3-8b-instruct__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.031656
+},
+{
+"report": "lrb_meld_test__granite-3.3-8b-instruct__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.154221
+},
+{
+"report": "lrb_meld_test__granite-3.3-8b-instruct__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.022727
+},
+{
+"report": "lrb_meld_test__granite-3.3-8b-instruct__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.081169
+},
+{
+"report": "lrb_meld_test__granite-3.3-8b-instruct__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.11526
+},
+{
+"report": "lrb_meld_test__granite-3.3-8b-instruct__NVIDIA-Nemotron-Nano-9B-v2__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.035714
+},
+{
+"report": "lrb_meld_test__internlm3-8b-instruct__DeepSeek-R1-0528-Qwen3-8B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.000812
+},
+{
+"report": "lrb_meld_test__internlm3-8b-instruct__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.160714
+},
+{
+"report": "lrb_meld_test__internlm3-8b-instruct__NVIDIA-Nemotron-Nano-9B-v2__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.042208
+},
+{
+"report": "lrb_mmlupro_test_1000__DeepSeek-R1-0528-Qwen3-8B__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.147852
+},
+{
+"report": "lrb_mmlupro_test_1000__DeepSeek-R1-0528-Qwen3-8B__Intern-S1-mini__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.147852
+},
+{
+"report": "lrb_mmlupro_test_1000__Fin-R1__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.008991
+},
+{
+"report": "lrb_mmlupro_test_1000__GLM-Z1-9B-0414__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.195804
+},
+{
+"report": "lrb_mmlupro_test_1000__Llama-3.1-8B-Instruct__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.010989
+},
+{
+"report": "lrb_mmlupro_test_1000__MiniCPM4.1-8B__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.138861
+},
+{
+"report": "lrb_mmlupro_test_1000__Qwen2.5-Coder-7B-Instruct__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.038961
+},
+{
+"report": "lrb_mmlupro_test_1000__Qwen3-8B__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.130869
+},
+{
+"report": "lrb_mmlupro_test_1000__Qwen3-8B__Intern-S1-mini__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.130869
+},
+{
+"report": "lrb_mmlupro_test_1000__cogito-v1-preview-llama-8B__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.203796
+},
+{
+"report": "lrb_mmlupro_test_1000__cogito-v1-preview-llama-8B__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.092907
+},
+{
+"report": "lrb_mmlupro_test_1000__cogito-v1-preview-llama-8B__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.083916
+},
+{
+"report": "lrb_mmlupro_test_1000__cogito-v1-preview-llama-8B__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.103896
+},
+{
+"report": "lrb_mmlupro_test_1000__cogito-v1-preview-llama-8B__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.167832
+},
+{
+"report": "lrb_mmlupro_test_1000__cogito-v1-preview-llama-8B__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.155844
+},
+{
+"report": "lrb_mmlupro_test_1000__deepseek-v3-0324__glm-4.6__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.073926
+},
+{
+"report": "lrb_mmlupro_test_1000__gemini-2.5-flash__qwen3-235b-a22b-thinking-2507__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.005994
+},
+{
+"report": "lrb_mmlupro_test_1000__gemini-2.5-flash__qwen3-235b-a22b-thinking-2507__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.005994
+},
+{
+"report": "lrb_mmlupro_test_1000__gemma-2-9b-it__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.162837
+},
+{
+"report": "lrb_mmlupro_test_1000__gemma-2-9b-it__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.051948
+},
+{
+"report": "lrb_mmlupro_test_1000__gemma-2-9b-it__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.042957
+},
+{
+"report": "lrb_mmlupro_test_1000__glm-4-9b-chat__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.006993
+},
+{
+"report": "lrb_mmlupro_test_1000__glm-4-9b-chat__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.055944
+},
+{
+"report": "lrb_mmlupro_test_1000__gpt-5__gemini-2.5-pro__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.017982
+},
+{
+"report": "lrb_mmlupro_test_1000__gpt-5__gemini-2.5-pro__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.017982
+},
+{
+"report": "lrb_mmlupro_test_1000__granite-3.3-8b-instruct__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.031968
+},
+{
+"report": "lrb_mmlupro_test_1000__intern-s1__claude-sonnet-4__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.001998
+},
+{
+"report": "lrb_mmlupro_test_1000__intern-s1__deepseek-r1-0528__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.011988
+},
+{
+"report": "lrb_mmlupro_test_1000__intern-s1__deepseek-r1-0528__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.011988
+},
+{
+"report": "lrb_mmlupro_test_1000__intern-s1__gemini-2.5-flash__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.017982
+},
+{
+"report": "lrb_mmlupro_test_1000__intern-s1__gemini-2.5-pro__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.025974
+},
+{
+"report": "lrb_mmlupro_test_1000__intern-s1__gpt-4.1__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.01998
+},
+{
+"report": "lrb_mmlupro_test_1000__intern-s1__gpt-5-chat__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.024975
+},
+{
+"report": "lrb_mmlupro_test_1000__internlm3-8b-instruct__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.073926
+},
+{
+"report": "lrb_mmlupro_test_1000__internlm3-8b-instruct__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.064935
+},
+{
+"report": "lrb_mmlupro_test_1000__internlm3-8b-instruct__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.084915
+},
+{
+"report": "lrb_mmlupro_test_1000__internlm3-8b-instruct__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.136863
+},
+{
+"report": "lrb_mmlupro_test_1000__kimi-k2-0905__gpt-5-chat__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.007992
+},
+{
+"report": "lrb_mmlupro_test_1000__kimi-k2-0905__qwen3-235b-a22b-thinking-2507__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.004995
+},
+{
+"report": "lrb_mmlupro_test_1000__kimi-k2-0905__qwen3-235b-a22b-thinking-2507__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.004995
+},
+{
+"report": "lrb_mmlupro_test_1000__qwen3-235b-a22b-2507__gemini-2.5-flash__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.021978
+},
+{
+"report": "lrb_mmlupro_test_1000__qwen3-235b-a22b-2507__glm-4.6__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.130869
+},
+{
+"report": "lrb_mmlupro_test_1000__qwen3-235b-a22b-2507__gpt-4.1__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.023976
+},
+{
+"report": "lrb_mmlupro_test_1000__qwen3-235b-a22b-2507__gpt-5-chat__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.028971
+},
+{
+"report": "lrb_mmlupro_test_1000__qwen3-235b-a22b-2507__kimi-k2-0905__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.020979
+},
+{
+"report": "lrb_mmlupro_test_1000__qwen3-235b-a22b-2507__qwen3-235b-a22b-thinking__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.008991
+},
+{
+"report": "lrb_mmlupro_test_1000__qwen3-235b-a22b-2507__qwen3-235b-a22b-thinking__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.008991
+},
+{
+"report": "lrb_mmlupro_test_1000__qwen3-235b-a22b-thinking__gemini-2.5-flash__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.012987
+},
+{
+"report": "lrb_mmlupro_test_1000__qwen3-235b-a22b-thinking__gpt-5-chat__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.01998
+},
+{
+"report": "lrb_mmlupro_test_1000__qwen3-235b-a22b-thinking__qwen3-235b-a22b-thinking-2507__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.006993
+},
+{
+"report": "lrb_mmlupro_test_3000__deepseek-r1-0528__gemini-2.5-pro__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.014333
+},
+{
+"report": "lrb_mmlupro_test_3000__deepseek-v3.1-terminus__claude-sonnet-4__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.008667
+},
+{
+"report": "lrb_mmlupro_test_3000__deepseek-v3.1-terminus__deepseek-r1-0528__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.002
+},
+{
+"report": "lrb_mmlupro_test_3000__deepseek-v3.1-terminus__deepseek-r1-0528__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.002
+},
+{
+"report": "lrb_mmlupro_test_3000__deepseek-v3.1-terminus__gemini-2.5-flash__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.031
+},
+{
+"report": "lrb_mmlupro_test_3000__deepseek-v3.1-terminus__gemini-2.5-flash__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.031
+},
+{
+"report": "lrb_mmlupro_test_3000__deepseek-v3.1-terminus__glm-4.6__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.037
+},
+{
+"report": "lrb_mmlupro_test_3000__deepseek-v3.1-terminus__glm-4.6__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.037
+},
+{
+"report": "lrb_mmlupro_test_3000__deepseek-v3.1-terminus__gpt-5-chat__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.026333
+},
+{
+"report": "lrb_mmlupro_test_3000__deepseek-v3.1-terminus__kimi-k2-0905__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.037333
+},
+{
+"report": "lrb_mmlupro_test_3000__deepseek-v3.1-terminus__qwen3-235b-a22b-thinking-2507__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.045667
+},
+{
+"report": "lrb_mmlupro_test_3000__deepseek-v3.1-terminus__qwen3-235b-a22b-thinking-2507__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.045667
+},
+{
+"report": "lrb_mmlupro_test_3000__gemini-2.5-flash__qwen3-235b-a22b-thinking-2507__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.014667
+},
+{
+"report": "lrb_mmlupro_test_3000__gemini-2.5-flash__qwen3-235b-a22b-thinking-2507__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.014667
+},
+{
+"report": "lrb_mmlupro_test_3000__glm-4.6__gemini-2.5-pro__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.053333
+},
+{
+"report": "lrb_mmlupro_test_3000__gpt-5__gemini-2.5-pro__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.017
+},
+{
+"report": "lrb_mmlupro_test_3000__gpt-5__gemini-2.5-pro__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.017
+},
+{
+"report": "lrb_mmlupro_test_3000__intern-s1__claude-sonnet-4__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.012
+},
+{
+"report": "lrb_mmlupro_test_3000__intern-s1__deepseek-r1-0528__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.022667
+},
+{
+"report": "lrb_mmlupro_test_3000__intern-s1__deepseek-r1-0528__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.022667
+},
+{
+"report": "lrb_mmlupro_test_3000__intern-s1__gemini-2.5-flash__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.010333
+},
+{
+"report": "lrb_mmlupro_test_3000__intern-s1__gemini-2.5-pro__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.037
+},
+{
+"report": "lrb_mmlupro_test_3000__intern-s1__glm-4.6__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.016333
+},
+{
+"report": "lrb_mmlupro_test_3000__intern-s1__glm-4.6__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.016333
+},
+{
+"report": "lrb_mmlupro_test_3000__intern-s1__glm-4.6__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.016333
+},
+{
+"report": "lrb_mmlupro_test_3000__intern-s1__gpt-5-chat__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.005667
+},
+{
+"report": "lrb_mmlupro_test_3000__intern-s1-new__claude-sonnet-4__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.002667
+},
+{
+"report": "lrb_mmlupro_test_3000__intern-s1-new__deepseek-r1-0528__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.008
+},
+{
+"report": "lrb_mmlupro_test_3000__intern-s1-new__gemini-2.5-flash__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.025
+},
+{
+"report": "lrb_mmlupro_test_3000__intern-s1-new__gemini-2.5-pro__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.022333
+},
+{
+"report": "lrb_mmlupro_test_3000__intern-s1-new__glm-4.6__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.031
+},
+{
+"report": "lrb_mmlupro_test_3000__intern-s1-new__glm-4.6__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.031
+},
+{
+"report": "lrb_mmlupro_test_3000__intern-s1-new__gpt-5-chat__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.020333
+},
+{
+"report": "lrb_mmlupro_test_3000__intern-s1-new__qwen3-235b-a22b-thinking-2507__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.039667
+},
+{
+"report": "lrb_mmlupro_test_3000__kimi-k2-0905__gemini-2.5-flash__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.006333
+},
+{
+"report": "lrb_mmlupro_test_3000__kimi-k2-0905__glm-4.6__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.000333
+},
+{
+"report": "lrb_mmlupro_test_3000__kimi-k2-0905__glm-4.6__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.000333
+},
+{
+"report": "lrb_mmlupro_test_3000__kimi-k2-0905__gpt-5-chat__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.011
+},
+{
+"report": "lrb_mmlupro_test_3000__kimi-k2-0905__qwen3-235b-a22b-thinking-2507__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.008333
+},
+{
+"report": "lrb_mmlupro_test_3000__kimi-k2-0905__qwen3-235b-a22b-thinking-2507__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.008333
+},
+{
+"report": "lrb_mmlupro_test_3000__qwen3-235b-a22b-2507__claude-sonnet-4__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.004
+},
+{
+"report": "lrb_mmlupro_test_3000__qwen3-235b-a22b-2507__gemini-2.5-flash__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.018333
+},
+{
+"report": "lrb_mmlupro_test_3000__qwen3-235b-a22b-2507__glm-4.6__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.024333
+},
+{
+"report": "lrb_mmlupro_test_3000__qwen3-235b-a22b-2507__glm-4.6__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.024333
+},
+{
+"report": "lrb_mmlupro_test_3000__qwen3-235b-a22b-2507__glm-4.6__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.024333
+},
+{
+"report": "lrb_mmlupro_test_3000__qwen3-235b-a22b-2507__gpt-5-chat__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.013667
+},
+{
+"report": "lrb_mmlupro_test_3000__qwen3-235b-a22b-2507__intern-s1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.008
+},
+{
+"report": "lrb_mmlupro_test_3000__qwen3-235b-a22b-2507__intern-s1__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.008
+},
+{
+"report": "lrb_mmlupro_test_3000__qwen3-235b-a22b-2507__intern-s1__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.008
+},
+{
+"report": "lrb_mmlupro_test_3000__qwen3-235b-a22b-2507__kimi-k2-0905__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.024667
+},
+{
+"report": "lrb_swe_bench_verified__deepseek-r1-0528__gpt-5__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.128
+},
+{
+"report": "lrb_swe_bench_verified__deepseek-v3-0324__gpt-5__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.092
+},
+{
+"report": "lrb_swe_bench_verified__deepseek-v3-0324__gpt-5__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.092
+},
+{
+"report": "lrb_swe_bench_verified__deepseek-v3-0324__gpt-5-chat__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.162
+},
+{
+"report": "lrb_swe_bench_verified__deepseek-v3-0324__qwen3-235b-a22b-thinking__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.036
+},
+{
+"report": "lrb_swe_bench_verified__deepseek-v3-0324__qwen3-235b-a22b-thinking__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.036
+},
+{
+"report": "lrb_swe_bench_verified__deepseek-v3.1-terminus__deepseek-r1-0528__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.032
+},
+{
+"report": "lrb_swe_bench_verified__deepseek-v3.1-terminus__gpt-5__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.096
+},
+{
+"report": "lrb_swe_bench_verified__deepseek-v3.1-terminus__gpt-5__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.096
+},
+{
+"report": "lrb_swe_bench_verified__deepseek-v3.1-terminus__gpt-5-chat__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.166
+},
+{
+"report": "lrb_swe_bench_verified__deepseek-v3.1-terminus__qwen3-235b-a22b-thinking__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.04
+},
+{
+"report": "lrb_swe_bench_verified__deepseek-v3.1-terminus__qwen3-235b-a22b-thinking__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.04
+},
+{
+"report": "lrb_swe_bench_verified__glm-4.6__gpt-5__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.06
+},
+{
+"report": "lrb_swe_bench_verified__glm-4.6__gpt-5__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.06
+},
+{
+"report": "lrb_swe_bench_verified__glm-4.6__gpt-5-chat__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.13
+},
+{
+"report": "lrb_swe_bench_verified__kimi-k2-0905__gpt-5__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.076
+},
+{
+"report": "lrb_swe_bench_verified__kimi-k2-0905__gpt-5__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.076
+},
+{
+"report": "lrb_swe_bench_verified__kimi-k2-0905__gpt-5-chat__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.146
+},
+{
+"report": "lrb_swe_bench_verified__kimi-k2-0905__qwen3-235b-a22b-thinking__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.02
+},
+{
+"report": "lrb_swe_bench_verified__qwen3-235b-a22b-2507__gpt-5-chat__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.074
+},
+{
+"report": "lrb_swe_bench_verified__qwen3-235b-a22b-2507__intern-s1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.084
+},
+{
+"report": "lrb_swe_bench_verified__qwen3-235b-a22b-2507__intern-s1__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.084
+},
+{
+"report": "lrb_swe_bench_verified__qwen3-235b-a22b-2507__intern-s1__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.084
+},
+{
+"report": "lrb_swe_bench_verified__qwen3-235b-a22b-thinking__gpt-5__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.056
+},
+{
+"report": "lrb_tau2_test__deepseek-v3.1-terminus__deepseek-r1-0528__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.089928
+},
+{
+"report": "lrb_tau2_test__deepseek-v3.1-terminus__deepseek-r1-0528__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.089928
+},
+{
+"report": "lrb_tau2_test__glm-4.6__claude-sonnet-4__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.046763
+},
+{
+"report": "lrb_tau2_test__glm-4.6__deepseek-r1-0528__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.161871
+},
+{
+"report": "lrb_tau2_test__glm-4.6__deepseek-r1-0528__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.161871
+},
+{
+"report": "lrb_tau2_test__glm-4.6__gemini-2.5-pro__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.107914
+},
+{
+"report": "lrb_tau2_test__gpt-5__claude-sonnet-4__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.208633
+},
+{
+"report": "lrb_tau2_test__kimi-k2-0905__deepseek-r1-0528__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.111511
+},
+{
+"report": "lrb_tau2_test__qwen3-235b-a22b-thinking-2507__claude-sonnet-4__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.043165
+},
+{
+"report": "lrb_tau2_test__qwen3-235b-a22b-thinking-2507__deepseek-r1-0528__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.158273
+},
+{
+"report": "lrb_winogrande_valid__DeepHermes-3-Llama-3-8B-Preview__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.049724
+},
+{
+"report": "lrb_winogrande_valid__DeepSeek-R1-0528-Qwen3-8B__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.09629
+},
+{
+"report": "lrb_winogrande_valid__DeepSeek-R1-0528-Qwen3-8B__Intern-S1-mini__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.09629
+},
+{
+"report": "lrb_winogrande_valid__Fin-R1__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.176796
+},
+{
+"report": "lrb_winogrande_valid__Fin-R1__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.007103
+},
+{
+"report": "lrb_winogrande_valid__GLM-Z1-9B-0414__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.249408
+},
+{
+"report": "lrb_winogrande_valid__Llama-3.1-8B-Instruct__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.050513
+},
+{
+"report": "lrb_winogrande_valid__Llama-3.1-8B-Instruct__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.033938
+},
+{
+"report": "lrb_winogrande_valid__Llama-3.1-8B-Instruct__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.074191
+},
+{
+"report": "lrb_winogrande_valid__Llama-3.1-8B-UltraMedical__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.016575
+},
+{
+"report": "lrb_winogrande_valid__MiMo-7B-RL-0530__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.078137
+},
+{
+"report": "lrb_winogrande_valid__MiniCPM4.1-8B__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.221784
+},
+{
+"report": "lrb_winogrande_valid__MiniCPM4.1-8B__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.052092
+},
+{
+"report": "lrb_winogrande_valid__Qwen2.5-Coder-7B-Instruct__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.059984
+},
+{
+"report": "lrb_winogrande_valid__Qwen2.5-Coder-7B-Instruct__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.04341
+},
+{
+"report": "lrb_winogrande_valid__Qwen2.5-Coder-7B-Instruct__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.083662
+},
+{
+"report": "lrb_winogrande_valid__Qwen3-8B__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.104183
+},
+{
+"report": "lrb_winogrande_valid__Qwen3-8B__Intern-S1-mini__tokens_params.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.104183
+},
+{
+"report": "lrb_winogrande_valid__cogito-v1-preview-llama-8B__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.093133
+},
+{
+"report": "lrb_winogrande_valid__cogito-v1-preview-llama-8B__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.04262
+},
+{
+"report": "lrb_winogrande_valid__cogito-v1-preview-llama-8B__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.076559
+},
+{
+"report": "lrb_winogrande_valid__cogito-v1-preview-llama-8B__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.116811
+},
+{
+"report": "lrb_winogrande_valid__gemma-2-9b-it__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.119968
+},
+{
+"report": "lrb_winogrande_valid__gemma-2-9b-it__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.169692
+},
+{
+"report": "lrb_winogrande_valid__glm-4-9b-chat__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.207577
+},
+{
+"report": "lrb_winogrande_valid__glm-4-9b-chat__Fin-R1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.030781
+},
+{
+"report": "lrb_winogrande_valid__glm-4-9b-chat__Intern-S1-mini__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.037885
+},
+{
+"report": "lrb_winogrande_valid__glm-4-9b-chat__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.157064
+},
+{
+"report": "lrb_winogrande_valid__glm-4-9b-chat__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.191002
+},
+{
+"report": "lrb_winogrande_valid__glm-4-9b-chat__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.231255
+},
+{
+"report": "lrb_winogrande_valid__granite-3.3-8b-instruct__DeepHermes-3-Llama-3-8B-Preview__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.091555
+},
+{
+"report": "lrb_winogrande_valid__granite-3.3-8b-instruct__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.141279
+},
+{
+"report": "lrb_winogrande_valid__granite-3.3-8b-instruct__Llama-3.1-8B-Instruct__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.090766
+},
+{
+"report": "lrb_winogrande_valid__granite-3.3-8b-instruct__Llama-3.1-8B-UltraMedical__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.124704
+},
+{
+"report": "lrb_winogrande_valid__granite-3.3-8b-instruct__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.164957
+},
+{
+"report": "lrb_winogrande_valid__internlm3-8b-instruct__DeepSeek-R1-Distill-Qwen-7B__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.156275
+},
+{
+"report": "lrb_winogrande_valid__internlm3-8b-instruct__Llama-3.1-Nemotron-Nano-8B-v1__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.179953
+},
+{
+"report": "lurume_gpqa_diamond__glm-5-3-flash__glm-5.3__usd.json",
+"tier": "primary",
+"small_alone_delta_hat": -0.108434
+},
+{
+"report": "lurume_gpqa_diamond__deepseek-v4-flash__glm-5-3-flash__tokens_lambda1.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.10241
+},
+{
+"report": "lurume_gpqa_diamond__deepseek-v4-flash__glm-5-3-flash__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.10241
+},
+{
+"report": "lurume_gpqa_diamond__deepseek-v4-flash__glm-5.3__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.144578
+},
+{
+"report": "lurume_gpqa_diamond__deepseek-v4-flash__kimi-k2.7-code__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.108434
+},
+{
+"report": "lurume_gpqa_diamond__deepseek-v4-pro__glm-5.3__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.13253
+},
+{
+"report": "lurume_gpqa_diamond__deepseek-v4-pro__kimi-k2.7-code__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.096386
+},
+{
+"report": "lurume_gpqa_diamond__glm-5-3-flash__kimi-k2.7-code__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.072289
+},
+{
+"report": "lurume_livecodebench__deepseek-v4-pro__glm-5.3__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.023785
+},
+{
+"report": "lurume_livecodebench__deepseek-v4-pro__kimi-k2.7-code__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.024819
+},
+{
+"report": "lurume_mmlu_pro__deepseek-v4-flash__deepseek-v4-pro__usd.json",
+"tier": "primary",
+"small_alone_delta_hat": 0.001092
+},
+{
+"report": "lurume_mmlu_pro__glm-5-3-flash__glm-5.3__tokens_lambda1.json",
+"tier": "primary",
+"small_alone_delta_hat": 0.010084
+},
+{
+"report": "lurume_mmlu_pro__glm-5-3-flash__glm-5.3__usd.json",
+"tier": "primary",
+"small_alone_delta_hat": 0.010084
+},
+{
+"report": "lurume_mmlu_pro__deepseek-v4-flash__glm-5.3__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.01252
+},
+{
+"report": "lurume_mmlu_pro__deepseek-v4-flash__kimi-k2.7-code__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.004536
+},
+{
+"report": "lurume_mmlu_pro__deepseek-v4-pro__glm-5.3__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": -0.013696
+},
+{
+"report": "lurume_mmlu_pro__deepseek-v4-pro__kimi-k2.7-code__usd.json",
+"tier": "secondary",
+"small_alone_delta_hat": 0.00336
+}
+]

@@ -1,0 +1,6 @@
+{"note": "Tallies of the hand reading recorded in GRADER_AUDIT_STUDYB.md and GRADER_AUDIT_HANDREAD.md (7 Dec 2026); the reading itself is manual, these are its recorded counts.",
+ "studyb": {"wrong_pairs_not_both_plain_numbers": 764, "near_equal_numeric_pairs": 108, "accepted_pairs_differing_in_value_unit_or_format": 155},
+ "judges": {"unique_pairs": 3431,
+   "A_grader_equivalent_judge_not": {"total": 44, "judge_wrong_answers_equal": 7, "ordinal_12": 4, "unit_or_percent": 28, "base_subscript": 4, "grader_too_lenient": 1},
+   "B_grader_not_judge_equivalent": {"total": 45, "grader_too_strict": 12, "judge_wrong": 33},
+   "full_solution_judge": {"samples": 400, "disagreements": 47, "grader_errors": 2, "unsettled": 1, "judge_errors": 44}}}

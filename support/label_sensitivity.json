@@ -1,0 +1,168 @@
+{
+"phi_base": [
+{
+"pool": "phi_arc_challenge",
+"measure": "tokens_lambda1",
+"verdict": "INCONCLUSIVE",
+"naive_go": false
+},
+{
+"pool": "phi_arc_challenge",
+"measure": "tokens_params",
+"verdict": "INCONCLUSIVE",
+"naive_go": true
+},
+{
+"pool": "phi_gsm8k",
+"measure": "tokens_lambda1",
+"verdict": "NO-GO",
+"naive_go": false
+},
+{
+"pool": "phi_gsm8k",
+"measure": "tokens_params",
+"verdict": "INCONCLUSIVE",
+"naive_go": true
+},
+{
+"pool": "phi_math500",
+"measure": "tokens_lambda1",
+"verdict": "INCONCLUSIVE",
+"naive_go": false
+},
+{
+"pool": "phi_math500",
+"measure": "tokens_params",
+"verdict": "INCONCLUSIVE",
+"naive_go": false
+}
+],
+"phi_corr": [
+{
+"pool": "phi_arc_challenge",
+"measure": "tokens_lambda1",
+"verdict": "INCONCLUSIVE",
+"naive_go": false
+},
+{
+"pool": "phi_arc_challenge",
+"measure": "tokens_params",
+"verdict": "INCONCLUSIVE",
+"naive_go": true
+},
+{
+"pool": "phi_gsm8k",
+"measure": "tokens_lambda1",
+"verdict": "NO-GO",
+"naive_go": false
+},
+{
+"pool": "phi_gsm8k",
+"measure": "tokens_params",
+"verdict": "INCONCLUSIVE",
+"naive_go": true
+},
+{
+"pool": "phi_math500",
+"measure": "tokens_lambda1",
+"verdict": "INCONCLUSIVE",
+"naive_go": false
+},
+{
+"pool": "phi_math500",
+"measure": "tokens_params",
+"verdict": "INCONCLUSIVE",
+"naive_go": false
+}
+],
+"phi_arcbound": [
+{
+"pool": "phi_arc_challenge",
+"measure": "tokens_lambda1",
+"verdict": "INCONCLUSIVE",
+"naive_go": false
+},
+{
+"pool": "phi_arc_challenge",
+"measure": "tokens_params",
+"verdict": "INCONCLUSIVE",
+"naive_go": false
+},
+{
+"pool": "phi_gsm8k",
+"measure": "tokens_lambda1",
+"verdict": "NO-GO",
+"naive_go": false
+},
+{
+"pool": "phi_gsm8k",
+"measure": "tokens_params",
+"verdict": "INCONCLUSIVE",
+"naive_go": true
+},
+{
+"pool": "phi_math500",
+"measure": "tokens_lambda1",
+"verdict": "INCONCLUSIVE",
+"naive_go": false
+},
+{
+"pool": "phi_math500",
+"measure": "tokens_params",
+"verdict": "INCONCLUSIVE",
+"naive_go": false
+}
+],
+"qwen_base": [
+{
+"pool": "qwen_gsm8k",
+"measure": "tokens_lambda1",
+"verdict": "NO-GO",
+"naive_go": false
+},
+{
+"pool": "qwen_gsm8k",
+"measure": "tokens_params",
+"verdict": "NO-GO",
+"naive_go": false
+},
+{
+"pool": "qwen_math500",
+"measure": "tokens_lambda1",
+"verdict": "NO-GO",
+"naive_go": false
+},
+{
+"pool": "qwen_math500",
+"measure": "tokens_params",
+"verdict": "NO-GO",
+"naive_go": false
+}
+],
+"qwen_corr": [
+{
+"pool": "qwen_gsm8k",
+"measure": "tokens_lambda1",
+"verdict": "NO-GO",
+"naive_go": false
+},
+{
+"pool": "qwen_gsm8k",
+"measure": "tokens_params",
+"verdict": "NO-GO",
+"naive_go": false
+},
+{
+"pool": "qwen_math500",
+"measure": "tokens_lambda1",
+"verdict": "NO-GO",
+"naive_go": false
+},
+{
+"pool": "qwen_math500",
+"measure": "tokens_params",
+"verdict": "NO-GO",
+"naive_go": false
+}
+]
+}
