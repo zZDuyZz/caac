@@ -1,0 +1,21 @@
+{
+ "gsm8k_qb.jsonl.gz": {
+  "lenient:exact-pair": 1,
+  "strict:time-2pm": 9
+ },
+ "gsm8k_qs.jsonl.gz": {
+  "strict:exact-pair": 4,
+  "strict:time-2pm": 8,
+  "strict:unit-word": 7
+ },
+ "math500_qb.jsonl.gz": {
+  "strict:ordinal-12": 8
+ },
+ "math500_qs.jsonl.gz": {
+  "lenient:exact-pair": 2,
+  "lenient:prose-contains-value": 1,
+  "strict:answer-then-prose": 1,
+  "strict:exact-pair": 2,
+  "strict:ordinal-12": 4
+ }
+}

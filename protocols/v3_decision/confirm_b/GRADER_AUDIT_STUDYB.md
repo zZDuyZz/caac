@@ -9,9 +9,9 @@ Not covered: generations with no extracted answer (cut or unparsed), which are R
 
 | Pool | wrong -> actually right (grader too strict) | right -> actually wrong (grader too lenient) | net, points of accuracy |
 |---|---|---|---|
-| GSM8K  Phi-4-mini | 18 (0.15%) | 0 | +0.15 |
+| GSM8K  Phi-4-mini | 19 (0.16%) | 0 | +0.16 |
 | GSM8K  Phi-4      |  9 (0.08%) | 1 (0.01%) | +0.07 |
-| MATH-500 Phi-4-mini | 7 (0.16%) | up to 3 (0.07%) | +0.09 to +0.16 |
+| MATH-500 Phi-4-mini | 7 (0.16%) | 3 (0.07%) | +0.09 |
 | MATH-500 Phi-4      | 8 (0.18%) | 0 | +0.18 |
 
 Typical grader-too-strict cases: a unit or a currency word after the right number ("4 dollars", "100 roses") in GSM8K; "2:00 pm" for gold 2 (8 + 9 occurrences);
@@ -22,6 +22,6 @@ Accepted by design and counted as correct: a unit or % after the right value (ab
 Seen and not counted: eight generations whose final answer is an unsimplified expression equal in value to the gold (tan 100 + 4 sin 100 = -sqrt3); the grader marks them wrong.
 Ambiguous scale, left as the grader had them (wrong): gold 70 vs answer 0.70 (7 generations).
 
-Reading: the labels' errors are at most 0.2 points per pool and go in both directions, ten times below eps = 0.02. A verdict could
-change only if a configuration sat within about 0.2 points of a threshold; this is not yet checked configuration by configuration.
+Reading: the labels' errors are at most 0.2 points per pool and go in both directions, ten times below eps = 0.02. The counts are those produced by `label_corrections.py` (rules written from the pairs read).
+Sensitivity of the verdicts to these corrections: see SENSITIVITY_LABELS.md (no verdict changes).
 Limit: read by one reader (the author, with Claude), no second reader and no human-grader study.

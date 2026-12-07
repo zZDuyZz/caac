@@ -1,0 +1,19 @@
+{
+ "gsm8k_qb.jsonl.gz": {
+  "strict:time-2pm": 9
+ },
+ "gsm8k_qs.jsonl.gz": {
+  "strict:time-2pm": 6
+ },
+ "math500_qb.jsonl.gz": {
+  "strict:exact-pair": 1,
+  "strict:ordinal-12": 9
+ },
+ "math500_qs.jsonl.gz": {
+  "strict:exact-pair": 9,
+  "strict:identity-matrix": 5,
+  "strict:ordinal-12": 16,
+  "strict:scalar-matrix": 1,
+  "strict:tan-cot-form": 1
+ }
+}
