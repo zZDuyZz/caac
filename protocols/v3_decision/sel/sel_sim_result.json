@@ -1,0 +1,27 @@
+{
+ "K": 20,
+ "true_excess": 0.05,
+ "reps": 1000,
+ "results": {
+  "128": {
+   "point": 0.876,
+   "interval": 0.168,
+   "audit": 0.001
+  },
+  "250": {
+   "point": 0.685,
+   "interval": 0.051,
+   "audit": 0.001
+  },
+  "500": {
+   "point": 0.232,
+   "interval": 0.008,
+   "audit": 0.0
+  },
+  "1000": {
+   "point": 0.019,
+   "interval": 0.0,
+   "audit": 0.0
+  }
+ }
+}
