@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "CAAC: Certifying Cost-Aware Adaptive Computation for Efficient LLM Reasoning"
+type: software
+version: "0.2.0"
+license: MIT
+repository-code: "https://github.com/zZDuyZz/caac"
+authors:
+  - name: "[Student Name]"   # replace with the author list before release
+keywords:
+  - llm
+  - reasoning
+  - test-time-compute
+  - selective-prediction
+  - learn-then-test
+abstract: "Offline audit of predeclared cost-saving policies for LLM reasoning: GO, NO-GO or INCONCLUSIVE for the claim that a policy loses at most 0.02 in accuracy against the large model while saving at least 20% of cost."

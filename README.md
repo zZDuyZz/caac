@@ -143,3 +143,9 @@ tag `pre-cleanup-2026-11-06`.
 ## License
 
 MIT (see `LICENSE`).
+
+
+## Data
+
+The raw pools are not in git. `DATA_AVAILABILITY.md` lists the source, licence status and sha256 of every pool used
+in the paper; `data_manifest.json` holds the hashes and `scripts/verify_data.py` checks a local copy against them.

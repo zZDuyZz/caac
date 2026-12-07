@@ -1,0 +1,110 @@
+{
+ "format": "caac-data-manifest",
+ "version": 1,
+ "note": "sha256 of every file of every pool used in the paper's tables. Raw pools are not in git; verify with scripts/verify_data.py.",
+ "public_pools": {
+  "lrb_arcc_test": {
+   "source": "LLMRouterBench (ynulihao)",
+   "sha256": {
+    "meta.json": "f981e90a11204d1d67bf98c0ffbfc160e14f72162eccc727ff5f10b2a3dc5e61",
+    "rows.jsonl.gz": "70594b2839b104476d57b3462d74ee973fc7989917d6e52183898824703aa8ae"
+   },
+   "used_by": "s5 map, M4, G6, G7"
+  },
+  "lrb_bbh_test": {
+   "source": "LLMRouterBench (ynulihao)",
+   "sha256": {
+    "meta.json": "bd1ff06c8f1582d10aabb45776c0b8410768c3fb49c36a6714a541546ef3e727",
+    "rows.jsonl.gz": "f8aaee28d592dcf76d142b5401da00b24f6507cd16de95a0e1f91d1cafeb8ba6"
+   },
+   "used_by": "s5 map, M4, G6, G7"
+  },
+  "lrb_finqa_test": {
+   "source": "LLMRouterBench (ynulihao)",
+   "sha256": {
+    "meta.json": "05a1d1d6f07e6fe3affdcb8151cbc04ee1430df6c2cbda0109442174b2363b83",
+    "rows.jsonl.gz": "b24a2241cba2d96887ccac077303ef9078686d3babc7f14b4613e092019cad31"
+   },
+   "used_by": "s5 map, M4, G6, G7"
+  },
+  "lrb_korbench_test": {
+   "source": "LLMRouterBench (ynulihao)",
+   "sha256": {
+    "meta.json": "be76eb94e2aea42bd219df0d6f2451c527bff51a5ea73cbcf6ad9546962002f9",
+    "rows.jsonl.gz": "6908851c175d3fe88f7c4bc2b7394860c90cc43f1baf5f8c4da80a5d3ffc02f5"
+   },
+   "used_by": "s5 map, M4, G6, G7"
+  },
+  "lrb_livecodebench_test": {
+   "source": "LLMRouterBench (ynulihao)",
+   "sha256": {
+    "meta.json": "24b2c1741a327fa62bd1d0fbaa147b3e37e1b76c45a1a7f33bdecb3a2b0ba2a9",
+    "rows.jsonl.gz": "f08b3945fbc1a9e3b85ce6474c11c63c271ff454deca4be188a65957dbec812d"
+   },
+   "used_by": "s5 map, M4, G6, G7"
+  },
+  "lrb_medqa_test": {
+   "source": "LLMRouterBench (ynulihao)",
+   "sha256": {
+    "meta.json": "5eff73a8da0b17c270088c60afe501e17016feb3cebb9885b63ce3d6dc38a4dc",
+    "rows.jsonl.gz": "31269ed6ec89654605d090827279b7a451bd4b39d981e7f4fd46e3ade179a618"
+   },
+   "used_by": "s5 map, M4, G6, G7"
+  },
+  "lrb_meld_test": {
+   "source": "LLMRouterBench (ynulihao)",
+   "sha256": {
+    "meta.json": "46c4c4224f54cf38aa6cad7ae92a09e1be006d92e67939672f4e2a47a25bda85",
+    "rows.jsonl.gz": "9dc2a0995080580e9006981e4aa413255ceaeee1c777871d87b9b44757dc4117"
+   },
+   "used_by": "s5 map, M4, G6, G7"
+  },
+  "lrb_mmlupro_test_1000": {
+   "source": "LLMRouterBench (ynulihao)",
+   "sha256": {
+    "meta.json": "647078d3349a5825212a9e33bd379c93edf13b137f7ba413d39b801ee8fb74af",
+    "rows.jsonl.gz": "cd111ab34bd845951ea5f97fff628d8af4f40ba2af0eb75287922dded669f135"
+   },
+   "used_by": "s5 map, M4, G6, G7"
+  },
+  "lrb_mmlupro_test_3000": {
+   "source": "LLMRouterBench (ynulihao)",
+   "sha256": {
+    "meta.json": "8703e5c6d8a8c593d88ec8fd10d6e27e08d5fdc11b4904f08a9fb30009b1f54f",
+    "rows.jsonl.gz": "e597b8e6c11909b7995fbabf3fdc6f098785c726ef574ca4f15c09120964f89e"
+   },
+   "used_by": "s5 map, M4, G6, G7"
+  },
+  "lrb_winogrande_valid": {
+   "source": "LLMRouterBench (ynulihao)",
+   "sha256": {
+    "meta.json": "7a16e330f892a0a2871ae8f287dee99da92b00a452958dcf3fe2fe91d5721abc",
+    "rows.jsonl.gz": "f878bfb67013d3420c925bd04cb1d29d179692a9a7db61f0fe381575ef3fec47"
+   },
+   "used_by": "s5 map, M4, G6, G7"
+  },
+  "lurume_mmlu_pro": {
+   "source": "Lurume/llm-routing-response-bank",
+   "sha256": {
+    "meta.json": "c9f60b94f89c4aea934680f751b602ce2415a1762d8da3f2f0677b23721175bf",
+    "rows.jsonl.gz": "d6de05128bddaa98260704a4d57809f7010107374d8ac2c8386d9ddc737eead5"
+   },
+   "used_by": "s5 map, M4, G6, G7"
+  }
+ },
+ "studyb_pools": {
+  "H1/phi_arc_challenge/meta.json": "03e83a37778dbd3682962a6c8e128f50cf9959346bbc14b518a71f1fe8c23447",
+  "H1/phi_arc_challenge/rows.jsonl.gz": "105c9f2065e2e5b6f6f2e7e62a514e5cba23b9e8d9317ca8ca8509a4b17d2b4d",
+  "H1/phi_gsm8k/meta.json": "e63f961d1aad1fd7eb4c85b3a517ad05c78f69de38e3178a8c29839b48a0f09f",
+  "H1/phi_gsm8k/rows.jsonl.gz": "a4f53071853b9684001aedde0990892f636254a90ae1d2b9b69623ae12733dbf",
+  "H1/phi_math500/meta.json": "92ae9db127bcf0bd6d2af02f05ea96c6fe6170b73eb537240ab261f6f62c4759",
+  "H1/phi_math500/rows.jsonl.gz": "6a04c5765a6953ceb7b107d67722539625f5b68b024f02fdddc0ea6a547fe1b3",
+  "H2/phi_arc_challenge/meta.json": "b57c0053e0ef82796e5b2ff96a14afb074b37fff9bceb562d3030bed8a0ac1fc",
+  "H2/phi_arc_challenge/rows.jsonl.gz": "5e9f46085b3f671ed020f960459d28d9e477328986c0de8d6a3e7dc64d3302c0",
+  "H2/phi_gsm8k/meta.json": "445d36c887265cda5b63bfe03655483dd1ffe49979832ef790ba0b1e18e7b522",
+  "H2/phi_gsm8k/rows.jsonl.gz": "1519ad18f010d081bf05ab3e3a30a9eb82e1ff82e9235654eb2f6d7ffd1c655d",
+  "H2/phi_math500/meta.json": "183c14bdc28ddfac5433e7123bd5ecee84837c88f8bc59fd5d966c1deaa0f3c2",
+  "H2/phi_math500/rows.jsonl.gz": "a4acb5de6eb464d810033235edf21ae52f3ac5fb89b7974a0245eccf5a670c84"
+ },
+ "studyb_note": "H1 = audit half, H2 = validation half (split seed 20261202). ARC meta.json after the grader.kind relabel of DEVIATION_B5."
+}
