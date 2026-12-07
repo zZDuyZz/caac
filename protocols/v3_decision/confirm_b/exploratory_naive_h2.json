@@ -1,0 +1,106 @@
+{
+ "exploratory": true,
+ "note": "policy chosen by the naive rule on H1, replayed on H2",
+ "results": [
+  {
+   "absolute_secondary": {
+    "alpha": 0.1,
+    "coverage": 1.0,
+    "errors": 40,
+    "risk": 0.068259,
+    "risk_interval90_clopper_pearson": [
+     0.051925,
+     0.087932
+    ],
+    "risk_point_le_alpha": true,
+    "served": 586
+   },
+   "big": "Phi-4",
+   "h1_report_sha16": "ded2b8c2ce1818a4",
+   "measure": "tokens_params",
+   "n_h2": 586,
+   "policy": "k2_tau0.75_cut1024_escalate",
+   "pool": "phi_arc_challenge",
+   "q3_fails": false,
+   "relative": {
+    "benefit_only": 4,
+    "big_only_error": 0.042662,
+    "claim_delta_le_eps": "NOT DECIDED",
+    "delta_hat": 0.025597,
+    "eps": 0.02,
+    "harm_only": 19,
+    "interval90": [
+     0.004416,
+     0.070171
+    ],
+    "point_estimate_ok": false,
+    "policy_error_over_all": 0.068259
+   },
+   "saving": {
+    "claim_saving_ge_s": "SUPPORTED",
+    "interval90_bootstrap": [
+     0.384055,
+     0.439403
+    ],
+    "interval90_guaranteed_betting": [
+     0.362704,
+     0.459883
+    ],
+    "point_estimate_ok": true,
+    "s": 0.2,
+    "saving_hat": 0.412343
+   },
+   "small": "Phi-4-mini-instruct"
+  },
+  {
+   "absolute_secondary": {
+    "alpha": 0.1,
+    "coverage": 1.0,
+    "errors": 42,
+    "risk": 0.063636,
+    "risk_interval90_clopper_pearson": [
+     0.048731,
+     0.081534
+    ],
+    "risk_point_le_alpha": true,
+    "served": 660
+   },
+   "big": "Phi-4",
+   "h1_report_sha16": "c1e2633cf0a7bebd",
+   "measure": "tokens_params",
+   "n_h2": 660,
+   "policy": "k2_tau0.75_cut1024_escalate",
+   "pool": "phi_gsm8k",
+   "q3_fails": false,
+   "relative": {
+    "benefit_only": 13,
+    "big_only_error": 0.059091,
+    "claim_delta_le_eps": "NOT DECIDED",
+    "delta_hat": 0.004545,
+    "eps": 0.02,
+    "harm_only": 16,
+    "interval90": [
+     -0.019283,
+     0.035136
+    ],
+    "point_estimate_ok": true,
+    "policy_error_over_all": 0.063636
+   },
+   "saving": {
+    "claim_saving_ge_s": "SUPPORTED",
+    "interval90_bootstrap": [
+     0.31449,
+     0.373087
+    ],
+    "interval90_guaranteed_betting": [
+     0.259498,
+     0.478505
+    ],
+    "point_estimate_ok": true,
+    "s": 0.2,
+    "saving_hat": 0.344256
+   },
+   "small": "Phi-4-mini-instruct"
+  }
+ ]
+}
