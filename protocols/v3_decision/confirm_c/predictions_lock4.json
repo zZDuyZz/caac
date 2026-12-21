@@ -1,0 +1,12 @@
+{
+ "written_before_generation": true,
+ "basis": "Study B H1 (GSM8K test half, n=659, Phi-4-mini-instruct -> Phi-4, tokens_params, lambda 3.87). That cell was seen at eps 0.05 before this lock; the predictions below are therefore a confirmation of an exploratory cell, not a blind forecast.",
+ "claim": "relative, eps 0.05, s 0.20, delta 0.10, |Pi| 50, cost measure tokens_params (lambda 3.9)",
+ "P1": "On all 2,000 questions the verdict is GO.",
+ "P1_falsified_if": "verdict is NO-GO or INCONCLUSIVE.",
+ "P2": "Certified saving S* >= 0.20 (GO threshold); expected near the H1 value 0.24.",
+ "P3": "The selected policy is k2_tau0.75_cut1024_escalate or a policy with the same k and tau (the H1 choice).",
+ "P4": "Curve on nested prefixes (n = 250, 500, 1000, 2000 of the seeded order): once GO appears at some n it stays GO at larger n; verdict at n=250 is not claimed.",
+ "P5": "tokens_lambda1 (lambda 1) is INCONCLUSIVE or NO-GO, as on H1.",
+ "no_post_hoc_changes": "thresholds, policy grid, cost measure and question list are not changed after the first look; anything else found is labelled exploratory."
+}
