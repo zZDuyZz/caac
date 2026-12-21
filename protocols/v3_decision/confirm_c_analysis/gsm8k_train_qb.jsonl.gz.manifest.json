@@ -1,0 +1,46 @@
+{
+  "model": "microsoft/phi-4",
+  "dataset": "gsm8k",
+  "split": "train",
+  "n_samples": 8,
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "min_p": 0.0,
+  "presence_penalty": 0.0,
+  "max_tokens": 8192,
+  "top_logprobs": 5,
+  "engine": "vllm_v1",
+  "logprobs_mode": "raw_logprobs",
+  "confidence_semantics": "vllm_v1_raw_logprobs",
+  "seeding": "one request per sample, seed = stable_seed(model|dataset|qid) + i",
+  "thinking": false,
+  "chat_template_kwargs": {
+    "enable_thinking": false
+  },
+  "limit_mm_per_prompt": null,
+  "versions": {
+    "vllm": "0.32.0",
+    "transformers": "5.19.0",
+    "torch": "2.13.0+cu132",
+    "gpu": "NVIDIA H200"
+  },
+  "max_num_seqs": null,
+  "max_model_len": 10240,
+  "env_flags": {
+    "VLLM_USE_FLASHINFER_SAMPLER": "0",
+    "VLLM_ATTENTION_BACKEND": null,
+    "CUDA_VISIBLE_DEVICES": "0"
+  },
+  "grader": "mathverify",
+  "has_text_sidecar": true,
+  "has_token_sidecar": true,
+  "prefix_k": 32,
+  "qids_file": "protocols/v3_decision/confirm_c/qids_lock4_gsm8k_train_2000.txt",
+  "batch_size": 150,
+  "throughput": {
+    "gen_seconds": 616.6,
+    "decode_tokens": 5301639,
+    "tok_per_s": 8598.2
+  }
+}
