@@ -15,3 +15,9 @@ gpu_v3/
 *.bundle
 *.tar
 *.tar.gz
+
+hf_data/
+hf_data.zip
+routerbench.zip
+lock4_results.tgz
+run_all.log

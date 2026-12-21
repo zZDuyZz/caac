@@ -1,0 +1,308 @@
+{
+ "R1_verdict": {
+  "action": {
+   "kind": "keep_big",
+   "rejected_by_both": 0,
+   "rejected_by_quality": 2,
+   "rejected_by_saving": 6,
+   "text": [
+    "Keep the large model for this traffic: every candidate policy is rejected (2 on quality only, 6 on saving only, 0 on both).",
+    "Trying other models or policies needs a new lock and new audit data."
+   ]
+  },
+  "alpha": 0.1,
+  "big_only_error": 0.474109,
+  "certified_saving": {
+   "n_risk_pass": 4,
+   "note": "lower bound on the saving of a policy that also meets the risk claim, same guarantee (wrong with probability <= delta); GO iff value >= s; supplementary, never changes the verdict; a negative value bounds a cost increase",
+   "policy": "k1_tau1_cut512_escalate",
+   "saving_hat_of_policy": -0.026739,
+   "value": -0.04
+  },
+  "chosen": null,
+  "claim": "relative",
+  "conflict": false,
+  "cost_test": "betting",
+  "delta": 0.1,
+  "design": "v3",
+  "eps": 0.02,
+  "guarantee": "Each verdict is wrong with probability <= 0.1: GO means the chosen policy's error rate exceeds the big model's alone (same questions, the big model's first answer) by at most 0.02 AND it saves >= 20% of the big-model-only cost, both tested on all questions at level delta/|Pi| (Bonferroni over the candidate set); NO-GO means every candidate policy fails one of the two claims. Assumes questions exchangeable with the deployment, costs bounded (structural range), candidates fixed in advance, and the declared use (fixed_n: the result is read once, at this n) fixed before the data were read.",
+  "level_each_leg": 0.0125,
+  "n_policies": 8,
+  "n_questions": 10042,
+  "policies": [
+   "k1_tau1_cutnone_escalate",
+   "k1_tau1_cut512_escalate",
+   "k1_tau1_cut1024_escalate",
+   "k1_tau1_cut2048_escalate",
+   "k1_tau1_cut2865_escalate",
+   "k1_tau1_cut4096_escalate",
+   "k1_tau1_cut5730_escalate",
+   "k1_tau1_cut8192_escalate"
+  ],
+  "policies_passing": [],
+  "rel_mode": "fixed_n",
+  "rel_test": "profiler",
+  "s": 0.2,
+  "salt": "caac-audit-v1",
+  "verdict": "NO-GO"
+ },
+ "R2_estimates": {
+  "all_policies": [
+   {
+    "big_errors": 4761,
+    "coverage": 1.0,
+    "delta_hat": 0.192093,
+    "errors": 6690,
+    "go_pass": false,
+    "p_risk_above": 4.77777e-157,
+    "p_risk_go": 0.992073,
+    "p_saving_below": 1.0,
+    "p_saving_go": 1.0,
+    "policy": "k1_tau1_cutnone_escalate",
+    "rejected": true,
+    "risk": 0.666202,
+    "saving": 0.666097,
+    "served": 10042
+   },
+   {
+    "big_errors": 4761,
+    "coverage": 1.0,
+    "delta_hat": 0.0,
+    "errors": 4761,
+    "go_pass": false,
+    "p_risk_above": 1.0,
+    "p_risk_go": 1.42602e-77,
+    "p_saving_below": 0.0,
+    "p_saving_go": 1.0,
+    "policy": "k1_tau1_cut512_escalate",
+    "rejected": true,
+    "risk": 0.474109,
+    "saving": -0.026739,
+    "served": 10042
+   },
+   {
+    "big_errors": 4761,
+    "coverage": 1.0,
+    "delta_hat": 0.0,
+    "errors": 4761,
+    "go_pass": false,
+    "p_risk_above": 1.0,
+    "p_risk_go": 1.42602e-77,
+    "p_saving_below": 0.0,
+    "p_saving_go": 1.0,
+    "policy": "k1_tau1_cut1024_escalate",
+    "rejected": true,
+    "risk": 0.474109,
+    "saving": -0.053477,
+    "served": 10042
+   },
+   {
+    "big_errors": 4761,
+    "coverage": 1.0,
+    "delta_hat": 0.0,
+    "errors": 4761,
+    "go_pass": false,
+    "p_risk_above": 1.0,
+    "p_risk_go": 1.42602e-77,
+    "p_saving_below": 0.0,
+    "p_saving_go": 1.0,
+    "policy": "k1_tau1_cut2048_escalate",
+    "rejected": true,
+    "risk": 0.474109,
+    "saving": -0.106955,
+    "served": 10042
+   },
+   {
+    "big_errors": 4761,
+    "coverage": 1.0,
+    "delta_hat": -0.000498,
+    "errors": 4756,
+    "go_pass": false,
+    "p_risk_above": 1.0,
+    "p_risk_go": 1.98145e-17,
+    "p_saving_below": 0.0,
+    "p_saving_go": 1.0,
+    "policy": "k1_tau1_cut2865_escalate",
+    "rejected": true,
+    "risk": 0.473611,
+    "saving": -0.124957,
+    "served": 10042
+   },
+   {
+    "big_errors": 4761,
+    "coverage": 1.0,
+    "delta_hat": 0.013842,
+    "errors": 4900,
+    "go_pass": false,
+    "p_risk_above": 1.0,
+    "p_risk_go": 0.0254479,
+    "p_saving_below": 0.0,
+    "p_saving_go": 1.0,
+    "policy": "k1_tau1_cut4096_escalate",
+    "rejected": true,
+    "risk": 0.487951,
+    "saving": -0.069016,
+    "served": 10042
+   },
+   {
+    "big_errors": 4761,
+    "coverage": 1.0,
+    "delta_hat": 0.020116,
+    "errors": 4963,
+    "go_pass": false,
+    "p_risk_above": 1.0,
+    "p_risk_go": 0.302004,
+    "p_saving_below": 0.0,
+    "p_saving_go": 1.0,
+    "policy": "k1_tau1_cut5730_escalate",
+    "rejected": true,
+    "risk": 0.494224,
+    "saving": -0.086579,
+    "served": 10042
+   },
+   {
+    "big_errors": 4761,
+    "coverage": 1.0,
+    "delta_hat": 0.13573,
+    "errors": 6124,
+    "go_pass": false,
+    "p_risk_above": 5.53291e-90,
+    "p_risk_go": 0.760926,
+    "p_saving_below": 1.0,
+    "p_saving_go": 1.0,
+    "policy": "k1_tau1_cut8192_escalate",
+    "rejected": true,
+    "risk": 0.609839,
+    "saving": 0.403457,
+    "served": 10042
+   }
+  ],
+  "closest_to_go": "k1_tau1_cutnone_escalate",
+  "policy": null
+ },
+ "R3_cost_measures": {
+  "by_measure": {
+   "usd": {
+    "c_max": 0.0004584,
+    "chosen": null,
+    "status": "measured per generation (early-stopped draws estimated)",
+    "verdict": "NO-GO"
+   }
+  },
+  "verdict_changes_with_measure": false
+ },
+ "R4_break_even": {
+  "certification": {
+   "basis": "best-looking candidate (R_pi - R_big < eps and mean d > 0), each leg at power sqrt(0.8) on the pilot moved 1 standard error against the claim, tests at level delta/|Pi|",
+   "claim": "relative",
+   "eps": 0.02,
+   "note": "PLANNING estimate, plug-in from the observed data; it never changes the verdict",
+   "questions_available": 10042,
+   "questions_needed": null,
+   "reachable": false,
+   "reason": "no candidate has an observed error within eps of big-only and a positive mean of d: more questions of the same kind will not give GO",
+   "rel_mode": "fixed_n"
+  },
+  "certified_frontier": null,
+  "lambda": 1.0,
+  "minimum_note": "with no disagreement between the two models (D = 0 on every question), the quality test of the fixed_n mode needs >= 249 questions for GO at level delta/8; with fewer, GO needs the small model to be right where the large one is wrong on enough questions",
+  "minimum_questions_zero_errors": 249,
+  "reason": "no policy passed both legs on all questions"
+ },
+ "R5_data_quality": {
+  "cost_bound_ratio": 2.39395,
+  "info": [
+   "I_FIRST_SAMPLED",
+   "I_INFERRED"
+  ],
+  "issue_counts": {
+   "I_FIRST_SAMPLED": 2,
+   "I_INFERRED": 2
+  },
+  "issues": [],
+  "level": {
+   "WizardLM-13B-V1.2": "L1",
+   "llama-2-70b-chat": "L1"
+  },
+  "ok": true,
+  "pair": {
+   "big": "llama-2-70b-chat",
+   "capabilities": [
+    "risk",
+    "audit",
+    "early_stop",
+    "truncation_check",
+    "money_cost"
+   ],
+   "common_questions": 10042,
+   "level": "L1",
+   "small": "WizardLM-13B-V1.2"
+  },
+  "replay_notes": [
+   "usd: cost of early-stopped draws is ESTIMATED in proportion to tokens used"
+  ]
+ },
+ "config": {
+  "alpha": 0.1,
+  "audit_split": null,
+  "big": "llama-2-70b-chat",
+  "claim": "relative",
+  "cost": {
+   "also": [],
+   "c_max": 0.0004584000000000001,
+   "c_max_big": 0.00034380000000000006,
+   "lambda": 1.0,
+   "measure": "usd",
+   "price_in": {
+    "big": 0.0,
+    "small": 0.0
+   },
+   "price_out": {
+    "big": 1.0,
+    "small": 1.0
+   }
+  },
+  "cost_test": "betting",
+  "delta": 0.1,
+  "design": "v3",
+  "eps": 0.02,
+  "policies": {
+   "cut": [
+    null,
+    512,
+    1024,
+    2048,
+    2865,
+    4096,
+    5730,
+    8192
+   ],
+   "k": [
+    1
+   ],
+   "on_unsure": [
+    "escalate"
+   ],
+   "tau": [
+    0.5,
+    0.75,
+    1.0
+   ]
+  },
+  "rel_mode": "fixed_n",
+  "s": 0.2,
+  "salt": "caac-audit-v1",
+  "serving_mode": "batch",
+  "small": "WizardLM-13B-V1.2"
+ },
+ "input": {
+  "lock": "bb3ded20e528a06d3b744ac9874514a8ca8472b027a34f67f9fb8f22854e7b6d",
+  "lock_status": "draft",
+  "pool": "rb_hellaswag"
+ },
+ "tool": {
+  "name": "caac",
+  "report_version": "1"
+ }
+}

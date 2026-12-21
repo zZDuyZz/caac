@@ -1,0 +1,47 @@
+{
+ "configs": 275,
+ "verdicts": {
+  "NO-GO": 186,
+  "GO": 39,
+  "INCONCLUSIVE": 50
+ },
+ "naive_go": 60,
+ "go_small_more_accurate": 38,
+ "go_small_worse_le_eps": 1,
+ "go_small_worse_gt_eps": 0,
+ "go_policies": {
+  "k1_tau1_cutnone_escalate": 38,
+  "k1_tau1_cut32768_escalate": 1
+ },
+ "inconclusive_reachable": 11,
+ "inconclusive_median_need": 13000,
+ "questions_per_pool": {
+  "arc_challenge": 1470,
+  "hellaswag": 10042,
+  "mbpp": 427,
+  "mmlu": 14042,
+  "winogrande": 1267
+ },
+ "mistral_gpt4": [
+  [
+   "arc_challenge",
+   "NO-GO"
+  ],
+  [
+   "hellaswag",
+   "NO-GO"
+  ],
+  [
+   "mbpp",
+   "NO-GO"
+  ],
+  [
+   "mmlu",
+   "NO-GO"
+  ],
+  [
+   "winogrande",
+   "NO-GO"
+  ]
+ ]
+}

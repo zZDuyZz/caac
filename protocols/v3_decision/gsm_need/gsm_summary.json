@@ -1,0 +1,21 @@
+{
+ "pair": "Phi-4-mini to phi-4, GSM8K, audit half H1, tokens_params (lambda 3.87)",
+ "policy": "k2_tau0.75_cutnone_escalate",
+ "n_pilot": 659,
+ "mean_D": 0.007587253414264037,
+ "q_disagree": 0.03793626707132018,
+ "eps": 0.02,
+ "delta": 0.1,
+ "power_each_leg": 0.8944271909999159,
+ "np_lower_bound": {
+  "single_policy_level_0.10": 1354,
+  "level_0.002": 3528
+ },
+ "audit_quality_test_at_observed": {
+  "level_0.002": 5632
+ },
+ "planner_one_se_shift": {
+  "level_0.002": 35840
+ },
+ "note": "audit_quality_test: gap.m_saving on eps-D, fixed-n bet cap 0.9, fixed seed; planner: same with the pilot moved one SE against the claim (v3-13), as in the report (rounded up to 36000)"
+}

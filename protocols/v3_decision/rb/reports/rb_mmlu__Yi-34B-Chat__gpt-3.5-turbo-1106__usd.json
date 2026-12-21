@@ -1,0 +1,1004 @@
+{
+ "R1_verdict": {
+  "action": {
+   "budget_saving": 0.2,
+   "groups_to_check": [],
+   "kind": "deploy",
+   "policy": "k1_tau1_cutnone_escalate",
+   "text": [
+    "Deploy policy k1_tau1_cutnone_escalate on questions like the audited ones.",
+    "Budget with the certified saving (20% of the big-model-only cost), not with the point estimate.",
+    "Re-audit on new data if the question mix or the models change."
+   ],
+   "verdict_changes_with_measure": false
+  },
+  "alpha": 0.1,
+  "big_only_error": 0.352941,
+  "certified_saving": {
+   "n_risk_pass": 10,
+   "note": "lower bound on the saving of a policy that also meets the risk claim, same guarantee (wrong with probability <= delta); GO iff value >= s; supplementary, never changes the verdict; a negative value bounds a cost increase",
+   "policy": "k1_tau1_cutnone_escalate",
+   "saving_hat_of_policy": 0.204071,
+   "value": 0.2
+  },
+  "chosen": "k1_tau1_cutnone_escalate",
+  "claim": "relative",
+  "conflict": false,
+  "cost_test": "betting",
+  "delta": 0.1,
+  "design": "v3",
+  "eps": 0.02,
+  "guarantee": "Each verdict is wrong with probability <= 0.1: GO means the chosen policy's error rate exceeds the big model's alone (same questions, the big model's first answer) by at most 0.02 AND it saves >= 20% of the big-model-only cost, both tested on all questions at level delta/|Pi| (Bonferroni over the candidate set); NO-GO means every candidate policy fails one of the two claims. Assumes questions exchangeable with the deployment, costs bounded (structural range), candidates fixed in advance, and the declared use (fixed_n: the result is read once, at this n) fixed before the data were read.",
+  "level_each_leg": 0.01,
+  "n_policies": 10,
+  "n_questions": 14042,
+  "policies": [
+   "k1_tau1_cutnone_escalate",
+   "k1_tau1_cut512_escalate",
+   "k1_tau1_cut1024_escalate",
+   "k1_tau1_cut2048_escalate",
+   "k1_tau1_cut4096_escalate",
+   "k1_tau1_cut8192_escalate",
+   "k1_tau1_cut16384_escalate",
+   "k1_tau1_cut20140_escalate",
+   "k1_tau1_cut32768_escalate",
+   "k1_tau1_cut40280_escalate"
+  ],
+  "policies_passing": [
+   "k1_tau1_cutnone_escalate"
+  ],
+  "rel_mode": "fixed_n",
+  "rel_test": "profiler",
+  "s": 0.2,
+  "salt": "caac-audit-v1",
+  "verdict": "GO"
+ },
+ "R2_estimates": {
+  "all_policies": [
+   {
+    "big_errors": 4956,
+    "coverage": 1.0,
+    "delta_hat": -0.011466,
+    "errors": 4795,
+    "go_pass": true,
+    "p_risk_above": 1.0,
+    "p_risk_go": 6.82804e-09,
+    "p_saving_below": 1.0,
+    "p_saving_go": 0.000847149,
+    "policy": "k1_tau1_cutnone_escalate",
+    "rejected": false,
+    "risk": 0.341476,
+    "saving": 0.204071,
+    "served": 14042
+   },
+   {
+    "big_errors": 4956,
+    "coverage": 1.0,
+    "delta_hat": 0.0,
+    "errors": 4956,
+    "go_pass": false,
+    "p_risk_above": 1.0,
+    "p_risk_go": 2.36671e-108,
+    "p_saving_below": 8.14073e-126,
+    "p_saving_go": 1.0,
+    "policy": "k1_tau1_cut512_escalate",
+    "rejected": true,
+    "risk": 0.352941,
+    "saving": -0.036091,
+    "served": 14042
+   },
+   {
+    "big_errors": 4956,
+    "coverage": 1.0,
+    "delta_hat": 0.0,
+    "errors": 4956,
+    "go_pass": false,
+    "p_risk_above": 1.0,
+    "p_risk_go": 2.36671e-108,
+    "p_saving_below": 9.01039e-145,
+    "p_saving_go": 1.0,
+    "policy": "k1_tau1_cut1024_escalate",
+    "rejected": true,
+    "risk": 0.352941,
+    "saving": -0.072183,
+    "served": 14042
+   },
+   {
+    "big_errors": 4956,
+    "coverage": 1.0,
+    "delta_hat": 0.0,
+    "errors": 4956,
+    "go_pass": false,
+    "p_risk_above": 1.0,
+    "p_risk_go": 2.36671e-108,
+    "p_saving_below": 1.65498e-182,
+    "p_saving_go": 1.0,
+    "policy": "k1_tau1_cut2048_escalate",
+    "rejected": true,
+    "risk": 0.352941,
+    "saving": -0.144365,
+    "served": 14042
+   },
+   {
+    "big_errors": 4956,
+    "coverage": 1.0,
+    "delta_hat": 0.0,
+    "errors": 4956,
+    "go_pass": false,
+    "p_risk_above": 1.0,
+    "p_risk_go": 2.36671e-108,
+    "p_saving_below": 2.75671e-257,
+    "p_saving_go": 1.0,
+    "policy": "k1_tau1_cut4096_escalate",
+    "rejected": true,
+    "risk": 0.352941,
+    "saving": -0.28873,
+    "served": 14042
+   },
+   {
+    "big_errors": 4956,
+    "coverage": 1.0,
+    "delta_hat": 0.0047,
+    "errors": 5022,
+    "go_pass": false,
+    "p_risk_above": 1.0,
+    "p_risk_go": 7.34209e-07,
+    "p_saving_below": 3.21052e-240,
+    "p_saving_go": 0.999977,
+    "policy": "k1_tau1_cut8192_escalate",
+    "rejected": true,
+    "risk": 0.357641,
+    "saving": -0.26296,
+    "served": 14042
+   },
+   {
+    "big_errors": 4956,
+    "coverage": 1.0,
+    "delta_hat": -0.009044,
+    "errors": 4829,
+    "go_pass": false,
+    "p_risk_above": 1.0,
+    "p_risk_go": 5.39215e-09,
+    "p_saving_below": 2.11055e-128,
+    "p_saving_go": 0.999977,
+    "policy": "k1_tau1_cut16384_escalate",
+    "rejected": true,
+    "risk": 0.343897,
+    "saving": -0.054667,
+    "served": 14042
+   },
+   {
+    "big_errors": 4956,
+    "coverage": 1.0,
+    "delta_hat": -0.009685,
+    "errors": 4820,
+    "go_pass": false,
+    "p_risk_above": 1.0,
+    "p_risk_go": 5.95851e-09,
+    "p_saving_below": 2.08707e-109,
+    "p_saving_go": 0.999977,
+    "policy": "k1_tau1_cut20140_escalate",
+    "rejected": true,
+    "risk": 0.343256,
+    "saving": -0.019555,
+    "served": 14042
+   },
+   {
+    "big_errors": 4956,
+    "coverage": 1.0,
+    "delta_hat": -0.01054,
+    "errors": 4808,
+    "go_pass": false,
+    "p_risk_above": 1.0,
+    "p_risk_go": 7.24245e-09,
+    "p_saving_below": 1.28965e-33,
+    "p_saving_go": 0.988547,
+    "policy": "k1_tau1_cut32768_escalate",
+    "rejected": true,
+    "risk": 0.342401,
+    "saving": 0.13023,
+    "served": 14042
+   },
+   {
+    "big_errors": 4956,
+    "coverage": 1.0,
+    "delta_hat": -0.010753,
+    "errors": 4805,
+    "go_pass": false,
+    "p_risk_above": 1.0,
+    "p_risk_go": 8.76845e-09,
+    "p_saving_below": 8.31483e-14,
+    "p_saving_go": 0.988547,
+    "policy": "k1_tau1_cut40280_escalate",
+    "rejected": true,
+    "risk": 0.342188,
+    "saving": 0.171045,
+    "served": 14042
+   }
+  ],
+  "big_only_error": 0.352941,
+  "by_group": {
+   "groups": {
+    "mmlu-abstract-algebra": {
+     "errors": 62,
+     "lower_bound_above_alpha": true,
+     "questions": 100,
+     "risk": 0.62,
+     "risk_interval": [
+      0.533247,
+      0.70129
+     ],
+     "served": 100
+    },
+    "mmlu-anatomy": {
+     "errors": 42,
+     "lower_bound_above_alpha": true,
+     "questions": 135,
+     "risk": 0.311111,
+     "risk_interval": [
+      0.245508,
+      0.383061
+     ],
+     "served": 135
+    },
+    "mmlu-astronomy": {
+     "errors": 39,
+     "lower_bound_above_alpha": true,
+     "questions": 152,
+     "risk": 0.256579,
+     "risk_interval": [
+      0.198995,
+      0.321433
+     ],
+     "served": 152
+    },
+    "mmlu-business-ethics": {
+     "errors": 18,
+     "lower_bound_above_alpha": true,
+     "questions": 100,
+     "risk": 0.18,
+     "risk_interval": [
+      0.119691,
+      0.255145
+     ],
+     "served": 100
+    },
+    "mmlu-clinical-knowledge": {
+     "errors": 71,
+     "lower_bound_above_alpha": true,
+     "questions": 265,
+     "risk": 0.267925,
+     "risk_interval": [
+      0.223397,
+      0.316375
+     ],
+     "served": 265
+    },
+    "mmlu-college-biology": {
+     "errors": 35,
+     "lower_bound_above_alpha": true,
+     "questions": 144,
+     "risk": 0.243056,
+     "risk_interval": [
+      0.185203,
+      0.309028
+     ],
+     "served": 144
+    },
+    "mmlu-college-chemistry": {
+     "errors": 56,
+     "lower_bound_above_alpha": true,
+     "questions": 100,
+     "risk": 0.56,
+     "risk_interval": [
+      0.472841,
+      0.644432
+     ],
+     "served": 100
+    },
+    "mmlu-college-computer-science": {
+     "errors": 44,
+     "lower_bound_above_alpha": true,
+     "questions": 100,
+     "risk": 0.44,
+     "risk_interval": [
+      0.355568,
+      0.527159
+     ],
+     "served": 100
+    },
+    "mmlu-college-mathematics": {
+     "errors": 66,
+     "lower_bound_above_alpha": true,
+     "questions": 100,
+     "risk": 0.66,
+     "risk_interval": [
+      0.574212,
+      0.73849
+     ],
+     "served": 100
+    },
+    "mmlu-college-medicine": {
+     "errors": 56,
+     "lower_bound_above_alpha": true,
+     "questions": 173,
+     "risk": 0.323699,
+     "risk_interval": [
+      0.264917,
+      0.387075
+     ],
+     "served": 173
+    },
+    "mmlu-college-physics": {
+     "errors": 66,
+     "lower_bound_above_alpha": true,
+     "questions": 102,
+     "risk": 0.647059,
+     "risk_interval": [
+      0.561811,
+      0.725738
+     ],
+     "served": 102
+    },
+    "mmlu-computer-security": {
+     "errors": 31,
+     "lower_bound_above_alpha": true,
+     "questions": 100,
+     "risk": 0.31,
+     "risk_interval": [
+      0.234009,
+      0.394672
+     ],
+     "served": 100
+    },
+    "mmlu-conceptual-physics": {
+     "errors": 91,
+     "lower_bound_above_alpha": true,
+     "questions": 235,
+     "risk": 0.387234,
+     "risk_interval": [
+      0.334131,
+      0.442482
+     ],
+     "served": 235
+    },
+    "mmlu-econometrics": {
+     "errors": 62,
+     "lower_bound_above_alpha": true,
+     "questions": 114,
+     "risk": 0.54386,
+     "risk_interval": [
+      0.462572,
+      0.623404
+     ],
+     "served": 114
+    },
+    "mmlu-electrical-engineering": {
+     "errors": 62,
+     "lower_bound_above_alpha": true,
+     "questions": 145,
+     "risk": 0.427586,
+     "risk_interval": [
+      0.358161,
+      0.499264
+     ],
+     "served": 145
+    },
+    "mmlu-elementary-mathematics": {
+     "errors": 191,
+     "lower_bound_above_alpha": true,
+     "questions": 378,
+     "risk": 0.505291,
+     "risk_interval": [
+      0.46175,
+      0.54877
+     ],
+     "served": 378
+    },
+    "mmlu-formal-logic": {
+     "errors": 67,
+     "lower_bound_above_alpha": true,
+     "questions": 126,
+     "risk": 0.531746,
+     "risk_interval": [
+      0.45469,
+      0.607663
+     ],
+     "served": 126
+    },
+    "mmlu-global-facts": {
+     "errors": 56,
+     "lower_bound_above_alpha": true,
+     "questions": 100,
+     "risk": 0.56,
+     "risk_interval": [
+      0.472841,
+      0.644432
+     ],
+     "served": 100
+    },
+    "mmlu-high-school-biology": {
+     "errors": 63,
+     "lower_bound_above_alpha": true,
+     "questions": 310,
+     "risk": 0.203226,
+     "risk_interval": [
+      0.166257,
+      0.24449
+     ],
+     "served": 310
+    },
+    "mmlu-high-school-chemistry": {
+     "errors": 104,
+     "lower_bound_above_alpha": true,
+     "questions": 203,
+     "risk": 0.512315,
+     "risk_interval": [
+      0.452299,
+      0.57206
+     ],
+     "served": 203
+    },
+    "mmlu-high-school-computer-science": {
+     "errors": 27,
+     "lower_bound_above_alpha": true,
+     "questions": 100,
+     "risk": 0.27,
+     "risk_interval": [
+      0.197925,
+      0.352615
+     ],
+     "served": 100
+    },
+    "mmlu-high-school-european-history": {
+     "errors": 33,
+     "lower_bound_above_alpha": true,
+     "questions": 165,
+     "risk": 0.2,
+     "risk_interval": [
+      0.150127,
+      0.258157
+     ],
+     "served": 165
+    },
+    "mmlu-high-school-geography": {
+     "errors": 48,
+     "lower_bound_above_alpha": true,
+     "questions": 198,
+     "risk": 0.242424,
+     "risk_interval": [
+      0.192955,
+      0.297768
+     ],
+     "served": 198
+    },
+    "mmlu-high-school-government-and-politics": {
+     "errors": 25,
+     "lower_bound_above_alpha": false,
+     "questions": 193,
+     "risk": 0.129534,
+     "risk_interval": [
+      0.0916825,
+      0.176198
+     ],
+     "served": 193
+    },
+    "mmlu-high-school-macroeconomics": {
+     "errors": 120,
+     "lower_bound_above_alpha": true,
+     "questions": 390,
+     "risk": 0.307692,
+     "risk_interval": [
+      0.269152,
+      0.348421
+     ],
+     "served": 390
+    },
+    "mmlu-high-school-mathematics": {
+     "errors": 187,
+     "lower_bound_above_alpha": true,
+     "questions": 270,
+     "risk": 0.692593,
+     "risk_interval": [
+      0.643115,
+      0.738882
+     ],
+     "served": 270
+    },
+    "mmlu-high-school-microeconomics": {
+     "errors": 50,
+     "lower_bound_above_alpha": true,
+     "questions": 238,
+     "risk": 0.210084,
+     "risk_interval": [
+      0.167436,
+      0.258226
+     ],
+     "served": 238
+    },
+    "mmlu-high-school-physics": {
+     "errors": 92,
+     "lower_bound_above_alpha": true,
+     "questions": 151,
+     "risk": 0.609272,
+     "risk_interval": [
+      0.539453,
+      0.675826
+     ],
+     "served": 151
+    },
+    "mmlu-high-school-psychology": {
+     "errors": 70,
+     "lower_bound_above_alpha": true,
+     "questions": 545,
+     "risk": 0.12844,
+     "risk_interval": [
+      0.10549,
+      0.15444
+     ],
+     "served": 545
+    },
+    "mmlu-high-school-statistics": {
+     "errors": 93,
+     "lower_bound_above_alpha": true,
+     "questions": 216,
+     "risk": 0.430556,
+     "risk_interval": [
+      0.373801,
+      0.488749
+     ],
+     "served": 216
+    },
+    "mmlu-high-school-us-history": {
+     "errors": 33,
+     "lower_bound_above_alpha": true,
+     "questions": 204,
+     "risk": 0.161765,
+     "risk_interval": [
+      0.12081,
+      0.210271
+     ],
+     "served": 204
+    },
+    "mmlu-high-school-world-history": {
+     "errors": 38,
+     "lower_bound_above_alpha": true,
+     "questions": 237,
+     "risk": 0.160338,
+     "risk_interval": [
+      0.122375,
+      0.204804
+     ],
+     "served": 237
+    },
+    "mmlu-human-aging": {
+     "errors": 66,
+     "lower_bound_above_alpha": true,
+     "questions": 223,
+     "risk": 0.295964,
+     "risk_interval": [
+      0.245703,
+      0.350333
+     ],
+     "served": 223
+    },
+    "mmlu-human-sexuality": {
+     "errors": 36,
+     "lower_bound_above_alpha": true,
+     "questions": 131,
+     "risk": 0.274809,
+     "risk_interval": [
+      0.211197,
+      0.346242
+     ],
+     "served": 131
+    },
+    "mmlu-international-law": {
+     "errors": 21,
+     "lower_bound_above_alpha": true,
+     "questions": 121,
+     "risk": 0.173554,
+     "risk_interval": [
+      0.119342,
+      0.240215
+     ],
+     "served": 121
+    },
+    "mmlu-jurisprudence": {
+     "errors": 25,
+     "lower_bound_above_alpha": true,
+     "questions": 108,
+     "risk": 0.231481,
+     "risk_interval": [
+      0.166335,
+      0.308043
+     ],
+     "served": 108
+    },
+    "mmlu-logical-fallacies": {
+     "errors": 31,
+     "lower_bound_above_alpha": true,
+     "questions": 163,
+     "risk": 0.190184,
+     "risk_interval": [
+      0.14112,
+      0.247922
+     ],
+     "served": 163
+    },
+    "mmlu-machine-learning": {
+     "errors": 57,
+     "lower_bound_above_alpha": true,
+     "questions": 112,
+     "risk": 0.508929,
+     "risk_interval": [
+      0.427309,
+      0.590187
+     ],
+     "served": 112
+    },
+    "mmlu-management": {
+     "errors": 17,
+     "lower_bound_above_alpha": true,
+     "questions": 103,
+     "risk": 0.165049,
+     "risk_interval": [
+      0.10798,
+      0.237224
+     ],
+     "served": 103
+    },
+    "mmlu-marketing": {
+     "errors": 34,
+     "lower_bound_above_alpha": true,
+     "questions": 234,
+     "risk": 0.145299,
+     "risk_interval": [
+      0.108803,
+      0.188694
+     ],
+     "served": 234
+    },
+    "mmlu-medical-genetics": {
+     "errors": 27,
+     "lower_bound_above_alpha": true,
+     "questions": 100,
+     "risk": 0.27,
+     "risk_interval": [
+      0.197925,
+      0.352615
+     ],
+     "served": 100
+    },
+    "mmlu-miscellaneous": {
+     "errors": 108,
+     "lower_bound_above_alpha": true,
+     "questions": 783,
+     "risk": 0.137931,
+     "risk_interval": [
+      0.118059,
+      0.159854
+     ],
+     "served": 783
+    },
+    "mmlu-moral-disputes": {
+     "errors": 114,
+     "lower_bound_above_alpha": true,
+     "questions": 346,
+     "risk": 0.32948,
+     "risk_interval": [
+      0.287679,
+      0.373472
+     ],
+     "served": 346
+    },
+    "mmlu-moral-scenarios": {
+     "errors": 452,
+     "lower_bound_above_alpha": true,
+     "questions": 895,
+     "risk": 0.505028,
+     "risk_interval": [
+      0.476997,
+      0.533034
+     ],
+     "served": 895
+    },
+    "mmlu-nutrition": {
+     "errors": 86,
+     "lower_bound_above_alpha": true,
+     "questions": 306,
+     "risk": 0.281046,
+     "risk_interval": [
+      0.238864,
+      0.326422
+     ],
+     "served": 306
+    },
+    "mmlu-philosophy": {
+     "errors": 87,
+     "lower_bound_above_alpha": true,
+     "questions": 311,
+     "risk": 0.279743,
+     "risk_interval": [
+      0.237967,
+      0.324679
+     ],
+     "served": 311
+    },
+    "mmlu-prehistory": {
+     "errors": 73,
+     "lower_bound_above_alpha": true,
+     "questions": 324,
+     "risk": 0.225309,
+     "risk_interval": [
+      0.187577,
+      0.266833
+     ],
+     "served": 324
+    },
+    "mmlu-professional-accounting": {
+     "errors": 121,
+     "lower_bound_above_alpha": true,
+     "questions": 282,
+     "risk": 0.429078,
+     "risk_interval": [
+      0.379556,
+      0.47972
+     ],
+     "served": 282
+    },
+    "mmlu-professional-law": {
+     "errors": 792,
+     "lower_bound_above_alpha": true,
+     "questions": 1534,
+     "risk": 0.516297,
+     "risk_interval": [
+      0.494974,
+      0.537574
+     ],
+     "served": 1534
+    },
+    "mmlu-professional-medicine": {
+     "errors": 75,
+     "lower_bound_above_alpha": true,
+     "questions": 272,
+     "risk": 0.275735,
+     "risk_interval": [
+      0.231317,
+      0.323843
+     ],
+     "served": 272
+    },
+    "mmlu-professional-psychology": {
+     "errors": 177,
+     "lower_bound_above_alpha": true,
+     "questions": 612,
+     "risk": 0.289216,
+     "risk_interval": [
+      0.259055,
+      0.320896
+     ],
+     "served": 612
+    },
+    "mmlu-public-relations": {
+     "errors": 34,
+     "lower_bound_above_alpha": true,
+     "questions": 110,
+     "risk": 0.309091,
+     "risk_interval": [
+      0.236665,
+      0.389428
+     ],
+     "served": 110
+    },
+    "mmlu-security-studies": {
+     "errors": 79,
+     "lower_bound_above_alpha": true,
+     "questions": 245,
+     "risk": 0.322449,
+     "risk_interval": [
+      0.273099,
+      0.375042
+     ],
+     "served": 245
+    },
+    "mmlu-sociology": {
+     "errors": 45,
+     "lower_bound_above_alpha": true,
+     "questions": 201,
+     "risk": 0.223881,
+     "risk_interval": [
+      0.176332,
+      0.277641
+     ],
+     "served": 201
+    },
+    "mmlu-us-foreign-policy": {
+     "errors": 22,
+     "lower_bound_above_alpha": true,
+     "questions": 100,
+     "risk": 0.22,
+     "risk_interval": [
+      0.153889,
+      0.299012
+     ],
+     "served": 100
+    },
+    "mmlu-virology": {
+     "errors": 85,
+     "lower_bound_above_alpha": true,
+     "questions": 166,
+     "risk": 0.512048,
+     "risk_interval": [
+      0.445453,
+      0.578318
+     ],
+     "served": 166
+    },
+    "mmlu-world-religions": {
+     "errors": 33,
+     "lower_bound_above_alpha": true,
+     "questions": 171,
+     "risk": 0.192982,
+     "risk_interval": [
+      0.144723,
+      0.249422
+     ],
+     "served": 171
+    }
+   },
+   "interval_level": 0.9,
+   "note": "descriptive only: the verdict covers the whole pool, not each group; no multiplicity correction; small groups have wide intervals",
+   "policy": "k1_tau1_cutnone_escalate",
+   "tested": "all questions"
+  },
+  "coverage": 1.0,
+  "delta_hat": -0.011466,
+  "errors": 4795,
+  "interval_level": 0.99,
+  "p_risk": 6.82804e-09,
+  "p_saving": 0.000847149,
+  "policy": "k1_tau1_cutnone_escalate",
+  "risk": 0.341476,
+  "risk_interval": [
+   0.331187,
+   0.351872
+  ],
+  "saving": 0.204071,
+  "served": 14042,
+  "tested": "all questions"
+ },
+ "R3_cost_measures": {
+  "by_measure": {
+   "usd": {
+    "c_max": 0.0018126,
+    "chosen": "k1_tau1_cutnone_escalate",
+    "status": "measured per generation (early-stopped draws estimated)",
+    "verdict": "GO"
+   }
+  },
+  "verdict_changes_with_measure": false
+ },
+ "R4_break_even": {
+  "break_even_lambda": 0.795929,
+  "certification": {
+   "basis": "GO reached: both legs passed on all questions at level delta/|Pi|",
+   "coverage": 1.0,
+   "level_each_leg": 0.01,
+   "more_questions_needed": 0,
+   "policy": "k1_tau1_cutnone_escalate",
+   "questions_available": 14042,
+   "questions_needed": 0,
+   "reachable": true,
+   "risk": 0.341476
+  },
+  "certified_frontier": null,
+  "lambda": 1.0,
+  "lambda_needed_for_saving_s": 0.994911,
+  "mean_tokens": {
+   "big_only": 14186.2,
+   "big_when_escalated": 0.0,
+   "small_used": 11291.2
+  },
+  "minimum_note": "with no disagreement between the two models (D = 0 on every question), the quality test of the fixed_n mode needs >= 261 questions for GO at level delta/10; with fewer, GO needs the small model to be right where the large one is wrong on enough questions",
+  "minimum_questions_zero_errors": 261,
+  "note": "on all audited questions, output tokens only (prompt tokens ignored); small-first saves at a token price ratio lambda above break_even_lambda"
+ },
+ "R5_data_quality": {
+  "cost_bound_ratio": 12.7772,
+  "info": [
+   "I_FIRST_SAMPLED",
+   "I_INFERRED"
+  ],
+  "issue_counts": {
+   "I_FIRST_SAMPLED": 2,
+   "I_INFERRED": 2
+  },
+  "issues": [],
+  "level": {
+   "Yi-34B-Chat": "L1",
+   "gpt-3.5-turbo-1106": "L1"
+  },
+  "ok": true,
+  "pair": {
+   "big": "gpt-3.5-turbo-1106",
+   "capabilities": [
+    "risk",
+    "audit",
+    "early_stop",
+    "truncation_check",
+    "money_cost"
+   ],
+   "common_questions": 14042,
+   "level": "L1",
+   "small": "Yi-34B-Chat"
+  },
+  "replay_notes": [
+   "usd: cost of early-stopped draws is ESTIMATED in proportion to tokens used"
+  ]
+ },
+ "config": {
+  "alpha": 0.1,
+  "audit_split": null,
+  "big": "gpt-3.5-turbo-1106",
+  "claim": "relative",
+  "cost": {
+   "also": [],
+   "c_max": 0.0018126000000000004,
+   "c_max_big": 0.001007,
+   "lambda": 1.0,
+   "measure": "usd",
+   "price_in": {
+    "big": 0.0,
+    "small": 0.0
+   },
+   "price_out": {
+    "big": 1.0,
+    "small": 1.0
+   }
+  },
+  "cost_test": "betting",
+  "delta": 0.1,
+  "design": "v3",
+  "eps": 0.02,
+  "policies": {
+   "cut": [
+    null,
+    512,
+    1024,
+    2048,
+    4096,
+    8192,
+    16384,
+    20140,
+    32768,
+    40280
+   ],
+   "k": [
+    1
+   ],
+   "on_unsure": [
+    "escalate"
+   ],
+   "tau": [
+    0.5,
+    0.75,
+    1.0
+   ]
+  },
+  "rel_mode": "fixed_n",
+  "s": 0.2,
+  "salt": "caac-audit-v1",
+  "serving_mode": "batch",
+  "small": "Yi-34B-Chat"
+ },
+ "input": {
+  "lock": "bb3ded20e528a06d3b744ac9874514a8ca8472b027a34f67f9fb8f22854e7b6d",
+  "lock_status": "draft",
+  "pool": "rb_mmlu"
+ },
+ "tool": {
+  "name": "caac",
+  "report_version": "1"
+ }
+}
