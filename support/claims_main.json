@@ -2092,7 +2092,7 @@
  {
   "id": "n5_body_near",
   "tex": "main.tex",
-  "text": "7.6\\% of near-boundary runs without a feasible policy end in a wrong GO at 10\\%",
+  "text": "at 10\\%, 7.6\\% of near-boundary runs without a feasible policy end in a wrong GO",
   "source": "protocols/v3_decision/n5/n5d1_all_summary.json",
   "expr": "round(100*d['Ls|0.1']['wrongGO_near'][0]/d['Ls|0.1']['wrongGO_near'][1],1)",
   "fmt": "{}",
@@ -2432,12 +2432,12 @@
  {
   "id": "n22_l4_lab",
   "tex": "main.tex",
-  "text": "on 46 of Phi-4-mini's 18{,}000 generations (0.26\\%) and 13 of phi-4's (0.07\\%)",
+  "text": "on 45 of Phi-4-mini's 18{,}000 generations (0.25\\%) and 13 of phi-4's (0.07\\%)",
   "source": "protocols/v3_decision/lock4_labels/lock4_labels_summary.json",
   "expr": "'%d/%d'%(d['strict_small'],d['strict_big'])",
   "fmt": "{}",
-  "expect": "46/13",
-  "sha256": "7efb4be5a81b2939ff8c410f7fa7fd54863fbe6d9bd00617fd98ae26981d7f1e"
+  "expect": "45/13",
+  "sha256": "034d1e3694b1c588b7abecd28079bcdeb774fa4375e4962233cc8282d0817aa1"
  },
  {
   "id": "n22_l4_lab2",
@@ -2447,7 +2447,7 @@
   "expr": "'%d/%d'%(d['parts_small'],d['parts_big'])",
   "fmt": "{}",
   "expect": "15/22",
-  "sha256": "7efb4be5a81b2939ff8c410f7fa7fd54863fbe6d9bd00617fd98ae26981d7f1e"
+  "sha256": "034d1e3694b1c588b7abecd28079bcdeb774fa4375e4962233cc8282d0817aa1"
  },
  {
   "id": "n22_l4_lab3",
@@ -2457,17 +2457,17 @@
   "expr": "'%d/%d/%d/%d/%.2f/%.2f'%(d['A']['errors'],d['A']['big_errors'],d['AB']['errors'],d['AB']['big_errors'],d['A']['S'],d['AB']['S'])",
   "fmt": "{}",
   "expect": "94/85/91/82/0.32/0.32",
-  "sha256": "7efb4be5a81b2939ff8c410f7fa7fd54863fbe6d9bd00617fd98ae26981d7f1e"
+  "sha256": "034d1e3694b1c588b7abecd28079bcdeb774fa4375e4962233cc8282d0817aa1"
  },
  {
   "id": "n22_l4_body",
   "tex": "main.tex",
-  "text": "59 of 36{,}000 generations are graded too strictly",
+  "text": "58 of 36{,}000 generations are graded too strictly",
   "source": "protocols/v3_decision/lock4_labels/lock4_labels_summary.json",
   "expr": "d['strict_small']+d['strict_big']",
   "fmt": "{}",
-  "expect": "59",
-  "sha256": "7efb4be5a81b2939ff8c410f7fa7fd54863fbe6d9bd00617fd98ae26981d7f1e"
+  "expect": "58",
+  "sha256": "034d1e3694b1c588b7abecd28079bcdeb774fa4375e4962233cc8282d0817aa1"
  },
  {
   "id": "n22_l4_gold",
@@ -2477,7 +2477,7 @@
   "expr": "d['suspect_refs']",
   "fmt": "{}",
   "expect": "22",
-  "sha256": "7efb4be5a81b2939ff8c410f7fa7fd54863fbe6d9bd00617fd98ae26981d7f1e"
+  "sha256": "034d1e3694b1c588b7abecd28079bcdeb774fa4375e4962233cc8282d0817aa1"
  },
  {
   "id": "n22_abc",
@@ -2487,7 +2487,7 @@
   "expr": "'%d/%d/%d/%.2f'%(d['ABC']['n'],d['ABC']['errors'],d['ABC']['big_errors'],d['ABC']['S'])",
   "fmt": "{}",
   "expect": "1978/69/60/0.34",
-  "sha256": "7efb4be5a81b2939ff8c410f7fa7fd54863fbe6d9bd00617fd98ae26981d7f1e"
+  "sha256": "034d1e3694b1c588b7abecd28079bcdeb774fa4375e4962233cc8282d0817aa1"
  },
  {
   "id": "n22_st_1",
@@ -2632,12 +2632,12 @@
  {
   "id": "l5_read",
   "tex": "main.tex",
-  "text": "the excess is 1.2 points and $p=0.0001$",
-  "source": "protocols/v3_decision/lock5_analysis/lock5_summary.json",
-  "expr": "(round(100*d['read']['excess'],1),round(d['read']['p'],4))",
+  "text": "the excess is 1.4 points and $p=0.002$",
+  "source": "protocols/v3_decision/reader_check_1222/lock5_settled.json",
+  "expr": "(round(100*d['settled']['excess'],1),round(d['settled']['p'],3))",
   "fmt": "{}",
-  "expect": "(1.2, 0.0001)",
-  "sha256": "630c693247f4d1892fe626489cbf5c93c473efe2f8125430d5015416e6ffe8bb"
+  "expect": "(1.4, 0.002)",
+  "sha256": "70cd7cc0a5a817bf0a472dc5d4911d4ee0b5388cd5a532dd2d86697751b5323b"
  },
  {
   "id": "l5_marc",
@@ -2778,5 +2778,65 @@
   "fmt": "{}",
   "expect": "[False, False, True, True, True, True, True]",
   "sha256": "3581e5059303ec07c2cc0cd27919b1b822d41b894e31f27ef1524b5b2dedbc72"
+ },
+ {
+  "id": "rd_right",
+  "tex": "main.tex",
+  "text": "Of the 83, 81 are right. On 10 of the 46, GPT-4 is right after all: the grader missed its value on 3, and on 7",
+  "source": "protocols/v3_decision/reader_check_1222/lock5_settled.json",
+  "expr": "'%d/%d/%d/%d/%d/%d'%tuple(d[k] for k in('small_read','small_right','big_read','big_right','big_right_grader_miss','big_right_reference_wrong'))",
+  "fmt": "{}",
+  "expect": "83/81/46/10/3/7",
+  "sha256": "70cd7cc0a5a817bf0a472dc5d4911d4ee0b5388cd5a532dd2d86697751b5323b"
+ },
+ {
+  "id": "rd_unc",
+  "tex": "main.tex",
+  "text": "$p=0.006$ if the 3 ambiguous questions",
+  "source": "protocols/v3_decision/reader_check_1222/lock5_settled.json",
+  "expr": "'%.3f/%d'%(d['unclear_against']['p'],d['unclear'])",
+  "fmt": "{}",
+  "expect": "0.006/3",
+  "sha256": "70cd7cc0a5a817bf0a472dc5d4911d4ee0b5388cd5a532dd2d86697751b5323b"
+ },
+ {
+  "id": "rd_agree",
+  "tex": "main.tex",
+  "text": "First-pass agreement was 93.6\\% (Cohen's $\\kappa=0.83$): 57 of 59 flags, all 83 cheap answers and 36 of the 46 GPT-4 items",
+  "source": "protocols/v3_decision/reader_check_1222/agreement.json",
+  "expr": "'%.1f/%.2f/%d/%d/%d'%(d['all']['percent'],d['all']['kappa'],d['flags']['agree'],d['cheap']['agree'],d['gpt4']['agree'])",
+  "fmt": "{}",
+  "expect": "93.6/0.83/57/83/36",
+  "sha256": "1b098f4fc18194cadae43ae85718875b7cb6c8bce4d0128c5134d31c011f7d1f"
+ },
+ {
+  "id": "rd_bound",
+  "tex": "main.tex",
+  "text": "On 79 served questions both answers are graded wrong; 68 times they give the same value, and if GPT-4 were right on all of the other 11 the test would still pass ($p=0.020$)",
+  "source": "protocols/v3_decision/reader_check_1222/lock5_settled.json",
+  "expr": "'%d/%d/%d/%.3f'%(d['both_wrong'],d['both_wrong']-d['both_wrong_different'],d['both_wrong_different'],d['unread_against']['p'])",
+  "fmt": "{}",
+  "expect": "79/68/11/0.020",
+  "sha256": "70cd7cc0a5a817bf0a472dc5d4911d4ee0b5388cd5a532dd2d86697751b5323b"
+ },
+ {
+  "id": "rd_bound2",
+  "tex": "main.tex",
+  "text": "does it just miss ($p=0.026$)",
+  "source": "protocols/v3_decision/reader_check_1222/lock5_settled.json",
+  "expr": "'%.3f'%d['unread_and_unclear_against']['p']",
+  "fmt": "{}",
+  "expect": "0.026",
+  "sha256": "70cd7cc0a5a817bf0a472dc5d4911d4ee0b5388cd5a532dd2d86697751b5323b"
+ },
+ {
+  "id": "rd_body",
+  "tex": "main.tex",
+  "text": "188 flagged or decisive items of two registered runs (93.6\\% first-pass agreement)",
+  "source": "protocols/v3_decision/reader_check_1222/agreement.json",
+  "expr": "'%d/%.1f'%(d['all']['n'],d['all']['percent'])",
+  "fmt": "{}",
+  "expect": "188/93.6",
+  "sha256": "1b098f4fc18194cadae43ae85718875b7cb6c8bce4d0128c5134d31c011f7d1f"
  }
 ]

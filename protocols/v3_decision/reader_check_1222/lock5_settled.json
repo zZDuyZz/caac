@@ -1,0 +1,32 @@
+{
+ "settled": {
+  "cascade": 421,
+  "big": 319,
+  "excess": 0.013691275167785235,
+  "p": 0.0020352159879622107
+ },
+ "unclear_against": {
+  "cascade": 424,
+  "big": 316,
+  "excess": 0.014496644295302013,
+  "p": 0.005838979961710269
+ },
+ "small_right": 81,
+ "small_read": 83,
+ "big_read": 46,
+ "big_right": 10,
+ "big_right_grader_miss": 3,
+ "big_right_reference_wrong": 7,
+ "unclear": 3,
+ "level": 0.025,
+ "both_wrong": 79,
+ "both_wrong_different": 11,
+ "unread_against": {
+  "excess": 0.015167785234899329,
+  "p": 0.020145023291246365
+ },
+ "unread_and_unclear_against": {
+  "excess": 0.015973154362416107,
+  "p": 0.02588137132918811
+ }
+}

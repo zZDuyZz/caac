@@ -1,0 +1,44 @@
+{
+ "all": {
+  "n": 188,
+  "agree": 176,
+  "percent": 93.6,
+  "kappa": 0.83,
+  "settled": {
+   "right": 149,
+   "unsure": 3,
+   "wrong": 36
+  }
+ },
+ "flags": {
+  "n": 59,
+  "agree": 57,
+  "percent": 96.6,
+  "kappa": 0.59,
+  "settled": {
+   "right": 58,
+   "wrong": 1
+  }
+ },
+ "cheap": {
+  "n": 83,
+  "agree": 83,
+  "percent": 100.0,
+  "kappa": 1.0,
+  "settled": {
+   "right": 81,
+   "wrong": 2
+  }
+ },
+ "gpt4": {
+  "n": 46,
+  "agree": 36,
+  "percent": 78.3,
+  "kappa": 0.31,
+  "settled": {
+   "right": 10,
+   "unsure": 3,
+   "wrong": 33
+  }
+ }
+}
