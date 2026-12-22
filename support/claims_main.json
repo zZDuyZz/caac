@@ -97,7 +97,7 @@
   "expr": "(sum(1 for r in d for o in r['runs'] if o['verdict']=='INCONCLUSIVE' and o['Q']['V0'] is not None and o['Q']['V0']<=20000 and not (o['Q']['JS10'] is not None and o['Q']['JS10']<=20000)), sum(1 for r in d for o in r['runs'] if o['verdict']=='INCONCLUSIVE' and o['Q']['V0'] is not None and o['Q']['V0']<=20000 and not (o['Q']['JS10'] is not None and o['Q']['JS10']<=20000) and o['ext']['V0']['verdict']=='GO'))",
   "fmt": "{}",
   "expect": "(130, 62)",
-  "sha256": "c83fe20e8a96845b81a7dbabe1a58423610b057854aca595cd35baa7369207eb"
+  "sha256": "7a98432eed93daff51cdc2d8e722f5add829aca2881db34e605dc51c3008f9cf"
  },
  {
   "id": "r4_true",
@@ -117,17 +117,17 @@
   "expr": "sum(1 for r in d for o in r['runs'] if o['verdict']=='INCONCLUSIVE' and r['claim_true'])",
   "fmt": "{}",
   "expect": "318",
-  "sha256": "c83fe20e8a96845b81a7dbabe1a58423610b057854aca595cd35baa7369207eb"
+  "sha256": "7a98432eed93daff51cdc2d8e722f5add829aca2881db34e605dc51c3008f9cf"
  },
  {
   "id": "s5_prim_reach",
   "tex": "main.tex",
   "text": "4 are predicted \\emph{reachable}",
-  "source": "paper_v3/caac-paper/results/map_v3_rel/analysis.json",
-  "expr": "(d['primary']['rel_gap_with_number'],d['primary']['rel_unreachable'])",
+  "source": "gh/caac/protocols/v3_decision/s5/map_rel313.jsonl",
+  "expr": "(lambda k:(sum(bool(r['reachable']) for r in k),sum(not r['reachable'] for r in k)))([r for r in d if r['source']!='monkey' and r['tier']=='primary' and r['verdict']=='INCONCLUSIVE'])",
   "fmt": "{}",
   "expect": "(4, 18)",
-  "sha256": "4f9bd444dbd0ac036ddbbc0db3dbf85f8bf85f5366f09933666e972c9228739c"
+  "sha256": "933ee047e7ef6a1f1536a1eeab702edd3b6076a30822a4ae56150f11808c3330"
  },
  {
   "id": "m4_E1",
@@ -997,7 +997,7 @@
   "expr": "[(r['verdict'],r['naive_go'],r['n'],round(100*r['big_only_error'],1)) for r in d if r['pool']=='phi_gsm8k' and r['measure']=='tokens_params'][0]",
   "fmt": "{}",
   "expect": "('INCONCLUSIVE', True, 659, 4.6)",
-  "sha256": "7d8b3690d85af14551f202e7b1c34e5de506705cd84fbcb6373dcbca4aef7880"
+  "sha256": "be8616079eb40a2ded86721a518c3205ff4a6a50e0a831c61b53c7b122015170"
  },
  {
   "id": "sb_g1",
@@ -1007,7 +1007,7 @@
   "expr": "[(r['verdict'],r['naive_go'],r['n'],round(100*r['big_only_error'],1)) for r in d if r['pool']=='phi_gsm8k' and r['measure']=='tokens_lambda1'][0]",
   "fmt": "{}",
   "expect": "('NO-GO', False, 659, 4.6)",
-  "sha256": "7d8b3690d85af14551f202e7b1c34e5de506705cd84fbcb6373dcbca4aef7880"
+  "sha256": "be8616079eb40a2ded86721a518c3205ff4a6a50e0a831c61b53c7b122015170"
  },
  {
   "id": "sb_m39",
@@ -1017,7 +1017,7 @@
   "expr": "[(r['verdict'],r['naive_go'],r['n'],round(100*r['big_only_error'],1)) for r in d if r['pool']=='phi_math500' and r['measure']=='tokens_params'][0]",
   "fmt": "{}",
   "expect": "('INCONCLUSIVE', False, 250, 16.8)",
-  "sha256": "7d8b3690d85af14551f202e7b1c34e5de506705cd84fbcb6373dcbca4aef7880"
+  "sha256": "806f55270db0d6813800eb86c8417c1a6eda2873debaeeb6d362fb83038a9346"
  },
  {
   "id": "sb_m1",
@@ -1027,7 +1027,7 @@
   "expr": "[(r['verdict'],r['naive_go'],r['n'],round(100*r['big_only_error'],1)) for r in d if r['pool']=='phi_math500' and r['measure']=='tokens_lambda1'][0]",
   "fmt": "{}",
   "expect": "('INCONCLUSIVE', False, 250, 16.8)",
-  "sha256": "7d8b3690d85af14551f202e7b1c34e5de506705cd84fbcb6373dcbca4aef7880"
+  "sha256": "806f55270db0d6813800eb86c8417c1a6eda2873debaeeb6d362fb83038a9346"
  },
  {
   "id": "sb_a39",
@@ -1083,51 +1083,51 @@
   "id": "map_tot",
   "tex": "main.tex",
   "text": "Over 5{,}855 public configurations the point-estimate rule says GO in 1{,}270 and the audit confirms 690",
-  "source": "paper_v3/caac-paper/results/map_v3_rel/map.jsonl",
-  "expr": "(len(d),sum(r['naive_go'] in (True,'True') for r in d),sum(r['verdict']=='GO' for r in d))",
+  "source": "gh/caac/protocols/v3_decision/s5/map_rel313.jsonl",
+  "expr": "(lambda P:(len(P),sum(bool(r['naive_go']) for r in P),sum(r['verdict']=='GO' for r in P)))([r for r in d if r['source']!='monkey'])",
   "fmt": "{}",
   "expect": "(5855, 1270, 690)",
-  "sha256": "b83f60c0fa8770327870e4cfd7b51b8fdb97c28c1ee36657fdc705dac799f1d0"
+  "sha256": "933ee047e7ef6a1f1536a1eeab702edd3b6076a30822a4ae56150f11808c3330"
  },
  {
   "id": "map_tot2",
   "tex": "main.tex",
   "text": "(1{,}270 against 690 of 5{,}855)",
-  "source": "paper_v3/caac-paper/results/map_v3_rel/map.jsonl",
-  "expr": "(len(d),sum(r['naive_go'] in (True,'True') for r in d),sum(r['verdict']=='GO' for r in d))",
+  "source": "gh/caac/protocols/v3_decision/s5/map_rel313.jsonl",
+  "expr": "(lambda P:(len(P),sum(bool(r['naive_go']) for r in P),sum(r['verdict']=='GO' for r in P)))([r for r in d if r['source']!='monkey'])",
   "fmt": "{}",
   "expect": "(5855, 1270, 690)",
-  "sha256": "b83f60c0fa8770327870e4cfd7b51b8fdb97c28c1ee36657fdc705dac799f1d0"
+  "sha256": "933ee047e7ef6a1f1536a1eeab702edd3b6076a30822a4ae56150f11808c3330"
  },
  {
   "id": "t4_prim",
   "tex": "main.tex",
-  "text": "\\textbf{Relative, primary} & 64 & 6 & 22 & 36 & 12/18 & 12/32 & 4/18",
-  "source": "paper_v3/caac-paper/results/map_v3_rel/summary.json",
-  "expr": "(d['primary']['configurations'],d['primary']['a_share_go']*64,d['primary']['d_questions_needed_inconclusive']['inconclusive'],d['primary']['b_naive_go_but_audit_not'],d['primary']['b_naive_go_total'],d['primary']['c_pairs_whose_verdict_changes_with_measure'],d['primary']['c_pairs_with_several_measures'],d['primary']['d_questions_needed_inconclusive']['n'])",
+  "text": "\\textbf{Relative, primary} & 64 & 6 & 22 & 36 & 12/18 & 12/32 & 4/22",
+  "source": "gh/caac/protocols/v3_decision/s5/map_rel313.jsonl",
+  "expr": "(lambda P:(lambda k:(len(k),sum(r['verdict']=='GO' for r in k),sum(r['verdict']=='INCONCLUSIVE' for r in k),sum(r['verdict']=='NO-GO' for r in k),sum(bool(r['naive_go']) and r['verdict']!='GO' for r in k),sum(bool(r['naive_go']) for r in k),(lambda g:(sum(len(set(v))>1 for v in g if len(v)>1),sum(len(v)>1 for v in g)))([[r['verdict'] for r in v] for v in __import__('functools').reduce(lambda a,r:(a.setdefault((r['pool'],r['small'],r['big']),[]).append(r),a)[1],k,{}).values()]),sum(r['verdict']=='INCONCLUSIVE' and bool(r['reachable']) for r in k)))([r for r in P if r['tier']=='primary']))([r for r in d if r['source']!='monkey'])",
   "fmt": "{}",
-  "expect": "(64, 6.0, 22, 12, 18, 12, 32, 4)",
-  "sha256": "337007c868cb667015d7cbd26ab90bb41f6df50d339c0cbd0720da1c3a88c00b"
+  "expect": "(64, 6, 22, 36, 12, 18, (12, 32), 4)",
+  "sha256": "933ee047e7ef6a1f1536a1eeab702edd3b6076a30822a4ae56150f11808c3330"
  },
  {
   "id": "t4_sec",
   "tex": "main.tex",
-  "text": "\\textbf{Relative, secondary} & 5{,}791 & 684 & 1{,}414 & 3{,}693 & 568/1252 & 318/4{,}729 & 281/1133",
-  "source": "paper_v3/caac-paper/results/map_v3_rel/summary.json",
-  "expr": "(d['secondary']['configurations'],d['secondary']['verdicts']['GO'],d['secondary']['verdicts']['INCONCLUSIVE'],d['secondary']['verdicts']['NO-GO'],d['secondary']['b_naive_go_but_audit_not'],d['secondary']['b_naive_go_total'],d['secondary']['c_pairs_whose_verdict_changes_with_measure'],d['secondary']['c_pairs_with_several_measures'],d['secondary']['d_questions_needed_inconclusive']['n'],d['secondary']['d_questions_needed_inconclusive']['unreachable_with_these_candidates'])",
+  "text": "\\textbf{Relative, secondary} & 5{,}791 & 684 & 1{,}414 & 3{,}693 & 568/1{,}252 & 318/993 & 281/1{,}414",
+  "source": "gh/caac/protocols/v3_decision/s5/map_rel313.jsonl",
+  "expr": "(lambda P:(lambda k:(len(k),sum(r['verdict']=='GO' for r in k),sum(r['verdict']=='INCONCLUSIVE' for r in k),sum(r['verdict']=='NO-GO' for r in k),sum(bool(r['naive_go']) and r['verdict']!='GO' for r in k),sum(bool(r['naive_go']) for r in k),(lambda g:(sum(len(set(v))>1 for v in g if len(v)>1),sum(len(v)>1 for v in g)))([[r['verdict'] for r in v] for v in __import__('functools').reduce(lambda a,r:(a.setdefault((r['pool'],r['small'],r['big']),[]).append(r),a)[1],k,{}).values()]),sum(r['verdict']=='INCONCLUSIVE' and bool(r['reachable']) for r in k)))([r for r in P if r['tier']=='secondary']))([r for r in d if r['source']!='monkey'])",
   "fmt": "{}",
-  "expect": "(5791, 684, 1414, 3693, 568, 1252, 318, 4729, 281, 1133)",
-  "sha256": "337007c868cb667015d7cbd26ab90bb41f6df50d339c0cbd0720da1c3a88c00b"
+  "expect": "(5791, 684, 1414, 3693, 568, 1252, (318, 993), 281)",
+  "sha256": "933ee047e7ef6a1f1536a1eeab702edd3b6076a30822a4ae56150f11808c3330"
  },
  {
   "id": "map_med",
   "tex": "main.tex",
   "text": "at a median of 2{,}350 questions",
-  "source": "paper_v3/caac-paper/results/map_v3_rel/summary.json",
-  "expr": "d['primary']['d_questions_needed_inconclusive']['median']",
+  "source": "gh/caac/protocols/v3_decision/s5/map_rel313.jsonl",
+  "expr": "float(__import__('statistics').median([r['questions_needed'] for r in d if r['source']!='monkey' and r['tier']=='primary' and r['verdict']=='INCONCLUSIVE' and r['reachable']]))",
   "fmt": "{}",
   "expect": "2350.0",
-  "sha256": "337007c868cb667015d7cbd26ab90bb41f6df50d339c0cbd0720da1c3a88c00b"
+  "sha256": "933ee047e7ef6a1f1536a1eeab702edd3b6076a30822a4ae56150f11808c3330"
  },
  {
   "id": "abs_prim_go",
@@ -1152,7 +1152,7 @@
  {
   "id": "ab_g6",
   "tex": "main.tex",
-  "text": "In bootstrap worlds with known truth, none of 272 GO and 1{,}905 NO-GO verdicts was wrong",
+  "text": "every one of the 272 GO and 1{,}905 NO-GO verdicts was right",
   "source": "cpu1130/g6/g6_summary.json",
   "expr": "(d['both']['GO'],d['both']['NO-GO'],d['both']['wrong_go'],d['both']['wrong_nogo'])",
   "fmt": "{}",
@@ -1172,7 +1172,7 @@
  {
   "id": "ab_m4",
   "tex": "main.tex",
-  "text": "1 of 4{,}842 GO runs clearly violated the claim",
+  "text": "Of 4{,}842 GO runs",
   "source": "m4/m4_summary_v313.json",
   "expr": "(d['all']['E3_GO_clear_violation']['num'],d['all']['E3_GO_clear_violation']['den'])",
   "fmt": "{}",
@@ -1287,22 +1287,22 @@
   "expr": "(sum(d[k]['n'] for k in ('relative|primary','relative|secondary','absolute|primary','absolute|secondary')),sum(d[k]['GO_but_S_below_0.20']+d[k]['S_ge_0.20_not_GO'] for k in ('relative|primary','relative|secondary','absolute|primary','absolute|secondary')))",
   "fmt": "{}",
   "expect": "(12062, 0)",
-  "sha256": "234b463020bea12964b4d9c58223d42fa0b1df71eee3092e507dd63315b0147b"
+  "sha256": "485fdd26978d009978b0dad9e4114fad571b41b8dc54a912685ab95b8a185866"
  },
  {
   "id": "qwen_main_nogo",
   "tex": "main.tex",
-  "text": "Qwen3.5-2B to 9B gives NO-GO in all four configurations",
+  "text": "The relative claim is NO-GO in all four configurations",
   "source": "paper_v3/caac-paper/results/qwen/summary_rel.json",
   "expr": "(d['primary']['verdicts'].get('GO',0),d['primary']['verdicts']['NO-GO'])",
   "fmt": "{}",
   "expect": "(0, 4)",
-  "sha256": "b21decd564357da603a0ba26ab78b9150489703fa82c13c5dc07b0827443ce90"
+  "sha256": "65331dc8f4a293590aca84a0b9e10c4d8979b41ed70066dd40e342c1d2dd175f"
  },
  {
   "id": "phi_main_verdicts",
   "tex": "main.tex",
-  "text": "Phi-4-mini to phi-4 gives 0 GO, 1 NO-GO and 5 INCONCLUSIVE in six",
+  "text": "0 GO, 1 NO-GO and 5 INCONCLUSIVE",
   "source": "sb1/map.jsonl",
   "expr": "(sum(r['verdict']=='GO' for r in d),sum(r['verdict']=='NO-GO' for r in d),sum(r['verdict']=='INCONCLUSIVE' for r in d),len(d))",
   "fmt": "{}",
@@ -1423,41 +1423,31 @@
   "id": "big31_a",
   "tex": "main.tex",
   "text": "the large model alone errs above $\\alpha=0.10$ in 31 of 32 primary pairs",
-  "source": "paper_v3/caac-paper/results/map_v3_rel/map.jsonl",
-  "expr": "(len({(r['pool'],r['small'],r['big']) for r in d if r['tier']=='primary' and r['big_only_error']>0.10}),len({(r['pool'],r['small'],r['big']) for r in d if r['tier']=='primary'}))",
+  "source": "gh/caac/protocols/v3_decision/s5/map_rel313.jsonl",
+  "expr": "(lambda k:(len({(r['pool'],r['small'],r['big']) for r in k if r['big_only_error']>0.1}),len({(r['pool'],r['small'],r['big']) for r in k})))([r for r in d if r['source']!='monkey' and r['tier']=='primary'])",
   "fmt": "{}",
   "expect": "(31, 32)",
-  "sha256": "b83f60c0fa8770327870e4cfd7b51b8fdb97c28c1ee36657fdc705dac799f1d0"
+  "sha256": "933ee047e7ef6a1f1536a1eeab702edd3b6076a30822a4ae56150f11808c3330"
  },
  {
   "id": "big31_b",
   "tex": "main.tex",
   "text": "because the large model alone errs above $\\alpha=0.10$ in 31 of 32 pairs",
-  "source": "paper_v3/caac-paper/results/map_v3_rel/map.jsonl",
-  "expr": "(len({(r['pool'],r['small'],r['big']) for r in d if r['tier']=='primary' and r['big_only_error']>0.10}),len({(r['pool'],r['small'],r['big']) for r in d if r['tier']=='primary'}))",
+  "source": "gh/caac/protocols/v3_decision/s5/map_rel313.jsonl",
+  "expr": "(lambda k:(len({(r['pool'],r['small'],r['big']) for r in k if r['big_only_error']>0.1}),len({(r['pool'],r['small'],r['big']) for r in k})))([r for r in d if r['source']!='monkey' and r['tier']=='primary'])",
   "fmt": "{}",
   "expect": "(31, 32)",
-  "sha256": "b83f60c0fa8770327870e4cfd7b51b8fdb97c28c1ee36657fdc705dac799f1d0"
- },
- {
-  "id": "sens_range",
-  "tex": "main.tex",
-  "text": "Over the declared grid of $\\varepsilon$ and $s$ the primary GO count runs from 2 to 15",
-  "source": "paper_v3/caac-paper/results/map_v3_rel/summary.json",
-  "expr": "(min(v['GO'] for v in d['primary']['sensitivity'].values()),max(v['GO'] for v in d['primary']['sensitivity'].values()))",
-  "fmt": "{}",
-  "expect": "(2, 15)",
-  "sha256": "337007c868cb667015d7cbd26ab90bb41f6df50d339c0cbd0720da1c3a88c00b"
+  "sha256": "933ee047e7ef6a1f1536a1eeab702edd3b6076a30822a4ae56150f11808c3330"
  },
  {
   "id": "cost_changes",
   "tex": "main.tex",
-  "text": "The cost measure changes the verdict in 12 of 32 primary pairs and 318 of 4{,}729 secondary ones",
-  "source": "paper_v3/caac-paper/results/map_v3_rel/summary.json",
-  "expr": "(d['primary']['c_pairs_whose_verdict_changes_with_measure'],d['primary']['c_pairs_with_several_measures'],d['secondary']['c_pairs_whose_verdict_changes_with_measure'],d['secondary']['c_pairs_with_several_measures'])",
+  "text": "12 of 32 primary and 318 of 993 secondary pairs",
+  "source": "gh/caac/protocols/v3_decision/s5/map_rel313.jsonl",
+  "expr": "(lambda P:(lambda k:(len(k),sum(r['verdict']=='GO' for r in k),sum(r['verdict']=='INCONCLUSIVE' for r in k),sum(r['verdict']=='NO-GO' for r in k),sum(bool(r['naive_go']) and r['verdict']!='GO' for r in k),sum(bool(r['naive_go']) for r in k),(lambda g:(sum(len(set(v))>1 for v in g if len(v)>1),sum(len(v)>1 for v in g)))([[r['verdict'] for r in v] for v in __import__('functools').reduce(lambda a,r:(a.setdefault((r['pool'],r['small'],r['big']),[]).append(r),a)[1],k,{}).values()]),sum(r['verdict']=='INCONCLUSIVE' and bool(r['reachable']) for r in k)))([r for r in P if r['tier']=='secondary']))([r for r in d if r['source']!='monkey'])",
   "fmt": "{}",
-  "expect": "(12, 32, 318, 4729)",
-  "sha256": "337007c868cb667015d7cbd26ab90bb41f6df50d339c0cbd0720da1c3a88c00b"
+  "expect": "(5791, 684, 1414, 3693, 568, 1252, (318, 993), 281)",
+  "sha256": "933ee047e7ef6a1f1536a1eeab702edd3b6076a30822a4ae56150f11808c3330"
  },
  {
   "id": "sstar_range",
@@ -1552,7 +1542,7 @@
  {
   "id": "w_need3",
   "tex": "main.tex",
-  "text": "it asks for about 36{,}000",
+  "text": "Its deliberately cautious plan asks for about 36{,}000",
   "source": "sb1/reports/phi_gsm8k__Phi-4-mini-instruct__Phi-4__tokens_params.json",
   "expr": "d['R4_break_even']['certification']['questions_needed']",
   "fmt": "{}",
@@ -1737,7 +1727,7 @@
   "expr": "'%d to %d'%(round(100*sum(r['w2']['250']['clt_bonf'][0] for r in d)/(200*len(d))),round(100*sum(r['w2']['1000']['clt_bonf'][0] for r in d)/(200*len(d))))",
   "fmt": "{}",
   "expect": "9 to 14",
-  "sha256": "608b88d9a9d13fcbd7a801d4ade5bb4e4bbf724d3723893e11adb58226c02401"
+  "sha256": "cd4ac54ff55936f408b8cbc714e104a347c62b7c99d4c156e0a13a0f4d5aa959"
  },
  {
   "id": "clt_arc",
@@ -1777,7 +1767,7 @@
   "expr": "(int(100*d['W2']['500']['clt_bonf|power']['rate']+0.5),)",
   "fmt": "{}",
   "expect": "(57,)",
-  "sha256": "ba3f2286ec006108051444709cdb7d6271d3005e9b93f3989b55dd7e4e9b18e6"
+  "sha256": "fe6c08282c37e355548651af8ee5febbcfe73a5d79421767d05f5958da8d4f8f"
  },
  {
   "id": "arc_noletter",
@@ -1822,7 +1812,7 @@
  {
   "id": "w_need4",
   "tex": "main.tex",
-  "text": "The quality claim for GSM8K would need about 36{,}000 questions",
+  "text": "needs about 36{,}000 questions at",
   "source": "sb1/reports/phi_gsm8k__Phi-4-mini-instruct__Phi-4__tokens_params.json",
   "expr": "d['R4_break_even']['certification']['questions_needed']",
   "fmt": "{}",
@@ -1830,353 +1820,883 @@
   "sha256": "c1e2633cf0a7bebd8bd89595d1760e59afdfefb09a17cbea224553419639a964"
  },
  {
-  "id": "gr_764",
+  "id": "l4_sstar",
   "tex": "main.tex",
-  "text": "every distinct pair of gold and extracted answer that Math-Verify judged wrong (764 pairs, plus 108 near-equal numeric pairs) and the 155 accepted pairs that differ in value, unit or format",
-  "source": "send/grader_reading_tallies.json",
-  "expr": "(d['studyb']['wrong_pairs_not_both_plain_numbers'],d['studyb']['near_equal_numeric_pairs'],d['studyb']['accepted_pairs_differing_in_value_unit_or_format'])",
-  "fmt": "{}",
-  "expect": "(764, 108, 155)",
-  "sha256": "793ec54c2d6644d12fbb6ee81874653a8d00f8f7bf56c598fb2f1f6609ea4798"
+  "text": "$S^\\ast=32\\%$. At $\\lambda=1$",
+  "source": "ver/l4out_full/reports/phi_gsm8k__Phi-4-mini-instruct__Phi-4__tokens_params.json",
+  "expr": "d['R1_verdict']['certified_saving']['value']*100",
+  "fmt": "{:.0f}",
+  "expect": "32",
+  "sha256": "213124b9286d2815d64eea281d0bd7cdfecd23b95feccd9dd6036be06488c989"
  },
  {
-  "id": "gr_764b",
+  "id": "l4_abs",
   "tex": "main.tex",
-  "text": "That is 764 pairs, plus 108 near-equal numeric pairs and the 155 accepted pairs that differ in value, unit or format",
-  "source": "send/grader_reading_tallies.json",
-  "expr": "(d['studyb']['wrong_pairs_not_both_plain_numbers'],d['studyb']['near_equal_numeric_pairs'],d['studyb']['accepted_pairs_differing_in_value_unit_or_format'])",
-  "fmt": "{}",
-  "expect": "(764, 108, 155)",
-  "sha256": "793ec54c2d6644d12fbb6ee81874653a8d00f8f7bf56c598fb2f1f6609ea4798"
+  "text": "returned GO with a certified saving of 32\\%",
+  "source": "ver/l4out_full/reports/phi_gsm8k__Phi-4-mini-instruct__Phi-4__tokens_params.json",
+  "expr": "d['R1_verdict']['certified_saving']['value']*100",
+  "fmt": "{:.0f}",
+  "expect": "32",
+  "sha256": "213124b9286d2815d64eea281d0bd7cdfecd23b95feccd9dd6036be06488c989"
  },
  {
-  "id": "gr_3431",
+  "id": "l4_verdict",
   "tex": "main.tex",
-  "text": "rated 3{,}431 distinct Qwen pairs",
-  "source": "send/grader_reading_tallies.json",
-  "expr": "d['judges']['unique_pairs']",
+  "text": "The audit says GO with the H1 policy",
+  "source": "ver/l4out_full/reports/phi_gsm8k__Phi-4-mini-instruct__Phi-4__tokens_params.json",
+  "expr": "(d['R1_verdict']['verdict'], d['R4_break_even']['certification']['questions_available'])",
   "fmt": "{}",
-  "expect": "3431",
-  "sha256": "793ec54c2d6644d12fbb6ee81874653a8d00f8f7bf56c598fb2f1f6609ea4798"
+  "expect": "('GO', 2000)",
+  "sha256": "213124b9286d2815d64eea281d0bd7cdfecd23b95feccd9dd6036be06488c989"
  },
  {
-  "id": "gr_89",
+  "id": "l4_errs",
   "tex": "main.tex",
-  "text": "Of the 89 pairs where their majority differs from Math-Verify, 12 show Math-Verify too strict, 1 too lenient, 32 concern a unit, a percent sign or a dropped base subscript that Math-Verify accepts by design, and 44 are judge errors",
-  "source": "send/grader_reading_tallies.json",
-  "expr": "(d['judges']['A_grader_equivalent_judge_not']['total']+d['judges']['B_grader_not_judge_equivalent']['total'],d['judges']['B_grader_not_judge_equivalent']['grader_too_strict'],d['judges']['A_grader_equivalent_judge_not']['grader_too_lenient'],d['judges']['A_grader_equivalent_judge_not']['unit_or_percent']+d['judges']['A_grader_equivalent_judge_not']['base_subscript'],d['judges']['A_grader_equivalent_judge_not']['judge_wrong_answers_equal']+d['judges']['A_grader_equivalent_judge_not']['ordinal_12']+d['judges']['B_grader_not_judge_equivalent']['judge_wrong'])",
+  "text": "it errs on 96 questions and phi-4 on 87",
+  "source": "ver/l4out_full/reports/phi_gsm8k__Phi-4-mini-instruct__Phi-4__tokens_params.json",
+  "expr": "(d['R2_estimates']['errors'], round(d['R1_verdict']['big_only_error']*2000))",
   "fmt": "{}",
-  "expect": "(89, 12, 1, 32, 44)",
-  "sha256": "793ec54c2d6644d12fbb6ee81874653a8d00f8f7bf56c598fb2f1f6609ea4798"
+  "expect": "(96, 87)",
+  "sha256": "213124b9286d2815d64eea281d0bd7cdfecd23b95feccd9dd6036be06488c989"
  },
  {
-  "id": "gr_89b",
+  "id": "l4_sav",
   "tex": "main.tex",
-  "text": "of the 89 pairs where their majority differs from Math-Verify, 44 are judge errors, 13 grader errors and 32 unit or base differences it accepts by design",
-  "source": "send/grader_reading_tallies.json",
-  "expr": "((d['judges']['A_grader_equivalent_judge_not']['total']+d['judges']['B_grader_not_judge_equivalent']['total'],d['judges']['B_grader_not_judge_equivalent']['grader_too_strict'],d['judges']['A_grader_equivalent_judge_not']['grader_too_lenient'],d['judges']['A_grader_equivalent_judge_not']['unit_or_percent']+d['judges']['A_grader_equivalent_judge_not']['base_subscript'],d['judges']['A_grader_equivalent_judge_not']['judge_wrong_answers_equal']+d['judges']['A_grader_equivalent_judge_not']['ordinal_12']+d['judges']['B_grader_not_judge_equivalent']['judge_wrong'])[0],(d['judges']['A_grader_equivalent_judge_not']['total']+d['judges']['B_grader_not_judge_equivalent']['total'],d['judges']['B_grader_not_judge_equivalent']['grader_too_strict'],d['judges']['A_grader_equivalent_judge_not']['grader_too_lenient'],d['judges']['A_grader_equivalent_judge_not']['unit_or_percent']+d['judges']['A_grader_equivalent_judge_not']['base_subscript'],d['judges']['A_grader_equivalent_judge_not']['judge_wrong_answers_equal']+d['judges']['A_grader_equivalent_judge_not']['ordinal_12']+d['judges']['B_grader_not_judge_equivalent']['judge_wrong'])[4],(d['judges']['A_grader_equivalent_judge_not']['total']+d['judges']['B_grader_not_judge_equivalent']['total'],d['judges']['B_grader_not_judge_equivalent']['grader_too_strict'],d['judges']['A_grader_equivalent_judge_not']['grader_too_lenient'],d['judges']['A_grader_equivalent_judge_not']['unit_or_percent']+d['judges']['A_grader_equivalent_judge_not']['base_subscript'],d['judges']['A_grader_equivalent_judge_not']['judge_wrong_answers_equal']+d['judges']['A_grader_equivalent_judge_not']['ordinal_12']+d['judges']['B_grader_not_judge_equivalent']['judge_wrong'])[1]+(d['judges']['A_grader_equivalent_judge_not']['total']+d['judges']['B_grader_not_judge_equivalent']['total'],d['judges']['B_grader_not_judge_equivalent']['grader_too_strict'],d['judges']['A_grader_equivalent_judge_not']['grader_too_lenient'],d['judges']['A_grader_equivalent_judge_not']['unit_or_percent']+d['judges']['A_grader_equivalent_judge_not']['base_subscript'],d['judges']['A_grader_equivalent_judge_not']['judge_wrong_answers_equal']+d['judges']['A_grader_equivalent_judge_not']['ordinal_12']+d['judges']['B_grader_not_judge_equivalent']['judge_wrong'])[2],(d['judges']['A_grader_equivalent_judge_not']['total']+d['judges']['B_grader_not_judge_equivalent']['total'],d['judges']['B_grader_not_judge_equivalent']['grader_too_strict'],d['judges']['A_grader_equivalent_judge_not']['grader_too_lenient'],d['judges']['A_grader_equivalent_judge_not']['unit_or_percent']+d['judges']['A_grader_equivalent_judge_not']['base_subscript'],d['judges']['A_grader_equivalent_judge_not']['judge_wrong_answers_equal']+d['judges']['A_grader_equivalent_judge_not']['ordinal_12']+d['judges']['B_grader_not_judge_equivalent']['judge_wrong'])[3])",
-  "fmt": "{}",
-  "expect": "(89, 44, 13, 32)",
-  "sha256": "793ec54c2d6644d12fbb6ee81874653a8d00f8f7bf56c598fb2f1f6609ea4798"
+  "text": "the saving is 38\\%",
+  "source": "ver/l4out_full/reports/phi_gsm8k__Phi-4-mini-instruct__Phi-4__tokens_params.json",
+  "expr": "round(d['R2_estimates']['saving']*100)",
+  "fmt": "{:.0f}",
+  "expect": "38",
+  "sha256": "213124b9286d2815d64eea281d0bd7cdfecd23b95feccd9dd6036be06488c989"
  },
  {
-  "id": "gr_47",
+  "id": "l4_lam1",
   "tex": "main.tex",
-  "text": "A judge that reads the full solution disagreed with Math-Verify on 47 of 400 sampled generations; 44 were judge errors, 2 grader errors and 1 could not be settled",
-  "source": "send/grader_reading_tallies.json",
-  "expr": "tuple(d['judges']['full_solution_judge'][k] for k in ('disagreements','samples','judge_errors','grader_errors','unsettled'))",
+  "text": "At $\\lambda=1$ it is NO-GO",
+  "source": "ver/l4out_full/reports/phi_gsm8k__Phi-4-mini-instruct__Phi-4__tokens_lambda1.json",
+  "expr": "d['R1_verdict']['verdict']",
   "fmt": "{}",
-  "expect": "(47, 400, 44, 2, 1)",
-  "sha256": "793ec54c2d6644d12fbb6ee81874653a8d00f8f7bf56c598fb2f1f6609ea4798"
+  "expect": "NO-GO",
+  "sha256": "0f3552765dad74f55cb726778b9c273d000580cc6e1574552a968c2458e16c01"
  },
  {
-  "id": "floors_135",
+  "id": "l4_n250",
   "tex": "main.tex",
-  "text": "needs at least 135 questions for one policy and 321 for $|\\Pi|=30$ at $\\varepsilon=0.02$",
-  "source": "send/floors.json",
-  "expr": "(d['fixed_n']['1'],d['fixed_n']['30'])",
+  "text": "INCONCLUSIVE at $n=250$",
+  "source": "ver/l4out_250/reports/phi_gsm8k__Phi-4-mini-instruct__Phi-4__tokens_params.json",
+  "expr": "d['R1_verdict']['verdict']",
   "fmt": "{}",
-  "expect": "(135, 321)",
-  "sha256": "0e9684018b436c9b814a10eeb46d1cf6e00679bd07304f6c81958a0ee6f280ed"
+  "expect": "INCONCLUSIVE",
+  "sha256": "c4e4aaa4861b9aea008eeab5627cb8b05112d1e3e8db838ac4bbb607b71741f1"
  },
  {
-  "id": "net_018",
+  "id": "l4_n250need",
   "tex": "main.tex",
-  "text": "The net effect on accuracy is at most 0.18 points, ten times below $\\varepsilon$. The same reading",
-  "source": "corr_phi/corrections.json",
-  "expr": "'%.2f'%max(100*(sum(v for k,v in d[f].items() if k.startswith('strict'))-sum(v for k,v in d[f].items() if k.startswith('lenient')))/(11871 if f.startswith('gsm8k') else 4500) for f in d)",
+  "text": "(the planning estimate was 1{,}100 questions)",
+  "source": "ver/l4out_250/reports/phi_gsm8k__Phi-4-mini-instruct__Phi-4__tokens_params.json",
+  "expr": "d['R4_break_even']['certification']['questions_needed']",
   "fmt": "{}",
-  "expect": "0.18",
-  "sha256": "e575774fe06de11f70f89eaa71ef31a392428ff20d0c0ed2bae17dfd4a13310a"
+  "expect": "1100",
+  "sha256": "c4e4aaa4861b9aea008eeab5627cb8b05112d1e3e8db838ac4bbb607b71741f1"
  },
  {
-  "id": "net_018b",
+  "id": "l4_n500",
   "tex": "main.tex",
-  "text": "The net effect on accuracy is at most 0.18 points, ten times below $\\varepsilon$, with errors in both directions",
-  "source": "corr_phi/corrections.json",
-  "expr": "'%.2f'%max(100*(sum(v for k,v in d[f].items() if k.startswith('strict'))-sum(v for k,v in d[f].items() if k.startswith('lenient')))/(11871 if f.startswith('gsm8k') else 4500) for f in d)",
+  "text": "GO at 500 ($S^\\ast=24\\%$)",
+  "source": "ver/l4out_500/reports/phi_gsm8k__Phi-4-mini-instruct__Phi-4__tokens_params.json",
+  "expr": "(d['R1_verdict']['verdict'], round(d['R1_verdict']['certified_saving']['value']*100))",
   "fmt": "{}",
-  "expect": "0.18",
-  "sha256": "e575774fe06de11f70f89eaa71ef31a392428ff20d0c0ed2bae17dfd4a13310a"
+  "expect": "('GO', 24)",
+  "sha256": "9ff94cc832235bc52e2af030cd61c99b7f88cd9f09c20ea347bdc1435f238fbc"
  },
  {
-  "id": "math_nosave",
+  "id": "l4_n1000",
   "tex": "main.tex",
-  "text": "no candidate within two points of phi-4 saves 20\\%",
-  "source": "sb1/reports/phi_math500__Phi-4-mini-instruct__Phi-4__tokens_params.json",
-  "expr": "(sum(1 for p in d['R2_estimates']['all_policies'] if p['delta_hat']<=0.02),max(p['saving'] for p in d['R2_estimates']['all_policies'] if p['delta_hat']<=0.02)<0.20)",
+  "text": "1{,}000 (30\\%)",
+  "source": "ver/l4out_1000/reports/phi_gsm8k__Phi-4-mini-instruct__Phi-4__tokens_params.json",
+  "expr": "round(d['R1_verdict']['certified_saving']['value']*100)",
   "fmt": "{}",
-  "expect": "(21, True)",
-  "sha256": "72caac565419b62f397330d0ed8c0f942c4c990b8d25913db1812d366ca2184a"
+  "expect": "30",
+  "sha256": "a18fb45e620f59bbb24d772778ad11dc0a843339e8a9947df61c3179cfd405a1"
  },
  {
-  "id": "math_nosave1",
+  "id": "l4_n2000",
   "tex": "main.tex",
-  "text": "no candidate within two points of phi-4 saves 20\\%",
-  "source": "sb1/reports/phi_math500__Phi-4-mini-instruct__Phi-4__tokens_lambda1.json",
-  "expr": "(sum(1 for p in d['R2_estimates']['all_policies'] if p['delta_hat']<=0.02),max(p['saving'] for p in d['R2_estimates']['all_policies'] if p['delta_hat']<=0.02)<0.20)",
+  "text": "2{,}000 (32\\%)",
+  "source": "ver/l4out_full/reports/phi_gsm8k__Phi-4-mini-instruct__Phi-4__tokens_params.json",
+  "expr": "round(d['R1_verdict']['certified_saving']['value']*100)",
   "fmt": "{}",
-  "expect": "(21, True)",
-  "sha256": "2ca53a71e780055115a011a4b475883ad15463a62dc24caf3279d4d8729303f4"
+  "expect": "32",
+  "sha256": "213124b9286d2815d64eea281d0bd7cdfecd23b95feccd9dd6036be06488c989"
  },
  {
-  "id": "math_floor",
+  "id": "marc_w1_clt_bonf",
   "tex": "main.tex",
-  "text": "At $n=250$ the pool is also below the sample floor",
-  "source": "sb1/reports/phi_math500__Phi-4-mini-instruct__Phi-4__tokens_params.json",
-  "expr": "(d['R4_break_even']['minimum_questions_zero_errors']>250,)",
+  "text": "CLT + Bonf. & 0.037 & 0 & 0.164",
+  "source": "marc/marc_w1_300.json",
+  "expr": "'CLT + Bonf. & %.3f & %d & %.3f' % (max(c['clt_bonf']['false_go']/c['reps'] for c in d['cells']), sum(1 for c in d['cells'] if c['clt_bonf']['false_go']/c['reps']>0.10), sum(c['clt_bonf']['power'] for c in d['cells'] if c['claim_true'])/sum(c['reps'] for c in d['cells'] if c['claim_true']))",
   "fmt": "{}",
-  "expect": "(True,)",
-  "sha256": "72caac565419b62f397330d0ed8c0f942c4c990b8d25913db1812d366ca2184a"
+  "expect": "CLT + Bonf. & 0.037 & 0 & 0.164",
+  "sha256": "89c606f73a3a1ed561a530e4b172fc0d9e6e049d4c227fd2dd499cc8732b5e60"
  },
  {
-  "id": "naive_two",
+  "id": "marc_w1_marc_p0",
   "tex": "main.tex",
-  "text": "The point-estimate rule says GO in two, GSM8K and ARC at $\\lambda=3.9$",
-  "source": "sb1/map.jsonl",
-  "expr": "(sum(bool(r['naive_go']) for r in d),sorted(r['pool'] for r in d if r['naive_go'] and r['measure']=='tokens_params'))",
+  "text": "MARC-P, buffer 0 & 0.793 & 14 & 0.419",
+  "source": "marc/marc_w1_300.json",
+  "expr": "'MARC-P, buffer 0 & %.3f & %d & %.3f' % (max(c['marc_p0']['false_go']/c['reps'] for c in d['cells']), sum(1 for c in d['cells'] if c['marc_p0']['false_go']/c['reps']>0.10), sum(c['marc_p0']['power'] for c in d['cells'] if c['claim_true'])/sum(c['reps'] for c in d['cells'] if c['claim_true']))",
   "fmt": "{}",
-  "expect": "(2, ['phi_arc_challenge', 'phi_gsm8k'])",
-  "sha256": "7d8b3690d85af14551f202e7b1c34e5de506705cd84fbcb6373dcbca4aef7880"
+  "expect": "MARC-P, buffer 0 & 0.793 & 14 & 0.419",
+  "sha256": "89c606f73a3a1ed561a530e4b172fc0d9e6e049d4c227fd2dd499cc8732b5e60"
  },
  {
-  "id": "sstar_26",
+  "id": "marc_w1_marc_p1",
   "tex": "main.tex",
-  "text": "($s=0.10$ and $0.20$; $S^\\ast=26\\%$)",
-  "source": "sb1/reports/sensitivity/phi_gsm8k__Phi-4-mini-instruct__Phi-4__tokens_params__e0.05_s0.2.json",
-  "expr": "round(100*d['R1_verdict']['certified_saving']['value'])",
+  "text": "MARC-P, buffer 0.01 & 0.370 & 4 & 0.155",
+  "source": "marc/marc_w1_300.json",
+  "expr": "'MARC-P, buffer 0.01 & %.3f & %d & %.3f' % (max(c['marc_p1']['false_go']/c['reps'] for c in d['cells']), sum(1 for c in d['cells'] if c['marc_p1']['false_go']/c['reps']>0.10), sum(c['marc_p1']['power'] for c in d['cells'] if c['claim_true'])/sum(c['reps'] for c in d['cells'] if c['claim_true']))",
   "fmt": "{}",
-  "expect": "26",
+  "expect": "MARC-P, buffer 0.01 & 0.370 & 4 & 0.155",
+  "sha256": "89c606f73a3a1ed561a530e4b172fc0d9e6e049d4c227fd2dd499cc8732b5e60"
+ },
+ {
+  "id": "marc_w1_marc_s0",
+  "tex": "main.tex",
+  "text": "MARC-S & 0.013 & 0 & 0.047",
+  "source": "marc/marc_w1_300.json",
+  "expr": "'MARC-S & %.3f & %d & %.3f' % (max(c['marc_s0']['false_go']/c['reps'] for c in d['cells']), sum(1 for c in d['cells'] if c['marc_s0']['false_go']/c['reps']>0.10), sum(c['marc_s0']['power'] for c in d['cells'] if c['claim_true'])/sum(c['reps'] for c in d['cells'] if c['claim_true']))",
+  "fmt": "{}",
+  "expect": "MARC-S & 0.013 & 0 & 0.047",
+  "sha256": "89c606f73a3a1ed561a530e4b172fc0d9e6e049d4c227fd2dd499cc8732b5e60"
+ },
+ {
+  "id": "marc_w2_clt_bonf",
+  "tex": "main.tex",
+  "text": "& 0.065 & 0 & .42/.55",
+  "source": "marc/marc_w2_200.jsonl",
+  "expr": "'& %.3f & %s' % (max(r['cells'][n]['clt_bonf'][1] for r in d for n in ('250','500'))/200, '/'.join(('%.2f' % (sum(r['cells'][n]['clt_bonf'][2] for r in d)/30000)).lstrip('0') for n in ('250','500')))",
+  "fmt": "{}",
+  "expect": "& 0.065 & .42/.55",
+  "sha256": "f25e9a2f9c1c5d0317e4d03aceb800df957b1dc4a6f090a45b3478e66e406807"
+ },
+ {
+  "id": "marc_w2_marc_p0",
+  "tex": "main.tex",
+  "text": "& 0.155 & 1 & .62/.71",
+  "source": "marc/marc_w2_200.jsonl",
+  "expr": "'& %.3f & %s' % (max(r['cells'][n]['marc_p0'][1] for r in d for n in ('250','500'))/200, '/'.join(('%.2f' % (sum(r['cells'][n]['marc_p0'][2] for r in d)/30000)).lstrip('0') for n in ('250','500')))",
+  "fmt": "{}",
+  "expect": "& 0.155 & .62/.71",
+  "sha256": "f25e9a2f9c1c5d0317e4d03aceb800df957b1dc4a6f090a45b3478e66e406807"
+ },
+ {
+  "id": "marc_w2_marc_p1",
+  "tex": "main.tex",
+  "text": "& 0.100 & 0 & .52/.61",
+  "source": "marc/marc_w2_200.jsonl",
+  "expr": "'& %.3f & %s' % (max(r['cells'][n]['marc_p1'][1] for r in d for n in ('250','500'))/200, '/'.join(('%.2f' % (sum(r['cells'][n]['marc_p1'][2] for r in d)/30000)).lstrip('0') for n in ('250','500')))",
+  "fmt": "{}",
+  "expect": "& 0.100 & .52/.61",
+  "sha256": "f25e9a2f9c1c5d0317e4d03aceb800df957b1dc4a6f090a45b3478e66e406807"
+ },
+ {
+  "id": "marc_w2_marc_s0",
+  "tex": "main.tex",
+  "text": "& 0.105 & 0 & .40/.48",
+  "source": "marc/marc_w2_200.jsonl",
+  "expr": "'& %.3f & %s' % (max(r['cells'][n]['marc_s0'][1] for r in d for n in ('250','500'))/200, '/'.join(('%.2f' % (sum(r['cells'][n]['marc_s0'][2] for r in d)/30000)).lstrip('0') for n in ('250','500')))",
+  "fmt": "{}",
+  "expect": "& 0.105 & .40/.48",
+  "sha256": "f25e9a2f9c1c5d0317e4d03aceb800df957b1dc4a6f090a45b3478e66e406807"
+ },
+ {
+  "id": "marc_w2_F2",
+  "tex": "main.tex",
+  "text": "& 0.030 & 0 & .32/.45",
+  "source": "marc/marc_w2b_200.jsonl",
+  "expr": "'& %.3f & %s' % (max(r['cells'][n]['F2'][1] for r in d for n in ('250','500'))/200, '/'.join(('%.2f' % (sum(r['cells'][n]['F2'][2] for r in d)/30000)).lstrip('0') for n in ('250','500')))",
+  "fmt": "{}",
+  "expect": "& 0.030 & .32/.45",
+  "sha256": "ee0bd399c45725f1fdf0af707fa68b6d44d02435a965d553e08950ca5b4c438b"
+ },
+ {
+  "id": "marc_x2",
+  "tex": "main.tex",
+  "text": "covered the true margins in 88\\% of 300 runs",
+  "source": "marc/marc_checks.json",
+  "expr": "'%d' % round(d['X2_simultaneous_coverage']*100)",
+  "fmt": "{}",
+  "expect": "88",
+  "sha256": "7d2b19ee8dd99706ed43b2c8b44b2e0d55ba55159c8d143d8c7f7e0afb9a1950"
+ },
+ {
+  "id": "marc_f2_025",
+  "tex": "main.tex",
+  "text": "(0.40 against 0.32 at $n=250$)",
+  "source": "marc/marc_w2_200.jsonl",
+  "expr": "'%.2f' % (sum(r['cells']['250']['marc_s0'][2] for r in d)/30000)",
+  "fmt": "{}",
+  "expect": "0.40",
+  "sha256": "f25e9a2f9c1c5d0317e4d03aceb800df957b1dc4a6f090a45b3478e66e406807"
+ },
+ {
+  "id": "g6_adopted",
+  "tex": "main.tex",
+  "text": "``reachable'', adopted plan, run & 129 & 120 (93\\%)",
+  "source": "gh/caac/protocols/v3_decision/r4c/r4c_confirm_summary.json",
+  "expr": "(d['cands']['JS10']['reachable'],d['cands']['JS10']['ext_GO'],round(d['cands']['JS10']['share']*100))",
+  "fmt": "{}",
+  "expect": "(129, 120, 93)",
+  "sha256": "14b7c26e3cff1a1b6aff4115d7e8f9c8ddc029f8ddc4b7f88f47801bbb1ccf4c"
+ },
+ {
+  "id": "n2_np02",
+  "tex": "main.tex",
+  "text": "fewer than 6{,}263 questions at $\\varepsilon=0.02$ (875 at $\\varepsilon=0.05$",
+  "source": "n2/n2_summary.json",
+  "expr": "(d['neyman_pearson_exact']['0.02'],d['neyman_pearson_exact']['0.05'])",
+  "fmt": "{}",
+  "expect": "(6263, 875)",
+  "sha256": "e8960b5ba6152a118e352c223a78d9ffe51862f835a038b30a2346015a9f7ecb"
+ },
+ {
+  "id": "n2_app",
+  "tex": "main.tex",
+  "text": "the bound is 875 questions",
+  "source": "n2/n2_summary.json",
+  "expr": "(d['neyman_pearson_exact']['0.02'],d['neyman_pearson_exact']['0.05'])",
+  "fmt": "{}",
+  "expect": "(6263, 875)",
+  "sha256": "e8960b5ba6152a118e352c223a78d9ffe51862f835a038b30a2346015a9f7ecb"
+ },
+ {
+  "id": "n2_mc",
+  "tex": "main.tex",
+  "text": "gave power 0.893",
+  "source": "n2/n2_summary.json",
+  "expr": "d['mc_check_power_at_875']",
+  "fmt": "{}",
+  "expect": "0.8932",
+  "sha256": "e8960b5ba6152a118e352c223a78d9ffe51862f835a038b30a2346015a9f7ecb"
+ },
+ {
+  "id": "a1e_nogo_share",
+  "tex": "main.tex",
+  "text": "On the 5{,}791 secondary configurations 5{,}107 get no GO. A method that certifies only GO falls back on all of them; the audit separates 3{,}693 certified NO-GO (72\\%) from 1{,}414 INCONCLUSIVE.",
+  "source": "gh/caac/protocols/v3_decision/s5/map_rel313.jsonl",
+  "expr": "(lambda k:(sum(r['verdict']!='GO' for r in k),sum(r['verdict']=='NO-GO' for r in k),round(100*sum(r['verdict']=='NO-GO' for r in k)/sum(r['verdict']!='GO' for r in k)),sum(r['verdict']=='INCONCLUSIVE' for r in k)))([r for r in d if r['source']!='monkey' and r['tier']=='secondary'])",
+  "fmt": "{}",
+  "expect": "(5107, 3693, 72, 1414)",
+  "sha256": "933ee047e7ef6a1f1536a1eeab702edd3b6076a30822a4ae56150f11808c3330"
+ },
+ {
+  "id": "n5_same02",
+  "tex": "main.tex",
+  "text": "the verdict is unchanged in 98.0\\% (symmetric), 98.2\\% (small-lenient) and 98.9\\% (large-lenient) of runs, and at 0.10 in 94.2, 91.2 and 91.7\\%",
+  "source": "n5/n5d1_all_summary.json",
+  "expr": "tuple('%.1f'%(100*d[k]['same']) for k in ('S|0.02','Ls|0.02','Lb|0.02','S|0.1','Ls|0.1','Lb|0.1'))",
+  "fmt": "{}",
+  "expect": "('98.0', '98.2', '98.9', '94.2', '91.2', '91.7')",
+  "sha256": "f05630b5fd658b2e958be5a60afd8c15d37e8c2fdb6389aa510ac1daf71f043d"
+ },
+ {
+  "id": "n5_wg",
+  "tex": "main.tex",
+  "text": "symmetric noise gave one wrong GO in 6{,}684 runs and large-lenient noise none. Small-lenient noise gave 0, 2 and 54 wrong GO",
+  "source": "n5/n5d1_all_summary.json",
+  "expr": "(d['S|0.1']['wrongGO'],d['Lb|0.1']['wrongGO'],d['Ls|0.02']['wrongGO'][0],d['Ls|0.05']['wrongGO'][0],d['Ls|0.1']['wrongGO'][0])",
+  "fmt": "{}",
+  "expect": "([1, 6684], [0, 6684], 0, 2, 54)",
+  "sha256": "f05630b5fd658b2e958be5a60afd8c15d37e8c2fdb6389aa510ac1daf71f043d"
+ },
+ {
+  "id": "n5_near",
+  "tex": "main.tex",
+  "text": "7.6\\% of the 711 runs on configurations within three standard errors of the boundary",
+  "source": "n5/n5d1_all_summary.json",
+  "expr": "(d['Ls|0.1']['wrongGO_near'],round(100*d['Ls|0.1']['wrongGO_near'][0]/d['Ls|0.1']['wrongGO_near'][1],1))",
+  "fmt": "{}",
+  "expect": "([54, 711], 7.6)",
+  "sha256": "f05630b5fd658b2e958be5a60afd8c15d37e8c2fdb6389aa510ac1daf71f043d"
+ },
+ {
+  "id": "n5_lost",
+  "tex": "main.tex",
+  "text": "157 (symmetric) and 374 (large-lenient) lose the GO at rate 0.10, and none does under small-lenient noise",
+  "source": "n5/n5d1_all_summary.json",
+  "expr": "(d['S|0.1']['lostGO'],d['Lb|0.1']['lostGO'],d['Ls|0.1']['lostGO'])",
+  "fmt": "{}",
+  "expect": "([157, 1107], [374, 1107], [0, 1107])",
+  "sha256": "f05630b5fd658b2e958be5a60afd8c15d37e8c2fdb6389aa510ac1daf71f043d"
+ },
+ {
+  "id": "n5a1_plain",
+  "tex": "main.tex",
+  "text": "wrong GO at $\\varepsilon=0.02$ is 8.7\\% and 26.1\\% for $a=0.10$ and $0.20$ at $n=1{,}000$ (12.3\\% and 51.1\\% at $n=3{,}000$)",
+  "source": "n5/n5a1_result.json",
+  "expr": "tuple('%.1f'%(100*x['wrongGO_plain']) for x in d if x['a'] in (0.1,0.2))",
+  "fmt": "{}",
+  "expect": "('8.7', '26.1', '12.3', '51.1')",
+  "sha256": "efe04ec75cf929e3686af197543c59f0e6cc7b7aa995131d6ef27d568700529f"
+ },
+ {
+  "id": "n5a1_adj",
+  "tex": "main.tex",
+  "text": "at $\\varepsilon'$ it is 3.2\\% and 2.5\\% (1.3\\% and 1.8\\%)",
+  "source": "n5/n5a1_result.json",
+  "expr": "tuple('%.1f'%(100*x['wrongGO_adj']) for x in d if x['a'] in (0.1,0.2))",
+  "fmt": "{}",
+  "expect": "('3.2', '2.5', '1.3', '1.8')",
+  "sha256": "efe04ec75cf929e3686af197543c59f0e6cc7b7aa995131d6ef27d568700529f"
+ },
+ {
+  "id": "n5_cfg",
+  "tex": "main.tex",
+  "text": "from 27 configurations, 10 of which were wrong in all three seeds",
+  "source": "n5/n5_extra.json",
+  "expr": "(d['ls10_configs_wrong'],d['ls10_configs_all3'])",
+  "fmt": "{}",
+  "expect": "(27, 10)",
+  "sha256": "f2b67003d506c0443a1ee6acf719417a83afc99e31b9ee30e8d69b9e62ea771c"
+ },
+ {
+  "id": "n5_inf",
+  "tex": "main.tex",
+  "text": "Among the 2{,}228 configurations with no feasible policy",
+  "source": "n5/n5_extra.json",
+  "expr": "d['infeasible_configs']",
+  "fmt": "{}",
+  "expect": "2228",
+  "sha256": "f2b67003d506c0443a1ee6acf719417a83afc99e31b9ee30e8d69b9e62ea771c"
+ },
+ {
+  "id": "fig_need_cap",
+  "tex": "main.tex",
+  "text": "in the 3{,}158 audits of 250 or 500 questions",
+  "source": "m4313/need_summary.json",
+  "expr": "d['reachable_pilots']",
+  "fmt": "{}",
+  "expect": "3158",
+  "sha256": "a18a6fab7786ffc8ea328e553b3224fcd986dd86dbed2d6e7cce8ac0af46dca4"
+ },
+ {
+  "id": "fig_need_278",
+  "tex": "main.tex",
+  "text": "Share of the 278 audits whose plan did not exceed the pool that reached GO",
+  "source": "m4313/need_summary.json",
+  "expr": "(d['checkable'],d['go'])",
+  "fmt": "{}",
+  "expect": "(278, 250)",
+  "sha256": "a18a6fab7786ffc8ea328e553b3224fcd986dd86dbed2d6e7cce8ac0af46dca4"
+ },
+ {
+  "id": "n5_body_same",
+  "tex": "main.tex",
+  "text": "leaves the verdict unchanged in 98\\% of runs at 2\\% flipped and 91 to 94\\% at 10\\%",
+  "source": "n5/n5d1_all_summary.json",
+  "expr": "(round(100*min(d[k]['same'] for k in ('S|0.02','Ls|0.02','Lb|0.02'))),round(100*min(d[k]['same'] for k in ('S|0.1','Ls|0.1','Lb|0.1'))),round(100*max(d[k]['same'] for k in ('S|0.1','Ls|0.1','Lb|0.1'))))",
+  "fmt": "{}",
+  "expect": "(98, 91, 94)",
+  "sha256": "f05630b5fd658b2e958be5a60afd8c15d37e8c2fdb6389aa510ac1daf71f043d"
+ },
+ {
+  "id": "n5_body_near",
+  "tex": "main.tex",
+  "text": "7.6\\% of near-boundary runs without a feasible policy end in a wrong GO at 10\\%",
+  "source": "n5/n5d1_all_summary.json",
+  "expr": "round(100*d['Ls|0.1']['wrongGO_near'][0]/d['Ls|0.1']['wrongGO_near'][1],1)",
+  "fmt": "{}",
+  "expect": "7.6",
+  "sha256": "f05630b5fd658b2e958be5a60afd8c15d37e8c2fdb6389aa510ac1daf71f043d"
+ },
+ {
+  "id": "plat_q",
+  "tex": "main.tex",
+  "text": "the 9B errs 2.0\\% against 4.6\\% on all 1{,}319 and the 2B 14.2\\% against 17.4\\%, so the gap is 12.2 points against 12.7",
+  "source": "platinum/frontier_plat.json",
+  "expr": "('%.1f'%(100*d['qwen_gsm8k__tokens_params']['big_only_error']),'%.1f'%(100*d['qwen_gsm8k__tokens_params']['small_only']['risk']),round(100*d['qwen_gsm8k__tokens_params']['small_only']['delta_hat'],1))",
+  "fmt": "{}",
+  "expect": "('2.0', '14.2', 12.2)",
+  "sha256": "5dfb57bd59d095d8f10d839b2243d4c6ef0e54665e6d3ad5c811a94d43e1a84b"
+ },
+ {
+  "id": "plat_phi",
+  "tex": "main.tex",
+  "text": "Phi-4-mini to phi-4 on the audit half H1 (604 of 659 questions): NO-GO at $\\lambda=1$ as before, and INCONCLUSIVE at $\\lambda=3.9$ as before, but now unreachable with these candidates, where it had asked for about 36{,}000 questions; phi-4 errs 2.0\\% instead of 4.6\\%",
+  "source": "platinum/audit_summary.json",
+  "expr": "(d['phi_plat_tokens_params']['n'],d['phi_full_tokens_params']['n'],d['phi_plat_tokens_lambda1']['verdict'],d['phi_plat_tokens_params']['verdict'],d['phi_plat_tokens_params']['reachable'],d['phi_full_tokens_params']['needed'],'%.1f'%d['phi_plat_tokens_params']['big_err'],'%.1f'%d['phi_full_tokens_params']['big_err'])",
+  "fmt": "{}",
+  "expect": "(604, 659, 'NO-GO', 'INCONCLUSIVE', False, 36000, '2.0', '4.6')",
+  "sha256": "0bde88ed38e4b766c71d9ba76b5ebc62f35e286d7b4c58673f205c7f646ddaf5"
+ },
+ {
+  "id": "plat_qwen",
+  "tex": "main.tex",
+  "text": "stays NO-GO at both $\\lambda$ (1{,}199 questions)",
+  "source": "platinum/audit_summary.json",
+  "expr": "(d['qwen_plat_tokens_params']['verdict'],d['qwen_plat_tokens_lambda1']['verdict'],d['qwen_plat_tokens_params']['n'])",
+  "fmt": "{}",
+  "expect": "('NO-GO', 'NO-GO', 1199)",
+  "sha256": "0bde88ed38e4b766c71d9ba76b5ebc62f35e286d7b4c58673f205c7f646ddaf5"
+ },
+ {
+  "id": "plat_eps05",
+  "tex": "main.tex",
+  "text": "The two cells at $\\varepsilon=0.05$ with $s=0.1$ and $0.2$ stay GO",
+  "source": "platinum/audit_summary.json",
+  "expr": "(d['phi_plat_tokens_params']['s']['eps=0.05,s=0.1'],d['phi_plat_tokens_params']['s']['eps=0.05,s=0.2'])",
+  "fmt": "{}",
+  "expect": "('GO', 'GO')",
+  "sha256": "0bde88ed38e4b766c71d9ba76b5ebc62f35e286d7b4c58673f205c7f646ddaf5"
+ },
+ {
+  "id": "plat_q_all",
+  "tex": "main.tex",
+  "text": "against 4.6\\% on all 1{,}319 and the 2B 14.2\\% against 17.4\\%, so the gap is 12.2 points against 12.7",
+  "source": "platinum/frontier_orig.json",
+  "expr": "('%.1f'%(100*d['qwen_gsm8k__tokens_params']['big_only_error']),'%.1f'%(100*d['qwen_gsm8k__tokens_params']['small_only']['risk']),round(100*d['qwen_gsm8k__tokens_params']['small_only']['delta_hat'],1))",
+  "fmt": "{}",
+  "expect": "('4.6', '17.4', 12.7)",
+  "sha256": "f3633ede719da3346112b75c72c457e02743f892261f3372e956abf5d0038d01"
+ },
+ {
+  "id": "gotype_split",
+  "tex": "main.tex",
+  "text": "lower error in 644, is worse by at most $\\varepsilon$ in 31 and worse by more than $\\varepsilon$ in 9",
+  "source": "sel/small_alone.json",
+  "expr": "'lower error in %d, is worse by at most $\\\\varepsilon$ in %d and worse by more than $\\\\varepsilon$ in %d' % tuple(sum(f(r['small_alone_delta_hat']) for r in d if r['tier']=='secondary') for f in (lambda v:v<0, lambda v:0<=v<=0.02, lambda v:v>0.02))",
+  "fmt": "{}",
+  "expect": "lower error in 644, is worse by at most $\\varepsilon$ in 31 and worse by more than $\\varepsilon$ in 9",
+  "sha256": "adc6a22999007daa0e8da46ef88930b7755949b9148a9e9a5f4c12cb32f96022"
+ },
+ {
+  "id": "gotype_primary",
+  "tex": "main.tex",
+  "text": "the counts are 3, 3 and 0",
+  "source": "sel/small_alone.json",
+  "expr": "'the counts are %d, %d and %d' % tuple(sum(f(r['small_alone_delta_hat']) for r in d if r['tier']=='primary') for f in (lambda v:v<0, lambda v:0<=v<=0.02, lambda v:v>0.02))",
+  "fmt": "{}",
+  "expect": "the counts are 3, 3 and 0",
+  "sha256": "adc6a22999007daa0e8da46ef88930b7755949b9148a9e9a5f4c12cb32f96022"
+ },
+ {
+  "id": "gsm_need_5600",
+  "tex": "main.tex",
+  "text": "needs about 5{,}600 questions for the same power",
+  "source": "n6/gsm_summary.json",
+  "expr": "'needs about %s questions for the same power' % ('{:,}'.format(round(d['audit_quality_test_at_observed']['level_0.002'],-2)).replace(',','{,}'))",
+  "fmt": "{}",
+  "expect": "needs about 5{,}600 questions for the same power",
+  "sha256": "90cbc52248a6dd35c22ad417ccc9bc5b72860753b81925302ae5b5158c8ac389"
+ },
+ {
+  "id": "gsm_need_3500",
+  "tex": "main.tex",
+  "text": "fewer than about 3{,}500",
+  "source": "n6/gsm_summary.json",
+  "expr": "'fewer than about %s' % ('{:,}'.format(round(d['np_lower_bound']['level_0.002'],-2)).replace(',','{,}'))",
+  "fmt": "{}",
+  "expect": "fewer than about 3{,}500",
+  "sha256": "90cbc52248a6dd35c22ad417ccc9bc5b72860753b81925302ae5b5158c8ac389"
+ },
+ {
+  "id": "gsm_need_1400",
+  "tex": "main.tex",
+  "text": "is about 1{,}400)",
+  "source": "n6/gsm_summary.json",
+  "expr": "'is about %s)' % ('{:,}'.format(round(d['np_lower_bound']['single_policy_level_0.10'],-2)).replace(',','{,}'))",
+  "fmt": "{}",
+  "expect": "is about 1{,}400)",
+  "sha256": "90cbc52248a6dd35c22ad417ccc9bc5b72860753b81925302ae5b5158c8ac389"
+ },
+ {
+  "id": "gsm_need_se",
+  "tex": "main.tex",
+  "text": "(0.76 points, as large as the effect itself)",
+  "source": "n6/gsm_D.json",
+  "expr": "'(%.2f points, as large as the effect itself)' % (100*(d['q']**0.5*0 + ((d['plus']+d['minus'])/d['n'] - d['meanD']**2)**0.5/d['n']**0.5))",
+  "fmt": "{}",
+  "expect": "(0.76 points, as large as the effect itself)",
+  "sha256": "73b3e052291021aae20483681441565683028d398c72922dc505084f808ae10b"
+ },
+ {
+  "id": "gsm_need_36k",
+  "tex": "main.tex",
+  "text": "about 36{,}000 questions because it assumes the pilot's estimate is one standard error too good",
+  "source": "n6/gsm_summary.json",
+  "expr": "'about %s' % ('{:,}'.format(round(d['planner_one_se_shift']['level_0.002'],-3)).replace(',','{,}'))",
+  "fmt": "{}",
+  "expect": "about 36{,}000",
+  "sha256": "90cbc52248a6dd35c22ad417ccc9bc5b72860753b81925302ae5b5158c8ac389"
+ },
+ {
+  "id": "rb_main",
+  "tex": "main.tex",
+  "text": "39 of 275 configurations are GO and 38 of them are price facts",
+  "source": "n4/n4a_summary.json",
+  "expr": "'%d of %d configurations are GO and %d of them are price facts' % (d['verdicts']['GO'],d['configs'],d['go_small_more_accurate'])",
+  "fmt": "{}",
+  "expect": "39 of 275 configurations are GO and 38 of them are price facts",
+  "sha256": "1ea4554f1289d6f85d06221f9f22c4e11473a0a58830c0db3e8fbeda1646d5af"
+ },
+ {
+  "id": "rb_split",
+  "tex": "main.tex",
+  "text": "39 are GO, 50 INCONCLUSIVE and 186 NO-GO, while the point-estimate rule says GO on 60",
+  "source": "n4/n4a_summary.json",
+  "expr": "'%d are GO, %d INCONCLUSIVE and %d NO-GO, while the point-estimate rule says GO on %d' % (d['verdicts']['GO'],d['verdicts']['INCONCLUSIVE'],d['verdicts']['NO-GO'],d['naive_go'])",
+  "fmt": "{}",
+  "expect": "39 are GO, 50 INCONCLUSIVE and 186 NO-GO, while the point-estimate rule says GO on 60",
+  "sha256": "1ea4554f1289d6f85d06221f9f22c4e11473a0a58830c0db3e8fbeda1646d5af"
+ },
+ {
+  "id": "rb_reach",
+  "tex": "main.tex",
+  "text": "11 are predicted reachable, at a median of 13{,}000 questions, and 39 are not",
+  "source": "n4/n4a_summary.json",
+  "expr": "'%d are predicted reachable, at a median of %s questions, and %d are not' % (d['inconclusive_reachable'],'{:,}'.format(int(d['inconclusive_median_need'])).replace(',','{,}'),d['verdicts']['INCONCLUSIVE']-d['inconclusive_reachable'])",
+  "fmt": "{}",
+  "expect": "11 are predicted reachable, at a median of 13{,}000 questions, and 39 are not",
+  "sha256": "1ea4554f1289d6f85d06221f9f22c4e11473a0a58830c0db3e8fbeda1646d5af"
+ },
+ {
+  "id": "rb_p4",
+  "tex": "main.tex",
+  "text": "this held (236 of 275, 86\\%)",
+  "source": "n4/n4a_summary.json",
+  "expr": "'this held (%d of %d, %d\\\\%%)' % (d['verdicts']['NO-GO']+d['verdicts']['INCONCLUSIVE'],d['configs'],round(100*(d['verdicts']['NO-GO']+d['verdicts']['INCONCLUSIVE'])/d['configs']))",
+  "fmt": "{}",
+  "expect": "this held (236 of 275, 86\\%)",
+  "sha256": "1ea4554f1289d6f85d06221f9f22c4e11473a0a58830c0db3e8fbeda1646d5af"
+ },
+ {
+  "id": "rb_p3",
+  "tex": "main.tex",
+  "text": "60 against 39",
+  "source": "n4/n4a_summary.json",
+  "expr": "'%d against %d' % (d['naive_go'],d['verdicts']['GO'])",
+  "fmt": "{}",
+  "expect": "60 against 39",
+  "sha256": "1ea4554f1289d6f85d06221f9f22c4e11473a0a58830c0db3e8fbeda1646d5af"
+ },
+ {
+  "id": "mm_any",
+  "tex": "main.tex",
+  "text": "\\Audit, anytime & 0.013 & 0 & 0.061 & 0.025 & 0 & .28/.42",
+  "source": "marc/marc_modes_summary.json",
+  "expr": "'%.3f/%d/%.3f/%.3f/%.2f/%.2f'%(d['anytime']['max_false'],d['anytime']['cells_over'],d['anytime']['power'],d['anytime']['w2_max'],*d['anytime']['w2_power'])",
+  "fmt": "{}",
+  "expect": "0.013/0/0.061/0.025/0.28/0.42",
+  "sha256": "ef384f4fa83b9df46d5e064386a0599f94909e60ccb90b133bb3ae49aade7107"
+ },
+ {
+  "id": "mm_fix",
+  "tex": "main.tex",
+  "text": "\\Audit, fixed $n$ & 0.023 & 0 & 0.101 & 0.030 & 0 & .32/.45",
+  "source": "marc/marc_modes_summary.json",
+  "expr": "'%.3f/%d/%.3f/%.3f/%.2f/%.2f'%(d['fixed']['max_false'],d['fixed']['cells_over'],d['fixed']['power'],d['fixed']['w2_max'],*d['fixed']['w2_power'])",
+  "fmt": "{}",
+  "expect": "0.023/0/0.101/0.030/0.32/0.45",
+  "sha256": "ef384f4fa83b9df46d5e064386a0599f94909e60ccb90b133bb3ae49aade7107"
+ },
+ {
+  "id": "mm_32",
+  "tex": "main.tex",
+  "text": "less power than the fixed-$n$ audit in 32 of 40 cells, and more in 5",
+  "source": "marc/marc_modes_summary.json",
+  "expr": "'%d/%d'%(d['fixed']['marcs_less'],d['fixed']['marcs_more'])",
+  "fmt": "{}",
+  "expect": "32/5",
+  "sha256": "ef384f4fa83b9df46d5e064386a0599f94909e60ccb90b133bb3ae49aade7107"
+ },
+ {
+  "id": "l4_h1_26",
+  "tex": "main.tex",
+  "text": "$S^\\ast=26\\%$). The certificate",
+  "source": "plat4/out_full/reports/sensitivity/phi_gsm8k__Phi-4-mini-instruct__Phi-4__tokens_params__e0.05_s0.2.json",
+  "expr": "(round(d['R1_verdict']['certified_saving']['value']*100),d['R2_estimates']['errors'],round(d['R2_estimates']['saving']*100))",
+  "fmt": "{}",
+  "expect": "(26, 35, 38)",
   "sha256": "db28cccafc34fd554104c83890d80454a75e7640f0f74316555cc943b923110d"
  },
  {
-  "id": "mmlu_sub",
+  "id": "n22_rt_body",
   "tex": "main.tex",
-  "text": "on MMLU-Pro the quality of the chosen policies held in every subject, but in two of seven GO the saving fell clearly below 20\\% in three or four of the 14 subjects",
-  "source": "cpu1130/g1/g1_summary.json",
-  "expr": "(len([c for c in d['B_lurume_mmlu_pro']['by_config'] if c['verdict']=='GO']),sum(c['subjects_quality_fail_2se']==0 for c in d['B_lurume_mmlu_pro']['by_config'] if c['verdict']=='GO'),sorted(c['subjects_saving_fail_2se'] for c in d['B_lurume_mmlu_pro']['by_config'] if c['verdict']=='GO' and c['subjects_saving_fail_2se']>0))",
+  "text": "in 13 of its 45 GO (165 configurations on three overlapping workloads, exploratory) the small model alone is 2.6 to 36 points worse",
+  "source": "n4b/n4b_summary.json",
+  "expr": "'%d/%d/%d/%.1f/%.0f'%(d['total']['router'],d['total']['GO'],d['total']['GO']+d['total']['INC']+d['total']['NOGO'],min(r['alone'] for w in('mixed','mmlu','hellaswag') for r in d[w]['router_rows']),max(r['alone'] for w in('mixed','mmlu','hellaswag') for r in d[w]['router_rows']))",
   "fmt": "{}",
-  "expect": "(7, 7, [3, 4])",
-  "sha256": "721ea2b55a149a33a01291087b0ef3faa678c3c6f0298d39f28f50c521ac63c6"
+  "expect": "13/45/165/2.6/36",
+  "sha256": "1534f4f2166a773e89a6c38365cf977b217141ad60ba95f78144596288a54c91"
  },
  {
-  "id": "deploy579",
+  "id": "n22_rt_split",
   "tex": "main.tex",
-  "text": "Power: deployable cells (W1) or the 579 deployable configurations (W2)",
-  "source": "cpu1127/e0_bl_summary_bl3.json",
-  "expr": "d['W2_configs_with_feasible_policy']",
+  "text": "Of 165 configurations 45 are GO, 13 INCONCLUSIVE and 107 NO-GO; the point-estimate rule says GO on 52, those 45 and seven more.",
+  "source": "n4b/n4b_summary.json",
+  "expr": "'%d/%d/%d/%d/%d/%d'%tuple(d['total'][k] for k in('GO','INC','NOGO','naive','naive_not_go','go_not_naive'))",
   "fmt": "{}",
-  "expect": "579",
-  "sha256": "ba3f2286ec006108051444709cdb7d6271d3005e9b93f3989b55dd7e4e9b18e6"
+  "expect": "45/13/107/52/7/0",
+  "sha256": "1534f4f2166a773e89a6c38365cf977b217141ad60ba95f78144596288a54c91"
  },
  {
-  "id": "h2_eps05_ub",
+  "id": "n22_rt_share",
   "tex": "main.tex",
-  "text": "On H2 its excess error has an upper bound of 3.5 points, below 0.05, and its saving is 34\\% (31 to 37\\%)",
-  "source": "send/exploratory_naive_h2.json",
-  "expr": "[ (round(100*r['relative']['interval90'][1],1),round(100*r['saving']['saving_hat']),round(100*r['saving']['interval90_bootstrap'][0]),round(100*r['saving']['interval90_bootstrap'][1])) for r in d['results'] if r['pool']=='phi_gsm8k'][0]",
+  "text": "sends it 30 to 60\\% of the questions",
+  "source": "n4b/n4b_summary.json",
+  "expr": "'%d/%d'%(min(r['share'] for w in('mixed','mmlu','hellaswag') for r in d[w]['router_rows']),max(r['share'] for w in('mixed','mmlu','hellaswag') for r in d[w]['router_rows']))",
   "fmt": "{}",
-  "expect": "(3.5, 34, 31, 37)",
-  "sha256": "0dcb2848136e15ee4603817769028b99b61d87372737f8fe31576646df7819ce"
+  "expect": "30/60",
+  "sha256": "1534f4f2166a773e89a6c38365cf977b217141ad60ba95f78144596288a54c91"
  },
  {
-  "id": "h2_eps05_s",
+  "id": "n22_rt_rand",
   "tex": "main.tex",
-  "text": "on H2 its excess error is at most 3.5 points with a saving of 34\\%",
-  "source": "send/exploratory_naive_h2.json",
-  "expr": "[ (round(100*r['relative']['interval90'][1],1),round(100*r['saving']['saving_hat'])) for r in d['results'] if r['pool']=='phi_gsm8k'][0]",
+  "text": "In 8 of the 13, serving the same share at random",
+  "source": "n4b/n4b_summary.json",
+  "expr": "d['total']['rand_breaks']",
   "fmt": "{}",
-  "expect": "(3.5, 34)",
-  "sha256": "0dcb2848136e15ee4603817769028b99b61d87372737f8fe31576646df7819ce"
+  "expect": "8",
+  "sha256": "1534f4f2166a773e89a6c38365cf977b217141ad60ba95f78144596288a54c91"
  },
  {
-  "id": "small_pools",
+  "id": "n22_rt_p4",
   "tex": "main.tex",
-  "text": "Pools of 100 to 160 questions end INCONCLUSIVE in 327 of 805 configurations (41\\%)",
-  "source": "paper_v3/caac-paper/results/map_v3_rel/map.jsonl",
-  "expr": "(sum(r['verdict']=='INCONCLUSIVE' for r in d if 100<=r['n']<=160),sum(1 for r in d if 100<=r['n']<=160),round(100*sum(r['verdict']=='INCONCLUSIVE' for r in d if 100<=r['n']<=160)/sum(1 for r in d if 100<=r['n']<=160)))",
+  "text": "failed (6 against 7)",
+  "source": "n4b/n4b_summary.json",
+  "expr": "'%d/%d'%(d['mixed']['router'],d['mmlu']['router']+d['hellaswag']['router'])",
   "fmt": "{}",
-  "expect": "(327, 805, 41)",
-  "sha256": "b83f60c0fa8770327870e4cfd7b51b8fdb97c28c1ee36657fdc705dac799f1d0"
+  "expect": "6/7",
+  "sha256": "1534f4f2166a773e89a6c38365cf977b217141ad60ba95f78144596288a54c91"
  },
  {
-  "id": "g6_unreach",
+  "id": "n22_rt_n",
   "tex": "main.tex",
-  "text": "``unreachable'' & 583 & 534 (92\\%)",
-  "source": "cpu1130/g6/g6_summary.json",
-  "expr": "(d['both']['unreach'],d['both']['unreach']-d['both']['unreach_claim_true'],round(100*(d['both']['unreach']-d['both']['unreach_claim_true'])/d['both']['unreach']))",
+  "text": "MMLU (6{,}898 questions), HellaSwag (5{,}036) and the five benchmarks mixed (13{,}454)",
+  "source": "n4b/n4b_summary.json",
+  "expr": "'%d/%d/%d'%(d['mmlu']['n'],d['hellaswag']['n'],d['mixed']['n'])",
   "fmt": "{}",
-  "expect": "(583, 534, 92)",
-  "sha256": "4a78f462b5d1f51bfe2c320952bab08f1f285c3c1bfe5086a30a4ce66f0a37b4"
+  "expect": "6898/5036/13454",
+  "sha256": "1534f4f2166a773e89a6c38365cf977b217141ad60ba95f78144596288a54c91"
  },
  {
-  "id": "w1_14",
+  "id": "n22_a2_n80",
   "tex": "main.tex",
-  "text": "on 14 synthetic scenarios and on a plasmode simulation",
-  "source": "cpu1127/e0_bl_summary_bl3.json",
-  "expr": "(len({c['scenario'] for c in d['W1']}),len(d['W1']))",
+  "text": "about 17{,}200 to 17{,}900 questions on the whole data against 13{,}900 to 15{,}500 with a split",
+  "source": "a2/a2_summary.json",
+  "expr": "'/'.join('%d'%(round(x/100)*100) for x in (d['n80']['near']['whole'],d['n80']['far']['whole'],d['n80']['near']['margin'],d['n80']['near']['cheap']))",
   "fmt": "{}",
-  "expect": "(14, 70)",
-  "sha256": "ba3f2286ec006108051444709cdb7d6271d3005e9b93f3989b55dd7e4e9b18e6"
+  "expect": "17200/17900/13900/15500",
+  "sha256": "8eb9d4e5274182ab257e1fac02d27ccca679583a5d283fad7e31ebf4f32ea831"
  },
  {
-  "id": "w1_70",
+  "id": "n22_a2_all",
   "tex": "main.tex",
-  "text": "W1 synthetic (70 cells)",
-  "source": "cpu1127/e0_bl_summary_bl3.json",
-  "expr": "len(d['W1'])",
+  "text": "fewer than 2{,}000 (84\\% GO there)",
+  "source": "a2/e12.json",
+  "expr": "[round(100*r['whole']) for r in d['E2'] if r['world']=='all' and r['n']==2000][0]",
   "fmt": "{}",
-  "expect": "70",
-  "sha256": "ba3f2286ec006108051444709cdb7d6271d3005e9b93f3989b55dd7e4e9b18e6"
+  "expect": "84",
+  "sha256": "5379a38afca588cc6f48c26ab36cfd77185165ccddf2a8f6fa314b7f9d13d42f"
  },
  {
-  "id": "w2_2807",
+  "id": "n22_a2_all2",
   "tex": "main.tex",
-  "text": "W2 real (2{,}807 configs)",
-  "source": "cpu1127/e0_bl_summary_bl3.json",
-  "expr": "d['W2_configs']",
+  "text": "the splits about 14{,}000",
+  "source": "a2/a2_summary.json",
+  "expr": "'%d/%d'%(d['n80']['all']['margin'],d['n80']['all']['cheap'])",
   "fmt": "{}",
-  "expect": "2807",
-  "sha256": "ba3f2286ec006108051444709cdb7d6271d3005e9b93f3989b55dd7e4e9b18e6"
+  "expect": "14566/13888",
+  "sha256": "8eb9d4e5274182ab257e1fac02d27ccca679583a5d283fad7e31ebf4f32ea831"
  },
  {
-  "id": "g2_tab",
+  "id": "n22_a2_wrong",
   "tex": "main.tex",
-  "text": "456 near-miss worlds, five worst & $\\le7.7\\%$ & yes",
-  "source": "cpu1130/g2345/g2345_summary.json",
-  "expr": "100*d['G2_worst']['F2']['rate']",
-  "fmt": "{:.1f}",
-  "expect": "7.7",
-  "sha256": "4cef1776e4fb60e288685c10545e97146aa27edceb10dd91aaf3944db400de05"
+  "text": "at or below 0.6\\% for every rule",
+  "source": "a2/e12.json",
+  "expr": "'%.1f'%(100*max(max(r['whole_w'],r['margin_w'],r['cheap_w']) for r in d['E2']))",
+  "fmt": "{}",
+  "expect": "0.6",
+  "sha256": "5379a38afca588cc6f48c26ab36cfd77185165ccddf2a8f6fa314b7f9d13d42f"
  },
  {
-  "id": "g4_tab",
+  "id": "n22_a2_real",
   "tex": "main.tex",
-  "text": "Up to 100 candidates & $<\\delta$ & yes",
-  "source": "cpu1130/g2345/g2345_summary.json",
-  "expr": "max(r[m]['rate'] for r in d['G4'] if r['measure']=='wrong' for m in ('F2','H1'))<0.10",
+  "text": "41, 55, 76, 88 and 95\\%",
+  "source": "a2/a2_summary.json",
+  "expr": "'/'.join('%d'%(100*d['real_mean'][k][0]+.5) for k in('500','1000','2000','4000','8000'))",
   "fmt": "{}",
-  "expect": "True",
-  "sha256": "4cef1776e4fb60e288685c10545e97146aa27edceb10dd91aaf3944db400de05"
+  "expect": "41/55/76/88/95",
+  "sha256": "8eb9d4e5274182ab257e1fac02d27ccca679583a5d283fad7e31ebf4f32ea831"
  },
  {
-  "id": "st_ls_t2",
+  "id": "n22_a2_real2",
   "tex": "main.tex",
-  "text": "a grader lenient to the small model only does not (32\\% at 10\\%)",
-  "source": "cpu1130/noise/noise_results.json",
-  "expr": "'/'.join('%.1f'%(100*next(x for x in d if x['kind']=='Ls' and x['delta']==0.025 and x['a']==a)['GO']/300) for a in (0.05,0.1,0.2))",
+  "text": "42, 51 to 53, 70 to 72, 83 to 85 and 91 to 93\\%",
+  "source": "a2/a2_summary.json",
+  "expr": "'/'.join('%.0f-%.0f'%tuple(sorted((100*d['real_mean'][k][1],100*d['real_mean'][k][2]))) for k in('500','1000','2000','4000','8000'))",
   "fmt": "{}",
-  "expect": "10.7/32.0/79.7",
-  "sha256": "a420436ddd02ce8a6fe33a3524a613799cb85ec28972f039619888e4404d3758"
+  "expect": "42-42/51-53/70-72/83-85/91-93",
+  "sha256": "8eb9d4e5274182ab257e1fac02d27ccca679583a5d283fad7e31ebf4f32ea831"
  },
  {
-  "id": "math_nosave_cap",
+  "id": "n22_l4_lab",
   "tex": "main.tex",
-  "text": "Trade-off: every candidate within $0.02$ of the large model saves less than 20\\%",
-  "source": "sb1/reports/phi_math500__Phi-4-mini-instruct__Phi-4__tokens_params.json",
-  "expr": "(sum(1 for p in d['R2_estimates']['all_policies'] if p['delta_hat']<=0.02),max(p['saving'] for p in d['R2_estimates']['all_policies'] if p['delta_hat']<=0.02)<0.20)",
+  "text": "on 46 of Phi-4-mini's 18{,}000 generations (0.26\\%) and 13 of phi-4's (0.07\\%)",
+  "source": "read4/lock4_labels_summary.json",
+  "expr": "'%d/%d'%(d['strict_small'],d['strict_big'])",
   "fmt": "{}",
-  "expect": "(21, True)",
-  "sha256": "72caac565419b62f397330d0ed8c0f942c4c990b8d25913db1812d366ca2184a"
+  "expect": "46/13",
+  "sha256": "7efb4be5a81b2939ff8c410f7fa7fd54863fbe6d9bd00617fd98ae26981d7f1e"
  },
  {
-  "id": "math_floor_cap",
+  "id": "n22_l4_lab2",
   "tex": "main.tex",
-  "text": "For MATH-500, $n=250$ is below the sample floor",
-  "source": "sb1/reports/phi_math500__Phi-4-mini-instruct__Phi-4__tokens_params.json",
-  "expr": "(d['R4_break_even']['minimum_questions_zero_errors']>250,)",
+  "text": "Another 15 and 22 generations give the right parts",
+  "source": "read4/lock4_labels_summary.json",
+  "expr": "'%d/%d'%(d['parts_small'],d['parts_big'])",
   "fmt": "{}",
-  "expect": "(True,)",
-  "sha256": "72caac565419b62f397330d0ed8c0f942c4c990b8d25913db1812d366ca2184a"
+  "expect": "15/22",
+  "sha256": "7efb4be5a81b2939ff8c410f7fa7fd54863fbe6d9bd00617fd98ae26981d7f1e"
  },
  {
-  "id": "ls_ten",
+  "id": "n22_l4_lab3",
   "tex": "main.tex",
-  "text": "Correcting every flagged label leaves all ten verdicts unchanged",
-  "source": "send/label_sensitivity.json",
-  "expr": "(sum(a['verdict']==b['verdict'] and a['naive_go']==b['naive_go'] for a,b in zip(d['phi_base'],d['phi_corr']))+sum(a['verdict']==b['verdict'] and a['naive_go']==b['naive_go'] for a,b in zip(d['qwen_base'],d['qwen_corr'])),len(d['phi_base'])+len(d['qwen_base']))",
+  "text": "(94 errors against 85, and 91 against 82) and $S^\\ast=32\\%$",
+  "source": "read4/lock4_labels_summary.json",
+  "expr": "'%d/%d/%d/%d/%.2f/%.2f'%(d['A']['errors'],d['A']['big_errors'],d['AB']['errors'],d['AB']['big_errors'],d['A']['S'],d['AB']['S'])",
   "fmt": "{}",
-  "expect": "(10, 10)",
-  "sha256": "f39ed23337bbe67f3b81d0e8c80d90f33c6f261fe2d898980b8727af36a3f2ed"
+  "expect": "94/85/91/82/0.32/0.32",
+  "sha256": "7efb4be5a81b2939ff8c410f7fa7fd54863fbe6d9bd00617fd98ae26981d7f1e"
  },
  {
-  "id": "ls_arc",
+  "id": "n22_l4_body",
   "tex": "main.tex",
-  "text": "counting all of them as correct, which no reading supports, removes the point-estimate GO on ARC but changes no verdict",
-  "source": "send/label_sensitivity.json",
-  "expr": "(sum(a['verdict']==b['verdict'] for a,b in zip(d['phi_base'],d['phi_arcbound'])),len(d['phi_base']),[(a['pool'],a['measure']) for a,b in zip(d['phi_base'],d['phi_arcbound']) if a['naive_go'] and not b['naive_go']])",
+  "text": "59 of 36{,}000 generations are graded too strictly",
+  "source": "read4/lock4_labels_summary.json",
+  "expr": "d['strict_small']+d['strict_big']",
   "fmt": "{}",
-  "expect": "(6, 6, [('phi_arc_challenge', 'tokens_params')])",
-  "sha256": "f39ed23337bbe67f3b81d0e8c80d90f33c6f261fe2d898980b8727af36a3f2ed"
+  "expect": "59",
+  "sha256": "7efb4be5a81b2939ff8c410f7fa7fd54863fbe6d9bd00617fd98ae26981d7f1e"
  },
  {
-  "id": "qw_57",
+  "id": "n22_l4_gold",
   "tex": "main.tex",
-  "text": "flags 57 generations, at most 0.4 points per pool",
-  "source": "corr_qwen/corrections.json",
-  "expr": "(sum(sum(v.values()) for v in d.values()),round(max(sum(v.values())/{'gsm8k_qb':11871,'gsm8k_qs':22423,'math500_qb':4500,'math500_qs':8500}[k.split('.')[0]] for k,v in d.items())*100,1))",
+  "text": "On 22 questions both models settle",
+  "source": "read4/lock4_labels_summary.json",
+  "expr": "d['suspect_refs']",
   "fmt": "{}",
-  "expect": "(57, 0.4)",
-  "sha256": "37e8140f8ae1bdcad0a6ff1630ea890dde098d2e2f0a85ea923411d8c6fd4a5d"
+  "expect": "22",
+  "sha256": "7efb4be5a81b2939ff8c410f7fa7fd54863fbe6d9bd00617fd98ae26981d7f1e"
  },
  {
-  "id": "hb_015",
+  "id": "n22_abc",
   "tex": "main.tex",
-  "text": "which has power at most 0.15, are omitted",
-  "source": "cpu1127/e0_bl_summary_bl3.json",
-  "expr": "round(max(d['W2'][n]['hoeff_bonf|power']['rate'] for n in d['W2']),2)",
+  "text": "($n=1{,}978$, 69 errors against 60, $S^\\ast=34\\%$)",
+  "source": "read4/lock4_labels_summary.json",
+  "expr": "'%d/%d/%d/%.2f'%(d['ABC']['n'],d['ABC']['errors'],d['ABC']['big_errors'],d['ABC']['S'])",
   "fmt": "{}",
-  "expect": "0.15",
-  "sha256": "ba3f2286ec006108051444709cdb7d6271d3005e9b93f3989b55dd7e4e9b18e6"
+  "expect": "1978/69/60/0.34",
+  "sha256": "7efb4be5a81b2939ff8c410f7fa7fd54863fbe6d9bd00617fd98ae26981d7f1e"
  },
  {
-  "id": "hb_019",
+  "id": "n22_st_1",
   "tex": "main.tex",
-  "text": "the Hoeffding-based ones have power at most 0.19",
-  "source": "cpu1127/e0_bl_summary_bl3.json",
-  "expr": "round(max(max(d['W2'][n][k+'|power']['rate'] for n in d['W2']) for k in ('hoeff_bonf','ltt_hb')),2)",
+  "text": "gives 12.4\\% wrong GO at $n=1{,}000$ and 19.5\\% at $n=3{,}000$, and including it 3.3\\% and 1.6\\%",
+  "source": "read4/n5a1_strict.json",
+  "expr": "'/'.join('%.1f'%(100*r[k]) for k in('plain','adj_ac') for r in d if r['a']==0)",
   "fmt": "{}",
-  "expect": "0.19",
-  "sha256": "ba3f2286ec006108051444709cdb7d6271d3005e9b93f3989b55dd7e4e9b18e6"
+  "expect": "12.4/19.5/3.3/1.6",
+  "sha256": "ddf3cc90e9f2204934ee9f2e3d8e1e0dbfd76e4aa65088bab38537a2c11877e0"
  },
  {
-  "id": "salt_nobo",
+  "id": "n22_f8",
   "tex": "main.tex",
-  "text": "every change involved INCONCLUSIVE, and GO and NO-GO never both occurred",
-  "source": "cpu1130/salt/secondary1000/salt_stability_summary.json",
-  "expr": "(d['by_tier']['secondary']['GO_and_NOGO_both_seen'],d['by_tier']['secondary']['flip'],d['by_tier']['secondary']['flip_types']['GO+INCONCLUSIVE']+d['by_tier']['secondary']['flip_types']['INCONCLUSIVE+NO-GO'])",
+  "text": "40 of the 50 policies are rejected",
+  "source": "figs/fig8_counts.json",
+  "expr": "d['q']+d['s']+d['b']",
   "fmt": "{}",
-  "expect": "(0, 108, 108)",
-  "sha256": "2da6b0c4b8b41f149891e77451ed31de8b0b08e89312511589f02d3ce881697c"
+  "expect": "40",
+  "sha256": "8c392b3477f34db7fb96bfc5c0f5a23f6a8632c8fbca657ff98b8d92c54695f4"
  },
  {
-  "id": "salt_nobo_p",
+  "id": "nf_0.02_1",
   "tex": "main.tex",
-  "text": "every change involved INCONCLUSIVE, and GO and NO-GO never both occurred",
-  "source": "cpu1130/salt/primary64/salt_stability_summary.json",
-  "expr": "(d['by_tier']['primary']['GO_and_NOGO_both_seen'],d['by_tier']['primary']['flip'],sum(d['by_tier']['primary']['flip_types'].values()))",
+  "text": "4{,}830 & 9{,}290 & 18{,}500 & 37{,}400",
+  "source": "a2/need_final.json",
+  "expr": "'/'.join(str(q['n']) for q in d if q['eps']==0.02 and q['K']==1)",
   "fmt": "{}",
-  "expect": "(0, 4, 4)",
-  "sha256": "a15f400aff5cf76775bcb5130b36596967cd59b66e5426445d0c292867ca7712"
+  "expect": "4834/9287/18548/37377",
+  "sha256": "5e0eba5c5fae0e699443d5fec6fdf7c7fac12aacc0ed22cc0f6ef59fbb018ea3"
+ },
+ {
+  "id": "nf_0.02_50",
+  "tex": "main.tex",
+  "text": "10{,}800 & 20{,}900 & 41{,}400 & 82{,}600",
+  "source": "a2/need_final.json",
+  "expr": "'/'.join(str(q['n']) for q in d if q['eps']==0.02 and q['K']==50)",
+  "fmt": "{}",
+  "expect": "10777/20897/41397/82590",
+  "sha256": "5e0eba5c5fae0e699443d5fec6fdf7c7fac12aacc0ed22cc0f6ef59fbb018ea3"
+ },
+ {
+  "id": "nf_0.05_1",
+  "tex": "main.tex",
+  "text": "884 & 1{,}590 & 3{,}000 & 5{,}990",
+  "source": "a2/need_final.json",
+  "expr": "'/'.join(str(q['n']) for q in d if q['eps']==0.05 and q['K']==1)",
+  "fmt": "{}",
+  "expect": "884/1588/3001/5993",
+  "sha256": "5e0eba5c5fae0e699443d5fec6fdf7c7fac12aacc0ed22cc0f6ef59fbb018ea3"
+ },
+ {
+  "id": "nf_0.05_50",
+  "tex": "main.tex",
+  "text": "1{,}960 & 3{,}460 & 6{,}720 & 13{,}000",
+  "source": "a2/need_final.json",
+  "expr": "'/'.join(str(q['n']) for q in d if q['eps']==0.05 and q['K']==50)",
+  "fmt": "{}",
+  "expect": "1962/3457/6721/13037",
+  "sha256": "5e0eba5c5fae0e699443d5fec6fdf7c7fac12aacc0ed22cc0f6ef59fbb018ea3"
+ },
+ {
+  "id": "nf_0.1_1",
+  "tex": "main.tex",
+  "text": "428 & 757 & 1{,}500",
+  "source": "a2/need_final.json",
+  "expr": "'/'.join(str(q['n']) for q in d if q['eps']==0.1 and q['K']==1)",
+  "fmt": "{}",
+  "expect": "428/757/1497",
+  "sha256": "5e0eba5c5fae0e699443d5fec6fdf7c7fac12aacc0ed22cc0f6ef59fbb018ea3"
+ },
+ {
+  "id": "nf_0.1_50",
+  "tex": "main.tex",
+  "text": "946 & 1{,}710 & 3{,}340",
+  "source": "a2/need_final.json",
+  "expr": "'/'.join(str(q['n']) for q in d if q['eps']==0.1 and q['K']==50)",
+  "fmt": "{}",
+  "expect": "946/1706/3339",
+  "sha256": "5e0eba5c5fae0e699443d5fec6fdf7c7fac12aacc0ed22cc0f6ef59fbb018ea3"
+ },
+ {
+  "id": "nf_body02",
+  "tex": "main.tex",
+  "text": "9{,}290 questions at $\\varepsilon=0.02$ for one policy and 20{,}900 for fifty",
+  "source": "a2/need_final.json",
+  "expr": "[q['n'] for q in d if q['theta']==.1 and q['K'] in (1,50) and q['eps']==.02]",
+  "fmt": "{}",
+  "expect": "[9287, 20897]",
+  "sha256": "5e0eba5c5fae0e699443d5fec6fdf7c7fac12aacc0ed22cc0f6ef59fbb018ea3"
+ },
+ {
+  "id": "nf_body05",
+  "tex": "main.tex",
+  "text": "against 1{,}590 and 3{,}460 at $\\varepsilon=0.05$",
+  "source": "a2/need_final.json",
+  "expr": "[q['n'] for q in d if q['theta']==.1 and q['K'] in (1,50) and q['eps']==.05]",
+  "fmt": "{}",
+  "expect": "[1588, 3457]",
+  "sha256": "5e0eba5c5fae0e699443d5fec6fdf7c7fac12aacc0ed22cc0f6ef59fbb018ea3"
  }
 ]

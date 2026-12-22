@@ -1,0 +1,27 @@
+{
+ "cells": 70,
+ "anytime": {
+  "max_false": 0.013333333333333334,
+  "cells_over": 0,
+  "power": 0.06083333333333333,
+  "marcs_less": 22,
+  "marcs_more": 8,
+  "w2_max": 0.025,
+  "w2_power": [
+   0.2828,
+   0.4187
+  ]
+ },
+ "fixed": {
+  "max_false": 0.023333333333333334,
+  "cells_over": 0,
+  "power": 0.10083333333333333,
+  "marcs_less": 32,
+  "marcs_more": 5,
+  "w2_max": 0.03,
+  "w2_power": [
+   0.3188,
+   0.4539666666666667
+  ]
+ }
+}

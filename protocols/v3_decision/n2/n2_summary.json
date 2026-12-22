@@ -1,0 +1,5 @@
+{"design":"one declared policy, D in {-1,0,1}, P(D!=0)=0.10, alternative E[D]=eps/2, delta=0.10, power sqrt(0.8)",
+ "audit_quality_leg_fixed_n":{"0.05":1468,"0.02":9996},
+ "neyman_pearson_exact":{"0.05":875,"0.02":6263},
+ "asymptotic":{"0.05":1026,"0.02":6411},
+ "mc_check_power_at_875":0.8932}

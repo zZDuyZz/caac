@@ -1,0 +1,10 @@
+configs 2807 Counter({'NO-GO': 2013, 'INCONCLUSIVE': 425, 'GO': 369}) no feasible 2228
+S|0.02 same 0.980 wrongGO 0/6684 near3SE 0/711 lostGO 51/1107
+S|0.05 same 0.965 wrongGO 1/6684 near3SE 1/711 lostGO 99/1107
+S|0.1 same 0.942 wrongGO 1/6684 near3SE 1/711 lostGO 157/1107
+Ls|0.02 same 0.982 wrongGO 0/6684 near3SE 0/711 lostGO 0/1107
+Ls|0.05 same 0.959 wrongGO 2/6684 near3SE 2/711 lostGO 0/1107
+Ls|0.1 same 0.912 wrongGO 54/6684 near3SE 54/711 lostGO 0/1107
+Lb|0.02 same 0.989 wrongGO 0/6684 near3SE 0/711 lostGO 49/1107
+Lb|0.05 same 0.965 wrongGO 0/6684 near3SE 0/711 lostGO 169/1107
+Lb|0.1 same 0.917 wrongGO 0/6684 near3SE 0/711 lostGO 374/1107

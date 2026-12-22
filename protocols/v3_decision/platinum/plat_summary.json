@@ -1,0 +1,26 @@
+{
+ "q9": {
+  "err_all": 4.6247,
+  "err_kept": 2.0017,
+  "err_removed": 30.8333,
+  "n_removed": 120
+ },
+ "q2": {
+  "err_all": 18.9538,
+  "err_kept": 15.5129,
+  "err_removed": 53.3333,
+  "n_removed": 120
+ },
+ "p14": {
+  "err_all": 5.2312,
+  "err_kept": 1.9183,
+  "err_removed": 38.3333,
+  "n_removed": 120
+ },
+ "p4": {
+  "err_all": 11.5997,
+  "err_kept": 8.6739,
+  "err_removed": 40.8333,
+  "n_removed": 120
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "qwen_gsm8k__tokens_lambda1": {
+  "best_saving_among_within_eps": -1.72748,
+  "big_only_error": 0.0200167,
+  "closest": "k1_tau1_cutnone_escalate",
+  "min_delta_among_saving_ge_s": null,
+  "n_obs_both": 0,
+  "n_obs_saving_ge_s": 0,
+  "n_obs_within_eps": 37,
+  "n_policies": 50,
+  "small_only": {
+   "delta_hat": 0.121768,
+   "risk": 0.141785,
+   "saving": -0.777994
+  }
+ },
+ "qwen_gsm8k__tokens_params": {
+  "best_saving_among_within_eps": -0.160943,
+  "big_only_error": 0.0200167,
+  "closest": "k2_tau0.75_cut1024_escalate",
+  "min_delta_among_saving_ge_s": 0.058382,
+  "n_obs_both": 0,
+  "n_obs_saving_ge_s": 6,
+  "n_obs_within_eps": 37,
+  "n_policies": 50,
+  "small_only": {
+   "delta_hat": 0.121768,
+   "risk": 0.141785,
+   "saving": 0.580489
+  }
+ }
+}

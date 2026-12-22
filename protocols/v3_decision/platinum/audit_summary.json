@@ -1,0 +1,58 @@
+{
+ "phi_full_tokens_lambda1": {
+  "n": 659,
+  "verdict": "NO-GO",
+  "needed": null,
+  "reachable": false,
+  "big_err": 4.5524,
+  "s": {
+   "eps=0.05,s=0.1": "INCONCLUSIVE",
+   "eps=0.05,s=0.2": "INCONCLUSIVE",
+   "eps=0.05,s=0.3": "NO-GO"
+  }
+ },
+ "phi_full_tokens_params": {
+  "n": 659,
+  "verdict": "INCONCLUSIVE",
+  "needed": 36000,
+  "reachable": true,
+  "big_err": 4.5524,
+  "s": {
+   "eps=0.05,s=0.1": "GO",
+   "eps=0.05,s=0.2": "GO",
+   "eps=0.05,s=0.3": "INCONCLUSIVE"
+  }
+ },
+ "phi_plat_tokens_lambda1": {
+  "n": 604,
+  "verdict": "NO-GO",
+  "needed": null,
+  "reachable": false,
+  "big_err": 1.9868,
+  "s": {
+   "eps=0.05,s=0.1": "INCONCLUSIVE",
+   "eps=0.05,s=0.2": "INCONCLUSIVE",
+   "eps=0.05,s=0.3": "INCONCLUSIVE"
+  }
+ },
+ "phi_plat_tokens_params": {
+  "n": 604,
+  "verdict": "INCONCLUSIVE",
+  "needed": null,
+  "reachable": false,
+  "big_err": 1.9868,
+  "s": {
+   "eps=0.05,s=0.1": "GO",
+   "eps=0.05,s=0.2": "GO",
+   "eps=0.05,s=0.3": "INCONCLUSIVE"
+  }
+ },
+ "qwen_plat_tokens_lambda1": {
+  "n": 1199,
+  "verdict": "NO-GO"
+ },
+ "qwen_plat_tokens_params": {
+  "n": 1199,
+  "verdict": "NO-GO"
+ }
+}

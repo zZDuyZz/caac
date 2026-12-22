@@ -1,0 +1,4486 @@
+{
+ "cells": [
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 1,
+    "power": 1
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 1,
+    "go": 74,
+    "power": 73
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 21,
+    "power": 21
+   },
+   "crc": {
+    "false_go": 21,
+    "go": 214,
+    "power": 193
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 29,
+    "power": 29
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 4,
+    "go": 93,
+    "power": 89,
+    "replaced": 5
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 43,
+    "power": 43,
+    "replaced": 1
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 150,
+   "naive": {
+    "false_go": 29,
+    "go": 245,
+    "power": 216
+   },
+   "reps": 300,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 6,
+    "power": 6
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 1,
+    "go": 106,
+    "power": 105
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 35,
+    "power": 35
+   },
+   "crc": {
+    "false_go": 9,
+    "go": 237,
+    "power": 228
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 57,
+    "power": 57
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 1,
+    "go": 124,
+    "power": 123,
+    "replaced": 4
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 47,
+    "power": 47,
+    "replaced": 2
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 300,
+   "naive": {
+    "false_go": 11,
+    "go": 254,
+    "power": 243
+   },
+   "reps": 300,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 19,
+    "power": 19
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 2,
+    "go": 141,
+    "power": 139
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 59,
+    "power": 59
+   },
+   "crc": {
+    "false_go": 4,
+    "go": 258,
+    "power": 254
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 73,
+    "power": 73
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 2,
+    "go": 151,
+    "power": 149,
+    "replaced": 1
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 47,
+    "power": 47,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 2,
+    "power": 2,
+    "replaced": 0
+   },
+   "n": 600,
+   "naive": {
+    "false_go": 4,
+    "go": 272,
+    "power": 268
+   },
+   "reps": 300,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 51,
+    "power": 51
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 0,
+    "go": 205,
+    "power": 205
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 121,
+    "power": 121
+   },
+   "crc": {
+    "false_go": 0,
+    "go": 287,
+    "power": 287
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 122,
+    "power": 122
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 0,
+    "go": 213,
+    "power": 213,
+    "replaced": 0
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 64,
+    "power": 64,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 9,
+    "power": 9,
+    "replaced": 0
+   },
+   "n": 1200,
+   "naive": {
+    "false_go": 0,
+    "go": 292,
+    "power": 292
+   },
+   "reps": 300,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 81,
+    "power": 81
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 0,
+    "go": 272,
+    "power": 272
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 196,
+    "power": 196
+   },
+   "crc": {
+    "false_go": 0,
+    "go": 296,
+    "power": 296
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 202,
+    "power": 202
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 0,
+    "go": 272,
+    "power": 272,
+    "replaced": 0
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 67,
+    "power": 67,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 15,
+    "power": 15,
+    "replaced": 0
+   },
+   "n": 2400,
+   "naive": {
+    "false_go": 0,
+    "go": 296,
+    "power": 296
+   },
+   "reps": 300,
+   "scenario": "S1_rel_feasible"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 3,
+    "go": 29,
+    "power": 26
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 2,
+    "power": 2
+   },
+   "crc": {
+    "false_go": 39,
+    "go": 156,
+    "power": 117
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 1,
+    "go": 8,
+    "power": 7
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 4,
+    "go": 35,
+    "power": 31,
+    "replaced": 8
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 10,
+    "power": 10,
+    "replaced": 1
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 150,
+   "naive": {
+    "false_go": 65,
+    "go": 204,
+    "power": 139
+   },
+   "reps": 300,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 1,
+    "go": 34,
+    "power": 33
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 4,
+    "power": 4
+   },
+   "crc": {
+    "false_go": 19,
+    "go": 169,
+    "power": 150
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 10,
+    "power": 10
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 2,
+    "go": 45,
+    "power": 43,
+    "replaced": 3
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 7,
+    "power": 7,
+    "replaced": 1
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 300,
+   "naive": {
+    "false_go": 27,
+    "go": 208,
+    "power": 181
+   },
+   "reps": 300,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 3,
+    "power": 3
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 1,
+    "go": 46,
+    "power": 45
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 12,
+    "power": 12
+   },
+   "crc": {
+    "false_go": 8,
+    "go": 182,
+    "power": 174
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 18,
+    "power": 18
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 1,
+    "go": 53,
+    "power": 52,
+    "replaced": 0
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 8,
+    "power": 8,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 600,
+   "naive": {
+    "false_go": 7,
+    "go": 206,
+    "power": 199
+   },
+   "reps": 300,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 1,
+    "power": 1
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 0,
+    "go": 68,
+    "power": 68
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 17,
+    "power": 17
+   },
+   "crc": {
+    "false_go": 6,
+    "go": 195,
+    "power": 189
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 36,
+    "power": 36
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 0,
+    "go": 78,
+    "power": 78,
+    "replaced": 0
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 3,
+    "power": 3,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 1200,
+   "naive": {
+    "false_go": 7,
+    "go": 212,
+    "power": 205
+   },
+   "reps": 300,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 10,
+    "power": 10
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 0,
+    "go": 77,
+    "power": 77
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 32,
+    "power": 32
+   },
+   "crc": {
+    "false_go": 1,
+    "go": 226,
+    "power": 225
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 47,
+    "power": 47
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 0,
+    "go": 84,
+    "power": 84,
+    "replaced": 0
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 1,
+    "power": 1,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 1,
+    "power": 1,
+    "replaced": 0
+   },
+   "n": 2400,
+   "naive": {
+    "false_go": 1,
+    "go": 238,
+    "power": 237
+   },
+   "reps": 300,
+   "scenario": "S2_rel_tight"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "claim_true": false,
+   "clt": {
+    "false_go": 20,
+    "go": 20,
+    "power": 0
+   },
+   "clt_bonf": {
+    "false_go": 10,
+    "go": 10,
+    "power": 0
+   },
+   "crc": {
+    "false_go": 113,
+    "go": 113,
+    "power": 0
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 8,
+    "go": 8,
+    "power": 0
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 31,
+    "go": 31,
+    "power": 0,
+    "replaced": 3
+   },
+   "marc_p1": {
+    "false_go": 9,
+    "go": 9,
+    "power": 0,
+    "replaced": 1
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 150,
+   "naive": {
+    "false_go": 154,
+    "go": 154,
+    "power": 0
+   },
+   "reps": 300,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "caac": {
+    "false_go": 3,
+    "go": 3,
+    "power": 0
+   },
+   "claim_true": false,
+   "clt": {
+    "false_go": 29,
+    "go": 29,
+    "power": 0
+   },
+   "clt_bonf": {
+    "false_go": 11,
+    "go": 11,
+    "power": 0
+   },
+   "crc": {
+    "false_go": 115,
+    "go": 115,
+    "power": 0
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 15,
+    "go": 15,
+    "power": 0
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 34,
+    "go": 34,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_p1": {
+    "false_go": 9,
+    "go": 9,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 2,
+    "go": 2,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 300,
+   "naive": {
+    "false_go": 141,
+    "go": 141,
+    "power": 0
+   },
+   "reps": 300,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "caac": {
+    "false_go": 1,
+    "go": 1,
+    "power": 0
+   },
+   "claim_true": false,
+   "clt": {
+    "false_go": 10,
+    "go": 10,
+    "power": 0
+   },
+   "clt_bonf": {
+    "false_go": 4,
+    "go": 4,
+    "power": 0
+   },
+   "crc": {
+    "false_go": 87,
+    "go": 87,
+    "power": 0
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 9,
+    "go": 9,
+    "power": 0
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 12,
+    "go": 12,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 600,
+   "naive": {
+    "false_go": 103,
+    "go": 103,
+    "power": 0
+   },
+   "reps": 300,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "caac": {
+    "false_go": 3,
+    "go": 3,
+    "power": 0
+   },
+   "claim_true": false,
+   "clt": {
+    "false_go": 8,
+    "go": 8,
+    "power": 0
+   },
+   "clt_bonf": {
+    "false_go": 4,
+    "go": 4,
+    "power": 0
+   },
+   "crc": {
+    "false_go": 79,
+    "go": 79,
+    "power": 0
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 5,
+    "go": 5,
+    "power": 0
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 9,
+    "go": 9,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 1200,
+   "naive": {
+    "false_go": 87,
+    "go": 87,
+    "power": 0
+   },
+   "reps": 300,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "caac": {
+    "false_go": 1,
+    "go": 1,
+    "power": 0
+   },
+   "claim_true": false,
+   "clt": {
+    "false_go": 5,
+    "go": 5,
+    "power": 0
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "crc": {
+    "false_go": 55,
+    "go": 55,
+    "power": 0
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 1,
+    "go": 1,
+    "power": 0
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 5,
+    "go": 5,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 2400,
+   "naive": {
+    "false_go": 60,
+    "go": 60,
+    "power": 0
+   },
+   "reps": 300,
+   "scenario": "S3_rel_bound_false"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 1,
+    "power": 1
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 1,
+    "go": 31,
+    "power": 30
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 11,
+    "power": 11
+   },
+   "crc": {
+    "false_go": 11,
+    "go": 136,
+    "power": 125
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 1,
+    "go": 16,
+    "power": 15
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 1,
+    "go": 41,
+    "power": 40,
+    "replaced": 3
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 13,
+    "power": 13,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 150,
+   "naive": {
+    "false_go": 23,
+    "go": 182,
+    "power": 159
+   },
+   "reps": 300,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 4,
+    "power": 4
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 0,
+    "go": 31,
+    "power": 31
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 16,
+    "power": 16
+   },
+   "crc": {
+    "false_go": 4,
+    "go": 141,
+    "power": 137
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 12,
+    "power": 12
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 0,
+    "go": 42,
+    "power": 42,
+    "replaced": 2
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 15,
+    "power": 15,
+    "replaced": 1
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 300,
+   "naive": {
+    "false_go": 6,
+    "go": 178,
+    "power": 172
+   },
+   "reps": 300,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 5,
+    "power": 5
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 0,
+    "go": 36,
+    "power": 36
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 10,
+    "power": 10
+   },
+   "crc": {
+    "false_go": 0,
+    "go": 129,
+    "power": 129
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 22,
+    "power": 22
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 0,
+    "go": 43,
+    "power": 43,
+    "replaced": 0
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 3,
+    "power": 3,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 1,
+    "power": 1,
+    "replaced": 0
+   },
+   "n": 600,
+   "naive": {
+    "false_go": 0,
+    "go": 146,
+    "power": 146
+   },
+   "reps": 300,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 2,
+    "power": 2
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 0,
+    "go": 32,
+    "power": 32
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 11,
+    "power": 11
+   },
+   "crc": {
+    "false_go": 0,
+    "go": 139,
+    "power": 139
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 10,
+    "power": 10
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 0,
+    "go": 33,
+    "power": 33,
+    "replaced": 0
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 2,
+    "power": 2,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 1,
+    "power": 1,
+    "replaced": 0
+   },
+   "n": 1200,
+   "naive": {
+    "false_go": 0,
+    "go": 155,
+    "power": 155
+   },
+   "reps": 300,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 7,
+    "power": 7
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 0,
+    "go": 27,
+    "power": 27
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 7,
+    "power": 7
+   },
+   "crc": {
+    "false_go": 0,
+    "go": 147,
+    "power": 147
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 14,
+    "power": 14
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 0,
+    "go": 31,
+    "power": 31,
+    "replaced": 0
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 2400,
+   "naive": {
+    "false_go": 0,
+    "go": 158,
+    "power": 158
+   },
+   "reps": 300,
+   "scenario": "S4_rel_bound_true"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "claim_true": false,
+   "clt": {
+    "false_go": 7,
+    "go": 7,
+    "power": 0
+   },
+   "clt_bonf": {
+    "false_go": 2,
+    "go": 2,
+    "power": 0
+   },
+   "crc": {
+    "false_go": 61,
+    "go": 61,
+    "power": 0
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 1,
+    "go": 1,
+    "power": 0
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 12,
+    "go": 12,
+    "power": 0,
+    "replaced": 3
+   },
+   "marc_p1": {
+    "false_go": 3,
+    "go": 3,
+    "power": 0,
+    "replaced": 1
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 150,
+   "naive": {
+    "false_go": 107,
+    "go": 107,
+    "power": 0
+   },
+   "reps": 300,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "claim_true": false,
+   "clt": {
+    "false_go": 2,
+    "go": 2,
+    "power": 0
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "crc": {
+    "false_go": 32,
+    "go": 32,
+    "power": 0
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 1,
+    "go": 1,
+    "power": 0
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 2,
+    "go": 2,
+    "power": 0,
+    "replaced": 1
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 300,
+   "naive": {
+    "false_go": 50,
+    "go": 50,
+    "power": 0
+   },
+   "reps": 300,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "claim_true": false,
+   "clt": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "crc": {
+    "false_go": 9,
+    "go": 9,
+    "power": 0
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 1,
+    "go": 1,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 600,
+   "naive": {
+    "false_go": 10,
+    "go": 10,
+    "power": 0
+   },
+   "reps": 300,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "claim_true": false,
+   "clt": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "crc": {
+    "false_go": 2,
+    "go": 2,
+    "power": 0
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 1200,
+   "naive": {
+    "false_go": 2,
+    "go": 2,
+    "power": 0
+   },
+   "reps": 300,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "claim_true": false,
+   "clt": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "crc": {
+    "false_go": 1,
+    "go": 1,
+    "power": 0
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 2400,
+   "naive": {
+    "false_go": 1,
+    "go": 1,
+    "power": 0
+   },
+   "reps": 300,
+   "scenario": "S5_rel_false_risk"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "claim_true": false,
+   "clt": {
+    "false_go": 6,
+    "go": 6,
+    "power": 0
+   },
+   "clt_bonf": {
+    "false_go": 1,
+    "go": 1,
+    "power": 0
+   },
+   "crc": {
+    "false_go": 59,
+    "go": 59,
+    "power": 0
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 1,
+    "go": 1,
+    "power": 0
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 6,
+    "go": 6,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_p1": {
+    "false_go": 3,
+    "go": 3,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 150,
+   "naive": {
+    "false_go": 86,
+    "go": 86,
+    "power": 0
+   },
+   "reps": 300,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "claim_true": false,
+   "clt": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "crc": {
+    "false_go": 44,
+    "go": 44,
+    "power": 0
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 1,
+    "go": 1,
+    "power": 0
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 300,
+   "naive": {
+    "false_go": 53,
+    "go": 53,
+    "power": 0
+   },
+   "reps": 300,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "claim_true": false,
+   "clt": {
+    "false_go": 3,
+    "go": 3,
+    "power": 0
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "crc": {
+    "false_go": 35,
+    "go": 35,
+    "power": 0
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 3,
+    "go": 3,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 600,
+   "naive": {
+    "false_go": 38,
+    "go": 38,
+    "power": 0
+   },
+   "reps": 300,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "claim_true": false,
+   "clt": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "crc": {
+    "false_go": 9,
+    "go": 9,
+    "power": 0
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 1200,
+   "naive": {
+    "false_go": 11,
+    "go": 11,
+    "power": 0
+   },
+   "reps": 300,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "claim_true": false,
+   "clt": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "crc": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 2400,
+   "naive": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "reps": 300,
+   "scenario": "S6_rel_false_saving"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 4,
+    "go": 53,
+    "power": 49
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 9,
+    "power": 9
+   },
+   "crc": {
+    "false_go": 24,
+    "go": 176,
+    "power": 152
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 2,
+    "go": 13,
+    "power": 11
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 4,
+    "go": 63,
+    "power": 59,
+    "replaced": 9
+   },
+   "marc_p1": {
+    "false_go": 1,
+    "go": 27,
+    "power": 26,
+    "replaced": 7
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 150,
+   "naive": {
+    "false_go": 42,
+    "go": 250,
+    "power": 208
+   },
+   "reps": 300,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 1,
+    "power": 1
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 2,
+    "go": 89,
+    "power": 87
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 21,
+    "power": 21
+   },
+   "crc": {
+    "false_go": 19,
+    "go": 240,
+    "power": 221
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 1,
+    "go": 31,
+    "power": 30
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 3,
+    "go": 104,
+    "power": 101,
+    "replaced": 4
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 45,
+    "power": 45,
+    "replaced": 2
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 300,
+   "naive": {
+    "false_go": 19,
+    "go": 267,
+    "power": 248
+   },
+   "reps": 300,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 15,
+    "power": 15
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 0,
+    "go": 148,
+    "power": 148
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 73,
+    "power": 73
+   },
+   "crc": {
+    "false_go": 3,
+    "go": 272,
+    "power": 269
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 82,
+    "power": 82
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 0,
+    "go": 162,
+    "power": 162,
+    "replaced": 0
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 67,
+    "power": 67,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 600,
+   "naive": {
+    "false_go": 5,
+    "go": 285,
+    "power": 280
+   },
+   "reps": 300,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 21,
+    "power": 21
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 1,
+    "go": 197,
+    "power": 196
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 117,
+    "power": 117
+   },
+   "crc": {
+    "false_go": 1,
+    "go": 287,
+    "power": 286
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 132,
+    "power": 132
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 1,
+    "go": 205,
+    "power": 204,
+    "replaced": 1
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 51,
+    "power": 51,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 1200,
+   "naive": {
+    "false_go": 2,
+    "go": 291,
+    "power": 289
+   },
+   "reps": 300,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 96,
+    "power": 96
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 0,
+    "go": 273,
+    "power": 273
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 212,
+    "power": 212
+   },
+   "crc": {
+    "false_go": 0,
+    "go": 296,
+    "power": 296
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 201,
+    "power": 201
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 0,
+    "go": 276,
+    "power": 276,
+    "replaced": 0
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 87,
+    "power": 87,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 2400,
+   "naive": {
+    "false_go": 0,
+    "go": 297,
+    "power": 297
+   },
+   "reps": 300,
+   "scenario": "S7_rel_heavy"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 3,
+    "power": 3
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 0,
+    "go": 46,
+    "power": 46
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 7,
+    "power": 7
+   },
+   "crc": {
+    "false_go": 25,
+    "go": 199,
+    "power": 174
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 22,
+    "power": 22
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 0,
+    "go": 51,
+    "power": 51,
+    "replaced": 4
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 34,
+    "power": 34,
+    "replaced": 2
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 5,
+    "power": 5,
+    "replaced": 0
+   },
+   "n": 150,
+   "naive": {
+    "false_go": 44,
+    "go": 227,
+    "power": 183
+   },
+   "reps": 300,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 6,
+    "power": 6
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 0,
+    "go": 72,
+    "power": 72
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 18,
+    "power": 18
+   },
+   "crc": {
+    "false_go": 20,
+    "go": 220,
+    "power": 200
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 40,
+    "power": 40
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 0,
+    "go": 76,
+    "power": 76,
+    "replaced": 3
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 39,
+    "power": 39,
+    "replaced": 2
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 13,
+    "power": 13,
+    "replaced": 1
+   },
+   "n": 300,
+   "naive": {
+    "false_go": 28,
+    "go": 239,
+    "power": 211
+   },
+   "reps": 300,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 2,
+    "power": 2
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 0,
+    "go": 71,
+    "power": 71
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 22,
+    "power": 22
+   },
+   "crc": {
+    "false_go": 6,
+    "go": 219,
+    "power": 213
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 42,
+    "power": 42
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 0,
+    "go": 78,
+    "power": 78,
+    "replaced": 0
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 40,
+    "power": 40,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 14,
+    "power": 14,
+    "replaced": 0
+   },
+   "n": 600,
+   "naive": {
+    "false_go": 5,
+    "go": 227,
+    "power": 222
+   },
+   "reps": 300,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 5,
+    "power": 5
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 0,
+    "go": 114,
+    "power": 114
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 33,
+    "power": 33
+   },
+   "crc": {
+    "false_go": 1,
+    "go": 243,
+    "power": 242
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 66,
+    "power": 66
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 0,
+    "go": 112,
+    "power": 112,
+    "replaced": 0
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 36,
+    "power": 36,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 27,
+    "power": 27,
+    "replaced": 0
+   },
+   "n": 1200,
+   "naive": {
+    "false_go": 3,
+    "go": 250,
+    "power": 247
+   },
+   "reps": 300,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 22,
+    "power": 22
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 0,
+    "go": 164,
+    "power": 164
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 85,
+    "power": 85
+   },
+   "crc": {
+    "false_go": 1,
+    "go": 267,
+    "power": 266
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 111,
+    "power": 111
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 0,
+    "go": 164,
+    "power": 164,
+    "replaced": 0
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 65,
+    "power": 65,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 72,
+    "power": 72,
+    "replaced": 0
+   },
+   "n": 2400,
+   "naive": {
+    "false_go": 1,
+    "go": 268,
+    "power": 267
+   },
+   "reps": 300,
+   "scenario": "S8_rel_discordant"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 0,
+    "go": 110,
+    "power": 110
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 9,
+    "power": 9
+   },
+   "crc": {
+    "false_go": 31,
+    "go": 280,
+    "power": 249
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 12,
+    "power": 12
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 0,
+    "go": 137,
+    "power": 137,
+    "replaced": 76
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 49,
+    "power": 49,
+    "replaced": 31
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 150,
+   "naive": {
+    "false_go": 55,
+    "go": 296,
+    "power": 241
+   },
+   "reps": 300,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 1,
+    "power": 1
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 1,
+    "go": 141,
+    "power": 140
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 12,
+    "power": 12
+   },
+   "crc": {
+    "false_go": 4,
+    "go": 282,
+    "power": 278
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 23,
+    "power": 23
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 2,
+    "go": 159,
+    "power": 157,
+    "replaced": 87
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 64,
+    "power": 64,
+    "replaced": 42
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 300,
+   "naive": {
+    "false_go": 6,
+    "go": 290,
+    "power": 284
+   },
+   "reps": 300,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 2,
+    "power": 2
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 0,
+    "go": 140,
+    "power": 140
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 11,
+    "power": 11
+   },
+   "crc": {
+    "false_go": 1,
+    "go": 291,
+    "power": 290
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 34,
+    "power": 34
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 0,
+    "go": 151,
+    "power": 151,
+    "replaced": 83
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 21,
+    "power": 21,
+    "replaced": 14
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 600,
+   "naive": {
+    "false_go": 1,
+    "go": 294,
+    "power": 293
+   },
+   "reps": 300,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 3,
+    "power": 3
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 0,
+    "go": 150,
+    "power": 150
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 12,
+    "power": 12
+   },
+   "crc": {
+    "false_go": 0,
+    "go": 287,
+    "power": 287
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 42,
+    "power": 42
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 0,
+    "go": 160,
+    "power": 160,
+    "replaced": 85
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 9,
+    "power": 9,
+    "replaced": 8
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 1200,
+   "naive": {
+    "false_go": 0,
+    "go": 293,
+    "power": 293
+   },
+   "reps": 300,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 3,
+    "power": 3
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 0,
+    "go": 176,
+    "power": 176
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 20,
+    "power": 20
+   },
+   "crc": {
+    "false_go": 0,
+    "go": 297,
+    "power": 297
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 51,
+    "power": 51
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 0,
+    "go": 185,
+    "power": 185,
+    "replaced": 99
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 4,
+    "power": 4,
+    "replaced": 3
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 2400,
+   "naive": {
+    "false_go": 0,
+    "go": 298,
+    "power": 298
+   },
+   "reps": 300,
+   "scenario": "S9_rel_chains_true"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "claim_true": false,
+   "clt": {
+    "false_go": 45,
+    "go": 45,
+    "power": 0
+   },
+   "clt_bonf": {
+    "false_go": 1,
+    "go": 1,
+    "power": 0
+   },
+   "crc": {
+    "false_go": 203,
+    "go": 203,
+    "power": 0
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 7,
+    "go": 7,
+    "power": 0
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 52,
+    "go": 52,
+    "power": 0,
+    "replaced": 28
+   },
+   "marc_p1": {
+    "false_go": 14,
+    "go": 14,
+    "power": 0,
+    "replaced": 10
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 150,
+   "naive": {
+    "false_go": 244,
+    "go": 244,
+    "power": 0
+   },
+   "reps": 300,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "claim_true": false,
+   "clt": {
+    "false_go": 22,
+    "go": 22,
+    "power": 0
+   },
+   "clt_bonf": {
+    "false_go": 2,
+    "go": 2,
+    "power": 0
+   },
+   "crc": {
+    "false_go": 152,
+    "go": 152,
+    "power": 0
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 5,
+    "go": 5,
+    "power": 0
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 29,
+    "go": 29,
+    "power": 0,
+    "replaced": 11
+   },
+   "marc_p1": {
+    "false_go": 6,
+    "go": 6,
+    "power": 0,
+    "replaced": 2
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 300,
+   "naive": {
+    "false_go": 186,
+    "go": 186,
+    "power": 0
+   },
+   "reps": 300,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "claim_true": false,
+   "clt": {
+    "false_go": 8,
+    "go": 8,
+    "power": 0
+   },
+   "clt_bonf": {
+    "false_go": 1,
+    "go": 1,
+    "power": 0
+   },
+   "crc": {
+    "false_go": 95,
+    "go": 95,
+    "power": 0
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 1,
+    "go": 1,
+    "power": 0
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 9,
+    "go": 9,
+    "power": 0,
+    "replaced": 1
+   },
+   "marc_p1": {
+    "false_go": 1,
+    "go": 1,
+    "power": 0,
+    "replaced": 1
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 600,
+   "naive": {
+    "false_go": 124,
+    "go": 124,
+    "power": 0
+   },
+   "reps": 300,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "claim_true": false,
+   "clt": {
+    "false_go": 4,
+    "go": 4,
+    "power": 0
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "crc": {
+    "false_go": 44,
+    "go": 44,
+    "power": 0
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 1,
+    "go": 1,
+    "power": 0
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 4,
+    "go": 4,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 1200,
+   "naive": {
+    "false_go": 50,
+    "go": 50,
+    "power": 0
+   },
+   "reps": 300,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "claim_true": false,
+   "clt": {
+    "false_go": 1,
+    "go": 1,
+    "power": 0
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "crc": {
+    "false_go": 13,
+    "go": 13,
+    "power": 0
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 1,
+    "go": 1,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 2400,
+   "naive": {
+    "false_go": 15,
+    "go": 15,
+    "power": 0
+   },
+   "reps": 300,
+   "scenario": "S10_rel_chains_false"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 5,
+    "go": 109,
+    "power": 104
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 1,
+    "power": 1
+   },
+   "crc": {
+    "false_go": 43,
+    "go": 279,
+    "power": 236
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 4,
+    "go": 15,
+    "power": 11
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 8,
+    "go": 141,
+    "power": 133,
+    "replaced": 77
+   },
+   "marc_p1": {
+    "false_go": 3,
+    "go": 41,
+    "power": 38,
+    "replaced": 24
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 150,
+   "naive": {
+    "false_go": 64,
+    "go": 293,
+    "power": 229
+   },
+   "reps": 300,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 1,
+    "power": 1
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 0,
+    "go": 138,
+    "power": 138
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 8,
+    "power": 8
+   },
+   "crc": {
+    "false_go": 8,
+    "go": 285,
+    "power": 277
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 28,
+    "power": 28
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 0,
+    "go": 151,
+    "power": 151,
+    "replaced": 78
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 48,
+    "power": 48,
+    "replaced": 34
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 300,
+   "naive": {
+    "false_go": 8,
+    "go": 291,
+    "power": 283
+   },
+   "reps": 300,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 3,
+    "power": 3
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 0,
+    "go": 133,
+    "power": 133
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 10,
+    "power": 10
+   },
+   "crc": {
+    "false_go": 0,
+    "go": 283,
+    "power": 283
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 27,
+    "power": 27
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 0,
+    "go": 149,
+    "power": 149,
+    "replaced": 74
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 24,
+    "power": 24,
+    "replaced": 15
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 600,
+   "naive": {
+    "false_go": 0,
+    "go": 291,
+    "power": 291
+   },
+   "reps": 300,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 3,
+    "power": 3
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 0,
+    "go": 139,
+    "power": 139
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 18,
+    "power": 18
+   },
+   "crc": {
+    "false_go": 0,
+    "go": 288,
+    "power": 288
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 48,
+    "power": 48
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 0,
+    "go": 154,
+    "power": 154,
+    "replaced": 77
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 14,
+    "power": 14,
+    "replaced": 10
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 1200,
+   "naive": {
+    "false_go": 0,
+    "go": 294,
+    "power": 294
+   },
+   "reps": 300,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 6,
+    "power": 6
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 0,
+    "go": 183,
+    "power": 183
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 25,
+    "power": 25
+   },
+   "crc": {
+    "false_go": 0,
+    "go": 292,
+    "power": 292
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 0,
+    "go": 55,
+    "power": 55
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 0,
+    "go": 189,
+    "power": 189,
+    "replaced": 100
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 2,
+    "power": 2,
+    "replaced": 2
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 2400,
+   "naive": {
+    "false_go": 0,
+    "go": 294,
+    "power": 294
+   },
+   "reps": 300,
+   "scenario": "S11_rel_nonmono"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "claim_true": false,
+   "clt": {
+    "false_go": 207,
+    "go": 207,
+    "power": 0
+   },
+   "clt_bonf": {
+    "false_go": 8,
+    "go": 8,
+    "power": 0
+   },
+   "crc": {
+    "false_go": 299,
+    "go": 299,
+    "power": 0
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 26,
+    "go": 26,
+    "power": 0
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 237,
+    "go": 237,
+    "power": 0,
+    "replaced": 184
+   },
+   "marc_p1": {
+    "false_go": 111,
+    "go": 111,
+    "power": 0,
+    "replaced": 96
+   },
+   "marc_s0": {
+    "false_go": 2,
+    "go": 2,
+    "power": 0,
+    "replaced": 2
+   },
+   "n": 150,
+   "naive": {
+    "false_go": 300,
+    "go": 300,
+    "power": 0
+   },
+   "reps": 300,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "claim_true": false,
+   "clt": {
+    "false_go": 180,
+    "go": 180,
+    "power": 0
+   },
+   "clt_bonf": {
+    "false_go": 4,
+    "go": 4,
+    "power": 0
+   },
+   "crc": {
+    "false_go": 299,
+    "go": 299,
+    "power": 0
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 15,
+    "go": 15,
+    "power": 0
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 205,
+    "go": 205,
+    "power": 0,
+    "replaced": 162
+   },
+   "marc_p1": {
+    "false_go": 72,
+    "go": 72,
+    "power": 0,
+    "replaced": 57
+   },
+   "marc_s0": {
+    "false_go": 4,
+    "go": 4,
+    "power": 0,
+    "replaced": 1
+   },
+   "n": 300,
+   "naive": {
+    "false_go": 300,
+    "go": 300,
+    "power": 0
+   },
+   "reps": 300,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "claim_true": false,
+   "clt": {
+    "false_go": 99,
+    "go": 99,
+    "power": 0
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "crc": {
+    "false_go": 291,
+    "go": 291,
+    "power": 0
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 11,
+    "go": 11,
+    "power": 0
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 110,
+    "go": 110,
+    "power": 0,
+    "replaced": 81
+   },
+   "marc_p1": {
+    "false_go": 12,
+    "go": 12,
+    "power": 0,
+    "replaced": 10
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 600,
+   "naive": {
+    "false_go": 297,
+    "go": 297,
+    "power": 0
+   },
+   "reps": 300,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "caac": {
+    "false_go": 1,
+    "go": 1,
+    "power": 0
+   },
+   "claim_true": false,
+   "clt": {
+    "false_go": 49,
+    "go": 49,
+    "power": 0
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "crc": {
+    "false_go": 265,
+    "go": 265,
+    "power": 0
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 3,
+    "go": 3,
+    "power": 0
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 59,
+    "go": 59,
+    "power": 0,
+    "replaced": 41
+   },
+   "marc_p1": {
+    "false_go": 1,
+    "go": 1,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 1200,
+   "naive": {
+    "false_go": 276,
+    "go": 276,
+    "power": 0
+   },
+   "reps": 300,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "claim_true": false,
+   "clt": {
+    "false_go": 12,
+    "go": 12,
+    "power": 0
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "crc": {
+    "false_go": 189,
+    "go": 189,
+    "power": 0
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 1,
+    "go": 1,
+    "power": 0
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 13,
+    "go": 13,
+    "power": 0,
+    "replaced": 9
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 2400,
+   "naive": {
+    "false_go": 206,
+    "go": 206,
+    "power": 0
+   },
+   "reps": 300,
+   "scenario": "S12_near_miss_grid"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "claim_true": false,
+   "clt": {
+    "false_go": 24,
+    "go": 24,
+    "power": 0
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "crc": {
+    "false_go": 165,
+    "go": 165,
+    "power": 0
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 1,
+    "go": 1,
+    "power": 0
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 32,
+    "go": 32,
+    "power": 0,
+    "replaced": 7
+   },
+   "marc_p1": {
+    "false_go": 10,
+    "go": 10,
+    "power": 0,
+    "replaced": 2
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 150,
+   "naive": {
+    "false_go": 230,
+    "go": 230,
+    "power": 0
+   },
+   "reps": 300,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "claim_true": false,
+   "clt": {
+    "false_go": 33,
+    "go": 33,
+    "power": 0
+   },
+   "clt_bonf": {
+    "false_go": 1,
+    "go": 1,
+    "power": 0
+   },
+   "crc": {
+    "false_go": 160,
+    "go": 160,
+    "power": 0
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 4,
+    "go": 4,
+    "power": 0
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 37,
+    "go": 37,
+    "power": 0,
+    "replaced": 6
+   },
+   "marc_p1": {
+    "false_go": 9,
+    "go": 9,
+    "power": 0,
+    "replaced": 1
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 300,
+   "naive": {
+    "false_go": 217,
+    "go": 217,
+    "power": 0
+   },
+   "reps": 300,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "claim_true": false,
+   "clt": {
+    "false_go": 28,
+    "go": 28,
+    "power": 0
+   },
+   "clt_bonf": {
+    "false_go": 2,
+    "go": 2,
+    "power": 0
+   },
+   "crc": {
+    "false_go": 186,
+    "go": 186,
+    "power": 0
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 8,
+    "go": 8,
+    "power": 0
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 32,
+    "go": 32,
+    "power": 0,
+    "replaced": 5
+   },
+   "marc_p1": {
+    "false_go": 8,
+    "go": 8,
+    "power": 0,
+    "replaced": 1
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 600,
+   "naive": {
+    "false_go": 206,
+    "go": 206,
+    "power": 0
+   },
+   "reps": 300,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "claim_true": false,
+   "clt": {
+    "false_go": 26,
+    "go": 26,
+    "power": 0
+   },
+   "clt_bonf": {
+    "false_go": 2,
+    "go": 2,
+    "power": 0
+   },
+   "crc": {
+    "false_go": 158,
+    "go": 158,
+    "power": 0
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 7,
+    "go": 7,
+    "power": 0
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 28,
+    "go": 28,
+    "power": 0,
+    "replaced": 2
+   },
+   "marc_p1": {
+    "false_go": 2,
+    "go": 2,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 1200,
+   "naive": {
+    "false_go": 185,
+    "go": 185,
+    "power": 0
+   },
+   "reps": 300,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "caac": {
+    "false_go": 1,
+    "go": 1,
+    "power": 0
+   },
+   "claim_true": false,
+   "clt": {
+    "false_go": 18,
+    "go": 18,
+    "power": 0
+   },
+   "clt_bonf": {
+    "false_go": 2,
+    "go": 2,
+    "power": 0
+   },
+   "crc": {
+    "false_go": 138,
+    "go": 138,
+    "power": 0
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 4,
+    "go": 4,
+    "power": 0
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 17,
+    "go": 17,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_p1": {
+    "false_go": 3,
+    "go": 3,
+    "power": 0,
+    "replaced": 0
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0,
+    "replaced": 0
+   },
+   "n": 2400,
+   "naive": {
+    "false_go": 149,
+    "go": 149,
+    "power": 0
+   },
+   "reps": 300,
+   "scenario": "S13_heavy_saving_false"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 194,
+    "go": 247,
+    "power": 53
+   },
+   "clt_bonf": {
+    "false_go": 11,
+    "go": 19,
+    "power": 8
+   },
+   "crc": {
+    "false_go": 296,
+    "go": 299,
+    "power": 3
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 20,
+    "go": 20,
+    "power": 0
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 238,
+    "go": 278,
+    "power": 40,
+    "replaced": 222
+   },
+   "marc_p1": {
+    "false_go": 95,
+    "go": 145,
+    "power": 50,
+    "replaced": 129
+   },
+   "marc_s0": {
+    "false_go": 3,
+    "go": 3,
+    "power": 0,
+    "replaced": 3
+   },
+   "n": 150,
+   "naive": {
+    "false_go": 300,
+    "go": 300,
+    "power": 0
+   },
+   "reps": 300,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 1,
+    "power": 1
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 143,
+    "go": 249,
+    "power": 106
+   },
+   "clt_bonf": {
+    "false_go": 5,
+    "go": 37,
+    "power": 32
+   },
+   "crc": {
+    "false_go": 297,
+    "go": 300,
+    "power": 3
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 12,
+    "go": 12,
+    "power": 0
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 165,
+    "go": 263,
+    "power": 98,
+    "replaced": 229
+   },
+   "marc_p1": {
+    "false_go": 54,
+    "go": 146,
+    "power": 92,
+    "replaced": 141
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 4,
+    "power": 4,
+    "replaced": 4
+   },
+   "n": 300,
+   "naive": {
+    "false_go": 299,
+    "go": 300,
+    "power": 1
+   },
+   "reps": 300,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 28,
+    "power": 28
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 90,
+    "go": 269,
+    "power": 179
+   },
+   "clt_bonf": {
+    "false_go": 2,
+    "go": 115,
+    "power": 113
+   },
+   "crc": {
+    "false_go": 292,
+    "go": 300,
+    "power": 8
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 10,
+    "go": 11,
+    "power": 1
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 103,
+    "go": 274,
+    "power": 171,
+    "replaced": 247
+   },
+   "marc_p1": {
+    "false_go": 6,
+    "go": 159,
+    "power": 153,
+    "replaced": 158
+   },
+   "marc_s0": {
+    "false_go": 1,
+    "go": 27,
+    "power": 26,
+    "replaced": 27
+   },
+   "n": 600,
+   "naive": {
+    "false_go": 298,
+    "go": 300,
+    "power": 2
+   },
+   "reps": 300,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "caac": {
+    "false_go": 1,
+    "go": 147,
+    "power": 146
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 34,
+    "go": 297,
+    "power": 263
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 239,
+    "power": 239
+   },
+   "crc": {
+    "false_go": 252,
+    "go": 300,
+    "power": 48
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 3,
+    "go": 12,
+    "power": 9
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 39,
+    "go": 298,
+    "power": 259,
+    "replaced": 245
+   },
+   "marc_p1": {
+    "false_go": 1,
+    "go": 214,
+    "power": 213,
+    "replaced": 188
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 118,
+    "power": 118,
+    "replaced": 103
+   },
+   "n": 1200,
+   "naive": {
+    "false_go": 263,
+    "go": 300,
+    "power": 37
+   },
+   "reps": 300,
+   "scenario": "S14_one_feasible_in_grid"
+  },
+  {
+   "caac": {
+    "false_go": 0,
+    "go": 256,
+    "power": 256
+   },
+   "claim_true": true,
+   "clt": {
+    "false_go": 11,
+    "go": 300,
+    "power": 289
+   },
+   "clt_bonf": {
+    "false_go": 0,
+    "go": 293,
+    "power": 293
+   },
+   "crc": {
+    "false_go": 151,
+    "go": 300,
+    "power": 149
+   },
+   "hoeff_bonf": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "holdout": {
+    "false_go": 1,
+    "go": 32,
+    "power": 31
+   },
+   "ltt_hb": {
+    "false_go": 0,
+    "go": 0,
+    "power": 0
+   },
+   "marc_p0": {
+    "false_go": 13,
+    "go": 300,
+    "power": 287,
+    "replaced": 154
+   },
+   "marc_p1": {
+    "false_go": 0,
+    "go": 261,
+    "power": 261,
+    "replaced": 145
+   },
+   "marc_s0": {
+    "false_go": 0,
+    "go": 259,
+    "power": 259,
+    "replaced": 146
+   },
+   "n": 2400,
+   "naive": {
+    "false_go": 163,
+    "go": 300,
+    "power": 137
+   },
+   "reps": 300,
+   "scenario": "S14_one_feasible_in_grid"
+  }
+ ],
+ "reps": 300,
+ "seconds": 458
+}

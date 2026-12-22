@@ -1,0 +1,169 @@
+{
+ "mixed": {
+  "n": 13454,
+  "GO": 17,
+  "INC": 4,
+  "NOGO": 34,
+  "naive": 20,
+  "naive_not_go": 3,
+  "go_not_naive": 0,
+  "router": 6,
+  "alone_better": 8,
+  "router_rows": [
+   {
+    "small": "mixtral-8x7b-chat",
+    "big": "claude-v1",
+    "alone": 7.9,
+    "share": 39,
+    "exc": 1.0,
+    "sav": 31,
+    "rand": 3.1
+   },
+   {
+    "small": "mixtral-8x7b-chat",
+    "big": "claude-v2",
+    "alone": 8.1,
+    "share": 59,
+    "exc": 0.3,
+    "sav": 45,
+    "rand": 4.8
+   },
+   {
+    "small": "Yi-34B-Chat",
+    "big": "gpt-4-1106-preview",
+    "alone": 13.1,
+    "share": 32,
+    "exc": 1.2,
+    "sav": 35,
+    "rand": 4.2
+   },
+   {
+    "small": "llama-2-70b-chat",
+    "big": "claude-v1",
+    "alone": 36.0,
+    "share": 32,
+    "exc": 1.1,
+    "sav": 36,
+    "rand": 11.5
+   },
+   {
+    "small": "claude-instant-v1",
+    "big": "claude-v1",
+    "alone": 3.5,
+    "share": 59,
+    "exc": 0.7,
+    "sav": 59,
+    "rand": 2.1
+   },
+   {
+    "small": "claude-instant-v1",
+    "big": "claude-v2",
+    "alone": 3.7,
+    "share": 48,
+    "exc": 1.0,
+    "sav": 44,
+    "rand": 1.8
+   }
+  ]
+ },
+ "mmlu": {
+  "n": 6898,
+  "GO": 16,
+  "INC": 4,
+  "NOGO": 35,
+  "naive": 18,
+  "naive_not_go": 2,
+  "go_not_naive": 0,
+  "router": 3,
+  "alone_better": 10,
+  "router_rows": [
+   {
+    "small": "mixtral-8x7b-chat",
+    "big": "claude-v1",
+    "alone": 2.6,
+    "share": 59,
+    "exc": 0.7,
+    "sav": 56,
+    "rand": 1.5
+   },
+   {
+    "small": "claude-instant-v1",
+    "big": "claude-v1",
+    "alone": 6.9,
+    "share": 30,
+    "exc": 1.1,
+    "sav": 32,
+    "rand": 2.0
+   },
+   {
+    "small": "claude-instant-v1",
+    "big": "claude-v2",
+    "alone": 3.4,
+    "share": 48,
+    "exc": 0.6,
+    "sav": 50,
+    "rand": 1.6
+   }
+  ]
+ },
+ "hellaswag": {
+  "n": 5036,
+  "GO": 12,
+  "INC": 5,
+  "NOGO": 38,
+  "naive": 14,
+  "naive_not_go": 2,
+  "go_not_naive": 0,
+  "router": 4,
+  "alone_better": 8,
+  "router_rows": [
+   {
+    "small": "Yi-34B-Chat",
+    "big": "gpt-4-1106-preview",
+    "alone": 9.4,
+    "share": 51,
+    "exc": -0.3,
+    "sav": 57,
+    "rand": 4.8
+   },
+   {
+    "small": "llama-2-70b-chat",
+    "big": "claude-v1",
+    "alone": 4.5,
+    "share": 60,
+    "exc": 0.1,
+    "sav": 60,
+    "rand": 2.7
+   },
+   {
+    "small": "claude-instant-v1",
+    "big": "claude-v2",
+    "alone": 4.2,
+    "share": 37,
+    "exc": 0.9,
+    "sav": 29,
+    "rand": 1.6
+   },
+   {
+    "small": "gpt-3.5-turbo-1106",
+    "big": "claude-v2",
+    "alone": 4.2,
+    "share": 56,
+    "exc": 0.1,
+    "sav": 42,
+    "rand": 2.3
+   }
+  ]
+ },
+ "total": {
+  "GO": 45,
+  "INC": 13,
+  "NOGO": 107,
+  "naive": 52,
+  "naive_not_go": 7,
+  "go_not_naive": 0,
+  "router": 13,
+  "alone_better": 26,
+  "rand_breaks": 8
+ }
+}

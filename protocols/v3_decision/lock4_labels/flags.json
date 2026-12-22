@@ -1,0 +1,590 @@
+{
+ "A": {
+  "qs": [
+   [
+    "gsm8k_train_338",
+    2,
+    "2",
+    "2 miles per gallon"
+   ],
+   [
+    "gsm8k_train_402",
+    1,
+    "192000000",
+    "192 million"
+   ],
+   [
+    "gsm8k_train_402",
+    2,
+    "192000000",
+    "192 million"
+   ],
+   [
+    "gsm8k_train_402",
+    3,
+    "192000000",
+    "192 million dollars"
+   ],
+   [
+    "gsm8k_train_402",
+    5,
+    "192000000",
+    "192 million"
+   ],
+   [
+    "gsm8k_train_402",
+    8,
+    "192000000",
+    "192 million dollars"
+   ],
+   [
+    "gsm8k_train_700",
+    4,
+    "3",
+    "300 cents"
+   ],
+   [
+    "gsm8k_train_1004",
+    2,
+    "1260",
+    "1260 dollars"
+   ],
+   [
+    "gsm8k_train_1870",
+    5,
+    "80",
+    "80\u00b0"
+   ],
+   [
+    "gsm8k_train_1870",
+    8,
+    "80",
+    "80\u00b0"
+   ],
+   [
+    "gsm8k_train_1981",
+    5,
+    "140",
+    "140 MB"
+   ],
+   [
+    "gsm8k_train_2416",
+    4,
+    "14",
+    "14%)"
+   ],
+   [
+    "gsm8k_train_2537",
+    8,
+    "20",
+    "20 days"
+   ],
+   [
+    "gsm8k_train_2680",
+    8,
+    "10",
+    "120 months"
+   ],
+   [
+    "gsm8k_train_3443",
+    4,
+    "525",
+    "525 dollars"
+   ],
+   [
+    "gsm8k_train_3574",
+    3,
+    "72",
+    "72 assured nuts total final reflecting correct"
+   ],
+   [
+    "gsm8k_train_3967",
+    3,
+    "9",
+    "9 and primary valid flower data pattern match final estimate computed rounding closest result"
+   ],
+   [
+    "gsm8k_train_4575",
+    5,
+    "95",
+    "95 dollars"
+   ],
+   [
+    "gsm8k_train_4626",
+    2,
+    "60000",
+    "60,000 dollars"
+   ],
+   [
+    "gsm8k_train_4817",
+    8,
+    "315",
+    "315 dollars"
+   ],
+   [
+    "gsm8k_train_4899",
+    7,
+    "44",
+    "44 dollars"
+   ],
+   [
+    "gsm8k_train_4949",
+    0,
+    "450",
+    "\u20ac450"
+   ],
+   [
+    "gsm8k_train_4949",
+    3,
+    "450",
+    "\u20ac450"
+   ],
+   [
+    "gsm8k_train_5241",
+    2,
+    "500",
+    "500 dollars"
+   ],
+   [
+    "gsm8k_train_5358",
+    2,
+    "128",
+    "128 dollars"
+   ],
+   [
+    "gsm8k_train_5597",
+    0,
+    "7",
+    "7:00 pm"
+   ],
+   [
+    "gsm8k_train_5597",
+    1,
+    "7",
+    "7:00 pm"
+   ],
+   [
+    "gsm8k_train_5597",
+    2,
+    "7",
+    "7:00 pm"
+   ],
+   [
+    "gsm8k_train_5597",
+    3,
+    "7",
+    "7:00 PM"
+   ],
+   [
+    "gsm8k_train_5597",
+    4,
+    "7",
+    "7:00"
+   ],
+   [
+    "gsm8k_train_5597",
+    6,
+    "7",
+    "7:00 PM"
+   ],
+   [
+    "gsm8k_train_5597",
+    7,
+    "7",
+    "7:00 pm"
+   ],
+   [
+    "gsm8k_train_5597",
+    8,
+    "7",
+    "7:00 pm"
+   ],
+   [
+    "gsm8k_train_5630",
+    2,
+    "510",
+    "510 dollars"
+   ],
+   [
+    "gsm8k_train_5698",
+    2,
+    "10",
+    "10 weeks"
+   ],
+   [
+    "gsm8k_train_5796",
+    4,
+    "8800",
+    "8,800 square feet"
+   ],
+   [
+    "gsm8k_train_5796",
+    7,
+    "8800",
+    "8,800 square feet"
+   ],
+   [
+    "gsm8k_train_6036",
+    5,
+    "10",
+    "10:00 pm"
+   ],
+   [
+    "gsm8k_train_6075",
+    1,
+    "2240",
+    "$2240/week"
+   ],
+   [
+    "gsm8k_train_6102",
+    8,
+    "120",
+    "120 dollars"
+   ],
+   [
+    "gsm8k_train_6153",
+    5,
+    "370",
+    "370 dollars"
+   ],
+   [
+    "gsm8k_train_6376",
+    4,
+    "3000",
+    "3000 dollars"
+   ],
+   [
+    "gsm8k_train_6610",
+    8,
+    "48",
+    "4 dozen"
+   ],
+   [
+    "gsm8k_train_6687",
+    3,
+    "2",
+    "2 dollars"
+   ],
+   [
+    "gsm8k_train_7270",
+    4,
+    "220",
+    "3.67 minutes"
+   ],
+   [
+    "gsm8k_train_7469",
+    4,
+    "3",
+    "3 dollars"
+   ]
+  ],
+  "qb": [
+   [
+    "gsm8k_train_402",
+    1,
+    "192000000",
+    "192 million dollars"
+   ],
+   [
+    "gsm8k_train_402",
+    3,
+    "192000000",
+    "192 million"
+   ],
+   [
+    "gsm8k_train_402",
+    8,
+    "192000000",
+    "192 million dollars"
+   ],
+   [
+    "gsm8k_train_4949",
+    0,
+    "450",
+    "\u20ac450"
+   ],
+   [
+    "gsm8k_train_5597",
+    0,
+    "7",
+    "7:00 pm"
+   ],
+   [
+    "gsm8k_train_5597",
+    1,
+    "7",
+    "7:00 pm"
+   ],
+   [
+    "gsm8k_train_5597",
+    2,
+    "7",
+    "7:00 pm"
+   ],
+   [
+    "gsm8k_train_5597",
+    3,
+    "7",
+    "7:00 pm"
+   ],
+   [
+    "gsm8k_train_5597",
+    4,
+    "7",
+    "7:00 pm"
+   ],
+   [
+    "gsm8k_train_5597",
+    5,
+    "7",
+    "7:00 pm"
+   ],
+   [
+    "gsm8k_train_5597",
+    6,
+    "7",
+    "7:00 pm"
+   ],
+   [
+    "gsm8k_train_5597",
+    7,
+    "7",
+    "7:00 pm"
+   ],
+   [
+    "gsm8k_train_5597",
+    8,
+    "7",
+    "7:00 pm"
+   ]
+  ]
+ },
+ "B": {
+  "qs": [
+   [
+    "gsm8k_train_436",
+    0,
+    "22",
+    "4 pens and 18 pencils"
+   ],
+   [
+    "gsm8k_train_436",
+    1,
+    "22",
+    "4 pens , 18 pencils"
+   ],
+   [
+    "gsm8k_train_436",
+    3,
+    "22",
+    "4 pens and 18 pencils"
+   ],
+   [
+    "gsm8k_train_436",
+    5,
+    "22",
+    "4 pens and 18 pencils"
+   ],
+   [
+    "gsm8k_train_436",
+    7,
+    "22",
+    "(4, 18)"
+   ],
+   [
+    "gsm8k_train_436",
+    8,
+    "22",
+    "4 pens, 18 pencils"
+   ],
+   [
+    "gsm8k_train_883",
+    0,
+    "113",
+    "74 bolts and 39 nuts"
+   ],
+   [
+    "gsm8k_train_883",
+    1,
+    "113",
+    "74 bolts, 39 nuts"
+   ],
+   [
+    "gsm8k_train_883",
+    5,
+    "113",
+    "74 bolts + 39 nuts"
+   ],
+   [
+    "gsm8k_train_883",
+    6,
+    "113",
+    "74 bolts and 39 nuts used for the project"
+   ],
+   [
+    "gsm8k_train_883",
+    7,
+    "113",
+    "74 bolts and 39 nuts"
+   ],
+   [
+    "gsm8k_train_4776",
+    1,
+    "2800",
+    "600, 1200, 1000"
+   ],
+   [
+    "gsm8k_train_4776",
+    3,
+    "2800",
+    "600, 1200, 1000"
+   ],
+   [
+    "gsm8k_train_4776",
+    5,
+    "2800",
+    "600, 1000, 1200"
+   ],
+   [
+    "gsm8k_train_4776",
+    7,
+    "2800",
+    "600, 1200, 1000"
+   ]
+  ],
+  "qb": [
+   [
+    "gsm8k_train_436",
+    0,
+    "22",
+    "4 pens and 18 pencils"
+   ],
+   [
+    "gsm8k_train_436",
+    1,
+    "22",
+    "4 pens and 18 pencils"
+   ],
+   [
+    "gsm8k_train_436",
+    2,
+    "22",
+    "4 pens and 18 pencils"
+   ],
+   [
+    "gsm8k_train_436",
+    3,
+    "22",
+    "4 pens and 18 pencils"
+   ],
+   [
+    "gsm8k_train_436",
+    4,
+    "22",
+    "4 pens and 18 pencils"
+   ],
+   [
+    "gsm8k_train_436",
+    5,
+    "22",
+    "4 pens and 18 pencils"
+   ],
+   [
+    "gsm8k_train_436",
+    6,
+    "22",
+    "4 pens and 18 pencils"
+   ],
+   [
+    "gsm8k_train_436",
+    7,
+    "22",
+    "4 pens and 18 pencils"
+   ],
+   [
+    "gsm8k_train_436",
+    8,
+    "22",
+    "4 pens and 18 pencils"
+   ],
+   [
+    "gsm8k_train_883",
+    0,
+    "113",
+    "74 bolts and 39 nuts"
+   ],
+   [
+    "gsm8k_train_883",
+    2,
+    "113",
+    "74 bolts and 39 nuts"
+   ],
+   [
+    "gsm8k_train_883",
+    3,
+    "113",
+    "74 bolts and 39 nuts"
+   ],
+   [
+    "gsm8k_train_883",
+    4,
+    "113",
+    "74 bolts and 39 nuts"
+   ],
+   [
+    "gsm8k_train_883",
+    5,
+    "113",
+    "74 bolts and 39 nuts"
+   ],
+   [
+    "gsm8k_train_883",
+    7,
+    "113",
+    "74 bolts and 39 nuts"
+   ],
+   [
+    "gsm8k_train_4776",
+    0,
+    "2800",
+    "1000, 600, 1200"
+   ],
+   [
+    "gsm8k_train_4776",
+    1,
+    "2800",
+    "1000, 600, 1200"
+   ],
+   [
+    "gsm8k_train_4776",
+    2,
+    "2800",
+    "1000, 600, 1200"
+   ],
+   [
+    "gsm8k_train_4776",
+    3,
+    "2800",
+    "600, 1200, 1000"
+   ],
+   [
+    "gsm8k_train_4776",
+    4,
+    "2800",
+    "1000, 600, 1200"
+   ],
+   [
+    "gsm8k_train_4776",
+    5,
+    "2800",
+    "1000, 600, 1200"
+   ],
+   [
+    "gsm8k_train_4776",
+    6,
+    "2800",
+    "1000, 600, 1200"
+   ]
+  ]
+ }
+}

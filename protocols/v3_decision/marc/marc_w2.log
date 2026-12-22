@@ -1,0 +1,20 @@
+40 {True: 10, False: 30} 38
+80 {True: 19, False: 61} 80
+120 {True: 24, False: 96} 114
+160 {True: 29, False: 131} 149
+200 {True: 31, False: 150} 185
+240 {True: 42, False: 150} 220
+280 {True: 51, False: 150} 255
+320 {True: 65, False: 150} 292
+360 {True: 73, False: 150} 326
+400 {True: 83, False: 150} 361
+440 {True: 91, False: 150} 396
+480 {True: 95, False: 150} 431
+520 {True: 104, False: 150} 466
+560 {True: 111, False: 150} 500
+600 {True: 118, False: 150} 535
+640 {True: 127, False: 150} 569
+680 {True: 133, False: 150} 606
+720 {True: 146, False: 150} 643
+760 {True: 150, False: 150} 680
+done 300 {True: 150, False: 150} 680

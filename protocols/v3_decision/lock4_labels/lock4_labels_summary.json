@@ -1,0 +1,43 @@
+{
+ "strict_small": 46,
+ "strict_big": 13,
+ "parts_small": 15,
+ "parts_big": 22,
+ "suspect_refs": 22,
+ "base_l1": "NO-GO",
+ "base": {
+  "n": 2000,
+  "verdict": "GO",
+  "policy": "k2_tau0.75_cut1024_escalate",
+  "errors": 96,
+  "big_errors": 87,
+  "S": 0.32
+ },
+ "A_l1": "NO-GO",
+ "A": {
+  "n": 2000,
+  "verdict": "GO",
+  "policy": "k2_tau0.75_cut1024_escalate",
+  "errors": 94,
+  "big_errors": 85,
+  "S": 0.32
+ },
+ "AB_l1": "NO-GO",
+ "AB": {
+  "n": 2000,
+  "verdict": "GO",
+  "policy": "k2_tau0.75_cut1024_escalate",
+  "errors": 91,
+  "big_errors": 82,
+  "S": 0.32
+ },
+ "ABC_l1": "NO-GO",
+ "ABC": {
+  "n": 1978,
+  "verdict": "GO",
+  "policy": "k2_tau0.75_cut1024_escalate",
+  "errors": 69,
+  "big_errors": 60,
+  "S": 0.34
+ }
+}
