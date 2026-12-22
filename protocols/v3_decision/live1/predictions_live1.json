@@ -1,0 +1,13 @@
+{
+ "written": "2026-12-22, before any generation of the live run",
+ "basis": "two-stage bootstrap of the 2,000 Lock 4 questions to n = 3,973 (300 repeats); 90% predictive intervals",
+ "intervals": {
+  "excess": [-0.002, 0.0108],
+  "served_by_small": [0.8548, 0.8837],
+  "saving_tokens_params": [0.3634, 0.4045],
+  "saving_raw_tokens": [-0.9576, -0.8982]
+ },
+ "verdicts": {"H1": "GO", "H2": "GO", "H3": "GO"},
+ "simulated_probability_of_GO": {"H1": 1.0, "H2": 0.99, "H3": 0.99},
+ "gpu_time": "no number predicted: Lock 4 did not measure it; the token cost suggests a saving, raw token counts go the other way"
+}
