@@ -10,26 +10,6 @@
   "sha256": "4a78f462b5d1f51bfe2c320952bab08f1f285c3c1bfe5086a30a4ce66f0a37b4"
  },
  {
-  "id": "g6_ext",
-  "tex": "main.tex",
-  "text": "204 & 116 (57\\%)",
-  "source": "cpu1130/g6/g6_summary.json",
-  "expr": "(d['both']['ext_run'],d['both']['ext_go'],round(d['both']['ext_go_rate']*100))",
-  "fmt": "{}",
-  "expect": "(204, 116, 57)",
-  "sha256": "4a78f462b5d1f51bfe2c320952bab08f1f285c3c1bfe5086a30a4ce66f0a37b4"
- },
- {
-  "id": "g6_ext3",
-  "tex": "main.tex",
-  "text": "98 & 90 (92\\%)",
-  "source": "cpu1130/g6/g6_summary.json",
-  "expr": "(d['both']['ext_by_true_margin_at_Q']['[3,inf)']['runs'],d['both']['ext_by_true_margin_at_Q']['[3,inf)']['go'])",
-  "fmt": "{}",
-  "expect": "(98, 90)",
-  "sha256": "4a78f462b5d1f51bfe2c320952bab08f1f285c3c1bfe5086a30a4ce66f0a37b4"
- },
- {
   "id": "g1_b_verdicts",
   "tex": "main.tex",
   "text": "the 20 configurations reproduce their map verdicts",
@@ -138,26 +118,6 @@
   "fmt": "{:.0f}",
   "expect": "90",
   "sha256": "724ea96169e5ce18362347f4d3654ce4aa0df01d49fd43e67f685e3d6ecac195"
- },
- {
-  "id": "q_sav_m",
-  "tex": "main.tex",
-  "text": "the 2B alone would save 19\\% and 56\\%",
-  "source": "paper_v3/caac-paper/results/qwen/frontier_rel.json",
-  "expr": "d['qwen_math500__tokens_params']['small_only']['saving']*100",
-  "fmt": "{:.0f}",
-  "expect": "19",
-  "sha256": "f3633ede719da3346112b75c72c457e02743f892261f3372e956abf5d0038d01"
- },
- {
-  "id": "q_sav_g",
-  "tex": "main.tex",
-  "text": "the 2B alone would save 19\\% and 56\\%",
-  "source": "paper_v3/caac-paper/results/qwen/frontier_rel.json",
-  "expr": "d['qwen_gsm8k__tokens_params']['small_only']['saving']*100",
-  "fmt": "{:.0f}",
-  "expect": "56",
-  "sha256": "f3633ede719da3346112b75c72c457e02743f892261f3372e956abf5d0038d01"
  },
  {
   "id": "q_best_m",
@@ -298,26 +258,6 @@
   "fmt": "{}",
   "expect": "45.7",
   "sha256": "a420436ddd02ce8a6fe33a3524a613799cb85ec28972f039619888e4404d3758"
- },
- {
-  "id": "lc_go_100_m",
-  "tex": "main.tex",
-  "text": "say GO in 31 to 93\\% of runs",
-  "source": "cpu1130/lc/lc_summary.json",
-  "expr": "d['by_full']['GO']['100']['GO']*100",
-  "fmt": "{:.0f}",
-  "expect": "31",
-  "sha256": "f803c8560b88339fffc85f8e2ada9e4816cd012819049702c2b4ee829ddb420d"
- },
- {
-  "id": "lc_go_1000_m",
-  "tex": "main.tex",
-  "text": "say GO in 31 to 93\\% of runs",
-  "source": "cpu1130/lc/lc_summary.json",
-  "expr": "d['by_full']['GO']['1000']['GO']*100",
-  "fmt": "{:.0f}",
-  "expect": "93",
-  "sha256": "f803c8560b88339fffc85f8e2ada9e4816cd012819049702c2b4ee829ddb420d"
  },
  {
   "id": "g6_go_m",
@@ -647,16 +587,6 @@
   "expr": "(d['cands']['JS10']['share'],d['cands']['JS10']['share_cp95'],d['cands']['JS10']['median_Q'],d['cands']['JS10']['reachable'],d['cands']['JS10']['ext_GO'])",
   "fmt": "{}",
   "expect": "(0.9302, [0.8717, 0.9676], 4800, 129, 120)",
-  "sha256": "14b7c26e3cff1a1b6aff4115d7e8f9c8ddc029f8ddc4b7f88f47801bbb1ccf4c"
- },
- {
-  "id": "r4_conf_v0_m",
-  "tex": "main.tex",
-  "text": "59\\% of 259",
-  "source": "cpu1130/r4c/r4c_confirm_summary.json",
-  "expr": "(d['cands']['V0']['share'],d['cands']['V0']['share_cp95'],d['cands']['V0']['median_Q'],d['cands']['V0']['reachable'],d['cands']['V0']['ext_GO'])",
-  "fmt": "{}",
-  "expect": "(0.5869, [0.5243, 0.6475], 1800, 259, 152)",
   "sha256": "14b7c26e3cff1a1b6aff4115d7e8f9c8ddc029f8ddc4b7f88f47801bbb1ccf4c"
  },
  {
@@ -1192,7 +1122,7 @@
  {
   "id": "h2_gsm_ex",
   "tex": "main.tex",
-  "text": "its excess error is 0.5 points (90\\% interval $-1.9$ to $+3.5$)",
+  "text": "On GSM8K the excess error is 0.5 points (90\\% interval $-1.9$ to $+3.5$)",
   "source": "send/exploratory_naive_h2.json",
   "expr": "[ (round(100*r['relative']['delta_hat'],1),round(100*r['relative']['interval90'][0],1),round(100*r['relative']['interval90'][1],1)) for r in d['results'] if r['pool']=='phi_gsm8k'][0]",
   "fmt": "{}",
@@ -1202,7 +1132,7 @@
  {
   "id": "h2_gsm_sv",
   "tex": "main.tex",
-  "text": "its saving 34\\% (31 to 37\\%)",
+  "text": "the saving 34\\% (31 to 37\\%)",
   "source": "send/exploratory_naive_h2.json",
   "expr": "[ (round(100*r['saving']['saving_hat']),round(100*r['saving']['interval90_bootstrap'][0]),round(100*r['saving']['interval90_bootstrap'][1])) for r in d['results'] if r['pool']=='phi_gsm8k'][0]",
   "fmt": "{}",
@@ -1212,7 +1142,7 @@
  {
   "id": "h2_arc",
   "tex": "main.tex",
-  "text": "on ARC they are 2.6 points (0.4 to 7.0) and 41\\% (38 to 44\\%)",
+  "text": "On ARC the excess error is 2.6 points (0.4 to 7.0) and the saving 41\\% (38 to 44\\%)",
   "source": "send/exploratory_naive_h2.json",
   "expr": "[ (round(100*r['relative']['delta_hat'],1),round(100*r['relative']['interval90'][0],1),round(100*r['relative']['interval90'][1],1),round(100*r['saving']['saving_hat']),round(100*r['saving']['interval90_bootstrap'][0]),round(100*r['saving']['interval90_bootstrap'][1])) for r in d['results'] if r['pool']=='phi_arc_challenge'][0]",
   "fmt": "{}",
@@ -1832,7 +1762,7 @@
  {
   "id": "l4_abs",
   "tex": "main.tex",
-  "text": "returned GO with a certified saving of 32\\%",
+  "text": "with a certified saving of 32\\%",
   "source": "ver/l4out_full/reports/phi_gsm8k__Phi-4-mini-instruct__Phi-4__tokens_params.json",
   "expr": "d['R1_verdict']['certified_saving']['value']*100",
   "fmt": "{:.0f}",
@@ -2038,16 +1968,6 @@
   "fmt": "{}",
   "expect": "0.40",
   "sha256": "f25e9a2f9c1c5d0317e4d03aceb800df957b1dc4a6f090a45b3478e66e406807"
- },
- {
-  "id": "g6_adopted",
-  "tex": "main.tex",
-  "text": "``reachable'', adopted plan, run & 129 & 120 (93\\%)",
-  "source": "gh/caac/protocols/v3_decision/r4c/r4c_confirm_summary.json",
-  "expr": "(d['cands']['JS10']['reachable'],d['cands']['JS10']['ext_GO'],round(d['cands']['JS10']['share']*100))",
-  "fmt": "{}",
-  "expect": "(129, 120, 93)",
-  "sha256": "14b7c26e3cff1a1b6aff4115d7e8f9c8ddc029f8ddc4b7f88f47801bbb1ccf4c"
  },
  {
   "id": "n2_np02",
@@ -2698,5 +2618,85 @@
   "fmt": "{}",
   "expect": "[1588, 3457]",
   "sha256": "5e0eba5c5fae0e699443d5fec6fdf7c7fac12aacc0ed22cc0f6ef59fbb018ea3"
+ },
+ {
+  "id": "l5_go",
+  "tex": "main.tex",
+  "text": "The verdict is GO with $S^\\ast=50\\%$",
+  "source": "lock5/out_open/reports/rbg_gsm8k__cheap-duo__gpt-4-1106-preview__usd.json",
+  "expr": "(d['R1_verdict']['verdict'],round(100*d['R1_verdict']['certified_saving']['value']))",
+  "fmt": "{}",
+  "expect": "('GO', 50)",
+  "sha256": "d9ed5855f924f899783d4bf940476cc90cbc0c58e13d03585ceacf5aa75078c2"
+ },
+ {
+  "id": "l5_err",
+  "tex": "main.tex",
+  "text": "errs on 1{,}034 questions and GPT-4 on 1{,}162",
+  "source": "lock5/lock5_summary.json",
+  "expr": "(d['registered']['cascade'],d['registered']['big'],d['n'])",
+  "fmt": "{}",
+  "expect": "(1034, 1162, 7450)",
+  "sha256": "630c693247f4d1892fe626489cbf5c93c473efe2f8125430d5015416e6ffe8bb"
+ },
+ {
+  "id": "l5_833",
+  "tex": "main.tex",
+  "text": "833 right answers of GPT-4",
+  "source": "lock5/lock5_summary.json",
+  "expr": "d['gpt4_failed_right']",
+  "fmt": "{}",
+  "expect": "833",
+  "sha256": "630c693247f4d1892fe626489cbf5c93c473efe2f8125430d5015416e6ffe8bb"
+ },
+ {
+  "id": "l5_fair",
+  "tex": "main.tex",
+  "text": "329 questions (4.4\\%) and the cascade on 412 (5.5\\%), an excess of 1.1 points",
+  "source": "lock5/lock5_summary.json",
+  "expr": "(d['sentence']['big'],d['sentence']['cascade'],round(100*d['sentence']['excess'],1))",
+  "fmt": "{}",
+  "expect": "(329, 412, 1.1)",
+  "sha256": "630c693247f4d1892fe626489cbf5c93c473efe2f8125430d5015416e6ffe8bb"
+ },
+ {
+  "id": "l5_read",
+  "tex": "main.tex",
+  "text": "the excess is 1.2 points and $p=0.0001$",
+  "source": "lock5/lock5_summary.json",
+  "expr": "(round(100*d['read']['excess'],1),round(d['read']['p'],4))",
+  "fmt": "{}",
+  "expect": "(1.2, 0.0001)",
+  "sha256": "630c693247f4d1892fe626489cbf5c93c473efe2f8125430d5015416e6ffe8bb"
+ },
+ {
+  "id": "l5_marc",
+  "tex": "main.tex",
+  "text": "wrong-GO rates of 41.2\\%, 23.3\\% and 14.8\\%",
+  "source": "marc/marc_risk_summary.json",
+  "expr": "(d['rules']['marc_s0']['max'],d['rules']['marc_s0']['fail_cells'],d['rules']['marc_s0']['fail_configs'])",
+  "fmt": "{}",
+  "expect": "(0.412, 3, 2)",
+  "sha256": "e80b1b7bfc1f3131a834985e1afa39e65a1d9bb004936159ca8501947ee5d720"
+ },
+ {
+  "id": "l5_caac",
+  "tex": "main.tex",
+  "text": "maximum of 2.8\\% in the fixed-$n$ mode and 1.2\\% in the anytime mode",
+  "source": "marc/marc_risk_summary.json",
+  "expr": "(d['rules']['F2']['max'],d['rules']['H1']['max'],d['rules']['F2']['fail_cells'],d['rules']['H1']['fail_cells'])",
+  "fmt": "{}",
+  "expect": "(0.028, 0.012, 0, 0)",
+  "sha256": "e80b1b7bfc1f3131a834985e1afa39e65a1d9bb004936159ca8501947ee5d720"
+ },
+ {
+  "id": "l5_pow",
+  "tex": "main.tex",
+  "text": "(6.0 and 4.6 against 4.4\\%)",
+  "source": "marc/marc_risk_summary.json",
+  "expr": "[round(100*d['rules'][k]['power'][1],1) for k in ('F2','H1','marc_s0')]",
+  "fmt": "{}",
+  "expect": "[6.0, 4.6, 4.4]",
+  "sha256": "e80b1b7bfc1f3131a834985e1afa39e65a1d9bb004936159ca8501947ee5d720"
  }
 ]

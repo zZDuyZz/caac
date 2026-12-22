@@ -1,0 +1,46 @@
+{
+ "configs": 42,
+ "feasible": 22,
+ "rules": {
+  "clt_bonf": {
+   "max": 0.375,
+   "fail_cells": 2,
+   "fail_bonf": 2,
+   "fail_configs": 1,
+   "power": [
+    0.04931818181818182,
+    0.10381818181818181
+   ]
+  },
+  "marc_s0": {
+   "max": 0.412,
+   "fail_cells": 3,
+   "fail_bonf": 3,
+   "fail_configs": 2,
+   "power": [
+    0.023681818181818182,
+    0.04409090909090909
+   ]
+  },
+  "H1": {
+   "max": 0.012,
+   "fail_cells": 0,
+   "fail_bonf": 0,
+   "fail_configs": 0,
+   "power": [
+    0.01,
+    0.046181818181818185
+   ]
+  },
+  "F2": {
+   "max": 0.028,
+   "fail_cells": 0,
+   "fail_bonf": 0,
+   "fail_configs": 0,
+   "power": [
+    0.015454545454545455,
+    0.05981818181818182
+   ]
+  }
+ }
+}

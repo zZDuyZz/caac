@@ -1,0 +1,23 @@
+{
+ "n": 7450,
+ "served": 0.6754362416107382,
+ "registered": {
+  "cascade": 1034,
+  "big": 1162
+ },
+ "gpt4_failed_right": 833,
+ "sentence": {
+  "cascade": 412,
+  "big": 329,
+  "excess": 0.011140939597315436
+ },
+ "read": {
+  "cascade": 414,
+  "big": 326,
+  "excess": 0.011812080536912751,
+  "p": 0.00012531901052324803
+ },
+ "sent_only": 83,
+ "harm": 131,
+ "help": 43
+}
