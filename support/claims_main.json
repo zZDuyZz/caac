@@ -967,7 +967,7 @@
   "expr": "[(r['verdict'],r['naive_go'],r['n'],round(100*r['big_only_error'],1)) for r in d if r['pool']=='phi_arc_challenge' and r['measure']=='tokens_params'][0]",
   "fmt": "{}",
   "expect": "('INCONCLUSIVE', True, 586, 5.8)",
-  "sha256": "7d8b3690d85af14551f202e7b1c34e5de506705cd84fbcb6373dcbca4aef7880"
+  "sha256": "6dd01f21fb0d0efb187cc82b8a797318eb31e096cb57ea576acec5390b831ab7"
  },
  {
   "id": "sb_a1",
@@ -977,7 +977,7 @@
   "expr": "[(r['verdict'],r['naive_go'],r['n'],round(100*r['big_only_error'],1)) for r in d if r['pool']=='phi_arc_challenge' and r['measure']=='tokens_lambda1'][0]",
   "fmt": "{}",
   "expect": "('INCONCLUSIVE', False, 586, 5.8)",
-  "sha256": "7d8b3690d85af14551f202e7b1c34e5de506705cd84fbcb6373dcbca4aef7880"
+  "sha256": "6dd01f21fb0d0efb187cc82b8a797318eb31e096cb57ea576acec5390b831ab7"
  },
  {
   "id": "lab_phi_gsm",
@@ -1392,7 +1392,7 @@
  {
   "id": "mmlupro_49_87",
   "tex": "main.tex",
-  "text": "the flash model with a token cut and escalation is within one point of the large one and saves 49 to 87\\%",
+  "text": "the point estimates 49 to 87\\%",
   "source": "paper_v3/caac-paper/results/certsave/ua_summary.json",
   "expr": "(round(100*min(r['saving_hat_of_policy'] for r in d['primary_positive'][:6] if r['pool']=='lurume_mmlu_pro')),round(100*max(r['saving_hat_of_policy'] for r in d['primary_positive'][:6] if r['pool']=='lurume_mmlu_pro')))",
   "fmt": "{}",
@@ -2698,5 +2698,95 @@
   "fmt": "{}",
   "expect": "[6.0, 4.6, 4.4]",
   "sha256": "e80b1b7bfc1f3131a834985e1afa39e65a1d9bb004936159ca8501947ee5d720"
+ },
+ {
+  "id": "l6_main",
+  "tex": "main.tex",
+  "text": "It errs on 2{,}656 questions and GPT-4o on 2{,}601",
+  "source": "protocols/v3_decision/lock6_analysis/lock6_summary.json",
+  "expr": "(d['main']['verdict'],d['main']['policies']['k3_tau0.75_cutnone_escalate']['errors'],d['main']['policies']['k3_tau0.75_cutnone_escalate']['big_errors'],d['main']['S_star'],d['main']['n'])",
+  "fmt": "{}",
+  "expect": "('GO', 2656, 2601, 0.4, 10077)",
+  "sha256": "f8eaff4b508f58a25d81eff1929227334acafd708b5b4ee4c68c394385f266be"
+ },
+ {
+  "id": "l6_abs",
+  "tex": "main.tex",
+  "text": "and 40\\% on 10{,}077 MMLU-Pro questions from 13 other subjects",
+  "source": "protocols/v3_decision/lock6_analysis/lock6_summary.json",
+  "expr": "(d['main']['S_star'],d['main']['n'])",
+  "fmt": "{}",
+  "expect": "(0.4, 10077)",
+  "sha256": "f8eaff4b508f58a25d81eff1929227334acafd708b5b4ee4c68c394385f266be"
+ },
+ {
+  "id": "l6_p",
+  "tex": "main.tex",
+  "text": "($p<10^{-9}$ against a level of 0.014)",
+  "source": "protocols/v3_decision/lock6_analysis/lock6_summary.json",
+  "expr": "d['main']['policies']['k3_tau0.75_cutnone_escalate']['p_risk_go']<1e-9 and round(0.1/7,3)==0.014",
+  "fmt": "{}",
+  "expect": "True",
+  "sha256": "f8eaff4b508f58a25d81eff1929227334acafd708b5b4ee4c68c394385f266be"
+ },
+ {
+  "id": "l6_flash",
+  "tex": "main.tex",
+  "text": "Flash alone errs 9.5 points more",
+  "source": "protocols/v3_decision/lock6_analysis/lock6_summary.json",
+  "expr": "round(d['main']['policies']['k1_tau1_cutnone_escalate']['excess_pts'],1)",
+  "fmt": "{}",
+  "expect": "9.5",
+  "sha256": "f8eaff4b508f58a25d81eff1929227334acafd708b5b4ee4c68c394385f266be"
+ },
+ {
+  "id": "l6_eps01",
+  "tex": "main.tex",
+  "text": "It is also GO at $\\varepsilon=0.01$",
+  "source": "protocols/v3_decision/lock6_analysis/lock6_summary.json",
+  "expr": "d['main']['other_cells']['eps=0.01,s=0.2']",
+  "fmt": "{}",
+  "expect": "GO",
+  "sha256": "f8eaff4b508f58a25d81eff1929227334acafd708b5b4ee4c68c394385f266be"
+ },
+ {
+  "id": "l6_two",
+  "tex": "main.tex",
+  "text": "saves 54\\% at an excess of 1.7 points",
+  "source": "protocols/v3_decision/lock6_analysis/lock6_summary.json",
+  "expr": "(d['main']['naive_policy'],round(d['main']['policies']['k2_tau0.75_cutnone_escalate']['excess_pts'],1),round(100*d['main']['policies']['k2_tau0.75_cutnone_escalate']['saving']),d['main']['policies']['k2_tau0.75_cutnone_escalate']['go_pass'],d['main']['policies']['k2_tau0.75_cutnone_escalate']['rejected'],round(d['main']['policies']['k2_tau0.75_cutnone_escalate']['p_risk_go'],3))",
+  "fmt": "{}",
+  "expect": "('k2_tau0.75_cutnone_escalate', 1.7, 54, False, False, 0.054)",
+  "sha256": "f8eaff4b508f58a25d81eff1929227334acafd708b5b4ee4c68c394385f266be"
+ },
+ {
+  "id": "l6_sec",
+  "tex": "main.tex",
+  "text": "\\emph{Three agree, secondary runs}",
+  "source": "protocols/v3_decision/lock6_analysis/lock6_summary.json",
+  "expr": "[(k,d[k]['verdict'],round(100*(d[k]['policies']['k3_tau0.75_cutnone_escalate']['errors']-d[k]['policies']['k3_tau0.75_cutnone_escalate']['big_errors'])/d[k]['n'],1),round(100*d[k]['policies']['k3_tau0.75_cutnone_escalate']['saving']),d[k]['S_star']) for k in ('biglenient','official','prefix2000','all12k','without6')]",
+  "fmt": "{}",
+  "expect": "[('biglenient', 'GO', 0.8, 42, 0.4), ('official', 'GO', 0.6, 42, 0.4), ('prefix2000', 'GO', 0.5, 42, 0.4), ('all12k', 'GO', 0.5, 41, 0.38), ('without6', 'GO', 0.5, 42, 0.4)]",
+  "sha256": "f8eaff4b508f58a25d81eff1929227334acafd708b5b4ee4c68c394385f266be"
+ },
+ {
+  "id": "l6_subj",
+  "tex": "main.tex",
+  "text": "from $-1.4$ points (physics) to 2.1 (law, 954 questions) and 2.3",
+  "source": "protocols/v3_decision/lock6_analysis/analysis6.json",
+  "expr": "[d['policies']['3 agree']['by_subject'][k] for k in('physics','law','other')]",
+  "fmt": "{}",
+  "expect": "[[1286, -1.4], [954, 2.1], [920, 2.28]]",
+  "sha256": "7fd3c1e562d2be62173f7c7156984d97fe05e724b55a34c7064447ae37aefde4"
+ },
+ {
+  "id": "l6_src",
+  "tex": "main.tex",
+  "text": "It is 1.5 points on the 5{,}522 questions taken from MMLU",
+  "source": "protocols/v3_decision/lock6_analysis/analysis6.json",
+  "expr": "[d['policies']['3 agree']['by_source'][k] for k in('original MMLU','new')]",
+  "fmt": "{}",
+  "expect": "[[5522, 1.52], [4555, -0.64]]",
+  "sha256": "7fd3c1e562d2be62173f7c7156984d97fe05e724b55a34c7064447ae37aefde4"
  }
 ]

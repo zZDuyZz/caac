@@ -1,0 +1,299 @@
+{
+ "n": 10077,
+ "big_errors": 2601,
+ "big_missing_letter": 116,
+ "policies": {
+  "first alone": {
+   "errors": 3561,
+   "excess_pts": 9.53,
+   "served": 1.0,
+   "saving": 0.99,
+   "only_policy_wrong": 1500,
+   "only_big_wrong": 540,
+   "of_which_big_gave_no_letter": 44,
+   "by_subject": {
+    "biology": [
+     632,
+     5.38
+    ],
+    "business": [
+     777,
+     8.24
+    ],
+    "chemistry": [
+     1081,
+     4.63
+    ],
+    "computer science": [
+     400,
+     13.25
+    ],
+    "economics": [
+     837,
+     5.85
+    ],
+    "engineering": [
+     966,
+     17.08
+    ],
+    "health": [
+     681,
+     12.04
+    ],
+    "history": [
+     290,
+     13.79
+    ],
+    "law": [
+     954,
+     15.3
+    ],
+    "other": [
+     920,
+     15.22
+    ],
+    "philosophy": [
+     460,
+     9.13
+    ],
+    "physics": [
+     1286,
+     3.42
+    ],
+    "psychology": [
+     793,
+     6.43
+    ]
+   },
+   "by_source": {
+    "new": [
+     4555,
+     7.35
+    ],
+    "original MMLU": [
+     5522,
+     11.32
+    ]
+   }
+  },
+  "2 agree": {
+   "errors": 2768,
+   "excess_pts": 1.66,
+   "served": 0.655,
+   "saving": 0.541,
+   "only_policy_wrong": 373,
+   "only_big_wrong": 206,
+   "of_which_big_gave_no_letter": 23,
+   "by_subject": {
+    "biology": [
+     632,
+     1.9
+    ],
+    "business": [
+     777,
+     1.03
+    ],
+    "chemistry": [
+     1081,
+     -0.65
+    ],
+    "computer science": [
+     400,
+     1.5
+    ],
+    "economics": [
+     837,
+     1.67
+    ],
+    "engineering": [
+     966,
+     0.1
+    ],
+    "health": [
+     681,
+     2.35
+    ],
+    "history": [
+     290,
+     3.45
+    ],
+    "law": [
+     954,
+     5.87
+    ],
+    "other": [
+     920,
+     3.26
+    ],
+    "philosophy": [
+     460,
+     2.83
+    ],
+    "physics": [
+     1286,
+     -0.7
+    ],
+    "psychology": [
+     793,
+     2.14
+    ]
+   },
+   "by_source": {
+    "new": [
+     4555,
+     0.04
+    ],
+    "original MMLU": [
+     5522,
+     2.99
+    ]
+   }
+  },
+  "2 of 3": {
+   "errors": 2953,
+   "excess_pts": 3.49,
+   "served": 0.869,
+   "saving": 0.748,
+   "only_policy_wrong": 777,
+   "only_big_wrong": 425,
+   "of_which_big_gave_no_letter": 37,
+   "by_subject": {
+    "biology": [
+     632,
+     3.48
+    ],
+    "business": [
+     777,
+     1.67
+    ],
+    "chemistry": [
+     1081,
+     -1.94
+    ],
+    "computer science": [
+     400,
+     2.0
+    ],
+    "economics": [
+     837,
+     3.58
+    ],
+    "engineering": [
+     966,
+     0.31
+    ],
+    "health": [
+     681,
+     6.46
+    ],
+    "history": [
+     290,
+     10.0
+    ],
+    "law": [
+     954,
+     12.79
+    ],
+    "other": [
+     920,
+     5.65
+    ],
+    "philosophy": [
+     460,
+     5.65
+    ],
+    "physics": [
+     1286,
+     -0.54
+    ],
+    "psychology": [
+     793,
+     3.91
+    ]
+   },
+   "by_source": {
+    "new": [
+     4555,
+     -0.24
+    ],
+    "original MMLU": [
+     5522,
+     6.57
+    ]
+   }
+  },
+  "3 agree": {
+   "errors": 2656,
+   "excess_pts": 0.55,
+   "served": 0.561,
+   "saving": 0.417,
+   "only_policy_wrong": 174,
+   "only_big_wrong": 119,
+   "of_which_big_gave_no_letter": 17,
+   "by_subject": {
+    "biology": [
+     632,
+     0.32
+    ],
+    "business": [
+     777,
+     1.29
+    ],
+    "chemistry": [
+     1081,
+     -1.2
+    ],
+    "computer science": [
+     400,
+     0.25
+    ],
+    "economics": [
+     837,
+     0.6
+    ],
+    "engineering": [
+     966,
+     -0.62
+    ],
+    "health": [
+     681,
+     1.47
+    ],
+    "history": [
+     290,
+     1.38
+    ],
+    "law": [
+     954,
+     2.1
+    ],
+    "other": [
+     920,
+     2.28
+    ],
+    "philosophy": [
+     460,
+     1.74
+    ],
+    "physics": [
+     1286,
+     -1.4
+    ],
+    "psychology": [
+     793,
+     1.39
+    ]
+   },
+   "by_source": {
+    "new": [
+     4555,
+     -0.64
+    ],
+    "original MMLU": [
+     5522,
+     1.52
+    ]
+   }
+  }
+ }
+}

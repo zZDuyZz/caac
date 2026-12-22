@@ -1,0 +1,512 @@
+{
+ "main": {
+  "n": 10077,
+  "verdict": "GO",
+  "chosen": "k3_tau0.75_cutnone_escalate",
+  "S_star": 0.4,
+  "naive_policy": "k2_tau0.75_cutnone_escalate",
+  "policies": {
+   "k1_tau1_cutnone_escalate": {
+    "errors": 3561,
+    "big_errors": 2601,
+    "excess_pts": 9.53,
+    "p_risk_go": 0.985148,
+    "saving": 0.9902,
+    "go_pass": false,
+    "rejected": true
+   },
+   "k2_tau0.5_cutnone_escalate": {
+    "errors": 3437,
+    "big_errors": 2601,
+    "excess_pts": 8.3,
+    "p_risk_go": 0.985148,
+    "saving": 0.9323,
+    "go_pass": false,
+    "rejected": true
+   },
+   "k2_tau0.75_cutnone_escalate": {
+    "errors": 2768,
+    "big_errors": 2601,
+    "excess_pts": 1.66,
+    "p_risk_go": 0.053613,
+    "saving": 0.5407,
+    "go_pass": false,
+    "rejected": false
+   },
+   "k2_tau1_cutnone_escalate": {
+    "errors": 2768,
+    "big_errors": 2601,
+    "excess_pts": 1.66,
+    "p_risk_go": 0.053613,
+    "saving": 0.5407,
+    "go_pass": false,
+    "rejected": false
+   },
+   "k3_tau0.5_cutnone_escalate": {
+    "errors": 2953,
+    "big_errors": 2601,
+    "excess_pts": 3.49,
+    "p_risk_go": 0.865911,
+    "saving": 0.748,
+    "go_pass": false,
+    "rejected": true
+   },
+   "k3_tau0.75_cutnone_escalate": {
+    "errors": 2656,
+    "big_errors": 2601,
+    "excess_pts": 0.55,
+    "p_risk_go": 3.72885e-10,
+    "saving": 0.4165,
+    "go_pass": true,
+    "rejected": false
+   },
+   "k3_tau1_cutnone_escalate": {
+    "errors": 2656,
+    "big_errors": 2601,
+    "excess_pts": 0.55,
+    "p_risk_go": 3.72885e-10,
+    "saving": 0.4165,
+    "go_pass": true,
+    "rejected": false
+   }
+  },
+  "other_cells": {
+   "eps=0.0,s=0.1": "NO-GO",
+   "eps=0.0,s=0.2": "NO-GO",
+   "eps=0.0,s=0.3": "NO-GO",
+   "eps=0.01,s=0.1": "GO",
+   "eps=0.01,s=0.2": "GO",
+   "eps=0.01,s=0.3": "GO",
+   "eps=0.02,s=0.1": "GO",
+   "eps=0.02,s=0.3": "GO",
+   "eps=0.05,s=0.1": "GO",
+   "eps=0.05,s=0.2": "GO",
+   "eps=0.05,s=0.3": "GO"
+  }
+ },
+ "all12k": {
+  "n": 12006,
+  "verdict": "GO",
+  "chosen": "k3_tau0.75_cutnone_escalate",
+  "S_star": 0.38,
+  "naive_policy": "k2_tau0.75_cutnone_escalate",
+  "policies": {
+   "k1_tau1_cutnone_escalate": {
+    "errors": 4314,
+    "big_errors": 3052,
+    "excess_pts": 10.51,
+    "p_risk_go": 0.986384,
+    "saving": 0.9905,
+    "go_pass": false,
+    "rejected": true
+   },
+   "k2_tau0.5_cutnone_escalate": {
+    "errors": 4190,
+    "big_errors": 3052,
+    "excess_pts": 9.48,
+    "p_risk_go": 0.93382,
+    "saving": 0.9322,
+    "go_pass": false,
+    "rejected": true
+   },
+   "k2_tau0.75_cutnone_escalate": {
+    "errors": 3230,
+    "big_errors": 3052,
+    "excess_pts": 1.48,
+    "p_risk_go": 0.0445721,
+    "saving": 0.5337,
+    "go_pass": false,
+    "rejected": false
+   },
+   "k2_tau1_cutnone_escalate": {
+    "errors": 3230,
+    "big_errors": 3052,
+    "excess_pts": 1.48,
+    "p_risk_go": 0.0445721,
+    "saving": 0.5337,
+    "go_pass": false,
+    "rejected": false
+   },
+   "k3_tau0.5_cutnone_escalate": {
+    "errors": 3441,
+    "big_errors": 3052,
+    "excess_pts": 3.24,
+    "p_risk_go": 0.760643,
+    "saving": 0.7437,
+    "go_pass": false,
+    "rejected": true
+   },
+   "k3_tau0.75_cutnone_escalate": {
+    "errors": 3115,
+    "big_errors": 3052,
+    "excess_pts": 0.52,
+    "p_risk_go": 2.23348e-11,
+    "saving": 0.4094,
+    "go_pass": true,
+    "rejected": false
+   },
+   "k3_tau1_cutnone_escalate": {
+    "errors": 3115,
+    "big_errors": 3052,
+    "excess_pts": 0.52,
+    "p_risk_go": 2.23348e-11,
+    "saving": 0.4094,
+    "go_pass": true,
+    "rejected": false
+   }
+  },
+  "other_cells": {
+   "eps=0.0,s=0.1": "NO-GO",
+   "eps=0.0,s=0.2": "NO-GO",
+   "eps=0.0,s=0.3": "NO-GO",
+   "eps=0.01,s=0.1": "GO",
+   "eps=0.01,s=0.2": "GO",
+   "eps=0.01,s=0.3": "GO",
+   "eps=0.02,s=0.1": "GO",
+   "eps=0.02,s=0.3": "GO",
+   "eps=0.05,s=0.1": "GO",
+   "eps=0.05,s=0.2": "GO",
+   "eps=0.05,s=0.3": "GO"
+  }
+ },
+ "biglenient": {
+  "n": 10077,
+  "verdict": "GO",
+  "chosen": "k3_tau0.75_cutnone_escalate",
+  "S_star": 0.4,
+  "naive_policy": "k2_tau0.75_cutnone_escalate",
+  "policies": {
+   "k1_tau1_cutnone_escalate": {
+    "errors": 3561,
+    "big_errors": 2485,
+    "excess_pts": 10.68,
+    "p_risk_go": 0.985148,
+    "saving": 0.9902,
+    "go_pass": false,
+    "rejected": true
+   },
+   "k2_tau0.5_cutnone_escalate": {
+    "errors": 3430,
+    "big_errors": 2485,
+    "excess_pts": 9.38,
+    "p_risk_go": 0.985148,
+    "saving": 0.9323,
+    "go_pass": false,
+    "rejected": true
+   },
+   "k2_tau0.75_cutnone_escalate": {
+    "errors": 2684,
+    "big_errors": 2485,
+    "excess_pts": 1.97,
+    "p_risk_go": 0.144641,
+    "saving": 0.5407,
+    "go_pass": false,
+    "rejected": false
+   },
+   "k2_tau1_cutnone_escalate": {
+    "errors": 2684,
+    "big_errors": 2485,
+    "excess_pts": 1.97,
+    "p_risk_go": 0.144641,
+    "saving": 0.5407,
+    "go_pass": false,
+    "rejected": false
+   },
+   "k3_tau0.5_cutnone_escalate": {
+    "errors": 2901,
+    "big_errors": 2485,
+    "excess_pts": 4.13,
+    "p_risk_go": 0.926306,
+    "saving": 0.748,
+    "go_pass": false,
+    "rejected": true
+   },
+   "k3_tau0.75_cutnone_escalate": {
+    "errors": 2563,
+    "big_errors": 2485,
+    "excess_pts": 0.77,
+    "p_risk_go": 1.83899e-08,
+    "saving": 0.4165,
+    "go_pass": true,
+    "rejected": false
+   },
+   "k3_tau1_cutnone_escalate": {
+    "errors": 2563,
+    "big_errors": 2485,
+    "excess_pts": 0.77,
+    "p_risk_go": 1.83899e-08,
+    "saving": 0.4165,
+    "go_pass": true,
+    "rejected": false
+   }
+  },
+  "other_cells": {
+   "eps=0.0,s=0.1": "NO-GO",
+   "eps=0.0,s=0.2": "NO-GO",
+   "eps=0.0,s=0.3": "NO-GO",
+   "eps=0.01,s=0.1": "GO",
+   "eps=0.01,s=0.2": "GO",
+   "eps=0.01,s=0.3": "GO",
+   "eps=0.02,s=0.1": "GO",
+   "eps=0.02,s=0.3": "GO",
+   "eps=0.05,s=0.1": "GO",
+   "eps=0.05,s=0.2": "GO",
+   "eps=0.05,s=0.3": "GO"
+  }
+ },
+ "official": {
+  "n": 10077,
+  "verdict": "GO",
+  "chosen": "k3_tau0.75_cutnone_escalate",
+  "S_star": 0.4,
+  "naive_policy": "k2_tau0.75_cutnone_escalate",
+  "policies": {
+   "k1_tau1_cutnone_escalate": {
+    "errors": 3545,
+    "big_errors": 2595,
+    "excess_pts": 9.43,
+    "p_risk_go": 0.985148,
+    "saving": 0.9902,
+    "go_pass": false,
+    "rejected": true
+   },
+   "k2_tau0.5_cutnone_escalate": {
+    "errors": 3522,
+    "big_errors": 2595,
+    "excess_pts": 9.2,
+    "p_risk_go": 0.985148,
+    "saving": 0.9343,
+    "go_pass": false,
+    "rejected": true
+   },
+   "k2_tau0.75_cutnone_escalate": {
+    "errors": 2776,
+    "big_errors": 2595,
+    "excess_pts": 1.8,
+    "p_risk_go": 0.0692715,
+    "saving": 0.5421,
+    "go_pass": false,
+    "rejected": false
+   },
+   "k2_tau1_cutnone_escalate": {
+    "errors": 2776,
+    "big_errors": 2595,
+    "excess_pts": 1.8,
+    "p_risk_go": 0.0692715,
+    "saving": 0.5421,
+    "go_pass": false,
+    "rejected": false
+   },
+   "k3_tau0.5_cutnone_escalate": {
+    "errors": 2964,
+    "big_errors": 2595,
+    "excess_pts": 3.66,
+    "p_risk_go": 0.865911,
+    "saving": 0.7533,
+    "go_pass": false,
+    "rejected": true
+   },
+   "k3_tau0.75_cutnone_escalate": {
+    "errors": 2655,
+    "big_errors": 2595,
+    "excess_pts": 0.6,
+    "p_risk_go": 7.96765e-10,
+    "saving": 0.4163,
+    "go_pass": true,
+    "rejected": false
+   },
+   "k3_tau1_cutnone_escalate": {
+    "errors": 2655,
+    "big_errors": 2595,
+    "excess_pts": 0.6,
+    "p_risk_go": 7.96765e-10,
+    "saving": 0.4163,
+    "go_pass": true,
+    "rejected": false
+   }
+  },
+  "other_cells": {
+   "eps=0.0,s=0.1": "NO-GO",
+   "eps=0.0,s=0.2": "NO-GO",
+   "eps=0.0,s=0.3": "NO-GO",
+   "eps=0.01,s=0.1": "GO",
+   "eps=0.01,s=0.2": "GO",
+   "eps=0.01,s=0.3": "GO",
+   "eps=0.02,s=0.1": "GO",
+   "eps=0.02,s=0.3": "GO",
+   "eps=0.05,s=0.1": "GO",
+   "eps=0.05,s=0.2": "GO",
+   "eps=0.05,s=0.3": "GO"
+  }
+ },
+ "prefix2000": {
+  "n": 10077,
+  "verdict": "GO",
+  "chosen": "k3_tau0.75_cutnone_escalate",
+  "S_star": 0.4,
+  "naive_policy": "k2_tau0.75_cutnone_escalate",
+  "policies": {
+   "k1_tau1_cutnone_escalate": {
+    "errors": 3561,
+    "big_errors": 2601,
+    "excess_pts": 9.53,
+    "p_risk_go": 0.985148,
+    "saving": 0.9792,
+    "go_pass": false,
+    "rejected": true
+   },
+   "k2_tau0.5_cutnone_escalate": {
+    "errors": 3437,
+    "big_errors": 2601,
+    "excess_pts": 8.3,
+    "p_risk_go": 0.985148,
+    "saving": 0.9194,
+    "go_pass": false,
+    "rejected": true
+   },
+   "k2_tau0.75_cutnone_escalate": {
+    "errors": 2768,
+    "big_errors": 2601,
+    "excess_pts": 1.66,
+    "p_risk_go": 0.053613,
+    "saving": 0.5542,
+    "go_pass": false,
+    "rejected": false
+   },
+   "k2_tau1_cutnone_escalate": {
+    "errors": 2768,
+    "big_errors": 2601,
+    "excess_pts": 1.66,
+    "p_risk_go": 0.053613,
+    "saving": 0.5542,
+    "go_pass": false,
+    "rejected": false
+   },
+   "k3_tau0.5_cutnone_escalate": {
+    "errors": 2953,
+    "big_errors": 2601,
+    "excess_pts": 3.49,
+    "p_risk_go": 0.865911,
+    "saving": 0.7342,
+    "go_pass": false,
+    "rejected": true
+   },
+   "k3_tau0.75_cutnone_escalate": {
+    "errors": 2656,
+    "big_errors": 2601,
+    "excess_pts": 0.55,
+    "p_risk_go": 3.72885e-10,
+    "saving": 0.4158,
+    "go_pass": true,
+    "rejected": false
+   },
+   "k3_tau1_cutnone_escalate": {
+    "errors": 2656,
+    "big_errors": 2601,
+    "excess_pts": 0.55,
+    "p_risk_go": 3.72885e-10,
+    "saving": 0.4158,
+    "go_pass": true,
+    "rejected": false
+   }
+  },
+  "other_cells": {
+   "eps=0.0,s=0.1": "NO-GO",
+   "eps=0.0,s=0.2": "NO-GO",
+   "eps=0.0,s=0.3": "NO-GO",
+   "eps=0.01,s=0.1": "GO",
+   "eps=0.01,s=0.2": "GO",
+   "eps=0.01,s=0.3": "GO",
+   "eps=0.02,s=0.1": "GO",
+   "eps=0.02,s=0.3": "GO",
+   "eps=0.05,s=0.1": "GO",
+   "eps=0.05,s=0.2": "GO",
+   "eps=0.05,s=0.3": "GO"
+  }
+ },
+ "without6": {
+  "n": 10071,
+  "verdict": "GO",
+  "chosen": "k3_tau0.75_cutnone_escalate",
+  "S_star": 0.4,
+  "naive_policy": "k2_tau0.75_cutnone_escalate",
+  "policies": {
+   "k1_tau1_cutnone_escalate": {
+    "errors": 3560,
+    "big_errors": 2601,
+    "excess_pts": 9.52,
+    "p_risk_go": 0.985143,
+    "saving": 0.9902,
+    "go_pass": false,
+    "rejected": true
+   },
+   "k2_tau0.5_cutnone_escalate": {
+    "errors": 3436,
+    "big_errors": 2601,
+    "excess_pts": 8.29,
+    "p_risk_go": 0.985143,
+    "saving": 0.9323,
+    "go_pass": false,
+    "rejected": true
+   },
+   "k2_tau0.75_cutnone_escalate": {
+    "errors": 2768,
+    "big_errors": 2601,
+    "excess_pts": 1.66,
+    "p_risk_go": 0.0535864,
+    "saving": 0.5406,
+    "go_pass": false,
+    "rejected": false
+   },
+   "k2_tau1_cutnone_escalate": {
+    "errors": 2768,
+    "big_errors": 2601,
+    "excess_pts": 1.66,
+    "p_risk_go": 0.0535864,
+    "saving": 0.5406,
+    "go_pass": false,
+    "rejected": false
+   },
+   "k3_tau0.5_cutnone_escalate": {
+    "errors": 2953,
+    "big_errors": 2601,
+    "excess_pts": 3.5,
+    "p_risk_go": 0.865893,
+    "saving": 0.7479,
+    "go_pass": false,
+    "rejected": true
+   },
+   "k3_tau0.75_cutnone_escalate": {
+    "errors": 2656,
+    "big_errors": 2601,
+    "excess_pts": 0.55,
+    "p_risk_go": 3.79859e-10,
+    "saving": 0.4163,
+    "go_pass": true,
+    "rejected": false
+   },
+   "k3_tau1_cutnone_escalate": {
+    "errors": 2656,
+    "big_errors": 2601,
+    "excess_pts": 0.55,
+    "p_risk_go": 3.79859e-10,
+    "saving": 0.4163,
+    "go_pass": true,
+    "rejected": false
+   }
+  },
+  "other_cells": {
+   "eps=0.0,s=0.1": "NO-GO",
+   "eps=0.0,s=0.2": "NO-GO",
+   "eps=0.0,s=0.3": "NO-GO",
+   "eps=0.01,s=0.1": "GO",
+   "eps=0.01,s=0.2": "GO",
+   "eps=0.01,s=0.3": "GO",
+   "eps=0.02,s=0.1": "GO",
+   "eps=0.02,s=0.3": "GO",
+   "eps=0.05,s=0.1": "GO",
+   "eps=0.05,s=0.2": "GO",
+   "eps=0.05,s=0.3": "GO"
+  }
+ }
+}
