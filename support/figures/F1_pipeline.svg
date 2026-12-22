@@ -1,0 +1,157 @@
+<svg width="1365" height="452" viewBox="0 0 1365 452" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1365" height="452" fill="white"/>
+<circle cx="13" cy="15" r="13" fill="#44576B"/>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="18" font-weight="bold" letter-spacing="0em"><tspan x="8.5" y="21.0732">1</tspan></text>
+<text fill="#44576B" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="23" font-weight="bold" letter-spacing="0em"><tspan x="34" y="22.2603">Input</tspan></text>
+<circle cx="319" cy="15" r="13" fill="#44576B"/>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="18" font-weight="bold" letter-spacing="0em"><tspan x="314.5" y="21.0732">2</tspan></text>
+<text fill="#44576B" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="23" font-weight="bold" letter-spacing="0em"><tspan x="340" y="22.2603">Replay (no model is run)</tspan></text>
+<circle cx="765" cy="15" r="13" fill="#44576B"/>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="18" font-weight="bold" letter-spacing="0em"><tspan x="760.5" y="21.0732">3</tspan></text>
+<text fill="#44576B" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="23" font-weight="bold" letter-spacing="0em"><tspan x="786" y="22.2603">Two tests per policy</tspan></text>
+<circle cx="1029" cy="15" r="13" fill="#44576B"/>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="18" font-weight="bold" letter-spacing="0em"><tspan x="1024.5" y="21.0732">4</tspan></text>
+<text fill="#44576B" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="23" font-weight="bold" letter-spacing="0em"><tspan x="1050" y="22.2603">Verdict and next step</tspan></text>
+<rect x="1" y="41" width="268" height="142" rx="9" fill="white"/>
+<rect x="1" y="41" width="268" height="142" rx="9" stroke="#44576B" stroke-width="2"/>
+<path d="M45.5 59.5C45.5 61.9853 39.4558 64 32 64C24.5442 64 18.5 61.9853 18.5 59.5C18.5 57.0147 24.5442 55 32 55C39.4558 55 45.5 57.0147 45.5 59.5Z" stroke-width="2.85" stroke-linecap="round" stroke-linejoin="round" stroke="#44576B"/>
+<path d="M18.5 59.5V80.5C18.5 81.6935 19.9223 82.8381 22.4541 83.682C24.9858 84.5259 28.4196 85 32 85C35.5804 85 39.0142 84.5259 41.5459 83.682C44.0777 82.8381 45.5 81.6935 45.5 80.5V59.5" stroke-width="2.85" stroke-linecap="round" stroke-linejoin="round" stroke="#44576B"/>
+<path d="M18.5 70C18.5 71.1935 19.9223 72.3381 22.4541 73.182C24.9858 74.0259 28.4196 74.5 32 74.5C35.5804 74.5 39.0142 74.0259 41.5459 73.182C44.0777 72.3381 45.5 71.1935 45.5 70" stroke-width="2.85" stroke-linecap="round" stroke-linejoin="round" stroke="#44576B"/>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="25" font-weight="bold" letter-spacing="0em"><tspan x="60" y="78.9351">Pool</tspan></text>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="23" letter-spacing="0em"><tspan x="16" y="119.26">graded answers of both&#10;</tspan><tspan x="16" y="146.26">models, with their cost</tspan></text>
+<rect x="1" y="197" width="268" height="142" rx="9" fill="white"/>
+<rect x="1" y="197" width="268" height="142" rx="9" stroke="#44576B" stroke-width="2"/>
+<path d="M21.0833 222.583H40.9167C42.4815 222.583 43.75 223.852 43.75 225.417V235.333C43.75 236.898 42.4815 238.167 40.9167 238.167H21.0833C19.5185 238.167 18.25 236.898 18.25 235.333V225.417C18.25 223.852 19.5185 222.583 21.0833 222.583Z" stroke-width="2.69167" stroke-linecap="round" stroke-linejoin="round" stroke="#44576B"/>
+<path d="M23.9167 222.583V216.917C23.9167 215.038 24.6629 213.236 25.9913 211.908C27.3197 210.58 29.1214 209.833 31 209.833C32.8786 209.833 34.6803 210.58 36.0087 211.908C37.3371 213.236 38.0833 215.038 38.0833 216.917V222.583" stroke-width="2.69167" stroke-linecap="round" stroke-linejoin="round" stroke="#44576B"/>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="25" font-weight="bold" letter-spacing="0em"><tspan x="60" y="232.935">Lock</tspan></text>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="23" letter-spacing="0em"><tspan x="25.0742" y="269.26">, </tspan><tspan x="45.5361" y="269.26">, </tspan><tspan x="67.7275" y="269.26"> and policies &#x3a0;,&#10;</tspan><tspan x="16" y="296.26">fixed before any&#10;</tspan><tspan x="16" y="323.26">outcome is read</tspan></text>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="23" font-style="italic" letter-spacing="0em"><tspan x="16" y="269.26">&#x3b5;</tspan><tspan x="36.5742" y="269.26">s</tspan><tspan x="57.0361" y="269.26">&#x3b4;</tspan></text>
+<rect x="307" y="41" width="408" height="298" rx="9" fill="#F4F6F8"/>
+<rect x="307" y="41" width="408" height="298" rx="9" stroke="#44576B" stroke-width="2"/>
+<path d="M341.25 54.5L346.25 59.5L341.25 64.5" stroke-width="2.375" stroke-linecap="round" stroke-linejoin="round" stroke="#44576B"/>
+<path d="M323.75 65.75V64.5C323.75 63.1739 324.277 61.9021 325.214 60.9645C326.152 60.0268 327.424 59.5 328.75 59.5H346.25" stroke-width="2.375" stroke-linecap="round" stroke-linejoin="round" stroke="#44576B"/>
+<path d="M328.75 79.5L323.75 74.5L328.75 69.5" stroke-width="2.375" stroke-linecap="round" stroke-linejoin="round" stroke="#44576B"/>
+<path d="M346.25 68.25V69.5C346.25 70.8261 345.723 72.0979 344.786 73.0355C343.848 73.9732 342.576 74.5 341.25 74.5H323.75" stroke-width="2.375" stroke-linecap="round" stroke-linejoin="round" stroke="#44576B"/>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="23" letter-spacing="0em"><tspan x="483.355" y="75.2603"> </tspan><tspan x="500.628" y="75.2603"> on all </tspan><tspan x="575.4" y="75.2603"> questions</tspan></text>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="23" font-weight="bold" letter-spacing="0em"><tspan x="360" y="75.2603">Every policy</tspan></text>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="23" font-style="italic" letter-spacing="0em"><tspan x="489.105" y="75.2603">&#x3c0;</tspan><tspan x="563.9" y="75.2603">n</tspan></text>
+<path d="M337 280.25V305.75" stroke-width="2.69167" stroke-linecap="round" stroke-linejoin="round" stroke="#44576B"/>
+<path d="M346.917 287.333L351.167 298.667C349.941 299.586 348.449 300.083 346.917 300.083C345.384 300.083 343.893 299.586 342.667 298.667L346.917 287.333ZM346.917 287.333V285.917" stroke-width="2.69167" stroke-linecap="round" stroke-linejoin="round" stroke="#44576B"/>
+<path d="M324.25 285.917H325.667C329.62 285.917 333.512 284.944 337 283.083C340.488 284.944 344.38 285.917 348.333 285.917H349.75" stroke-width="2.69167" stroke-linecap="round" stroke-linejoin="round" stroke="#44576B"/>
+<path d="M327.083 287.333L331.333 298.667C330.107 299.586 328.616 300.083 327.083 300.083C325.551 300.083 324.059 299.586 322.833 298.667L327.083 287.333ZM327.083 287.333V285.917" stroke-width="2.69167" stroke-linecap="round" stroke-linejoin="round" stroke="#44576B"/>
+<path d="M329.917 305.75H344.083" stroke-width="2.69167" stroke-linecap="round" stroke-linejoin="round" stroke="#44576B"/>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="23" letter-spacing="0em"><tspan x="364" y="291.26">against the large model alone:&#10;</tspan><tspan x="364" y="318.26">error difference and cost saved</tspan></text>
+<rect x="320.8" y="94.8" width="166.4" height="68.4" rx="7.2" fill="white"/>
+<rect x="320.8" y="94.8" width="166.4" height="68.4" rx="7.2" stroke="#B9C2CB" stroke-width="1.6"/>
+<path d="M344 123.667V118.333H338.667" stroke-width="2.53333" stroke-linecap="round" stroke-linejoin="round" stroke="#0072B2"/>
+<path d="M336 123.667H352C353.473 123.667 354.667 124.861 354.667 126.333V137C354.667 138.473 353.473 139.667 352 139.667H336C334.527 139.667 333.333 138.473 333.333 137V126.333C333.333 124.861 334.527 123.667 336 123.667Z" stroke-width="2.53333" stroke-linecap="round" stroke-linejoin="round" stroke="#0072B2"/>
+<path d="M330.667 131.667H333.333" stroke-width="2.53333" stroke-linecap="round" stroke-linejoin="round" stroke="#0072B2"/>
+<path d="M354.667 131.667H357.333" stroke-width="2.53333" stroke-linecap="round" stroke-linejoin="round" stroke="#0072B2"/>
+<path d="M348 130.333V133" stroke-width="2.53333" stroke-linecap="round" stroke-linejoin="round" stroke="#0072B2"/>
+<path d="M340 130.333V133" stroke-width="2.53333" stroke-linecap="round" stroke-linejoin="round" stroke="#0072B2"/>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="23" letter-spacing="0em"><tspan x="366" y="123.76">small model&#10;</tspan><tspan x="376.22" y="149.76"> answers</tspan></text>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="23" font-style="italic" letter-spacing="0em"><tspan x="366" y="149.76">k</tspan></text>
+<rect x="534.8" y="94.8" width="166.4" height="68.4" rx="7.2" fill="white"/>
+<rect x="534.8" y="94.8" width="166.4" height="68.4" rx="7.2" stroke="#B9C2CB" stroke-width="1.6"/>
+<path d="M554 129L556.667 131.667L562 126.333" stroke-width="2.53333" stroke-linecap="round" stroke-linejoin="round" stroke="#0072B2"/>
+<path d="M548.667 122.333C548.667 120.867 549.867 119.667 551.333 119.667H564.667C565.374 119.667 566.052 119.948 566.552 120.448C567.052 120.948 567.333 121.626 567.333 122.333V138.333H548.667V122.333Z" stroke-width="2.53333" stroke-linecap="round" stroke-linejoin="round" stroke="#0072B2"/>
+<path d="M571.333 138.333H544.667" stroke-width="2.53333" stroke-linecap="round" stroke-linejoin="round" stroke="#0072B2"/>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="23" letter-spacing="0em"><tspan x="580" y="123.76">share </tspan><tspan x="642.554" y="123.76"> of&#10;</tspan><tspan x="580" y="149.76">them agree?</tspan></text>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="23" font-style="italic" letter-spacing="0em"><tspan x="634.311" y="123.76">&#x3c4;</tspan></text>
+<rect x="320.8" y="206.8" width="166.4" height="46.4" rx="7.2" fill="white"/>
+<rect x="320.8" y="206.8" width="166.4" height="46.4" rx="7.2" stroke="#B9C2CB" stroke-width="1.6"/>
+<path d="M354.667 222L340 236.667L333.333 230" stroke-width="2.53333" stroke-linecap="round" stroke-linejoin="round" stroke="#1B7F4B"/>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="23" letter-spacing="0em"><tspan x="366" y="237.76">serve it</tspan></text>
+<rect x="534.8" y="206.8" width="166.4" height="46.4" rx="7.2" fill="white"/>
+<rect x="534.8" y="206.8" width="166.4" height="46.4" rx="7.2" stroke="#B9C2CB" stroke-width="1.6"/>
+<path d="M558 231.333H563.333" stroke-width="2.53333" stroke-linecap="round" stroke-linejoin="round" stroke="#44576B"/>
+<path d="M558 238H566C566.707 238 567.386 238.281 567.886 238.781C568.386 239.281 568.667 239.959 568.667 240.667V242" stroke-width="2.53333" stroke-linecap="round" stroke-linejoin="round" stroke="#44576B"/>
+<path d="M558 224.667H568.667" stroke-width="2.53333" stroke-linecap="round" stroke-linejoin="round" stroke="#44576B"/>
+<path d="M558 226C557.999 227.202 557.609 228.371 556.888 229.333C556.167 230.294 555.154 230.996 554 231.333" stroke-width="2.53333" stroke-linecap="round" stroke-linejoin="round" stroke="#44576B"/>
+<path d="M563.333 224.667V220.667C563.333 219.959 563.614 219.281 564.114 218.781C564.614 218.281 565.293 218 566 218" stroke-width="2.53333" stroke-linecap="round" stroke-linejoin="round" stroke="#44576B"/>
+<path d="M550 238C548.826 238 547.684 237.613 546.752 236.898C545.82 236.184 545.15 235.181 544.846 234.047C544.542 232.912 544.621 231.709 545.071 230.625C545.521 229.54 546.316 228.633 547.333 228.047" stroke-width="2.53333" stroke-linecap="round" stroke-linejoin="round" stroke="#44576B"/>
+<path d="M550.005 220.833C549.222 221.035 548.494 221.412 547.878 221.936C547.261 222.461 546.772 223.119 546.448 223.86C546.123 224.601 545.972 225.407 546.005 226.215C546.037 227.024 546.254 227.814 546.637 228.527" stroke-width="2.53333" stroke-linecap="round" stroke-linejoin="round" stroke="#44576B"/>
+<path d="M550.392 222.392C550.133 221.85 549.999 221.257 550 220.657C550.001 220.056 550.138 219.463 550.399 218.923C550.661 218.382 551.041 217.907 551.511 217.534C551.981 217.16 552.53 216.897 553.115 216.764C553.701 216.631 554.309 216.632 554.895 216.766C555.48 216.901 556.028 217.165 556.497 217.54C556.966 217.915 557.345 218.391 557.605 218.932C557.865 219.473 558 220.066 558 220.667V238C557.999 238.729 557.849 239.45 557.558 240.119C557.268 240.787 556.843 241.389 556.311 241.887C555.779 242.385 555.15 242.769 554.464 243.014C553.777 243.26 553.048 243.362 552.321 243.315C551.593 243.268 550.883 243.072 550.234 242.739C549.586 242.407 549.012 241.945 548.549 241.382C548.086 240.82 547.743 240.168 547.541 239.467C547.34 238.767 547.284 238.032 547.377 237.309" stroke-width="2.53333" stroke-linecap="round" stroke-linejoin="round" stroke="#44576B"/>
+<path d="M563.333 232C563.702 232 564 231.702 564 231.333C564 230.965 563.702 230.667 563.333 230.667C562.965 230.667 562.667 230.965 562.667 231.333C562.667 231.702 562.965 232 563.333 232Z" fill="#44576B" stroke-width="2.53333" stroke-linecap="round" stroke-linejoin="round" stroke="#44576B"/>
+<path d="M566 218.667C566.368 218.667 566.667 218.368 566.667 218C566.667 217.632 566.368 217.333 566 217.333C565.632 217.333 565.333 217.632 565.333 218C565.333 218.368 565.632 218.667 566 218.667Z" fill="#44576B" stroke-width="2.53333" stroke-linecap="round" stroke-linejoin="round" stroke="#44576B"/>
+<path d="M568.667 242.667C569.035 242.667 569.333 242.368 569.333 242C569.333 241.632 569.035 241.333 568.667 241.333C568.298 241.333 568 241.632 568 242C568 242.368 568.298 242.667 568.667 242.667Z" fill="#44576B" stroke-width="2.53333" stroke-linecap="round" stroke-linejoin="round" stroke="#44576B"/>
+<path d="M568.667 225.333C569.035 225.333 569.333 225.035 569.333 224.667C569.333 224.298 569.035 224 568.667 224C568.298 224 568 224.298 568 224.667C568 225.035 568.298 225.333 568.667 225.333Z" fill="#44576B" stroke-width="2.53333" stroke-linecap="round" stroke-linejoin="round" stroke="#44576B"/>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="23" letter-spacing="0em"><tspan x="580" y="237.76">large model</tspan></text>
+<rect x="753" y="41" width="226" height="142" rx="9" fill="#EEF6FB"/>
+<rect x="753" y="41" width="226" height="142" rx="9" stroke="#0072B2" stroke-width="2"/>
+<path d="M797.167 69C797.167 76.824 790.824 83.1667 783 83.1667C775.176 83.1667 768.833 76.824 768.833 69C768.833 61.176 775.176 54.8333 783 54.8333C790.824 54.8333 797.167 61.176 797.167 69Z" stroke-width="2.69167" stroke-linecap="round" stroke-linejoin="round" stroke="#0072B2"/>
+<path d="M791.5 69C791.5 73.6944 787.694 77.5 783 77.5C778.306 77.5 774.5 73.6944 774.5 69C774.5 64.3056 778.306 60.5 783 60.5C787.694 60.5 791.5 64.3056 791.5 69Z" stroke-width="2.69167" stroke-linecap="round" stroke-linejoin="round" stroke="#0072B2"/>
+<path d="M785.833 69C785.833 70.5648 784.565 71.8333 783 71.8333C781.435 71.8333 780.167 70.5648 780.167 69C780.167 67.4352 781.435 66.1667 783 66.1667C784.565 66.1667 785.833 67.4352 785.833 69Z" stroke-width="2.69167" stroke-linecap="round" stroke-linejoin="round" stroke="#0072B2"/>
+<text fill="#0072B2" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="25" font-weight="bold" letter-spacing="0em"><tspan x="810" y="77.9351">Quality</tspan></text>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="23" letter-spacing="0em"><tspan x="768" y="115.26">at most </tspan><tspan x="849.96" y="115.26"> more&#10;</tspan><tspan x="768" y="142.26">errors than the&#10;</tspan><tspan x="768" y="169.26">large model</tspan></text>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="23" font-style="italic" letter-spacing="0em"><tspan x="840.886" y="115.26">&#x3b5;</tspan></text>
+<rect x="753" y="197" width="226" height="142" rx="9" fill="#EEF6FB"/>
+<rect x="753" y="197" width="226" height="142" rx="9" stroke="#0072B2" stroke-width="2"/>
+<path d="M785.471 233.126C785.045 234.532 784.263 235.804 783.2 236.818C782.136 237.831 780.828 238.552 779.403 238.91C777.978 239.267 776.485 239.249 775.069 238.858C773.653 238.466 772.363 237.715 771.324 236.676C770.285 235.637 769.534 234.347 769.142 232.931C768.75 231.515 768.733 230.022 769.09 228.597C769.448 227.172 770.169 225.864 771.182 224.8C772.196 223.737 773.468 222.955 774.874 222.529" stroke-width="2.69167" stroke-linecap="round" stroke-linejoin="round" stroke="#0072B2"/>
+<path d="M787.25 216.5H788.667V222.167" stroke-width="2.69167" stroke-linecap="round" stroke-linejoin="round" stroke="#0072B2"/>
+<path d="M774.69 228.921L775.917 228.213L778.75 233.12" stroke-width="2.69167" stroke-linecap="round" stroke-linejoin="round" stroke="#0072B2"/>
+<path d="M797.167 219.333C797.167 224.028 793.361 227.833 788.667 227.833C783.972 227.833 780.167 224.028 780.167 219.333C780.167 214.639 783.972 210.833 788.667 210.833C793.361 210.833 797.167 214.639 797.167 219.333Z" stroke-width="2.69167" stroke-linecap="round" stroke-linejoin="round" stroke="#0072B2"/>
+<text fill="#0072B2" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="25" font-weight="bold" letter-spacing="0em"><tspan x="810" y="233.935">Saving</tspan></text>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="23" letter-spacing="0em"><tspan x="768" y="275.26">at least </tspan><tspan x="847.287" y="275.26"> of the&#10;</tspan><tspan x="768" y="302.26">large model&#x2019;s cost</tspan></text>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="23" font-style="italic" letter-spacing="0em"><tspan x="838.325" y="275.26">s</tspan></text>
+<rect x="1017" y="41" width="347" height="90" rx="9" fill="#EDF7F1"/>
+<rect x="1017" y="41" width="347" height="90" rx="9" stroke="#1B7F4B" stroke-width="2"/>
+<path d="M1068.5 86C1068.5 95.665 1060.66 103.5 1051 103.5C1041.34 103.5 1033.5 95.665 1033.5 86C1033.5 76.335 1041.34 68.5 1051 68.5C1060.66 68.5 1068.5 76.335 1068.5 86Z" stroke-width="3.325" stroke-linecap="round" stroke-linejoin="round" stroke="#1B7F4B"/>
+<path d="M1058 80.75L1048.38 90.375L1044 86" stroke-width="3.325" stroke-linecap="round" stroke-linejoin="round" stroke="#1B7F4B"/>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="24" letter-spacing="0em"><tspan x="1123.36" y="79.5977">: some </tspan><tspan x="1204.76" y="79.5977"> passes both</tspan></text>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="24" font-style="italic" letter-spacing="0em"><tspan x="1192.73" y="79.5977">&#x3c0;</tspan></text>
+<text fill="#1B7F4B" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="24" font-weight="bold" letter-spacing="0em"><tspan x="1086" y="79.5977">GO</tspan></text>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="23" letter-spacing="0em"><tspan x="1086" y="108.26">deploy it, count on </tspan><tspan x="1275.79" y="108.26">*</tspan></text>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="23" font-style="italic" letter-spacing="0em"><tspan x="1264.29" y="108.26">S</tspan></text>
+<rect x="1017" y="145" width="347" height="90" rx="9" fill="#FCF1EE"/>
+<rect x="1017" y="145" width="347" height="90" rx="9" stroke="#B5402A" stroke-width="2"/>
+<path d="M1068.5 190C1068.5 199.665 1060.66 207.5 1051 207.5C1041.34 207.5 1033.5 199.665 1033.5 190C1033.5 180.335 1041.34 172.5 1051 172.5C1060.66 172.5 1068.5 180.335 1068.5 190Z" stroke-width="3.325" stroke-linecap="round" stroke-linejoin="round" stroke="#B5402A"/>
+<path d="M1056.25 184.75L1045.75 195.25" stroke-width="3.325" stroke-linecap="round" stroke-linejoin="round" stroke="#B5402A"/>
+<path d="M1045.75 184.75L1056.25 195.25" stroke-width="3.325" stroke-linecap="round" stroke-linejoin="round" stroke="#B5402A"/>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="24" letter-spacing="0em"><tspan x="1167.38" y="183.598">: every </tspan><tspan x="1251.4" y="183.598"> ruled out</tspan></text>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="24" font-style="italic" letter-spacing="0em"><tspan x="1239.38" y="183.598">&#x3c0;</tspan></text>
+<text fill="#B5402A" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="24" font-weight="bold" letter-spacing="0em"><tspan x="1086" y="183.598">NO-GO</tspan></text>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="23" letter-spacing="0em"><tspan x="1086" y="212.26">keep the large model</tspan></text>
+<rect x="1017" y="249" width="347" height="90" rx="9" fill="#FDF7E8"/>
+<rect x="1017" y="249" width="347" height="90" rx="9" stroke="#9A6A00" stroke-width="2"/>
+<path d="M1038.75 311.5H1063.25" stroke-width="3.325" stroke-linecap="round" stroke-linejoin="round" stroke="#9A6A00"/>
+<path d="M1038.75 276.5H1063.25" stroke-width="3.325" stroke-linecap="round" stroke-linejoin="round" stroke="#9A6A00"/>
+<path d="M1059.75 311.5V304.199C1059.75 303.271 1059.38 302.381 1058.72 301.724L1051 294L1043.28 301.724C1042.62 302.381 1042.25 303.271 1042.25 304.199V311.5" stroke-width="3.325" stroke-linecap="round" stroke-linejoin="round" stroke="#9A6A00"/>
+<path d="M1042.25 276.5V283.801C1042.25 284.729 1042.62 285.619 1043.28 286.275L1051 294L1058.72 286.275C1059.38 285.619 1059.75 284.729 1059.75 283.801V276.5" stroke-width="3.325" stroke-linecap="round" stroke-linejoin="round" stroke="#9A6A00"/>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="24" letter-spacing="0em"><tspan x="1272.82" y="287.598">: neither</tspan></text>
+<text fill="#9A6A00" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="24" font-weight="bold" letter-spacing="0em"><tspan x="1086" y="287.598">INCONCLUSIVE</tspan></text>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="23" letter-spacing="0em"><tspan x="1086" y="316.26">estimate questions needed</tspan></text>
+<path d="M1038 360C1038 365 1034.5 367.5 1030.34 368.95C1030.12 369.024 1029.89 369.02 1029.67 368.94C1025.5 367.5 1022 365 1022 360V353C1022 352.735 1022.11 352.48 1022.29 352.293C1022.48 352.105 1022.73 352 1023 352C1025 352 1027.5 350.8 1029.24 349.28C1029.45 349.099 1029.72 349 1030 349C1030.28 349 1030.55 349.099 1030.76 349.28C1032.51 350.81 1035 352 1037 352C1037.27 352 1037.52 352.105 1037.71 352.293C1037.89 352.48 1038 352.735 1038 353V360Z" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke="#5F6B76"/>
+<path d="M1027 359L1029 361L1033 357" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke="#5F6B76"/>
+<text fill="#5F6B76" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="23" letter-spacing="0em"><tspan x="1050" y="367.26">wrong GO or NO-GO: each &#x2264; </tspan></text>
+<text fill="#5F6B76" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="23" font-style="italic" letter-spacing="0em"><tspan x="1331.01" y="367.26">&#x3b4;</tspan></text>
+<path d="M271 112H288V268H271" stroke-width="2" stroke-linejoin="round" stroke="#22303C"/>
+<path d="M288 190H297" stroke-width="2" stroke-linejoin="round" stroke="#22303C"/>
+<path d="M305 190L294 184V196L305 190Z" fill="#22303C"/>
+<path d="M717 112H742" stroke-width="2" stroke-linejoin="round" stroke="#22303C"/>
+<path d="M751 112L740 106V118L751 112Z" fill="#22303C"/>
+<path d="M717 268H742" stroke-width="2" stroke-linejoin="round" stroke="#22303C"/>
+<path d="M751 268L740 262V274L751 268Z" fill="#22303C"/>
+<path d="M981 112H998V268H981" stroke-width="2" stroke-linejoin="round" stroke="#22303C"/>
+<path d="M998 190H1006" stroke-width="2" stroke-linejoin="round" stroke="#22303C"/>
+<path d="M1015 190L1004 184V196L1015 190Z" fill="#22303C"/>
+<path d="M998 112V86H1006" stroke-width="2" stroke-linejoin="round" stroke="#22303C"/>
+<path d="M1015 86L1004 80V92L1015 86Z" fill="#22303C"/>
+<path d="M998 268V294H1006" stroke-width="2" stroke-linejoin="round" stroke="#22303C"/>
+<path d="M1015 294L1004 288V300L1015 294Z" fill="#22303C"/>
+<path d="M489 129H524" stroke-width="2" stroke-linejoin="round" stroke="#22303C"/>
+<path d="M533 129L522 123V135L533 129Z" fill="#22303C"/>
+<path d="M640 165V196" stroke-width="2" stroke-linejoin="round" stroke="#22303C"/>
+<path d="M640 205L634 194H646L640 205Z" fill="#22303C"/>
+<path d="M580 165V185H404V196" stroke-width="2" stroke-linejoin="round" stroke="#22303C"/>
+<path d="M404 205L398 194H410L404 205Z" fill="#22303C"/>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="21" letter-spacing="0em"><tspan x="536" y="178.085">yes</tspan></text>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="21" letter-spacing="0em"><tspan x="650" y="189.085">no</tspan></text>
+<rect y="384" width="1365" height="68" rx="8" fill="#EEF1F4"/>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="23" letter-spacing="0em"><tspan x="108.583" y="412.26"> Phi-4-mini,&#10;</tspan><tspan x="14" y="439.26">phi-4; 659 questions</tspan></text>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="23" font-weight="bold" letter-spacing="0em"><tspan x="14" y="412.26">Example:</tspan></text>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="23" letter-spacing="0em"><tspan x="320" y="412.26">50 policies; the point estimate picks&#10;</tspan><tspan x="320" y="439.26">one: 0.8 points worse, 38% saved</tspan></text>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="23" letter-spacing="0em"><tspan x="766" y="412.26">40 ruled out,&#10;</tspan><tspan x="766" y="439.26">none passes</tspan></text>
+<text fill="#22303C" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="23" letter-spacing="0em"><tspan x="1209.04" y="412.26">: about&#10;</tspan><tspan x="1030" y="439.26">36,000 questions needed</tspan></text>
+<text fill="#9A6A00" style="white-space: pre" xml:space="preserve" font-family="Liberation Serif" font-size="23" font-weight="bold" letter-spacing="0em"><tspan x="1030" y="412.26">INCONCLUSIVE</tspan></text>
+</svg>

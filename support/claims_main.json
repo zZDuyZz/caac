@@ -652,7 +652,7 @@
  {
   "id": "w_np",
   "tex": "main.tex",
-  "text": "and 50 policies (one sample",
+  "text": "With 50 policies every GO leg",
   "source": "protocols/v3_decision/checks_1222/phi_h1_gsm8k_lambda3.9_report.json",
   "expr": "d['R1_verdict']['n_policies']",
   "fmt": "{}",
@@ -982,7 +982,7 @@
  {
   "id": "map_tot",
   "tex": "main.tex",
-  "text": "On 5{,}855 public configurations the audit confirms 690 of 1{,}270 point-estimate GO",
+  "text": "the audit confirms 690 of the 1{,}270 cases in which a point estimate says GO",
   "source": "protocols/v3_decision/s5/map_rel313.jsonl",
   "expr": "(lambda P:(len(P),sum(bool(r['naive_go']) for r in P),sum(r['verdict']=='GO' for r in P)))([r for r in d if r['source']!='monkey'])",
   "fmt": "{}",
@@ -2682,7 +2682,7 @@
  {
   "id": "l6_abs",
   "tex": "main.tex",
-  "text": "and 40\\% on 10{,}077 questions from 13 other subjects",
+  "text": "40\\% across other subjects",
   "source": "protocols/v3_decision/lock6_analysis/lock6_summary.json",
   "expr": "(d['main']['S_star'],d['main']['n'])",
   "fmt": "{}",
@@ -2838,5 +2838,65 @@
   "fmt": "{}",
   "expect": "188/93.6",
   "sha256": "1b098f4fc18194cadae43ae85718875b7cb6c8bce4d0128c5134d31c011f7d1f"
+ },
+ {
+  "id": "ju_body",
+  "tex": "main.tex",
+  "text": "gives 118 GO in 755 configurations, where the point estimate says 163",
+  "source": "protocols/v3_decision/llm_judge_1222/llm_judge_summary.json",
+  "expr": "'%d/%d/%d'%(d['verdicts']['GO'],d['configurations'],d['naive_go'])",
+  "fmt": "{}",
+  "expect": "118/755/163",
+  "sha256": "7a6d3fba287e1c38a3b94e9623ed9a9592b82c805231e40f73ba8881cff094c0"
+ },
+ {
+  "id": "ju_a5",
+  "tex": "main.tex",
+  "text": "65 of the 118 would remain",
+  "source": "protocols/v3_decision/llm_judge_1222/llm_judge_summary.json",
+  "expr": "'%d'%d['go_pass_a0.05']",
+  "fmt": "{}",
+  "expect": "65",
+  "sha256": "7a6d3fba287e1c38a3b94e9623ed9a9592b82c805231e40f73ba8881cff094c0"
+ },
+ {
+  "id": "ju_v",
+  "tex": "main.tex",
+  "text": "118 are GO, 98 INCONCLUSIVE and 539 NO-GO: 46, 10 and 83 on SimpleQA, 28, 30 and 105 on HLE, and 44, 58 and 351 on Arena-Hard",
+  "source": "protocols/v3_decision/llm_judge_1222/llm_judge_summary.json",
+  "expr": "'/'.join(str(v[k]) for v in(d['verdicts'],*[d['by_pool'][p] for p in('lrb_simpleqa_test','lrb_hle_test','lrb_arenahard')]) for k in('GO','INCONCLUSIVE','NO-GO'))",
+  "fmt": "{}",
+  "expect": "118/98/539/46/10/83/28/30/105/44/58/351",
+  "sha256": "7a6d3fba287e1c38a3b94e9623ed9a9592b82c805231e40f73ba8881cff094c0"
+ },
+ {
+  "id": "ju_a",
+  "tex": "main.tex",
+  "text": "89, 65 and 52 of the 118 GO pass",
+  "source": "protocols/v3_decision/llm_judge_1222/llm_judge_summary.json",
+  "expr": "'%d/%d/%d'%(d['go_pass_a0.02'],d['go_pass_a0.05'],d['go_pass_a0.1'])",
+  "fmt": "{}",
+  "expect": "89/65/52",
+  "sha256": "7a6d3fba287e1c38a3b94e9623ed9a9592b82c805231e40f73ba8881cff094c0"
+ },
+ {
+  "id": "ju_alone",
+  "tex": "main.tex",
+  "text": "in 114 of the 118 the cheaper model alone has the lower error, and in 2",
+  "source": "protocols/v3_decision/llm_judge_1222/llm_judge_summary.json",
+  "expr": "'%d/%d'%(d['go_small_alone_more_accurate'],d['go_small_alone_worse_than_eps'])",
+  "fmt": "{}",
+  "expect": "114/2",
+  "sha256": "7a6d3fba287e1c38a3b94e9623ed9a9592b82c805231e40f73ba8881cff094c0"
+ },
+ {
+  "id": "ju_nr",
+  "tex": "main.tex",
+  "text": "Another 50 configurations did not run",
+  "source": "protocols/v3_decision/llm_judge_1222/llm_judge_summary.json",
+  "expr": "'%d'%d['not_run']",
+  "fmt": "{}",
+  "expect": "50",
+  "sha256": "7a6d3fba287e1c38a3b94e9623ed9a9592b82c805231e40f73ba8881cff094c0"
  }
 ]

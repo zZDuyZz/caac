@@ -1,0 +1,1103 @@
+{
+ "configurations": 755,
+ "not_run": 50,
+ "not_run_big": [
+  "claude-sonnet-4",
+  "gemini-2.5-pro",
+  "gpt-5"
+ ],
+ "verdicts": {
+  "NO-GO": 539,
+  "INCONCLUSIVE": 98,
+  "GO": 118
+ },
+ "by_pool": {
+  "lrb_arenahard": {
+   "NO-GO": 351,
+   "INCONCLUSIVE": 58,
+   "GO": 44
+  },
+  "lrb_hle_test": {
+   "NO-GO": 105,
+   "GO": 28,
+   "INCONCLUSIVE": 30
+  },
+  "lrb_simpleqa_test": {
+   "NO-GO": 83,
+   "GO": 46,
+   "INCONCLUSIVE": 10
+  }
+ },
+ "naive_go": 163,
+ "naive_go_confirmed": 118,
+ "replay_mismatches": 0,
+ "go_small_alone_more_accurate": 114,
+ "go_small_alone_worse_than_eps": 2,
+ "go_pass_a0.02": 89,
+ "go_pass_a0.05": 65,
+ "go_pass_a0.1": 52,
+ "go": [
+  {
+   "report": "lrb_arenahard__deepseek-r1-0528__claude-sonnet-4__usd.json",
+   "delta_hat": -0.13618157543391188,
+   "small_alone_delta_hat": -0.136182,
+   "r_big": 0.5740987983978638,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_arenahard__deepseek-r1-0528__gpt-5__usd.json",
+   "delta_hat": -0.03204272363150868,
+   "small_alone_delta_hat": 0.030708,
+   "r_big": 0.40720961281708945,
+   "pass_a0.02": false,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_arenahard__deepseek-v3-0324__claude-sonnet-4__usd.json",
+   "delta_hat": -0.049399198931909215,
+   "small_alone_delta_hat": -0.049399,
+   "r_big": 0.5740987983978638,
+   "pass_a0.02": true,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_arenahard__deepseek-v3-0324__gemini-2.5-flash__tokens_lambda1.json",
+   "delta_hat": -0.04005340453938585,
+   "small_alone_delta_hat": -0.040053,
+   "r_big": 0.5647530040053405,
+   "pass_a0.02": false,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_arenahard__deepseek-v3-0324__gemini-2.5-flash__usd.json",
+   "delta_hat": -0.04005340453938585,
+   "small_alone_delta_hat": -0.040053,
+   "r_big": 0.5647530040053405,
+   "pass_a0.02": false,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_arenahard__deepseek-v3.1-terminus__claude-sonnet-4__usd.json",
+   "delta_hat": -0.12016021361815754,
+   "small_alone_delta_hat": -0.12016,
+   "r_big": 0.5740987983978638,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_arenahard__deepseek-v3.1-terminus__gemini-2.5-flash__tokens_lambda1.json",
+   "delta_hat": -0.11081441922563418,
+   "small_alone_delta_hat": -0.110814,
+   "r_big": 0.5647530040053405,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_arenahard__deepseek-v3.1-terminus__gemini-2.5-flash__usd.json",
+   "delta_hat": -0.11081441922563418,
+   "small_alone_delta_hat": -0.110814,
+   "r_big": 0.5647530040053405,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_arenahard__deepseek-v3.1-terminus__gpt-5__usd.json",
+   "delta_hat": -0.018691588785046728,
+   "small_alone_delta_hat": 0.046729,
+   "r_big": 0.40720961281708945,
+   "pass_a0.02": false,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_arenahard__glm-4.6__claude-sonnet-4__usd.json",
+   "delta_hat": -0.1308411214953271,
+   "small_alone_delta_hat": -0.130841,
+   "r_big": 0.5740987983978638,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_arenahard__glm-4.6__gemini-2.5-flash__tokens_lambda1.json",
+   "delta_hat": -0.12149532710280374,
+   "small_alone_delta_hat": -0.121495,
+   "r_big": 0.5647530040053405,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_arenahard__glm-4.6__gemini-2.5-flash__usd.json",
+   "delta_hat": -0.12149532710280374,
+   "small_alone_delta_hat": -0.121495,
+   "r_big": 0.5647530040053405,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_arenahard__gpt-5-chat__claude-sonnet-4__tokens_lambda1.json",
+   "delta_hat": -0.12550066755674233,
+   "small_alone_delta_hat": -0.125501,
+   "r_big": 0.5740987983978638,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_arenahard__gpt-5-chat__claude-sonnet-4__usd.json",
+   "delta_hat": -0.12550066755674233,
+   "small_alone_delta_hat": -0.125501,
+   "r_big": 0.5740987983978638,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_arenahard__intern-s1__claude-sonnet-4__usd.json",
+   "delta_hat": -0.11214953271028037,
+   "small_alone_delta_hat": -0.11215,
+   "r_big": 0.5740987983978638,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_arenahard__intern-s1__gemini-2.5-flash__usd.json",
+   "delta_hat": -0.102803738317757,
+   "small_alone_delta_hat": -0.102804,
+   "r_big": 0.5647530040053405,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_arenahard__kimi-k2-0905__claude-sonnet-4__usd.json",
+   "delta_hat": -0.1882510013351135,
+   "small_alone_delta_hat": -0.188251,
+   "r_big": 0.5740987983978638,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_arenahard__kimi-k2-0905__deepseek-r1-0528__tokens_lambda1.json",
+   "delta_hat": -0.0520694259012016,
+   "small_alone_delta_hat": -0.052069,
+   "r_big": 0.4379172229639519,
+   "pass_a0.02": true,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_arenahard__kimi-k2-0905__deepseek-r1-0528__usd.json",
+   "delta_hat": -0.0520694259012016,
+   "small_alone_delta_hat": -0.052069,
+   "r_big": 0.4379172229639519,
+   "pass_a0.02": true,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_arenahard__kimi-k2-0905__gemini-2.5-flash__tokens_lambda1.json",
+   "delta_hat": -0.17890520694259013,
+   "small_alone_delta_hat": -0.178905,
+   "r_big": 0.5647530040053405,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_arenahard__kimi-k2-0905__gemini-2.5-flash__usd.json",
+   "delta_hat": -0.17890520694259013,
+   "small_alone_delta_hat": -0.178905,
+   "r_big": 0.5647530040053405,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_arenahard__kimi-k2-0905__glm-4.6__tokens_lambda1.json",
+   "delta_hat": -0.05740987983978638,
+   "small_alone_delta_hat": -0.05741,
+   "r_big": 0.4432576769025367,
+   "pass_a0.02": true,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_arenahard__kimi-k2-0905__glm-4.6__usd.json",
+   "delta_hat": -0.05740987983978638,
+   "small_alone_delta_hat": -0.05741,
+   "r_big": 0.4432576769025367,
+   "pass_a0.02": true,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_arenahard__kimi-k2-0905__gpt-5-chat__usd.json",
+   "delta_hat": -0.06275033377837116,
+   "small_alone_delta_hat": -0.06275,
+   "r_big": 0.4485981308411215,
+   "pass_a0.02": true,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_arenahard__qwen3-235b-a22b-2507__claude-sonnet-4__usd.json",
+   "delta_hat": -0.19626168224299065,
+   "small_alone_delta_hat": -0.196262,
+   "r_big": 0.5740987983978638,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_arenahard__qwen3-235b-a22b-2507__deepseek-r1-0528__tokens_lambda1.json",
+   "delta_hat": -0.06008010680907877,
+   "small_alone_delta_hat": -0.06008,
+   "r_big": 0.4379172229639519,
+   "pass_a0.02": true,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_arenahard__qwen3-235b-a22b-2507__deepseek-r1-0528__tokens_params.json",
+   "delta_hat": -0.06008010680907877,
+   "small_alone_delta_hat": -0.06008,
+   "r_big": 0.4379172229639519,
+   "pass_a0.02": true,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_arenahard__qwen3-235b-a22b-2507__deepseek-r1-0528__usd.json",
+   "delta_hat": -0.06008010680907877,
+   "small_alone_delta_hat": -0.06008,
+   "r_big": 0.4379172229639519,
+   "pass_a0.02": true,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_arenahard__qwen3-235b-a22b-2507__deepseek-v3.1-terminus__usd.json",
+   "delta_hat": -0.07610146862483311,
+   "small_alone_delta_hat": -0.076101,
+   "r_big": 0.4539385847797063,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_arenahard__qwen3-235b-a22b-2507__gemini-2.5-flash__tokens_lambda1.json",
+   "delta_hat": -0.18691588785046728,
+   "small_alone_delta_hat": -0.186916,
+   "r_big": 0.5647530040053405,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_arenahard__qwen3-235b-a22b-2507__gemini-2.5-flash__usd.json",
+   "delta_hat": -0.18691588785046728,
+   "small_alone_delta_hat": -0.186916,
+   "r_big": 0.5647530040053405,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_arenahard__qwen3-235b-a22b-2507__glm-4.6__tokens_params.json",
+   "delta_hat": -0.06542056074766354,
+   "small_alone_delta_hat": -0.065421,
+   "r_big": 0.4432576769025367,
+   "pass_a0.02": true,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_arenahard__qwen3-235b-a22b-2507__glm-4.6__usd.json",
+   "delta_hat": -0.06542056074766354,
+   "small_alone_delta_hat": -0.065421,
+   "r_big": 0.4432576769025367,
+   "pass_a0.02": true,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_arenahard__qwen3-235b-a22b-2507__gpt-5__tokens_lambda1.json",
+   "delta_hat": -0.044058744993324434,
+   "small_alone_delta_hat": -0.029372,
+   "r_big": 0.40720961281708945,
+   "pass_a0.02": false,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_arenahard__qwen3-235b-a22b-2507__gpt-5__usd.json",
+   "delta_hat": -0.044058744993324434,
+   "small_alone_delta_hat": -0.029372,
+   "r_big": 0.40720961281708945,
+   "pass_a0.02": false,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_arenahard__qwen3-235b-a22b-2507__gpt-5-chat__usd.json",
+   "delta_hat": -0.07076101468624833,
+   "small_alone_delta_hat": -0.070761,
+   "r_big": 0.4485981308411215,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_arenahard__qwen3-235b-a22b-2507__intern-s1__tokens_lambda1.json",
+   "delta_hat": -0.08411214953271028,
+   "small_alone_delta_hat": -0.084112,
+   "r_big": 0.46194926568758343,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_arenahard__qwen3-235b-a22b-2507__intern-s1__tokens_params.json",
+   "delta_hat": -0.08411214953271028,
+   "small_alone_delta_hat": -0.084112,
+   "r_big": 0.46194926568758343,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_arenahard__qwen3-235b-a22b-2507__intern-s1__usd.json",
+   "delta_hat": -0.08411214953271028,
+   "small_alone_delta_hat": -0.084112,
+   "r_big": 0.46194926568758343,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_arenahard__qwen3-235b-a22b-thinking-2507__claude-sonnet-4__usd.json",
+   "delta_hat": -0.23230974632843793,
+   "small_alone_delta_hat": -0.23231,
+   "r_big": 0.5740987983978638,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_arenahard__qwen3-235b-a22b-thinking-2507__deepseek-r1-0528__tokens_lambda1.json",
+   "delta_hat": -0.09612817089452604,
+   "small_alone_delta_hat": -0.096128,
+   "r_big": 0.4379172229639519,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_arenahard__qwen3-235b-a22b-thinking-2507__deepseek-r1-0528__tokens_params.json",
+   "delta_hat": -0.09612817089452604,
+   "small_alone_delta_hat": -0.096128,
+   "r_big": 0.4379172229639519,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_arenahard__qwen3-235b-a22b-thinking-2507__gpt-5__usd.json",
+   "delta_hat": -0.06542056074766354,
+   "small_alone_delta_hat": -0.065421,
+   "r_big": 0.40720961281708945,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_arenahard__qwen3-235b-a22b-thinking-2507__intern-s1__tokens_params.json",
+   "delta_hat": -0.12016021361815754,
+   "small_alone_delta_hat": -0.12016,
+   "r_big": 0.46194926568758343,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_hle_test__deepseek-v3-0324__claude-sonnet-4__usd.json",
+   "delta_hat": 0.007417709782104775,
+   "small_alone_delta_hat": 0.012054,
+   "r_big": 0.951784886416319,
+   "pass_a0.02": false,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_hle_test__deepseek-v3.1-terminus__claude-sonnet-4__usd.json",
+   "delta_hat": -0.041261010662957814,
+   "small_alone_delta_hat": -0.041261,
+   "r_big": 0.951784886416319,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_hle_test__deepseek-v3.1-terminus__gemini-2.5-flash__tokens_lambda1.json",
+   "delta_hat": -0.011590171534538712,
+   "small_alone_delta_hat": -0.01159,
+   "r_big": 0.9221140472878998,
+   "pass_a0.02": false,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_hle_test__deepseek-v3.1-terminus__gemini-2.5-flash__usd.json",
+   "delta_hat": -0.011590171534538712,
+   "small_alone_delta_hat": -0.01159,
+   "r_big": 0.9221140472878998,
+   "pass_a0.02": false,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_hle_test__deepseek-v3.1-terminus__gpt-5-chat__usd.json",
+   "delta_hat": -0.03245248029670839,
+   "small_alone_delta_hat": -0.032452,
+   "r_big": 0.9429763560500696,
+   "pass_a0.02": true,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_hle_test__deepseek-v3.1-terminus__qwen3-235b-a22b-thinking-2507__tokens_lambda1.json",
+   "delta_hat": -0.011590171534538712,
+   "small_alone_delta_hat": -0.01159,
+   "r_big": 0.9221140472878998,
+   "pass_a0.02": false,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_hle_test__deepseek-v3.1-terminus__qwen3-235b-a22b-thinking-2507__usd.json",
+   "delta_hat": -0.011590171534538712,
+   "small_alone_delta_hat": -0.01159,
+   "r_big": 0.9221140472878998,
+   "pass_a0.02": false,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_hle_test__intern-s1__claude-sonnet-4__usd.json",
+   "delta_hat": -0.04033379694019471,
+   "small_alone_delta_hat": -0.040334,
+   "r_big": 0.951784886416319,
+   "pass_a0.02": true,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_hle_test__intern-s1__gemini-2.5-flash__tokens_lambda1.json",
+   "delta_hat": -0.010662957811775614,
+   "small_alone_delta_hat": -0.010663,
+   "r_big": 0.9221140472878998,
+   "pass_a0.02": false,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_hle_test__intern-s1__gemini-2.5-flash__usd.json",
+   "delta_hat": -0.010662957811775614,
+   "small_alone_delta_hat": -0.010663,
+   "r_big": 0.9221140472878998,
+   "pass_a0.02": false,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_hle_test__intern-s1__gpt-5-chat__usd.json",
+   "delta_hat": -0.0315252665739453,
+   "small_alone_delta_hat": -0.031525,
+   "r_big": 0.9429763560500696,
+   "pass_a0.02": true,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_hle_test__intern-s1-new__claude-sonnet-4__usd.json",
+   "delta_hat": -0.04357904496986555,
+   "small_alone_delta_hat": -0.043579,
+   "r_big": 0.951784886416319,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_hle_test__intern-s1-new__gemini-2.5-flash__tokens_lambda1.json",
+   "delta_hat": -0.013908205841446454,
+   "small_alone_delta_hat": -0.013908,
+   "r_big": 0.9221140472878998,
+   "pass_a0.02": false,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_hle_test__intern-s1-new__gemini-2.5-flash__usd.json",
+   "delta_hat": -0.013908205841446454,
+   "small_alone_delta_hat": -0.013908,
+   "r_big": 0.9221140472878998,
+   "pass_a0.02": false,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_hle_test__intern-s1-new__gpt-5-chat__usd.json",
+   "delta_hat": -0.03477051460361613,
+   "small_alone_delta_hat": -0.034771,
+   "r_big": 0.9429763560500696,
+   "pass_a0.02": true,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_hle_test__intern-s1-new__qwen3-235b-a22b-thinking-2507__usd.json",
+   "delta_hat": -0.013908205841446454,
+   "small_alone_delta_hat": -0.013908,
+   "r_big": 0.9221140472878998,
+   "pass_a0.02": false,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_hle_test__kimi-k2-0905__claude-sonnet-4__tokens_lambda1.json",
+   "delta_hat": -0.01205377839592026,
+   "small_alone_delta_hat": -0.012981,
+   "r_big": 0.951784886416319,
+   "pass_a0.02": false,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_hle_test__kimi-k2-0905__claude-sonnet-4__usd.json",
+   "delta_hat": -0.012980992118683357,
+   "small_alone_delta_hat": -0.012981,
+   "r_big": 0.951784886416319,
+   "pass_a0.02": false,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_hle_test__kimi-k2-0905__gpt-5-chat__tokens_lambda1.json",
+   "delta_hat": -0.004172461752433936,
+   "small_alone_delta_hat": -0.004172,
+   "r_big": 0.9429763560500696,
+   "pass_a0.02": false,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_hle_test__kimi-k2-0905__gpt-5-chat__usd.json",
+   "delta_hat": -0.004636068613815485,
+   "small_alone_delta_hat": -0.004172,
+   "r_big": 0.9429763560500696,
+   "pass_a0.02": false,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_hle_test__qwen3-235b-a22b-2507__claude-sonnet-4__usd.json",
+   "delta_hat": -0.0440426518312471,
+   "small_alone_delta_hat": -0.044043,
+   "r_big": 0.951784886416319,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_hle_test__qwen3-235b-a22b-2507__gemini-2.5-flash__tokens_lambda1.json",
+   "delta_hat": -0.014371812702828002,
+   "small_alone_delta_hat": -0.014372,
+   "r_big": 0.9221140472878998,
+   "pass_a0.02": false,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_hle_test__qwen3-235b-a22b-2507__gemini-2.5-flash__usd.json",
+   "delta_hat": -0.014371812702828002,
+   "small_alone_delta_hat": -0.014372,
+   "r_big": 0.9221140472878998,
+   "pass_a0.02": false,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_hle_test__qwen3-235b-a22b-2507__gpt-5-chat__usd.json",
+   "delta_hat": -0.03523412146499768,
+   "small_alone_delta_hat": -0.035234,
+   "r_big": 0.9429763560500696,
+   "pass_a0.02": true,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_hle_test__qwen3-235b-a22b-2507__intern-s1__tokens_lambda1.json",
+   "delta_hat": -0.0037088548910523874,
+   "small_alone_delta_hat": -0.003709,
+   "r_big": 0.9114510894761243,
+   "pass_a0.02": false,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_hle_test__qwen3-235b-a22b-2507__intern-s1__tokens_params.json",
+   "delta_hat": -0.0037088548910523874,
+   "small_alone_delta_hat": -0.003709,
+   "r_big": 0.9114510894761243,
+   "pass_a0.02": false,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_hle_test__qwen3-235b-a22b-2507__intern-s1__usd.json",
+   "delta_hat": -0.0037088548910523874,
+   "small_alone_delta_hat": -0.003709,
+   "r_big": 0.9114510894761243,
+   "pass_a0.02": false,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_hle_test__qwen3-235b-a22b-thinking-2507__claude-sonnet-4__usd.json",
+   "delta_hat": 0.013444598980064905,
+   "small_alone_delta_hat": -0.029671,
+   "r_big": 0.951784886416319,
+   "pass_a0.02": false,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_simpleqa_test__deepseek-v3-0324__claude-sonnet-4__usd.json",
+   "delta_hat": -0.1262135922330097,
+   "small_alone_delta_hat": -0.126214,
+   "r_big": 0.8485899214054554,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_simpleqa_test__deepseek-v3-0324__deepseek-r1-0528__tokens_lambda1.json",
+   "delta_hat": -0.006472491909385114,
+   "small_alone_delta_hat": -0.006472,
+   "r_big": 0.7288488210818308,
+   "pass_a0.02": false,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_simpleqa_test__deepseek-v3-0324__deepseek-r1-0528__usd.json",
+   "delta_hat": -0.006472491909385114,
+   "small_alone_delta_hat": -0.006472,
+   "r_big": 0.7288488210818308,
+   "pass_a0.02": false,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_simpleqa_test__deepseek-v3-0324__deepseek-v3.1-terminus__tokens_lambda1.json",
+   "delta_hat": -0.03305594082293111,
+   "small_alone_delta_hat": -0.033056,
+   "r_big": 0.7554322699953768,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_simpleqa_test__deepseek-v3-0324__deepseek-v3.1-terminus__usd.json",
+   "delta_hat": -0.03305594082293111,
+   "small_alone_delta_hat": -0.033056,
+   "r_big": 0.7554322699953768,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_simpleqa_test__deepseek-v3-0324__glm-4.6__tokens_lambda1.json",
+   "delta_hat": -0.020804438280166437,
+   "small_alone_delta_hat": -0.020804,
+   "r_big": 0.7431807674526121,
+   "pass_a0.02": true,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_simpleqa_test__deepseek-v3-0324__glm-4.6__usd.json",
+   "delta_hat": -0.020804438280166437,
+   "small_alone_delta_hat": -0.020804,
+   "r_big": 0.7431807674526121,
+   "pass_a0.02": true,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_simpleqa_test__deepseek-v3.1-terminus__claude-sonnet-4__usd.json",
+   "delta_hat": -0.09315765141007859,
+   "small_alone_delta_hat": -0.093158,
+   "r_big": 0.8485899214054554,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_simpleqa_test__gemini-2.5-flash__claude-sonnet-4__tokens_lambda1.json",
+   "delta_hat": -0.14655570966250578,
+   "small_alone_delta_hat": -0.146787,
+   "r_big": 0.8485899214054554,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_simpleqa_test__gemini-2.5-flash__claude-sonnet-4__usd.json",
+   "delta_hat": -0.14678687008784097,
+   "small_alone_delta_hat": -0.146787,
+   "r_big": 0.8485899214054554,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_simpleqa_test__gemini-2.5-flash__deepseek-r1-0528__tokens_lambda1.json",
+   "delta_hat": -0.027045769764216365,
+   "small_alone_delta_hat": -0.027046,
+   "r_big": 0.7288488210818308,
+   "pass_a0.02": true,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_simpleqa_test__gemini-2.5-flash__deepseek-r1-0528__usd.json",
+   "delta_hat": -0.027045769764216365,
+   "small_alone_delta_hat": -0.027046,
+   "r_big": 0.7288488210818308,
+   "pass_a0.02": true,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_simpleqa_test__gemini-2.5-flash__glm-4.6__tokens_lambda1.json",
+   "delta_hat": -0.04137771613499769,
+   "small_alone_delta_hat": -0.041378,
+   "r_big": 0.7431807674526121,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_simpleqa_test__gemini-2.5-flash__glm-4.6__usd.json",
+   "delta_hat": -0.04137771613499769,
+   "small_alone_delta_hat": -0.041378,
+   "r_big": 0.7431807674526121,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_simpleqa_test__gpt-5-chat__claude-sonnet-4__tokens_lambda1.json",
+   "delta_hat": -0.25358298659269535,
+   "small_alone_delta_hat": -0.253583,
+   "r_big": 0.8485899214054554,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_simpleqa_test__gpt-5-chat__claude-sonnet-4__usd.json",
+   "delta_hat": -0.25358298659269535,
+   "small_alone_delta_hat": -0.253583,
+   "r_big": 0.8485899214054554,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_simpleqa_test__intern-s1__claude-sonnet-4__usd.json",
+   "delta_hat": 0.003236245954692557,
+   "small_alone_delta_hat": 0.003699,
+   "r_big": 0.8485899214054554,
+   "pass_a0.02": false,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_simpleqa_test__kimi-k2-0905__claude-sonnet-4__tokens_lambda1.json",
+   "delta_hat": -0.13892741562644476,
+   "small_alone_delta_hat": -0.138927,
+   "r_big": 0.8485899214054554,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_simpleqa_test__kimi-k2-0905__claude-sonnet-4__usd.json",
+   "delta_hat": -0.13892741562644476,
+   "small_alone_delta_hat": -0.138927,
+   "r_big": 0.8485899214054554,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_simpleqa_test__kimi-k2-0905__deepseek-r1-0528__tokens_lambda1.json",
+   "delta_hat": -0.019186315302820157,
+   "small_alone_delta_hat": -0.019186,
+   "r_big": 0.7288488210818308,
+   "pass_a0.02": true,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_simpleqa_test__kimi-k2-0905__deepseek-r1-0528__usd.json",
+   "delta_hat": -0.019186315302820157,
+   "small_alone_delta_hat": -0.019186,
+   "r_big": 0.7288488210818308,
+   "pass_a0.02": true,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_simpleqa_test__kimi-k2-0905__glm-4.6__tokens_lambda1.json",
+   "delta_hat": -0.03351826167360148,
+   "small_alone_delta_hat": -0.033518,
+   "r_big": 0.7431807674526121,
+   "pass_a0.02": true,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_simpleqa_test__kimi-k2-0905__glm-4.6__usd.json",
+   "delta_hat": -0.03351826167360148,
+   "small_alone_delta_hat": -0.033518,
+   "r_big": 0.7431807674526121,
+   "pass_a0.02": true,
+   "pass_a0.05": false,
+   "pass_a0.1": false
+  },
+  {
+   "report": "lrb_simpleqa_test__qwen3-235b-a22b-2507__claude-sonnet-4__tokens_lambda1.json",
+   "delta_hat": -0.38580674988441976,
+   "small_alone_delta_hat": -0.386269,
+   "r_big": 0.8485899214054554,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_simpleqa_test__qwen3-235b-a22b-2507__claude-sonnet-4__usd.json",
+   "delta_hat": -0.38626907073509015,
+   "small_alone_delta_hat": -0.386269,
+   "r_big": 0.8485899214054554,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_simpleqa_test__qwen3-235b-a22b-2507__deepseek-r1-0528__tokens_lambda1.json",
+   "delta_hat": -0.26652797041146553,
+   "small_alone_delta_hat": -0.266528,
+   "r_big": 0.7288488210818308,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_simpleqa_test__qwen3-235b-a22b-2507__deepseek-r1-0528__tokens_params.json",
+   "delta_hat": -0.26652797041146553,
+   "small_alone_delta_hat": -0.266528,
+   "r_big": 0.7288488210818308,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_simpleqa_test__qwen3-235b-a22b-2507__deepseek-r1-0528__usd.json",
+   "delta_hat": -0.26652797041146553,
+   "small_alone_delta_hat": -0.266528,
+   "r_big": 0.7288488210818308,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_simpleqa_test__qwen3-235b-a22b-2507__deepseek-v3-0324__tokens_lambda1.json",
+   "delta_hat": -0.2598243180767453,
+   "small_alone_delta_hat": -0.260055,
+   "r_big": 0.7223763291724457,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_simpleqa_test__qwen3-235b-a22b-2507__deepseek-v3-0324__usd.json",
+   "delta_hat": -0.2598243180767453,
+   "small_alone_delta_hat": -0.260055,
+   "r_big": 0.7223763291724457,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_simpleqa_test__qwen3-235b-a22b-2507__deepseek-v3.1-terminus__tokens_lambda1.json",
+   "delta_hat": -0.29311141932501156,
+   "small_alone_delta_hat": -0.293111,
+   "r_big": 0.7554322699953768,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_simpleqa_test__qwen3-235b-a22b-2507__deepseek-v3.1-terminus__usd.json",
+   "delta_hat": -0.29311141932501156,
+   "small_alone_delta_hat": -0.293111,
+   "r_big": 0.7554322699953768,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_simpleqa_test__qwen3-235b-a22b-2507__gemini-2.5-flash__usd.json",
+   "delta_hat": -0.23948220064724918,
+   "small_alone_delta_hat": -0.239482,
+   "r_big": 0.7018030513176144,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_simpleqa_test__qwen3-235b-a22b-2507__glm-4.6__tokens_lambda1.json",
+   "delta_hat": -0.28039759593157654,
+   "small_alone_delta_hat": -0.28086,
+   "r_big": 0.7431807674526121,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_simpleqa_test__qwen3-235b-a22b-2507__glm-4.6__tokens_params.json",
+   "delta_hat": -0.28039759593157654,
+   "small_alone_delta_hat": -0.28086,
+   "r_big": 0.7431807674526121,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_simpleqa_test__qwen3-235b-a22b-2507__glm-4.6__usd.json",
+   "delta_hat": -0.28085991678224687,
+   "small_alone_delta_hat": -0.28086,
+   "r_big": 0.7431807674526121,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_simpleqa_test__qwen3-235b-a22b-2507__gpt-5-chat__usd.json",
+   "delta_hat": -0.13268608414239483,
+   "small_alone_delta_hat": -0.132686,
+   "r_big": 0.59500693481276,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_simpleqa_test__qwen3-235b-a22b-2507__intern-s1__tokens_lambda1.json",
+   "delta_hat": -0.38996763754045305,
+   "small_alone_delta_hat": -0.389968,
+   "r_big": 0.8522884882108183,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_simpleqa_test__qwen3-235b-a22b-2507__intern-s1__tokens_params.json",
+   "delta_hat": -0.38996763754045305,
+   "small_alone_delta_hat": -0.389968,
+   "r_big": 0.8522884882108183,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_simpleqa_test__qwen3-235b-a22b-2507__intern-s1__usd.json",
+   "delta_hat": -0.38996763754045305,
+   "small_alone_delta_hat": -0.389968,
+   "r_big": 0.8522884882108183,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_simpleqa_test__qwen3-235b-a22b-2507__kimi-k2-0905__usd.json",
+   "delta_hat": -0.24687933425797504,
+   "small_alone_delta_hat": -0.247342,
+   "r_big": 0.7096625057790107,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_simpleqa_test__qwen3-235b-a22b-thinking-2507__glm-4.6__tokens_lambda1.json",
+   "delta_hat": -0.22561257512713823,
+   "small_alone_delta_hat": -0.225844,
+   "r_big": 0.7431807674526121,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_simpleqa_test__qwen3-235b-a22b-thinking-2507__glm-4.6__tokens_params.json",
+   "delta_hat": -0.22561257512713823,
+   "small_alone_delta_hat": -0.225844,
+   "r_big": 0.7431807674526121,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_simpleqa_test__qwen3-235b-a22b-thinking-2507__glm-4.6__usd.json",
+   "delta_hat": -0.22561257512713823,
+   "small_alone_delta_hat": -0.225844,
+   "r_big": 0.7431807674526121,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_simpleqa_test__qwen3-235b-a22b-thinking-2507__intern-s1__tokens_lambda1.json",
+   "delta_hat": -0.33495145631067963,
+   "small_alone_delta_hat": -0.334951,
+   "r_big": 0.8522884882108183,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  },
+  {
+   "report": "lrb_simpleqa_test__qwen3-235b-a22b-thinking-2507__intern-s1__tokens_params.json",
+   "delta_hat": -0.33495145631067963,
+   "small_alone_delta_hat": -0.334951,
+   "r_big": 0.8522884882108183,
+   "pass_a0.02": true,
+   "pass_a0.05": true,
+   "pass_a0.1": true
+  }
+ ]
+}
