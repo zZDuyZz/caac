@@ -30,6 +30,18 @@ built pools are in `data_manifest.json` and in the header of every M4 run
 Rebuild: download the source files named in `meta.json`, check their sha256 against `source.files`, run the adapter,
 then run `verify_data.py`.
 
+The full map also uses the other LLMRouterBench pools, `lurume_gpqa_diamond` and the Large Language Monkeys pools, built by the same adapters.
+
+### Public answers used by the registered cascades and the RouterBench study
+
+| Data | Source | Used by |
+|---|---|---|
+| RouterBench 0-shot file | Hugging Face dataset `withmartian/routerbench`; code at github.com/withmartian/routerbench | `rb`, `rb_router`, `lock5` |
+| GSM8K train and test | github.com/openai/grade-school-math | `lock5`, `confirm_b`, `confirm_c` |
+| MMLU-Pro model outputs | github.com/TIGER-AI-Lab/MMLU-Pro, folder `eval_results`, commit f418b11 | `lock6` |
+
+The sha256 of the files read by Lock 5 and Lock 6 are in `lock5/HASHES.txt` and `lock6/HASHES.txt` under `protocols/v3_decision/`.
+
 ## 2. Study B pools (Phi-4-mini-instruct to phi-4)
 
 Generated for this study on rented GPUs (vLLM, greedy and 8 samples at T = 1.0; protocol in
@@ -38,7 +50,9 @@ Generated for this study on rented GPUs (vLLM, greedy and 8 samples at T = 1.0; 
 three benchmarks); their hashes are in `data_manifest.json` under `studyb_pools`. The ARC `meta.json` files carry the
 grader relabel of `DEVIATION_B5.md`.
 
-Status: held by the authors, not yet released. Whether and where they can be released depends on the terms of the
+The graded rows of the GSM8K audit half (no question text) are in `examples/pools/phi_gsm8k`.
+
+Status of the rest: held by the authors, not yet released. Whether and where they can be released depends on the terms of the
 benchmark items they contain (section 4); until that is settled, `scripts/` and the hashes allow checking any copy
 a reader obtains from us.
 
@@ -55,6 +69,8 @@ their sha256 are in `protocols/v3_decision/qwen/pool_files_sha256.txt`.
 | This repository (code, locks, decision files) | MIT | `LICENSE` |
 | GSM8K, MMLU-Pro | MIT | as declared on their dataset cards (reported by a third-party survey, to be re-checked on the cards before release) |
 | ARC | CC BY-SA 4.0 | same status |
+| MMLU-Pro model outputs | Apache-2.0 (licence file of the code repository) | read |
+| RouterBench | MIT (licence file of the code repository; none on the dataset card) | read |
 | MATH-500, Phi-4-mini-instruct, phi-4 | Models: MIT (recorded in `candidates.json`); MATH-500: not yet checked | open |
 | LLMRouterBench data | the repository declares a licence badge; its terms for redistributing the response tables were not read | open |
 | `Lurume/llm-routing-response-bank` | licence not read | open |

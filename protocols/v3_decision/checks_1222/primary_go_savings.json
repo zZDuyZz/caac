@@ -1,0 +1,64 @@
+{
+ "primary_positive": [
+  {
+   "pool": "lrb_livemathbench_test",
+   "small": "GLM-Z1-9B-0414",
+   "big": "glm-4.6",
+   "measure": "tokens_params",
+   "chosen": "k1_tau1_cut8192_escalate",
+   "n": 121,
+   "certified_saving": 0.3,
+   "saving_hat_of_policy": 0.552591
+  },
+  {
+   "pool": "lrb_livemathbench_test",
+   "small": "gemini-2.5-flash",
+   "big": "gemini-2.5-pro",
+   "measure": "usd",
+   "chosen": "k1_tau1_cutnone_escalate",
+   "n": 121,
+   "certified_saving": 0.5,
+   "saving_hat_of_policy": 0.826403
+  },
+  {
+   "pool": "lurume_gpqa_diamond",
+   "small": "glm-5-3-flash",
+   "big": "glm-5.3",
+   "measure": "usd",
+   "chosen": "k1_tau1_cut65536_escalate",
+   "n": 166,
+   "certified_saving": 0.38,
+   "saving_hat_of_policy": 0.668519
+  },
+  {
+   "pool": "lurume_mmlu_pro",
+   "small": "deepseek-v4-flash",
+   "big": "deepseek-v4-pro",
+   "measure": "usd",
+   "chosen": "k1_tau1_cut257542_escalate",
+   "n": 11904,
+   "certified_saving": 0.58,
+   "saving_hat_of_policy": 0.657173
+  },
+  {
+   "pool": "lurume_mmlu_pro",
+   "small": "glm-5-3-flash",
+   "big": "glm-5.3",
+   "measure": "tokens_lambda1",
+   "chosen": "k1_tau1_cut8192_escalate",
+   "n": 11900,
+   "certified_saving": 0.36,
+   "saving_hat_of_policy": 0.494404
+  },
+  {
+   "pool": "lurume_mmlu_pro",
+   "small": "glm-5-3-flash",
+   "big": "glm-5.3",
+   "measure": "usd",
+   "chosen": "k1_tau1_cut65536_escalate",
+   "n": 11900,
+   "certified_saving": 0.78,
+   "saving_hat_of_policy": 0.869027
+  }
+ ]
+}

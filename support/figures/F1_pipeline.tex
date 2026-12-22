@@ -1,0 +1,44 @@
+\documentclass[border=1pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{times}\usepackage{amsmath,amssymb}\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\definecolor{ink}{HTML}{22303C}\definecolor{go}{HTML}{1B7F4B}\definecolor{nogo}{HTML}{B5402A}\definecolor{inc}{HTML}{9A6A00}\definecolor{ours}{HTML}{0072B2}
+\begin{document}
+\begin{tikzpicture}[x=1mm,y=1mm,font=\fontsize{8}{9.4}\selectfont,text=ink,
+ box/.style={draw=ink,line width=.5pt,rounded corners=1.2pt,align=left,inner sep=1.6mm,anchor=north west},
+ flow/.style={-{Stealth[length=1.9mm,width=1.6mm]},line width=.6pt,draw=ink}]
+\newcommand{\hd}[1]{{\bfseries #1}}
+% column heads
+\foreach \x/\t in {0/Input,42/Replay (no model is run),77/Two tests per policy,116/Verdict and what the team gets}
+  \node[anchor=south west,text=black!60,font=\fontsize{8}{9}\itshape\selectfont,inner sep=0] at (\x,1.2) {\t};
+% inputs
+\node[box,text width=30mm,minimum height=17mm] (pool) at (0,-1) {\hd{Pool}\\graded generations of both models: question, model, draw, correct, cost};
+\node[box,text width=30mm,minimum height=17mm] (lock) at (0,-22) {\hd{Lock}\\$\varepsilon$, $s$, $\delta$ and the policies $\Pi$, hashed before any outcome is read};
+% replay
+\node[box,text width=23mm,minimum height=22mm] (rep) at (42,-9) {\hd{Replay}\\every $\pi\in\Pi$ on all $n$ questions; no training, no split};
+% tests
+\node[box,text width=27mm,minimum height=16mm,draw=ours] (q) at (77,-1.5) {\hd{Quality}\\error at most $\varepsilon$ above the large model's};
+\node[box,text width=27mm,minimum height=16mm,draw=ours] (c) at (77,-22.5) {\hd{Saving}\\at least $s$ of the large model's cost};
+% verdicts
+\node[box,text width=43mm,minimum height=11.6mm,draw=go] (g) at (116,-1) {{\bfseries\color{go}GO}: some $\pi$ passes both at $\delta/|\Pi|$\\deploy it, budget with certified $S^\ast$};
+\node[box,text width=43mm,minimum height=11.6mm,draw=nogo] (n) at (116,-14.2) {{\bfseries\color{nogo}NO-GO}: every $\pi$ fails one at $\delta/2$\\keep the large model};
+\node[box,text width=43mm,minimum height=11.6mm,draw=inc] (i) at (116,-27.4) {{\bfseries\color{inc}INCONCLUSIVE}: anything else\\data still needed, or out of reach};
+% arrows
+\coordinate (jr) at (38,-20);
+\draw[line width=.6pt] (pool.east) -| (jr); \draw[line width=.6pt] (lock.east) -| (jr);
+\draw[flow] (jr) -- (rep.west |- jr);
+\coordinate (jt) at (73,-20);
+\draw[line width=.6pt] (rep.east |- jt) -- (jt);
+\draw[flow] (jt) |- (q.west); \draw[flow] (jt) |- (c.west);
+\coordinate (jv) at (112,-20);
+\draw[line width=.6pt] (q.east) -| (jv); \draw[line width=.6pt] (c.east) -| (jv);
+\draw[flow] (jv) -- (n.west |- jv); \draw[flow] (jv) |- (g.west); \draw[flow] (jv) |- (i.west);
+% guarantee
+\node[anchor=west,text=black!75,inner sep=0] at (116,-42) {$P(\text{false GO})\le\delta$,\; $P(\text{false NO-GO})\le\delta$};
+% example lane
+\draw[black!30,line width=.4pt] (0,-45.2) -- (162.2,-45.2);
+\node[anchor=north west,inner sep=0,font=\fontsize{8}{9}\itshape\selectfont,text=black!60] at (0,-46.6) {Running example};
+\node[anchor=north west,inner sep=0,text width=34mm] at (42,-46.6) {50 policies, 659 questions};
+\node[anchor=north west,inner sep=0,text width=38mm] at (77,-46.6) {40 rejected, none passes};
+\node[anchor=north west,inner sep=0,text width=47mm] at (116,-46.6) {INCONCLUSIVE; 36{,}000 needed};
+\end{tikzpicture}
+\end{document}

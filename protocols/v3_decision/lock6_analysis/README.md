@@ -7,5 +7,5 @@ questions it is 1.52, on new ones -0.64 (descriptive).
 - `map.jsonl`, `summary.json`, `report_main.json`: official output of `caac.pool_v1.crossmap`.
 - `lock6_summary.json`: every policy in the main and the five secondary runs.
 - `analysis6.json`: independent replay without the audit code (analyse6.py), by subject and source. It counts the same errors as the audit.
-- `arc_check.json`: the ARC rows of Study B recomputed on 22 December 2026 from the stored generations and the official ARC-Challenge test file; all agree with the paper.
 The six questions of L6-1 are not visible in the pool; `build6.py` stops on them and `build6b.py` uses the later reference.
+- `rules56.py`, `rules56.json`: the standard rules on both voting cascades (after the openings, exploratory).

@@ -1,0 +1,18 @@
+{
+ "secondary": {
+  "configurations": 5791,
+  "verdicts": {
+   "GO": 12,
+   "INCONCLUSIVE": 88,
+   "NO-GO": 5691
+  }
+ },
+ "primary": {
+  "configurations": 64,
+  "verdicts": {
+   "GO": 0,
+   "INCONCLUSIVE": 4,
+   "NO-GO": 60
+  }
+ }
+}

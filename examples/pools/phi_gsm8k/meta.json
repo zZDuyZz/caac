@@ -1,0 +1,38 @@
+{
+  "adapter": {
+    "draw0": "greedy",
+    "name": "research_pool"
+  },
+  "answer_equivalence": "math",
+  "answer_keys": true,
+  "caps": {
+    "Phi-4": 8192,
+    "Phi-4-mini-instruct": 8192
+  },
+  "format": "caac-pool",
+  "grader": {
+    "kind": "math-verify",
+    "name": "math-verify"
+  },
+  "notes": "study B H1; split seed 20261202; greedy + 8 samples per model; thinking off",
+  "source": {
+    "files": [
+      {
+        "file": "gsm8k_qs.jsonl.gz",
+        "records": 659,
+        "sha256": "917d8a0b21ab0e20f441b4b2273c24fdb7d69c925df92849eb09b907e3018ece",
+        "split": "test"
+      },
+      {
+        "file": "gsm8k_qb.jsonl.gz",
+        "records": 659,
+        "sha256": "2e55c64b216c67188fc86c7b29d767e9c0289940242558f95c529483d2da167e",
+        "split": "test"
+      }
+    ],
+    "name": "Study B phi (ours)",
+    "url": "",
+    "version_or_sha": "917d8a0b21ab0e20,2e55c64b216c6718"
+  },
+  "version": "1"
+}

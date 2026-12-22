@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "caac"
 version = "0.2.0"
-description = "Certified, compute-adaptive control of LLM reasoning (sample pool + offline replay)"
+description = "Certified GO, NO-GO or INCONCLUSIVE verdicts for small-model-first LLM policies"
 readme = "README.md"
 requires-python = ">=3.10"   # CPU replay/analysis; GPU pool building needs >=3.11 (vLLM 0.32)
 license = { text = "MIT" }
