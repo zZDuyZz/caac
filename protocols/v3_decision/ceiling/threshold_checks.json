@@ -1,0 +1,36 @@
+{
+ "R1": {
+  "delta=0.01": "GO",
+  "delta=0.05": "GO",
+  "delta=0.1": "GO",
+  "eps=0.01": "INCONCLUSIVE",
+  "eps=0.02": "GO"
+ },
+ "R2": {
+  "delta=.01": "GO",
+  "delta=.05": "GO",
+  "eps=.01": "INCONCLUSIVE",
+  "eps=.015": "INCONCLUSIVE"
+ },
+ "R3": {
+  "delta=.01": "GO",
+  "delta=.05": "GO",
+  "eps=.005": "INCONCLUSIVE",
+  "eps=.01": "GO"
+ },
+ "R4": {
+  "delta=0.01": "GO",
+  "delta=0.05": "GO",
+  "delta=0.1": "GO",
+  "eps=0.005": "not GO",
+  "eps=0.01": "not GO",
+  "eps=0.015": "GO",
+  "eps=0.02": "GO"
+ },
+ "S_star_at_delta_0.01": {
+  "R1": 0.32,
+  "R2": 0.48,
+  "R3": 0.38,
+  "source": "s1.txt (R1, from sens_runs), s2.txt, s3.txt"
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "R1": {
+  "verdict": "GO",
+  "s_star": 0.32,
+  "n": 2000,
+  "big_error": 0.0435,
+  "big_error_upper": 0.05100305310169633,
+  "tolerated_leniency": 0.3
+ },
+ "R2 registered": {
+  "verdict": "GO",
+  "s_star": 0.5,
+  "n": 7450,
+  "big_error": 0.155973,
+  "big_error_upper": 0.16288797554438558,
+  "tolerated_leniency": 0.105
+ },
+ "R3": {
+  "verdict": "GO",
+  "s_star": 0.4,
+  "n": 10077,
+  "big_error": 0.258113,
+  "big_error_upper": 0.26528390704417976,
+  "tolerated_leniency": 0.04
+ },
+ "R4": {
+  "verdict": "GO",
+  "s_star": 0.32,
+  "n": 3973,
+  "big_error": 0.04731940599043544,
+  "big_error_upper": 0.0528605561754195,
+  "tolerated_leniency": 0.1
+ },
+ "R2 anywhere": {
+  "verdict": "GO",
+  "s_star": 0.5,
+  "n": 7450,
+  "big_error": 0.0366443,
+  "big_error_upper": 0.04022513505611525,
+  "tolerated_leniency": 0.09
+ },
+ "R2 sentence": {
+  "verdict": "GO",
+  "s_star": 0.5,
+  "n": 7450,
+  "big_errors": 329,
+  "tolerated_leniency": 0.075
+ },
+ "R2 corrected": {
+  "verdict": "GO",
+  "s_star": 0.5,
+  "n": 7450,
+  "big_errors": 319,
+  "tolerated_leniency": 0.02
+ }
+}

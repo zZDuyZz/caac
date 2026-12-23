@@ -1,0 +1,30 @@
+{
+ "escalated": 632,
+ "seconds_per_token": {
+  "small": 0.00011393135797578171,
+  "big_alone": 0.00025947210483960305,
+  "escalated_pass": [
+   0.00029276388553744505,
+   0.0002908107685649332
+  ]
+ },
+ "escalated_price_over_big_alone": 1.1283058181472796,
+ "same_token_count_as_lock7": 0.504746835443038,
+ "saving_gpu_time": 0.30433341256489055,
+ "tests": {
+  "T1": {
+   "s": 0.1,
+   "p_quality": 6.554799882274442e-09,
+   "p_saving": 1.8616774598994485e-21,
+   "verdict": "GO",
+   "verdict_if_tested_alone": "GO"
+  },
+  "T2": {
+   "s": 0.2,
+   "p_quality": 6.554799882274442e-09,
+   "p_saving": 1.3178940086315677e-10,
+   "verdict": "GO",
+   "verdict_if_tested_alone": "GO"
+  }
+ }
+}

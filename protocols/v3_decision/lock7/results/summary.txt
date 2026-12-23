@@ -1,0 +1,9 @@
+9077 questions. Errors: policy 1683, large model 1744, small model alone 1842. Excess -0.67 points. Escalated 7.0%. Cut: small 632, large 541.
+gpu_time       ratio  2.28  saving   33.1%  certified 0.3  T1 GO (alone GO)  T2 GO (alone GO)
+gpu_time_mean  ratio  2.29  saving   33.3%  certified 0.3  T1 GO (alone GO)  T2 GO (alone GO)
+params         ratio  9.00  saving   67.6%  certified 0.66  T1 GO (alone GO)  T2 GO (alone GO)
+raw_tokens     ratio  1.00  saving  -25.9%  certified -0.28  T1 NO-GO (alone NO-GO)  T2 not tested (alone NO-GO)
+worst case for cut replies: {'T1': 'GO', 'T2': 'GO'} excess 1.26
+no router can save more than 0.56 | a router that knows the answers: 0.552 | grading tolerance 0.09
+predictions: {'excess': (-0.0067, True), 'escalated': (0.0696, True), 'price_ratio': (2.2774, True), 'saving_gpu_time': (0.3309, True), 'saving_params': (0.676, True), 'router_ceiling_gpu_time': (0.56, True)}
+REGISTERED: {'T1': 'GO', 'T2': 'GO'}

@@ -1,0 +1,2487 @@
+{
+ "seed": 20261223,
+ "pool": "ver/l4re_full/phi_gsm8k (R1, Math-Verify grades)",
+ "policy": "k2_tau0.75_cut512_escalate",
+ "n_right_population": 1653,
+ "n_wrong_population": 54,
+ "sample_right": 350,
+ "sample_wrong": 54,
+ "cross": [
+  "B005",
+  "B008",
+  "B011",
+  "B024",
+  "B033",
+  "B039",
+  "B043",
+  "B047",
+  "B065",
+  "B078",
+  "B088",
+  "B092",
+  "B093",
+  "B106",
+  "B107",
+  "B110",
+  "B117",
+  "B128",
+  "B148",
+  "B157",
+  "B158",
+  "B160",
+  "B168",
+  "B179",
+  "B187",
+  "B190",
+  "B197",
+  "B229",
+  "B231",
+  "B232",
+  "B241",
+  "B249",
+  "B267",
+  "B270",
+  "B275",
+  "B307",
+  "B311",
+  "B324",
+  "B327",
+  "B329",
+  "B330",
+  "B349",
+  "B356",
+  "B359",
+  "B361",
+  "B368",
+  "B385",
+  "B392",
+  "B398",
+  "B403"
+ ],
+ "key": [
+  {
+   "id": "B001",
+   "qid": "gsm8k_train_3661",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B002",
+   "qid": "gsm8k_train_5801",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B003",
+   "qid": "gsm8k_train_2867",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B004",
+   "qid": "gsm8k_train_1446",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B005",
+   "qid": "gsm8k_train_928",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B006",
+   "qid": "gsm8k_train_2836",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B007",
+   "qid": "gsm8k_train_434",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B008",
+   "qid": "gsm8k_train_2775",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B009",
+   "qid": "gsm8k_train_5638",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B010",
+   "qid": "gsm8k_train_1333",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B011",
+   "qid": "gsm8k_train_2549",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B012",
+   "qid": "gsm8k_train_1114",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B013",
+   "qid": "gsm8k_train_2559",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B014",
+   "qid": "gsm8k_train_7293",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B015",
+   "qid": "gsm8k_train_5601",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B016",
+   "qid": "gsm8k_train_7212",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B017",
+   "qid": "gsm8k_train_6381",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B018",
+   "qid": "gsm8k_train_1090",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B019",
+   "qid": "gsm8k_train_5613",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B020",
+   "qid": "gsm8k_train_3594",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B021",
+   "qid": "gsm8k_train_1199",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B022",
+   "qid": "gsm8k_train_4740",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B023",
+   "qid": "gsm8k_train_3760",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B024",
+   "qid": "gsm8k_train_392",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B025",
+   "qid": "gsm8k_train_1036",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B026",
+   "qid": "gsm8k_train_156",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B027",
+   "qid": "gsm8k_train_2229",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B028",
+   "qid": "gsm8k_train_7105",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B029",
+   "qid": "gsm8k_train_1885",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B030",
+   "qid": "gsm8k_train_1373",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B031",
+   "qid": "gsm8k_train_3306",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B032",
+   "qid": "gsm8k_train_5817",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B033",
+   "qid": "gsm8k_train_4778",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B034",
+   "qid": "gsm8k_train_4215",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B035",
+   "qid": "gsm8k_train_1282",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B036",
+   "qid": "gsm8k_train_1047",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B037",
+   "qid": "gsm8k_train_1742",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B038",
+   "qid": "gsm8k_train_2097",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B039",
+   "qid": "gsm8k_train_65",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B040",
+   "qid": "gsm8k_train_7185",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B041",
+   "qid": "gsm8k_train_5272",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B042",
+   "qid": "gsm8k_train_1923",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B043",
+   "qid": "gsm8k_train_1032",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B044",
+   "qid": "gsm8k_train_3000",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B045",
+   "qid": "gsm8k_train_5838",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B046",
+   "qid": "gsm8k_train_5496",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B047",
+   "qid": "gsm8k_train_1818",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B048",
+   "qid": "gsm8k_train_2258",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B049",
+   "qid": "gsm8k_train_7066",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B050",
+   "qid": "gsm8k_train_4979",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B051",
+   "qid": "gsm8k_train_2931",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B052",
+   "qid": "gsm8k_train_3387",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B053",
+   "qid": "gsm8k_train_4601",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B054",
+   "qid": "gsm8k_train_5725",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B055",
+   "qid": "gsm8k_train_1292",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B056",
+   "qid": "gsm8k_train_6832",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B057",
+   "qid": "gsm8k_train_6380",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B058",
+   "qid": "gsm8k_train_5593",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B059",
+   "qid": "gsm8k_train_2227",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B060",
+   "qid": "gsm8k_train_6303",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B061",
+   "qid": "gsm8k_train_4179",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B062",
+   "qid": "gsm8k_train_4122",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B063",
+   "qid": "gsm8k_train_1013",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B064",
+   "qid": "gsm8k_train_861",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B065",
+   "qid": "gsm8k_train_3278",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B066",
+   "qid": "gsm8k_train_2979",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B067",
+   "qid": "gsm8k_train_6736",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B068",
+   "qid": "gsm8k_train_3451",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B069",
+   "qid": "gsm8k_train_4117",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B070",
+   "qid": "gsm8k_train_1017",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B071",
+   "qid": "gsm8k_train_1424",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B072",
+   "qid": "gsm8k_train_5810",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B073",
+   "qid": "gsm8k_train_373",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B074",
+   "qid": "gsm8k_train_6364",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B075",
+   "qid": "gsm8k_train_6116",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B076",
+   "qid": "gsm8k_train_352",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B077",
+   "qid": "gsm8k_train_1875",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B078",
+   "qid": "gsm8k_train_2240",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B079",
+   "qid": "gsm8k_train_2560",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B080",
+   "qid": "gsm8k_train_2370",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B081",
+   "qid": "gsm8k_train_7401",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B082",
+   "qid": "gsm8k_train_1231",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B083",
+   "qid": "gsm8k_train_2850",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B084",
+   "qid": "gsm8k_train_728",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B085",
+   "qid": "gsm8k_train_2970",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B086",
+   "qid": "gsm8k_train_28",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B087",
+   "qid": "gsm8k_train_2151",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B088",
+   "qid": "gsm8k_train_2314",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B089",
+   "qid": "gsm8k_train_6058",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B090",
+   "qid": "gsm8k_train_3665",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B091",
+   "qid": "gsm8k_train_4897",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B092",
+   "qid": "gsm8k_train_3026",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B093",
+   "qid": "gsm8k_train_3993",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B094",
+   "qid": "gsm8k_train_7469",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B095",
+   "qid": "gsm8k_train_4788",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B096",
+   "qid": "gsm8k_train_37",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B097",
+   "qid": "gsm8k_train_1276",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B098",
+   "qid": "gsm8k_train_2756",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B099",
+   "qid": "gsm8k_train_2853",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B100",
+   "qid": "gsm8k_train_707",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B101",
+   "qid": "gsm8k_train_70",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B102",
+   "qid": "gsm8k_train_3129",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B103",
+   "qid": "gsm8k_train_3166",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B104",
+   "qid": "gsm8k_train_1272",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B105",
+   "qid": "gsm8k_train_550",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B106",
+   "qid": "gsm8k_train_986",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B107",
+   "qid": "gsm8k_train_2094",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B108",
+   "qid": "gsm8k_train_5573",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B109",
+   "qid": "gsm8k_train_697",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B110",
+   "qid": "gsm8k_train_3434",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B111",
+   "qid": "gsm8k_train_6889",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B112",
+   "qid": "gsm8k_train_5338",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B113",
+   "qid": "gsm8k_train_4837",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B114",
+   "qid": "gsm8k_train_6376",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B115",
+   "qid": "gsm8k_train_1245",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B116",
+   "qid": "gsm8k_train_7189",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B117",
+   "qid": "gsm8k_train_6586",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B118",
+   "qid": "gsm8k_train_3186",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B119",
+   "qid": "gsm8k_train_3403",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B120",
+   "qid": "gsm8k_train_5962",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B121",
+   "qid": "gsm8k_train_3284",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B122",
+   "qid": "gsm8k_train_1861",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B123",
+   "qid": "gsm8k_train_1833",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B124",
+   "qid": "gsm8k_train_6997",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B125",
+   "qid": "gsm8k_train_6512",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B126",
+   "qid": "gsm8k_train_1034",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B127",
+   "qid": "gsm8k_train_6071",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B128",
+   "qid": "gsm8k_train_1846",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B129",
+   "qid": "gsm8k_train_2301",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B130",
+   "qid": "gsm8k_train_6721",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B131",
+   "qid": "gsm8k_train_1210",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B132",
+   "qid": "gsm8k_train_340",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B133",
+   "qid": "gsm8k_train_7371",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B134",
+   "qid": "gsm8k_train_3995",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B135",
+   "qid": "gsm8k_train_436",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B136",
+   "qid": "gsm8k_train_2335",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B137",
+   "qid": "gsm8k_train_1753",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B138",
+   "qid": "gsm8k_train_866",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B139",
+   "qid": "gsm8k_train_1969",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B140",
+   "qid": "gsm8k_train_1533",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B141",
+   "qid": "gsm8k_train_6789",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B142",
+   "qid": "gsm8k_train_4486",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B143",
+   "qid": "gsm8k_train_6840",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B144",
+   "qid": "gsm8k_train_3834",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B145",
+   "qid": "gsm8k_train_1586",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B146",
+   "qid": "gsm8k_train_2717",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B147",
+   "qid": "gsm8k_train_3050",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B148",
+   "qid": "gsm8k_train_7258",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B149",
+   "qid": "gsm8k_train_1464",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B150",
+   "qid": "gsm8k_train_2238",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B151",
+   "qid": "gsm8k_train_6256",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B152",
+   "qid": "gsm8k_train_3184",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B153",
+   "qid": "gsm8k_train_5315",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B154",
+   "qid": "gsm8k_train_2035",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B155",
+   "qid": "gsm8k_train_4539",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B156",
+   "qid": "gsm8k_train_3485",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B157",
+   "qid": "gsm8k_train_973",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B158",
+   "qid": "gsm8k_train_1604",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B159",
+   "qid": "gsm8k_train_2264",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B160",
+   "qid": "gsm8k_train_1368",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B161",
+   "qid": "gsm8k_train_2908",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B162",
+   "qid": "gsm8k_train_3469",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B163",
+   "qid": "gsm8k_train_3472",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B164",
+   "qid": "gsm8k_train_1003",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B165",
+   "qid": "gsm8k_train_6134",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B166",
+   "qid": "gsm8k_train_6261",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B167",
+   "qid": "gsm8k_train_1780",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B168",
+   "qid": "gsm8k_train_1466",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B169",
+   "qid": "gsm8k_train_4104",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B170",
+   "qid": "gsm8k_train_1797",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B171",
+   "qid": "gsm8k_train_5293",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B172",
+   "qid": "gsm8k_train_2304",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B173",
+   "qid": "gsm8k_train_5385",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B174",
+   "qid": "gsm8k_train_4919",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B175",
+   "qid": "gsm8k_train_1555",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B176",
+   "qid": "gsm8k_train_7090",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B177",
+   "qid": "gsm8k_train_215",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B178",
+   "qid": "gsm8k_train_3583",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B179",
+   "qid": "gsm8k_train_3225",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B180",
+   "qid": "gsm8k_train_6379",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B181",
+   "qid": "gsm8k_train_1233",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B182",
+   "qid": "gsm8k_train_5050",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B183",
+   "qid": "gsm8k_train_3351",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B184",
+   "qid": "gsm8k_train_2454",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B185",
+   "qid": "gsm8k_train_3010",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B186",
+   "qid": "gsm8k_train_2882",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B187",
+   "qid": "gsm8k_train_4905",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B188",
+   "qid": "gsm8k_train_2261",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B189",
+   "qid": "gsm8k_train_6492",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B190",
+   "qid": "gsm8k_train_2463",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B191",
+   "qid": "gsm8k_train_5",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B192",
+   "qid": "gsm8k_train_1308",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B193",
+   "qid": "gsm8k_train_6260",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B194",
+   "qid": "gsm8k_train_5212",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B195",
+   "qid": "gsm8k_train_3018",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B196",
+   "qid": "gsm8k_train_1569",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B197",
+   "qid": "gsm8k_train_5208",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B198",
+   "qid": "gsm8k_train_2271",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B199",
+   "qid": "gsm8k_train_6881",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B200",
+   "qid": "gsm8k_train_717",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B201",
+   "qid": "gsm8k_train_2577",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B202",
+   "qid": "gsm8k_train_4124",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B203",
+   "qid": "gsm8k_train_6567",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B204",
+   "qid": "gsm8k_train_1834",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B205",
+   "qid": "gsm8k_train_1537",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B206",
+   "qid": "gsm8k_train_6818",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B207",
+   "qid": "gsm8k_train_3878",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B208",
+   "qid": "gsm8k_train_1766",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B209",
+   "qid": "gsm8k_train_4873",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B210",
+   "qid": "gsm8k_train_7224",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B211",
+   "qid": "gsm8k_train_159",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B212",
+   "qid": "gsm8k_train_4339",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B213",
+   "qid": "gsm8k_train_3123",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B214",
+   "qid": "gsm8k_train_1428",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B215",
+   "qid": "gsm8k_train_2265",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B216",
+   "qid": "gsm8k_train_6239",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B217",
+   "qid": "gsm8k_train_3971",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B218",
+   "qid": "gsm8k_train_214",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B219",
+   "qid": "gsm8k_train_5693",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B220",
+   "qid": "gsm8k_train_2854",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B221",
+   "qid": "gsm8k_train_6044",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B222",
+   "qid": "gsm8k_train_1111",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B223",
+   "qid": "gsm8k_train_2780",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B224",
+   "qid": "gsm8k_train_3568",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B225",
+   "qid": "gsm8k_train_2688",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B226",
+   "qid": "gsm8k_train_2416",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B227",
+   "qid": "gsm8k_train_4401",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B228",
+   "qid": "gsm8k_train_4846",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B229",
+   "qid": "gsm8k_train_6923",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B230",
+   "qid": "gsm8k_train_4203",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B231",
+   "qid": "gsm8k_train_6110",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B232",
+   "qid": "gsm8k_train_4973",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B233",
+   "qid": "gsm8k_train_431",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B234",
+   "qid": "gsm8k_train_1546",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B235",
+   "qid": "gsm8k_train_1514",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B236",
+   "qid": "gsm8k_train_4034",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B237",
+   "qid": "gsm8k_train_7239",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B238",
+   "qid": "gsm8k_train_2163",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B239",
+   "qid": "gsm8k_train_2003",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B240",
+   "qid": "gsm8k_train_6544",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B241",
+   "qid": "gsm8k_train_2140",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B242",
+   "qid": "gsm8k_train_1879",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B243",
+   "qid": "gsm8k_train_1848",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B244",
+   "qid": "gsm8k_train_5442",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B245",
+   "qid": "gsm8k_train_3533",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B246",
+   "qid": "gsm8k_train_6886",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B247",
+   "qid": "gsm8k_train_2042",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B248",
+   "qid": "gsm8k_train_448",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B249",
+   "qid": "gsm8k_train_2368",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B250",
+   "qid": "gsm8k_train_4703",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B251",
+   "qid": "gsm8k_train_7332",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B252",
+   "qid": "gsm8k_train_308",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B253",
+   "qid": "gsm8k_train_7099",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B254",
+   "qid": "gsm8k_train_5580",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B255",
+   "qid": "gsm8k_train_4285",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B256",
+   "qid": "gsm8k_train_4611",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B257",
+   "qid": "gsm8k_train_5963",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B258",
+   "qid": "gsm8k_train_876",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B259",
+   "qid": "gsm8k_train_2801",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B260",
+   "qid": "gsm8k_train_6572",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B261",
+   "qid": "gsm8k_train_1992",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B262",
+   "qid": "gsm8k_train_711",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B263",
+   "qid": "gsm8k_train_3603",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B264",
+   "qid": "gsm8k_train_534",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B265",
+   "qid": "gsm8k_train_1687",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B266",
+   "qid": "gsm8k_train_4556",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B267",
+   "qid": "gsm8k_train_1328",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B268",
+   "qid": "gsm8k_train_875",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B269",
+   "qid": "gsm8k_train_1195",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B270",
+   "qid": "gsm8k_train_619",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B271",
+   "qid": "gsm8k_train_3763",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B272",
+   "qid": "gsm8k_train_4567",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B273",
+   "qid": "gsm8k_train_4431",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B274",
+   "qid": "gsm8k_train_1511",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B275",
+   "qid": "gsm8k_train_91",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B276",
+   "qid": "gsm8k_train_4546",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B277",
+   "qid": "gsm8k_train_2333",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B278",
+   "qid": "gsm8k_train_6795",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B279",
+   "qid": "gsm8k_train_6327",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B280",
+   "qid": "gsm8k_train_1783",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B281",
+   "qid": "gsm8k_train_5130",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B282",
+   "qid": "gsm8k_train_1287",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B283",
+   "qid": "gsm8k_train_1172",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B284",
+   "qid": "gsm8k_train_3424",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B285",
+   "qid": "gsm8k_train_5249",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B286",
+   "qid": "gsm8k_train_3144",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B287",
+   "qid": "gsm8k_train_7081",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B288",
+   "qid": "gsm8k_train_3350",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B289",
+   "qid": "gsm8k_train_7199",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B290",
+   "qid": "gsm8k_train_562",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B291",
+   "qid": "gsm8k_train_6924",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B292",
+   "qid": "gsm8k_train_3251",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B293",
+   "qid": "gsm8k_train_6709",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B294",
+   "qid": "gsm8k_train_2646",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B295",
+   "qid": "gsm8k_train_852",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B296",
+   "qid": "gsm8k_train_6118",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B297",
+   "qid": "gsm8k_train_42",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B298",
+   "qid": "gsm8k_train_3452",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B299",
+   "qid": "gsm8k_train_6514",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B300",
+   "qid": "gsm8k_train_3012",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B301",
+   "qid": "gsm8k_train_1979",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B302",
+   "qid": "gsm8k_train_7173",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B303",
+   "qid": "gsm8k_train_5534",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B304",
+   "qid": "gsm8k_train_5144",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B305",
+   "qid": "gsm8k_train_2548",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B306",
+   "qid": "gsm8k_train_3570",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B307",
+   "qid": "gsm8k_train_5668",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B308",
+   "qid": "gsm8k_train_4177",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B309",
+   "qid": "gsm8k_train_6510",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B310",
+   "qid": "gsm8k_train_4816",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B311",
+   "qid": "gsm8k_train_2623",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B312",
+   "qid": "gsm8k_train_2923",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B313",
+   "qid": "gsm8k_train_7137",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B314",
+   "qid": "gsm8k_train_3382",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B315",
+   "qid": "gsm8k_train_3647",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B316",
+   "qid": "gsm8k_train_977",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B317",
+   "qid": "gsm8k_train_6819",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B318",
+   "qid": "gsm8k_train_1410",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B319",
+   "qid": "gsm8k_train_3348",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B320",
+   "qid": "gsm8k_train_4449",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B321",
+   "qid": "gsm8k_train_1581",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B322",
+   "qid": "gsm8k_train_5185",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B323",
+   "qid": "gsm8k_train_3453",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B324",
+   "qid": "gsm8k_train_6166",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B325",
+   "qid": "gsm8k_train_4513",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B326",
+   "qid": "gsm8k_train_4291",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B327",
+   "qid": "gsm8k_train_5287",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B328",
+   "qid": "gsm8k_train_6090",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B329",
+   "qid": "gsm8k_train_6249",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B330",
+   "qid": "gsm8k_train_2952",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B331",
+   "qid": "gsm8k_train_3049",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B332",
+   "qid": "gsm8k_train_5914",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B333",
+   "qid": "gsm8k_train_2012",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B334",
+   "qid": "gsm8k_train_311",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B335",
+   "qid": "gsm8k_train_2346",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B336",
+   "qid": "gsm8k_train_5809",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B337",
+   "qid": "gsm8k_train_2273",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B338",
+   "qid": "gsm8k_train_5079",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B339",
+   "qid": "gsm8k_train_164",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B340",
+   "qid": "gsm8k_train_206",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B341",
+   "qid": "gsm8k_train_3098",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B342",
+   "qid": "gsm8k_train_4767",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B343",
+   "qid": "gsm8k_train_4532",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B344",
+   "qid": "gsm8k_train_1573",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B345",
+   "qid": "gsm8k_train_6404",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B346",
+   "qid": "gsm8k_train_4677",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B347",
+   "qid": "gsm8k_train_5520",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B348",
+   "qid": "gsm8k_train_5579",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B349",
+   "qid": "gsm8k_train_6373",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B350",
+   "qid": "gsm8k_train_6330",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B351",
+   "qid": "gsm8k_train_1310",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B352",
+   "qid": "gsm8k_train_1578",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B353",
+   "qid": "gsm8k_train_83",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B354",
+   "qid": "gsm8k_train_2515",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B355",
+   "qid": "gsm8k_train_5967",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B356",
+   "qid": "gsm8k_train_6737",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B357",
+   "qid": "gsm8k_train_7355",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B358",
+   "qid": "gsm8k_train_3071",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B359",
+   "qid": "gsm8k_train_6730",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B360",
+   "qid": "gsm8k_train_1790",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B361",
+   "qid": "gsm8k_train_6898",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B362",
+   "qid": "gsm8k_train_5336",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B363",
+   "qid": "gsm8k_train_4723",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B364",
+   "qid": "gsm8k_train_2213",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B365",
+   "qid": "gsm8k_train_2033",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B366",
+   "qid": "gsm8k_train_6049",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B367",
+   "qid": "gsm8k_train_5372",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B368",
+   "qid": "gsm8k_train_7382",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B369",
+   "qid": "gsm8k_train_3590",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B370",
+   "qid": "gsm8k_train_2906",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B371",
+   "qid": "gsm8k_train_832",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B372",
+   "qid": "gsm8k_train_1054",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B373",
+   "qid": "gsm8k_train_6744",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B374",
+   "qid": "gsm8k_train_6681",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B375",
+   "qid": "gsm8k_train_5688",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B376",
+   "qid": "gsm8k_train_730",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B377",
+   "qid": "gsm8k_train_2324",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B378",
+   "qid": "gsm8k_train_4437",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B379",
+   "qid": "gsm8k_train_6712",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B380",
+   "qid": "gsm8k_train_1776",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B381",
+   "qid": "gsm8k_train_3909",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B382",
+   "qid": "gsm8k_train_1269",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B383",
+   "qid": "gsm8k_train_282",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B384",
+   "qid": "gsm8k_train_5296",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B385",
+   "qid": "gsm8k_train_6762",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B386",
+   "qid": "gsm8k_train_5274",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B387",
+   "qid": "gsm8k_train_421",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B388",
+   "qid": "gsm8k_train_499",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B389",
+   "qid": "gsm8k_train_883",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B390",
+   "qid": "gsm8k_train_3022",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B391",
+   "qid": "gsm8k_train_6008",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B392",
+   "qid": "gsm8k_train_6132",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B393",
+   "qid": "gsm8k_train_4013",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B394",
+   "qid": "gsm8k_train_4608",
+   "grader": "wrong",
+   "stratum": "graded_wrong"
+  },
+  {
+   "id": "B395",
+   "qid": "gsm8k_train_1720",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B396",
+   "qid": "gsm8k_train_3746",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B397",
+   "qid": "gsm8k_train_6562",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B398",
+   "qid": "gsm8k_train_5217",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B399",
+   "qid": "gsm8k_train_5571",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B400",
+   "qid": "gsm8k_train_670",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B401",
+   "qid": "gsm8k_train_2812",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B402",
+   "qid": "gsm8k_train_5307",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B403",
+   "qid": "gsm8k_train_3841",
+   "grader": "right",
+   "stratum": "graded_right"
+  },
+  {
+   "id": "B404",
+   "qid": "gsm8k_train_2274",
+   "grader": "right",
+   "stratum": "graded_right"
+  }
+ ]
+}

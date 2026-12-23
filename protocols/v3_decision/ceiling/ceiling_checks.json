@@ -1,0 +1,45 @@
+{
+ "R1": {
+  "n": 2000,
+  "eps": 0.05,
+  "ceiling": 0.79,
+  "perfect_router": 0.7715228988423352,
+  "ceiling_eps2": 0.77
+ },
+ "R1_lambda1": {
+  "ceiling": 0.2,
+  "perfect_router": 0.1612022045332172
+ },
+ "R2": {
+  "n": 7450,
+  "eps": 0.02,
+  "ceiling": 0.94,
+  "perfect_router": 0.9296728878545107,
+  "ceiling_eps2": 0.94,
+  "note": "computed on the anywhere regrade"
+ },
+ "R3": {
+  "n": 10077,
+  "eps": 0.02,
+  "ceiling": null,
+  "perfect_router": 0.9904950742519385,
+  "ceiling_eps2": null
+ },
+ "boundary": {
+  "worlds": 100,
+  "runs": 200,
+  "max_false": 0.085,
+  "mean_false": 0.019649999999999997
+ },
+ "power_15_points": {
+  "mean": 0.9584,
+  "median": 1.0
+ },
+ "R2_corrected": {
+  "n": 7450,
+  "eps": 0.02,
+  "ceiling": 0.93,
+  "perfect_router": 0.9195385595080212,
+  "grades": "sentence regrade corrected by the authors reading (paper)"
+ }
+}

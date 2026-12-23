@@ -1,0 +1,1 @@
+632 escalated; a large-model token costs 1.13 times as much on them as in Lock 7's blocks; saving 30.4%; T1 GO, T2 GO; same token count as Lock 7 on 50%

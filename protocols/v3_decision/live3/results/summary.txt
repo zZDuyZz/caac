@@ -1,0 +1,3 @@
+rep 1: small 42.7 s + phi-4 44.3 s against 121.2 s: saving 28.2% of GPU time; errors 239 against 186; T1 GO (p 0.096, 1e-08), T2 GO (p 0.096, 0.0003)
+rep 2: small 42.5 s + phi-4 42.9 s against 133.1 s: saving 35.9% of GPU time; errors 241 against 185; T1 INCONCLUSIVE (p 0.148, 1.4e-13), T2 INCONCLUSIVE (p 0.148, 1.3e-08)
+rep 3: small 42.5 s + phi-4 48.7 s against 187.2 s: saving 51.3% of GPU time; errors 240 against 185; T1 INCONCLUSIVE (p 0.138, 5.8e-26), T2 INCONCLUSIVE (p 0.138, 5.3e-20)
