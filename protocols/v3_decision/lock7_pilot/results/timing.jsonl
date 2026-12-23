@@ -1,0 +1,14 @@
+{"tag": "g_moe", "draw": 0, "questions": 1000, "tokens": 683412, "seconds": 111.75}
+{"tag": "g_moe", "draw": 1, "questions": 1000, "tokens": 684677, "seconds": 108.09}
+{"tag": "g_moe", "draw": 2, "questions": 1000, "tokens": 692423, "seconds": 105.44}
+{"tag": "g_moe", "draw": 3, "questions": 1000, "tokens": 694702, "seconds": 108.85}
+{"tag": "g_big", "draw": 0, "questions": 1000, "tokens": 535980, "seconds": 324.16}
+{"tag": "q_moe", "draw": 0, "questions": 1000, "tokens": 1167586, "seconds": 154.24}
+{"tag": "q_moe", "draw": 1, "questions": 1000, "tokens": 1223476, "seconds": 168.82}
+{"tag": "q_moe", "draw": 2, "questions": 1000, "tokens": 1199195, "seconds": 162.78}
+{"tag": "q_moe", "draw": 3, "questions": 1000, "tokens": 1201000, "seconds": 161.91}
+{"tag": "q_big", "draw": 0, "questions": 1000, "tokens": 1098448, "seconds": 305.58}
+{"tag": "g_e4b", "draw": 0, "questions": 1000, "tokens": 958121, "seconds": 77.42}
+{"tag": "g_e4b", "draw": 1, "questions": 1000, "tokens": 994557, "seconds": 78.95}
+{"tag": "g_e4b", "draw": 2, "questions": 1000, "tokens": 986135, "seconds": 73.8}
+{"tag": "g_e4b", "draw": 3, "questions": 1000, "tokens": 988041, "seconds": 74.42}

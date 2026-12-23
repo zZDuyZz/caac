@@ -1,0 +1,24 @@
+{
+ "name": "Lock 7",
+ "written": "2026-12-23, before any generation on the 9,077 questions",
+ "small": {"model": "Qwen/Qwen3.6-35B-A3B", "revision": "345d467b117d1fd5eda9b879a5988de9ae5f47a7", "params_per_token_b": 3.0},
+ "big": {"model": "Qwen/Qwen3.6-27B", "revision": "1cda14dd71a3f47115850eb790f416f165da1cb5", "params_per_token_b": 27.0},
+ "dataset": {"name": "TIGER-Lab/MMLU-Pro", "revision": "b189ec765aa7ed75c8acfea42df31fdae71f97be", "questions": 9077},
+ "decoding": {"temperature": 0.0, "max_tokens": 4096, "thinking": false},
+ "engine": {"vllm": "0.32.0", "max_num_seqs": 512, "max_model_len": 8192, "gpu_memory_utilization": 0.90, "prefix_caching": false},
+ "blocks": 4,
+ "shuffle_seed": 20261223,
+ "salt": "caac-audit-v1",
+ "eps": 0.02,
+ "delta": 0.10,
+ "tests": [["T1", 0.10], ["T2", 0.20]],
+ "predictions": {
+  "excess": [-0.020, 0.008],
+  "escalated": [0.050, 0.090],
+  "price_ratio": [1.80, 2.50],
+  "saving_gpu_time": [0.20, 0.38],
+  "saving_params": [0.63, 0.72],
+  "router_ceiling_gpu_time": [0.42, 0.62]
+ },
+ "predicted_verdicts": {"T1": "GO", "T2": "GO"}
+}
