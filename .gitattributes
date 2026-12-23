@@ -7,3 +7,4 @@ protocols/** -text
 # Result files that support/check_claims.py hashes: keep them byte for byte on every platform.
 support/*.json -text
 support/*.txt -text
+support/*.csv -text

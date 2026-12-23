@@ -3777,6 +3777,6 @@
   "expr": "(lambda R:[(s,len(x),min(int(r[2].replace(',','')) for r in x),max(int(r[2].replace(',','')) for r in x),max(int(r[3]) for r in x)) for s,x in [(s,[r for r in R if r[0]==s]) for s in ('LLMRouterBench','Lurume','Monkey Business')]])(list(__import__('csv').reader(d.splitlines()[1:])))",
   "fmt": "{}",
   "expect": "[('LLMRouterBench', 31, 60, 4326, 37), ('Lurume', 4, 22, 11904, 5), ('Monkey Business', 4, 127, 140, 13)]",
-  "sha256": "fab704fec4eaeccf200cd132994073e5d2b18a256c043b20dca7574fee6dc55c"
+  "sha256": "a6c6b94a1684afcfae71d604a92e68e5ade96de71d65b94ed5a49592c860a229"
  }
 ]
