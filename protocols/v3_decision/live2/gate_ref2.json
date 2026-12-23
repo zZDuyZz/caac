@@ -1,0 +1,802 @@
+{
+"gsm8k_train_1004": {
+"score": -33.6855,
+"serve": false
+},
+"gsm8k_train_1021": {
+"score": -25.5233,
+"serve": true
+},
+"gsm8k_train_1046": {
+"score": -23.7578,
+"serve": true
+},
+"gsm8k_train_1061": {
+"score": -16.6252,
+"serve": true
+},
+"gsm8k_train_11": {
+"score": -132.0557,
+"serve": false
+},
+"gsm8k_train_1103": {
+"score": -39.9976,
+"serve": false
+},
+"gsm8k_train_1160": {
+"score": -21.9838,
+"serve": true
+},
+"gsm8k_train_123": {
+"score": -22.2777,
+"serve": true
+},
+"gsm8k_train_1242": {
+"score": -38.3319,
+"serve": false
+},
+"gsm8k_train_1253": {
+"score": -36.8224,
+"serve": false
+},
+"gsm8k_train_1287": {
+"score": -27.0628,
+"serve": true
+},
+"gsm8k_train_131": {
+"score": -30.5652,
+"serve": true
+},
+"gsm8k_train_1328": {
+"score": -42.5134,
+"serve": false
+},
+"gsm8k_train_1344": {
+"score": -23.132,
+"serve": true
+},
+"gsm8k_train_1433": {
+"score": -24.1719,
+"serve": true
+},
+"gsm8k_train_1466": {
+"score": -22.1116,
+"serve": true
+},
+"gsm8k_train_149": {
+"score": -14.6266,
+"serve": true
+},
+"gsm8k_train_1511": {
+"score": -39.6605,
+"serve": false
+},
+"gsm8k_train_1512": {
+"score": -27.369,
+"serve": true
+},
+"gsm8k_train_1533": {
+"score": -27.8858,
+"serve": true
+},
+"gsm8k_train_156": {
+"score": -24.1588,
+"serve": true
+},
+"gsm8k_train_1576": {
+"score": -31.4287,
+"serve": true
+},
+"gsm8k_train_1614": {
+"score": -21.4296,
+"serve": true
+},
+"gsm8k_train_1615": {
+"score": -22.9413,
+"serve": true
+},
+"gsm8k_train_1623": {
+"score": -53.0778,
+"serve": false
+},
+"gsm8k_train_164": {
+"score": -28.5738,
+"serve": true
+},
+"gsm8k_train_1649": {
+"score": -21.8508,
+"serve": true
+},
+"gsm8k_train_17": {
+"score": -26.4177,
+"serve": true
+},
+"gsm8k_train_1752": {
+"score": -23.7223,
+"serve": true
+},
+"gsm8k_train_1753": {
+"score": -30.6109,
+"serve": true
+},
+"gsm8k_train_1780": {
+"score": -27.3887,
+"serve": true
+},
+"gsm8k_train_1840": {
+"score": -35.0587,
+"serve": false
+},
+"gsm8k_train_1851": {
+"score": -44.3446,
+"serve": false
+},
+"gsm8k_train_1885": {
+"score": -28.2771,
+"serve": true
+},
+"gsm8k_train_1944": {
+"score": -19.148,
+"serve": true
+},
+"gsm8k_train_1970": {
+"score": -18.8478,
+"serve": true
+},
+"gsm8k_train_2003": {
+"score": -30.5062,
+"serve": true
+},
+"gsm8k_train_2050": {
+"score": -23.8785,
+"serve": true
+},
+"gsm8k_train_2074": {
+"score": -36.2101,
+"serve": false
+},
+"gsm8k_train_2118": {
+"score": -23.8486,
+"serve": true
+},
+"gsm8k_train_214": {
+"score": -33.2968,
+"serve": false
+},
+"gsm8k_train_2140": {
+"score": -26.4279,
+"serve": true
+},
+"gsm8k_train_219": {
+"score": -29.0987,
+"serve": true
+},
+"gsm8k_train_2219": {
+"score": -27.1714,
+"serve": true
+},
+"gsm8k_train_2237": {
+"score": -19.6334,
+"serve": true
+},
+"gsm8k_train_2240": {
+"score": -22.5064,
+"serve": true
+},
+"gsm8k_train_2252": {
+"score": -25.5376,
+"serve": true
+},
+"gsm8k_train_2314": {
+"score": -13.9731,
+"serve": true
+},
+"gsm8k_train_2341": {
+"score": -22.0161,
+"serve": true
+},
+"gsm8k_train_2346": {
+"score": -33.182,
+"serve": false
+},
+"gsm8k_train_235": {
+"score": -34.5563,
+"serve": false
+},
+"gsm8k_train_2416": {
+"score": -24.2157,
+"serve": true
+},
+"gsm8k_train_2513": {
+"score": -20.0915,
+"serve": true
+},
+"gsm8k_train_2527": {
+"score": -16.8493,
+"serve": true
+},
+"gsm8k_train_2530": {
+"score": -19.3614,
+"serve": true
+},
+"gsm8k_train_2547": {
+"score": -13.4878,
+"serve": true
+},
+"gsm8k_train_2615": {
+"score": -16.944,
+"serve": true
+},
+"gsm8k_train_2617": {
+"score": -59.01,
+"serve": false
+},
+"gsm8k_train_2679": {
+"score": -16.6492,
+"serve": true
+},
+"gsm8k_train_2793": {
+"score": -18.5856,
+"serve": true
+},
+"gsm8k_train_2803": {
+"score": -17.1412,
+"serve": true
+},
+"gsm8k_train_2841": {
+"score": -27.0897,
+"serve": true
+},
+"gsm8k_train_2847": {
+"score": -31.024,
+"serve": true
+},
+"gsm8k_train_2850": {
+"score": -24.8852,
+"serve": true
+},
+"gsm8k_train_3": {
+"score": -13.7648,
+"serve": true
+},
+"gsm8k_train_3090": {
+"score": -38.2462,
+"serve": false
+},
+"gsm8k_train_3094": {
+"score": -33.0109,
+"serve": false
+},
+"gsm8k_train_311": {
+"score": -28.5696,
+"serve": true
+},
+"gsm8k_train_3110": {
+"score": -41.5645,
+"serve": false
+},
+"gsm8k_train_3208": {
+"score": -21.7658,
+"serve": true
+},
+"gsm8k_train_3230": {
+"score": -38.3168,
+"serve": false
+},
+"gsm8k_train_3244": {
+"score": -31.5932,
+"serve": true
+},
+"gsm8k_train_3335": {
+"score": -27.4295,
+"serve": true
+},
+"gsm8k_train_3469": {
+"score": -33.609,
+"serve": false
+},
+"gsm8k_train_3512": {
+"score": -24.0741,
+"serve": true
+},
+"gsm8k_train_3524": {
+"score": -20.8455,
+"serve": true
+},
+"gsm8k_train_355": {
+"score": -23.6639,
+"serve": true
+},
+"gsm8k_train_3558": {
+"score": -29.0998,
+"serve": true
+},
+"gsm8k_train_3573": {
+"score": -29.3866,
+"serve": true
+},
+"gsm8k_train_3603": {
+"score": -32.7913,
+"serve": false
+},
+"gsm8k_train_3636": {
+"score": -17.0938,
+"serve": true
+},
+"gsm8k_train_3694": {
+"score": -26.9057,
+"serve": true
+},
+"gsm8k_train_3802": {
+"score": -39.7197,
+"serve": false
+},
+"gsm8k_train_3834": {
+"score": -24.9775,
+"serve": true
+},
+"gsm8k_train_3836": {
+"score": -18.0474,
+"serve": true
+},
+"gsm8k_train_387": {
+"score": -36.8753,
+"serve": false
+},
+"gsm8k_train_3873": {
+"score": -20.9342,
+"serve": true
+},
+"gsm8k_train_3930": {
+"score": -41.7809,
+"serve": false
+},
+"gsm8k_train_4013": {
+"score": -15.7499,
+"serve": true
+},
+"gsm8k_train_4032": {
+"score": -15.8283,
+"serve": true
+},
+"gsm8k_train_4079": {
+"score": -25.9338,
+"serve": true
+},
+"gsm8k_train_4104": {
+"score": -30.3642,
+"serve": true
+},
+"gsm8k_train_412": {
+"score": -21.5315,
+"serve": true
+},
+"gsm8k_train_4177": {
+"score": -22.5632,
+"serve": true
+},
+"gsm8k_train_4185": {
+"score": -24.8552,
+"serve": true
+},
+"gsm8k_train_4192": {
+"score": -20.6679,
+"serve": true
+},
+"gsm8k_train_4200": {
+"score": -37.2272,
+"serve": false
+},
+"gsm8k_train_4205": {
+"score": -18.8204,
+"serve": true
+},
+"gsm8k_train_422": {
+"score": -18.2542,
+"serve": true
+},
+"gsm8k_train_4319": {
+"score": -28.5319,
+"serve": true
+},
+"gsm8k_train_4320": {
+"score": -20.1519,
+"serve": true
+},
+"gsm8k_train_4379": {
+"score": -71.5466,
+"serve": false
+},
+"gsm8k_train_438": {
+"score": -20.7785,
+"serve": true
+},
+"gsm8k_train_4383": {
+"score": -22.6537,
+"serve": true
+},
+"gsm8k_train_4401": {
+"score": -28.6987,
+"serve": true
+},
+"gsm8k_train_4457": {
+"score": -22.9663,
+"serve": true
+},
+"gsm8k_train_4469": {
+"score": -18.3775,
+"serve": true
+},
+"gsm8k_train_4486": {
+"score": -22.2243,
+"serve": true
+},
+"gsm8k_train_4506": {
+"score": -28.5095,
+"serve": true
+},
+"gsm8k_train_452": {
+"score": -25.8336,
+"serve": true
+},
+"gsm8k_train_4537": {
+"score": -29.2201,
+"serve": true
+},
+"gsm8k_train_4774": {
+"score": -17.19,
+"serve": true
+},
+"gsm8k_train_4819": {
+"score": -37.3522,
+"serve": false
+},
+"gsm8k_train_4846": {
+"score": -34.1498,
+"serve": false
+},
+"gsm8k_train_490": {
+"score": -26.1081,
+"serve": true
+},
+"gsm8k_train_4913": {
+"score": -23.2821,
+"serve": true
+},
+"gsm8k_train_4915": {
+"score": -28.5134,
+"serve": true
+},
+"gsm8k_train_513": {
+"score": -20.2122,
+"serve": true
+},
+"gsm8k_train_5154": {
+"score": -38.7949,
+"serve": false
+},
+"gsm8k_train_5206": {
+"score": -18.6284,
+"serve": true
+},
+"gsm8k_train_5253": {
+"score": -33.1419,
+"serve": false
+},
+"gsm8k_train_5274": {
+"score": -25.1248,
+"serve": true
+},
+"gsm8k_train_5337": {
+"score": -25.0526,
+"serve": true
+},
+"gsm8k_train_5406": {
+"score": -24.9293,
+"serve": true
+},
+"gsm8k_train_5428": {
+"score": -53.271,
+"serve": false
+},
+"gsm8k_train_5437": {
+"score": -34.2622,
+"serve": false
+},
+"gsm8k_train_5442": {
+"score": -33.5753,
+"serve": false
+},
+"gsm8k_train_55": {
+"score": -18.2258,
+"serve": true
+},
+"gsm8k_train_551": {
+"score": -14.2785,
+"serve": true
+},
+"gsm8k_train_5529": {
+"score": -10.0274,
+"serve": true
+},
+"gsm8k_train_5538": {
+"score": -44.1794,
+"serve": false
+},
+"gsm8k_train_5630": {
+"score": -24.3797,
+"serve": true
+},
+"gsm8k_train_5689": {
+"score": -37.5025,
+"serve": false
+},
+"gsm8k_train_5725": {
+"score": -34.2079,
+"serve": false
+},
+"gsm8k_train_5740": {
+"score": -17.5507,
+"serve": true
+},
+"gsm8k_train_5748": {
+"score": -36.3497,
+"serve": false
+},
+"gsm8k_train_5815": {
+"score": -26.526,
+"serve": true
+},
+"gsm8k_train_5822": {
+"score": -31.0464,
+"serve": true
+},
+"gsm8k_train_5867": {
+"score": -32.087,
+"serve": false
+},
+"gsm8k_train_5977": {
+"score": -29.9178,
+"serve": true
+},
+"gsm8k_train_598": {
+"score": -40.7701,
+"serve": false
+},
+"gsm8k_train_6011": {
+"score": -14.6541,
+"serve": true
+},
+"gsm8k_train_6049": {
+"score": -26.523,
+"serve": true
+},
+"gsm8k_train_6050": {
+"score": -32.5893,
+"serve": false
+},
+"gsm8k_train_6097": {
+"score": -37.4765,
+"serve": false
+},
+"gsm8k_train_6126": {
+"score": -36.7215,
+"serve": false
+},
+"gsm8k_train_6153": {
+"score": -38.4941,
+"serve": false
+},
+"gsm8k_train_6219": {
+"score": -39.5826,
+"serve": false
+},
+"gsm8k_train_6253": {
+"score": -18.2972,
+"serve": true
+},
+"gsm8k_train_6260": {
+"score": -32.1319,
+"serve": false
+},
+"gsm8k_train_6303": {
+"score": -37.2517,
+"serve": false
+},
+"gsm8k_train_6310": {
+"score": -38.3017,
+"serve": false
+},
+"gsm8k_train_633": {
+"score": -15.9134,
+"serve": true
+},
+"gsm8k_train_6371": {
+"score": -36.6695,
+"serve": false
+},
+"gsm8k_train_6373": {
+"score": -30.2376,
+"serve": true
+},
+"gsm8k_train_6401": {
+"score": -14.0338,
+"serve": true
+},
+"gsm8k_train_6510": {
+"score": -38.6811,
+"serve": false
+},
+"gsm8k_train_653": {
+"score": -37.682,
+"serve": false
+},
+"gsm8k_train_6544": {
+"score": -32.0544,
+"serve": false
+},
+"gsm8k_train_6569": {
+"score": -15.2396,
+"serve": true
+},
+"gsm8k_train_6589": {
+"score": -30.1088,
+"serve": true
+},
+"gsm8k_train_6610": {
+"score": -50.1009,
+"serve": false
+},
+"gsm8k_train_6629": {
+"score": -29.4741,
+"serve": true
+},
+"gsm8k_train_664": {
+"score": -22.5235,
+"serve": true
+},
+"gsm8k_train_670": {
+"score": -12.7637,
+"serve": true
+},
+"gsm8k_train_6711": {
+"score": -30.5338,
+"serve": true
+},
+"gsm8k_train_6737": {
+"score": -15.5524,
+"serve": true
+},
+"gsm8k_train_6744": {
+"score": -22.5397,
+"serve": true
+},
+"gsm8k_train_6777": {
+"score": -32.4168,
+"serve": false
+},
+"gsm8k_train_6782": {
+"score": -21.6113,
+"serve": true
+},
+"gsm8k_train_6808": {
+"score": -19.1197,
+"serve": true
+},
+"gsm8k_train_689": {
+"score": -24.7652,
+"serve": true
+},
+"gsm8k_train_6921": {
+"score": -23.1484,
+"serve": true
+},
+"gsm8k_train_696": {
+"score": -43.1565,
+"serve": false
+},
+"gsm8k_train_6981": {
+"score": -26.59,
+"serve": true
+},
+"gsm8k_train_707": {
+"score": -21.9034,
+"serve": true
+},
+"gsm8k_train_7080": {
+"score": -24.538,
+"serve": true
+},
+"gsm8k_train_7081": {
+"score": -35.9781,
+"serve": false
+},
+"gsm8k_train_7090": {
+"score": -25.0383,
+"serve": true
+},
+"gsm8k_train_7095": {
+"score": -38.2208,
+"serve": false
+},
+"gsm8k_train_7099": {
+"score": -24.6472,
+"serve": true
+},
+"gsm8k_train_7105": {
+"score": -20.6741,
+"serve": true
+},
+"gsm8k_train_714": {
+"score": -21.0353,
+"serve": true
+},
+"gsm8k_train_7148": {
+"score": -50.9883,
+"serve": false
+},
+"gsm8k_train_7230": {
+"score": -27.3072,
+"serve": true
+},
+"gsm8k_train_7268": {
+"score": -35.9884,
+"serve": false
+},
+"gsm8k_train_7293": {
+"score": -19.1451,
+"serve": true
+},
+"gsm8k_train_7334": {
+"score": -17.7838,
+"serve": true
+},
+"gsm8k_train_7355": {
+"score": -26.4788,
+"serve": true
+},
+"gsm8k_train_7371": {
+"score": -65.4,
+"serve": false
+},
+"gsm8k_train_7420": {
+"score": -217.4699,
+"serve": false
+},
+"gsm8k_train_790": {
+"score": -44.7881,
+"serve": false
+},
+"gsm8k_train_828": {
+"score": -18.4554,
+"serve": true
+},
+"gsm8k_train_832": {
+"score": -22.7938,
+"serve": true
+},
+"gsm8k_train_839": {
+"score": -40.8682,
+"serve": false
+},
+"gsm8k_train_850": {
+"score": -40.5386,
+"serve": false
+},
+"gsm8k_train_876": {
+"score": -38.4648,
+"serve": false
+},
+"gsm8k_train_916": {
+"score": -38.4509,
+"serve": false
+},
+"gsm8k_train_938": {
+"score": -27.3574,
+"serve": true
+},
+"gsm8k_train_963": {
+"score": -23.2976,
+"serve": true
+}
+}
