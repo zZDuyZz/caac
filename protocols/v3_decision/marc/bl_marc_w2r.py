@@ -3,7 +3,7 @@ Usage: python bl_marc_w2.py POOLS MAP OUT.jsonl workers"""
 import sys, os, json, time, hashlib
 from multiprocessing import Pool
 import numpy as np
-sys.path.insert(0, "/home/claude/marc")
+sys.path.insert(0, "/path/to/work/marc")
 import bl_marc as K
 import bl_w2 as W2
 M, M4 = W2.M, W2.M4

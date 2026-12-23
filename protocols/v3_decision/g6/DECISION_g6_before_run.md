@@ -37,4 +37,4 @@ configuration (policy grid, cost measure, lock) is built once from the full pool
 Predictions written now: (1) wrong GO <= delta overall and in every margin band. (2) Reachable extensions reach GO
 less often than 0.8 overall (selection on the pilot), and the rate rises with the true margin; within one standard
 error of the boundary it is far below 0.8. (3) Wrong NO-GO is 0.
-Runs on the user's machine (estimated well over 30 minutes on 2 cores). Nothing is tuned and nothing is selected.
+Runs on the authors' machine (estimated well over 30 minutes on 2 cores). Nothing is tuned and nothing is selected.

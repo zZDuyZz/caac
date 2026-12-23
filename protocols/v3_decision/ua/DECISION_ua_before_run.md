@@ -1,4 +1,4 @@
-# U-a: certified saving (cận dưới tiết kiệm được chứng nhận) — design and criteria, written BEFORE any run
+# U-a: certified saving (certified lower bound on the saving) — design and criteria, written BEFORE any run
 Written 26/11/2026 ~19:55 (+07). Status: candidate, SUPPLEMENTARY output. It never changes a verdict.
 Seen before writing: all verdicts of v1/v2/v3 (absolute and relative) on LRB, Lurume, Monkey. No
 certified-saving number has been computed on real data with this definition.

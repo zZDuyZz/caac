@@ -1,6 +1,6 @@
-# M4 results (user's run, verified in the container on 29/11/2026)
+# M4 results (authors' run, verified in the container on 29/11/2026)
 
-Two runs on the user's machine (Windows 11, Python 3.14, 18 workers), same script (m4_run.py sha256 16ab75db...),
+Two runs on the authors' machine (Windows 11, Python 3.14, 18 workers), same script (m4_run.py sha256 16ab75db...),
 same 11 pools (data hashes in the headers, identical to the container copies):
 
 | run | commit | lock (draft) | map | configs | C0 mismatches |

@@ -1,4 +1,4 @@
-qids-file: giữ 2000/2000 câu
+qids-file: keep 2000/2000 questions
 BOS at prompt start: 0
   WARN: tokenizer has a BOS token but the prompt starts without it (unchanged path)
 (MainProcess pid=3954) INFO 12-21 17:16:14 [api_utils.py:286] non-default args: {'max_model_len': 10240, 'enable_prefix_caching': True, 'gpu_memory_utilization': 0.9, 'disable_log_stats': True, 'model': 'microsoft/phi-4'}

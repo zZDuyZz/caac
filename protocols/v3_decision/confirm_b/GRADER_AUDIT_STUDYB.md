@@ -24,4 +24,4 @@ Ambiguous scale, left as the grader had them (wrong): gold 70 vs answer 0.70 (7 
 
 Reading: the labels' errors are at most 0.2 points per pool and go in both directions, ten times below eps = 0.02. The counts are those produced by `label_corrections.py` (rules written from the pairs read).
 Sensitivity of the verdicts to these corrections: see SENSITIVITY_LABELS.md (no verdict changes).
-Limit: read by one reader (the author, with Claude), no second reader and no human-grader study.
+Limit: read by one reader (the author, with an LLM assistant), no second reader and no human-grader study.

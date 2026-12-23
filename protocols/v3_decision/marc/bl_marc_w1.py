@@ -2,7 +2,7 @@
 import sys, json, time, hashlib
 from multiprocessing import Pool
 import numpy as np
-sys.path.insert(0, "/home/claude/marc")
+sys.path.insert(0, "/path/to/work/marc")
 import bl_marc as K
 import bl_w1 as W1
 M, R = W1.M, W1.R

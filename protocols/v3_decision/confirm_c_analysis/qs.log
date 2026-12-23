@@ -1,6 +1,6 @@
 Generating train split:   0%|          | 0/7473 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 7473/7473 [00:00<00:00, 284686.96 examples/s]
 Generating test split:   0%|          | 0/1319 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 1319/1319 [00:00<00:00, 339883.70 examples/s]
-qids-file: giữ 2000/2000 câu
+qids-file: keep 2000/2000 questions
 [transformers] This model config has set a `rope_parameters['original_max_position_embeddings']` field, to be used together with `max_position_embeddings` to determine a scaling factor. Please set the `factor` field of `rope_parameters`with this ratio instead -- we recommend the use of this field over `original_max_position_embeddings`, as it is compatible with most model architectures.
 BOS at prompt start: 0
   WARN: tokenizer has a BOS token but the prompt starts without it (unchanged path)

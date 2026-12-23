@@ -5,3 +5,7 @@ f6fca381d3a9a0cea955598a99f3548fd1e3cadb12fa91d8382ebf75b9fac4f2  sim_rel.py
 796ab9302cb772247efbc1b099dc455bb842f8ceec0dd69d841d9d50f3678ff8  DECISION_rel_before_real.md
 f6fca381d3a9a0cea955598a99f3548fd1e3cadb12fa91d8382ebf75b9fac4f2  sim_rel.py
 6807648ef0c3a1fd9b83744201732a047e90db95674d4cf4806bda1e0163c127  sim_rel2.py
+# 2026-12-23: DECISION_rel_rev1.md edited for anonymous review (wording only, see deviations.md); the hashes above are those of earlier versions, the file now has:
+dc8ee0d988eb8bfecdf9f8eb36bc1344e65b984f94543a7e776ccbed6b9a6ae4  DECISION_rel_rev1.md
+# 2026-12-23: DECISION_rel_before_real.md edited for anonymous review (wording only, see deviations.md); the hashes above are those of earlier versions, the file now has:
+23cb6cc431dae83bdcb469dc15f8afad92214989e15070633070d5996b985859  DECISION_rel_before_real.md

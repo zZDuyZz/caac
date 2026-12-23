@@ -1,7 +1,7 @@
 # Amendment v3-11 (candidate round 3): input profiler + fixed-n mode for the relative claim — written BEFORE any run
 
 Date: 2026-11-27. Follows v3-10 (DECISION_v310_before_run.md e95a309e..., deviation D1 fe863afd...; adopted H1 after
-confirmation, MASTER 12.83). The user approved (14:42) a profiler that adapts the test to information known before the data
+confirmation, MASTER 12.83). The authors approved (14:42) a profiler that adapts the test to information known before the data
 are looked at. Nothing below has been run when this file is hashed, except the POST-HOC diagnostics named next.
 
 ## What is already known (development information, already seen)

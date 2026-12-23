@@ -1,6 +1,6 @@
 """X1: vectorised == plain loop with the same bootstrap counts. X2: simultaneous coverage of the MARC-S bound."""
 import sys, numpy as np
-sys.path.insert(0, "/home/claude/marc")
+sys.path.insert(0, "/path/to/work/marc")
 import bl_marc as K
 import bl_w1 as W1
 

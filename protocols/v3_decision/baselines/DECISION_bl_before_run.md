@@ -103,7 +103,7 @@ and overlap with CAAC's GO.
 
 - A method "fails validity" in a W1 cell if M1 > delta with exact binomial p < 0.01 (H0: rate <= delta).
 - If CAAC fails validity in any W1 cell, or its pooled W2 M1 exceeds delta (lower end of the cluster interval
-  above delta): STOP, find the cause; no claim is changed without the user's approval.
+  above delta): STOP, find the cause; no claim is changed without the authors' approval.
 - If a valid baseline has higher power than CAAC in some world, it is reported as such (no rewording).
 - Whatever the outcome, every cell and every method is reported (appendix table), not only favourable ones.
 

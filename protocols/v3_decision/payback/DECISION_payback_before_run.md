@@ -1,7 +1,7 @@
 # U-b payback: how many deployed queries repay the audit? (written BEFORE any number is computed, 29/11/2026)
 
 Scope: every configuration of the official relative map (map_rel311, sha256 8b70985c...) whose verdict is GO at the
-registered cell (eps 0.02, s 0.20, delta 0.10). Reports are rebuilt with the committed code (a701139 = user's
+registered cell (eps 0.02, s 0.20, delta 0.10). Reports are rebuilt with the committed code (a701139 = authors'
 1b55451) and the official configuration (m4_run._build); a report is used only if its sha16 equals the map's
 report_sha16 (otherwise counted as a mismatch and excluded, the count is reported).
 

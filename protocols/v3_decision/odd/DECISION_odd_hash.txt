@@ -9,3 +9,5 @@ B07 itself stays and is reported as it comes; (3) C4 filters to the pair's commo
 verdicts in 5 of 24 real configurations (C2, the split is a salted hash of the id); B05 under tokens_params has a saving by construction.
 These are reported in the results as findings; the declared rules are not edited.
 1e85bd697e4dc480167d237ad0a7c95faae6dd7d0a29b166cbfe9ca5f22466ae  odd_suite.py
+# 2026-12-23: DECISION_odd_before_run.md edited for anonymous review (wording only, see deviations.md); the hashes above are those of earlier versions, the file now has:
+a10a16f4771b328eaebbd2fa14e107f59f0a05c6242ea158b8c33b5d37bc8f76  DECISION_odd_before_run.md

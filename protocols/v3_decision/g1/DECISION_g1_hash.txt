@@ -1,2 +1,6 @@
 33e245754d52fb1968c2c96813389c520f6fde8112c2f9c9b371c6f748321574  DECISION_g1_before_run.md
 eee13bcf7372e3f042863a24863a3355307a252a6f65a997f80abc07f2a4d163  DECISION_g1_rev0_superseded.md
+# 2026-12-23: DECISION_g1_before_run.md edited for anonymous review (wording only, see deviations.md); the hashes above are those of earlier versions, the file now has:
+69aad9c63bd719469701c1fab60a0ae9cc3b34ceab92c4f9c315ee0c3729de13  DECISION_g1_before_run.md
+# 2026-12-23: DECISION_g1_rev0_superseded.md edited for anonymous review (wording only, see deviations.md); the hashes above are those of earlier versions, the file now has:
+e546cb6cab089997d880b16f2074255cead55ad8ffd3540e938082b4d0ab2128  DECISION_g1_rev0_superseded.md

@@ -1,9 +1,9 @@
 """Exploratory regrading of the Lock 5 pool (after the opening). Votes unchanged; only `correct` changes, by the same rule for all models."""
 import pandas as pd,json,re,sys,gzip,hashlib,shutil,os,numpy as np
-sys.path.insert(0,'/home/claude/lock5');from parse5 import *
+sys.path.insert(0,'/path/to/work/lock5');from parse5 import *
 ws=lambda s:re.sub(r'\s+',' ',s).strip()
-d=pd.read_pickle('/home/claude/rb/routerbench/routerbench_0shot.pkl');g=d[d.eval_name=='grade-school-math']
-Q={ws(json.loads(l)['question']):float(json.loads(l)['answer'].split('####')[-1].replace(',','').replace('$','')) for l in open('/home/claude/lock5/train.jsonl')}
+d=pd.read_pickle('/path/to/work/rb/routerbench/routerbench_0shot.pkl');g=d[d.eval_name=='grade-school-math']
+Q={ws(json.loads(l)['question']):float(json.loads(l)['answer'].split('####')[-1].replace(',','').replace('$','')) for l in open('/path/to/work/lock5/train.jsonl')}
 def nums(s):
     o=[]
     for m in NUM.findall(s):
@@ -18,15 +18,15 @@ for r in g.to_dict('records'):
         t=re.split(r'\n\s*Question\s*:',text(r[m+'|model_response']))[0].strip();s=[x for x in re.split(r'(?<=[.!?])\s+|\n+',t) if x.strip()];eq=lambda z:any(abs(x-G)<1e-6 for x in z)
         a=answer(r[m+'|model_response']);l=a is not None and abs(float(a)-G)<1e-6
         T[i,m]=dict(sent=l or eq(nums(s[-1] if s else '')),src=r[m]>=.75,anyw=eq(nums(t)))
-rows=[json.loads(l) for l in gzip.open('/home/claude/lock5/open/rbg_gsm8k/rows.jsonl.gz','rt')]
+rows=[json.loads(l) for l in gzip.open('/path/to/work/lock5/open/rbg_gsm8k/rows.jsonl.gz','rt')]
 for k in('sent','src','anyw'):
-    p=f'/home/claude/lock5/re_{k}/rbg_gsm8k';os.makedirs(p,exist_ok=True);shutil.copy('/home/claude/lock5/open/rbg_gsm8k/meta.json',p)
+    p=f'/path/to/work/lock5/re_{k}/rbg_gsm8k';os.makedirs(p,exist_ok=True);shutil.copy('/path/to/work/lock5/open/rbg_gsm8k/meta.json',p)
     with gzip.open(p+'/rows.jsonl.gz','wt') as f:
         for r in rows:f.write(json.dumps({**r,'correct':bool(T[r['qid'],MM[r['model'],r['draw']]][k])})+'\n')
     A={(r['qid'],r['model'],r['draw']):r for r in rows};qs=sorted({r['qid'] for r in rows})
     ag=np.array([A[q,'cheap-duo',0].get('answer_key') is not None and A[q,'cheap-duo',0].get('answer_key')==A[q,'cheap-duo',1].get('answer_key') for q in qs]);e=lambda m:np.array([not T[q,m][k] for q in qs])
     b,s=e('gpt-4-1106-preview'),e('gpt-3.5-turbo-1106');D=np.where(ag,s*1-b*1,0);print(k,'gpt4 err',b.mean().round(4),'gpt3.5',s.mean().round(4),'instant',e('claude-instant-v1').mean().round(4),'cascade err',np.where(ag,s,b).mean().round(4),'excess',D.mean().round(4),'theta',(D!=0).mean().round(4),'served',ag.mean().round(3))
-import sys as _s;_s.path.insert(0,'/home/claude/gh/caac/src')
+import sys as _s;_s.path.insert(0,'/path/to/work/gh/caac/src')
 from caac.pool_v1.audit import rel_quality_go_p,_order
 o=_order(qs,'caac-audit-v1');k='sent'
 last={(r['qid'],r['model'],r['draw']):r['correct'] for r in rows}

@@ -1,6 +1,6 @@
 # Amendment v3-9 (candidate): more powerful tests for the RELATIVE claim — written BEFORE any run
 
-Date: 2026-11-27. User approved the direction at 11:45 ("Duyệt cách 1 + 2"): a more powerful quality leg and a more powerful cost leg,
+Date: 2026-11-27. The authors approved the direction at 11:45 (options 1 and 2): a more powerful quality leg and a more powerful cost leg,
 as an amendment with a design hashed first and a deviations entry. Nothing below has been run when this file is hashed.
 Motivation (measured, #170): CLT + Bonferroni finds a feasible policy more often than CAAC (W2 power at n = 250/500/1000:
 .45/.57/.67 vs .25/.39/.52). Among draws where CLT + Bonferroni says GO and CAAC does not (n = 500), the CAAC quality leg is

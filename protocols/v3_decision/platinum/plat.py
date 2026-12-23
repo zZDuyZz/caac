@@ -1,6 +1,6 @@
 import gzip,json,ast,re,difflib
 import pandas as pd
-D=pd.read_parquet('/home/claude/hf_data/gsm8k-platinum/main/test-00000-of-00001.parquet')
+D=pd.read_parquet('/path/to/work/hf_data/gsm8k-platinum/main/test-00000-of-00001.parquet')
 pg=[a.split('####')[-1].strip().replace(',','') for a in D.answer]
 def load(f): return [json.loads(l) for l in gzip.open(f,'rt')]
 def g(r):

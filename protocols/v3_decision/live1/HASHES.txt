@@ -17,3 +17,5 @@ e83642c17ab196aacf15f6b2fb45118ea227849a0570b7b00540c3bded822367  build_pool.py
 8468af7c7f63da223fa0c07e8f0c6e5b3aacb86dc23ccb8773dca7b8b51c58ae  src/caac/data/prompts.py
 15b026f22049bd7905f09f1a64609076b30bd6bab8052cea4e3313833e31a8bb  src/caac/data/benchmarks.py
 642018e12bc5c858181a07e3973143edb2f04438eaa1fd75240ddc8f0cba8366  src/caac/pool_v1/audit.py
+# 2026-12-23: build_pool.py edited for anonymous review (wording only, see deviations.md); the hashes above are those of earlier versions, the file now has:
+b4b9adc13e885f1fe16565abd7bef9833887a8bea80caded7a8ed5fb80f8c85b  build_pool.py

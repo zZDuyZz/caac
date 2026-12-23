@@ -49,7 +49,7 @@ B3 cluster bootstrap: for each of the 20 configurations, B = 200 resamples of th
 (all questions of a drawn subject, duplicated questions get suffixed ids), audited by the official report;
 seed int(sha256("g1b|" + config + "|" + b)[:15], 16). Reported: share of GO / NO-GO / INCONCLUSIVE per
 configuration, against the full-pool verdict. If B3 needs more than 30 minutes on 2 cores, it runs on the
-user's machine with the same script.
+authors' machine with the same script.
 Prediction written now: subject clustering in MMLU-Pro is weak for D (design effect below 2 for most policies),
 and the 7 GO keep GO in most resamples.
 Nothing is tuned and nothing is selected. Rates are descriptive.

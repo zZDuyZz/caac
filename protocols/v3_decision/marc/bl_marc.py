@@ -4,7 +4,7 @@ from __future__ import annotations
 import os, sys
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(os.environ.get("CAAC_REPO", "/home/claude/gh/caac"), "protocols", "v3_decision", "baselines"))
+sys.path.insert(0, os.path.join(os.environ.get("CAAC_REPO", "/path/to/work/gh/caac"), "protocols", "v3_decision", "baselines"))
 import bl_methods as M
 
 EPS, S, ALPHA, KAPPA, NB = M.EPS, M.S, 0.10, 0.25, 1000

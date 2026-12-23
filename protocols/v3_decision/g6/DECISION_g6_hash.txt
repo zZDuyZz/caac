@@ -1,1 +1,3 @@
 3df3bf6adb8c809ddaaf485a64ccb58eeb1b0632abba21b63fcd0757c28d9876  DECISION_g6_before_run.md
+# 2026-12-23: DECISION_g6_before_run.md edited for anonymous review (wording only, see deviations.md); the hashes above are those of earlier versions, the file now has:
+8ac3c9e99cdb34c73a0ac3edf3493469362feef8929121f42ed2e6949d74b659  DECISION_g6_before_run.md

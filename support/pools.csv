@@ -1,0 +1,40 @@
+source,pool,questions,models,grader,primary_configurations,secondary_configurations,large_model_error_pct
+LLMRouterBench,aime/hybrid,60,37,source evaluator,n/a,n/a,n/a
+LLMRouterBench,arc-agi/v1,400,16,source evaluator,2,245,48 to 96
+LLMRouterBench,arcc/test,"1,172",20,source evaluator,0,158,6 to 24
+LLMRouterBench,arenahard,749,33,LLM judge,n/a,n/a,n/a
+LLMRouterBench,arenahard_coding,253,33,LLM judge,n/a,n/a,n/a
+LLMRouterBench,arenahard_creative_writing,250,33,LLM judge,n/a,n/a,n/a
+LLMRouterBench,arenahard_math,247,33,LLM judge,n/a,n/a,n/a
+LLMRouterBench,arenahard/test,750,1,LLM judge,n/a,n/a,n/a
+LLMRouterBench,bbh/test,"1,080",20,source evaluator,0,158,11 to 74
+LLMRouterBench,emorynlp/test,697,20,source evaluator,0,158,60 to 72
+LLMRouterBench,finqa/test,"1,147",20,source evaluator,0,158,26 to 69
+LLMRouterBench,gpqa/test,198,37,source evaluator,12,785,15 to 77
+LLMRouterBench,hle/subset_500,500,14,LLM judge,n/a,n/a,n/a
+LLMRouterBench,hle/test,"2,157",14,LLM judge,n/a,n/a,n/a
+LLMRouterBench,humaneval/test,164,22,source evaluator,0,200,9 to 75
+LLMRouterBench,kandk/test,700,20,source evaluator,0,158,21 to 90
+LLMRouterBench,korbench/test,"1,250",20,source evaluator,0,158,42 to 86
+LLMRouterBench,livecodebench/test,"1,055",37,source evaluator,12,785,14 to 93
+LLMRouterBench,livemathbench/test,121,34,source evaluator,12,635,21 to 88
+LLMRouterBench,math500/test,500,20,source evaluator,0,158,5 to 70
+LLMRouterBench,mathbench/test,150,20,source evaluator,0,158,5 to 75
+LLMRouterBench,mbpp/test,974,20,source evaluator,0,158,31 to 65
+LLMRouterBench,medqa/test,"1,273",20,source evaluator,0,158,18 to 65
+LLMRouterBench,meld/test,"1,232",20,source evaluator,0,158,46 to 65
+LLMRouterBench,mmlupro/test_1000,"1,001",35,source evaluator,12,683,14 to 63
+LLMRouterBench,mmlupro/test_3000,"3,000",14,source evaluator,2,187,13 to 22
+LLMRouterBench,simpleqa/subset_500,500,13,LLM judge,n/a,n/a,n/a
+LLMRouterBench,simpleqa/test,"4,326",13,LLM judge,n/a,n/a,n/a
+LLMRouterBench,swe-bench/verified,500,14,source evaluator,0,188,58 to 92
+LLMRouterBench,tau2/test,278,12,source evaluator,0,139,30 to 93
+LLMRouterBench,winogrande/valid,"1,267",20,source evaluator,0,158,17 to 47
+Lurume,aime,22,5,exact match,n/a,n/a,n/a
+Lurume,gpqa_diamond,166,5,exact match,4,16,9 to 22
+Lurume,livecodebench,967,5,unit tests,4,16,10 to 14
+Lurume,mmlu_pro,"11,904",5,exact match,4,16,13 to 16
+Monkey Business,CodeContests,140,5,unit tests,4,14,93 to 99
+Monkey Business,GSM8K,127,2,exact match,2,0,5
+Monkey Business,MATH,128,13,math-verify,4,150,53 to 100
+Monkey Business,MiniF2F-MATH,130,2,source evaluator,2,0,78

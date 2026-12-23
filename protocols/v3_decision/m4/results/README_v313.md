@@ -1,4 +1,4 @@
-# M4 rerun with R4 v3-13 (run on the user's machine, checked in the container on 01/12/2026)
+# M4 rerun with R4 v3-13 (run on the authors' machine, checked in the container on 01/12/2026)
 
 Same script (`m4_run.py` sha256 16ab75db...), same analysis (`m4_analyze.py` 8d61bee6...), same 11 pools (data hashes in the header), new map
 `map_rel313` (933ee047..., `../../s5/`). Header: commit 25b77a5, `dirty_src_or_protocols` false, lock 57cb9bb5..., 2,807 configurations,

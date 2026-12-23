@@ -1,5 +1,5 @@
 import sys,json
-sys.path.insert(0,'/home/claude/gh/caac/src')
+sys.path.insert(0,'/path/to/work/gh/caac/src')
 import numpy as np
 from caac.pool_v1.audit import rel_quality_go_p
 def world(n,rng,Rbig=0.05,exc=0.025,q=0.10):

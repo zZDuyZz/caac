@@ -8,7 +8,7 @@ session generates, what each item answers, its hour budget, and the checks run o
   `MT_M=24576 MT_G=8192 MML=25856 GPU=NVIDIA H200 DEC_QS=[--temperature 1.0 --top-p 1.0 --top-k 20 --presence-penalty 2.0]
   DEC_QB=[--temperature 1.0 --top-p 1.0 --top-k 40 --presence-penalty 2.0] MNS=default`):
   MATH-500 (500 questions) and GSM8K test (1319), Qwen3.5-2B greedy + 16 samples, Qwen3.5-9B greedy + 8 samples.
-  Archives on the user's disk: s2_bulk_v4.tar sha256 46856d8e…, s2_outputs_v4.tar.gz sha256 41a91670….
+  Archives on the authors' disk: s2_bulk_v4.tar sha256 46856d8e…, s2_outputs_v4.tar.gz sha256 41a91670….
 - Seen so far: pool-level accuracy and truncation (2a data-quality summary). No audit, no policy replay, no cost
   leg has been computed on A. A is the Qwen test split of the lock and is audited ONCE, after the tag audit-lock-v3.
 - Consequence: the main Qwen result needs NO new GPU time. The ~5 h "Qwen pool" of the old plan was the

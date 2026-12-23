@@ -1,0 +1,5 @@
+2 10 grader miss 3
+R3 delta=.05 GO 0.38
+R3 delta=.01 GO 0.38
+R3 eps=.01 GO 0.4
+R3 eps=.005 INCONCLUSIVE None

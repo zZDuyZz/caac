@@ -1,7 +1,7 @@
 import sys,json,numpy as np
-sys.path.insert(0,'/home/claude/gh/caac/src')
+sys.path.insert(0,'/path/to/work/gh/caac/src')
 from caac.pool_v1.gap import betting_pass_rate, m_saving
-exec(open('gsm_bound.py').read().split("print(len(D)")[0].replace("d=sys.argv[1]","d='/home/claude/plat4/full/H1/phi_gsm8k'"))
+exec(open('gsm_bound.py').read().split("print(len(D)")[0].replace("d=sys.argv[1]","d='/path/to/work/plat4/full/H1/phi_gsm8k'"))
 eps=0.02
 x=eps-D
 for m in (3000,5400,10000,36000):

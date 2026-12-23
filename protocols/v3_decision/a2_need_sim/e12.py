@@ -1,5 +1,5 @@
 import ctypes as C,numpy as np,json,sys,math,random
-sys.path.insert(0,'/home/claude/gh/caac/src')
+sys.path.insert(0,'/path/to/work/gh/caac/src')
 from caac.pool_v1.audit import _betting_fixed_n_p
 L=C.CDLL('./bet.so');dp=np.ctypeslib.ndpointer(float)
 L.bet.argtypes=[dp,C.c_int,C.c_double,C.c_double,C.c_double];L.bet.restype=C.c_double

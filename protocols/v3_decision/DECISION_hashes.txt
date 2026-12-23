@@ -7,3 +7,5 @@ c34db2d0f809856e16662125af6891a07418a6da440066dddbd4bf6e42a1f08a  sim_v3sem_1000
 41f1c50cef371b842a3142f3eaaa97f5175b1707a79d376faa92a8fdea49d729  gap.py
 b822a302c53009762ec2685f404c713a90a850a9a4965eb16f0e442b7eb541cc  real_v3.py
 2026-11-26T08:59:02+07:00
+# 2026-12-23: DECISION_before_real.md edited for anonymous review (wording only, see deviations.md); the hashes above are those of earlier versions, the file now has:
+74cb18f96ecbb7e64076950eb7502a7e86f2799677dc4943031a49f42e19f082  DECISION_before_real.md

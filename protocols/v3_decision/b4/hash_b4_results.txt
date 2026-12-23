@@ -1,2 +1,4 @@
 c87a6d48a7c61bc815eba15a0c5cd3084e91afc58229b5d8970dee02dda6ca8a  b4_strata.py
 4c7360525364d0d14e32f7de81c89ed426559363c6d506ad79f3e479ea9bc508  b4_strata.json
+# 2026-12-23: machine paths inside b4_strata.json were shortened to scratch/... for anonymous review; values unchanged. The line above is the hash as written; the file now has:
+c86fbf6eb72aa4f606a2fcb6e2fb2ea0f54c6c74235f8be8462c4f7a3f49f71b  b4_strata.json

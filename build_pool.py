@@ -298,7 +298,7 @@ def main():
     if args.qids_file:
         keep = {l.strip() for l in open(args.qids_file) if l.strip()}
         problems = [pr for pr in problems if pr["id"] in keep]
-        print(f"qids-file: giữ {len(problems)}/{len(keep)} câu", flush=True)
+        print(f"qids-file: keep {len(problems)}/{len(keep)} questions", flush=True)
     tok = AutoTokenizer.from_pretrained(args.model)
 
     def build_prompt(q: str) -> str:

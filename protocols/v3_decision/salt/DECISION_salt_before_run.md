@@ -1,7 +1,7 @@
 # SALT: stability of the verdict under the question-id labelling — written BEFORE any run
 
 Date: 2026-12-02 (prepared 2026-12-01). Nothing below has been run when this file is hashed. Code: the repository at the commit
-of the user's choice with lock v3-13 (draft, hash 57cb9bb53e9d...). Nothing in `src/` or the lock is changed by this study:
+of the authors' choice with lock v3-13 (draft, hash 57cb9bb53e9d...). Nothing in `src/` or the lock is changed by this study:
 the salt is an ordinary config field, and `salt_stability.py` only calls `make_report`.
 
 ## Question
@@ -36,4 +36,4 @@ E5. The range of S* over salts, per configuration, is reported (median and maxim
 
 The numbers as they come: share of constant verdicts, types of flips, S* range, and the cost of shopping for labellings. If E2 or E3
 fail, the Limitations item and the odd-inputs appendix state it with the measured rate; if they hold, the item says the dependence
-is bounded and measured. No change to the audit is made on the basis of this study without the user's approval and a deviations entry.
+is bounded and measured. No change to the audit is made on the basis of this study without the authors' approval and a deviations entry.

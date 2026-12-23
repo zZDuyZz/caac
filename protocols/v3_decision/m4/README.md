@@ -16,5 +16,5 @@ Run (from anywhere; paths are examples):
     python protocols/v3_decision/m4/m4_run.py --pools D:/caac_m4/pools_m4 --map D:/caac_m4/map_rel38.jsonl --out D:/caac_m4/out --workers 18
     python protocols/v3_decision/m4/m4_analyze.py D:/caac_m4/out/m4_runs.jsonl D:/caac_m4/out/m4_summary.json
 
-Verification (Claude, after the run): re-run 30 random (configuration, n_sub, rep) jobs with `--verify` on
+Verification (after the run): re-run 30 random (configuration, n_sub, rep) jobs with `--verify` on
 another machine and require identical report hashes; compare `m4_files.sha256`.

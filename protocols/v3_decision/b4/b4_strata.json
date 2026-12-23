@@ -1,7 +1,7 @@
 {
  "inputs": {
-  "/tmp/claude-0/-home-claude/ea3093a1-4783-5016-9a13-3026a74f11f9/scratchpad/push_1120/v311_pkg/map_rel311.jsonl": "8b70985c47391735902b74070270894f8d69638d90293d176984a6f2d7ab94c4",
-  "/tmp/claude-0/-home-claude/ea3093a1-4783-5016-9a13-3026a74f11f9/scratchpad/m4in/v311/m4_runs.jsonl": "70c0760d92cb45fd0b19394f713885efd6f222ca7910d562866fc8c331772583",
+  "scratch/push_1120/v311_pkg/map_rel311.jsonl": "8b70985c47391735902b74070270894f8d69638d90293d176984a6f2d7ab94c4",
+  "scratch/m4in/v311/m4_runs.jsonl": "70c0760d92cb45fd0b19394f713885efd6f222ca7910d562866fc8c331772583",
   "family_table.json": "7d460ae8af1cb4c0f4b28536c10d59d2a2be9bb44eb266c4c52bd8096a6c9a67"
  },
  "lin|same|easy": {

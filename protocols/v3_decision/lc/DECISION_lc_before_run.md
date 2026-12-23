@@ -9,7 +9,7 @@ does a subsample verdict point the other way from the full-pool verdict?
 ## Data and scope (fixed now)
 - Same configurations, configuration code path and official map as M4 v3-11: the 2,807 relative configurations of
   the 11 pools with n_common >= 1000 (LLMRouterBench, Lurume), map_rel311 (sha256 8b70985c...), code at commit
-  1b55451 (user) = a701139 (container mirror), lock draft 301cd7f1...
+  1b55451 (authors) = a701139 (mirror), lock draft 301cd7f1...
 - Every report is made by the official `make_report` with the official configuration (functions of m4_run.py,
   imported unchanged); only the questions change.
 - Sizes n in {100, 1000, 2000}; a size larger than the configuration's question count is skipped (counted).

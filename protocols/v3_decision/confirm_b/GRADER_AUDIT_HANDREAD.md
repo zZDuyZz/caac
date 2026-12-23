@@ -2,7 +2,7 @@
 
 Basis: the three-judge audit of answer equivalence on 3,431 unique non-trivial (gold, extracted answer) pairs of the Qwen3.5 pools
 (Mistral-7B-Instruct-v0.3, Phi-3.5-mini-instruct, Granite-3.3-8b-instruct; majority vote), and the full-solution judge on 400 sampled
-generations (Qwen3.5-2B/9B; GSM8K, MATH-500). Hand reading by the author (Claude, reading gold and answer strings; the generation
+generations (Qwen3.5-2B/9B; GSM8K, MATH-500). Hand reading by the author with an LLM assistant (reading gold and answer strings; the generation
 text of the 400 samples was not available for reading). All counts are of unique pairs, not of generations: how often each pair occurs in
 the pools is not counted here.
 

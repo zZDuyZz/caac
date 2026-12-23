@@ -1,2 +1,7 @@
 d6b1eff64431f7e03ec653a9306511c63e5189ea2415ac814301c8295c0d31ee  DECISION_m4_before_run.md
 Fri Nov 27 03:11:33 UTC 2026
+# 2026-12-23: the name of the assistant on one line was replaced by a neutral word for anonymous review; nothing else changed.
+# The first line above is the hash as registered; the file now has:
+eade73c560d453fad2d6af46904b6f6e106176086a6d6a5cf0be830ce99ff9a6  DECISION_m4_before_run.md
+# 2026-12-23: DECISION_m4_before_run.md edited for anonymous review (wording only, see deviations.md); the hashes above are those of earlier versions, the file now has:
+353d9abb22f8ac666defadafa16ddd3420b17e2537275ea673c50d890003e1b3  DECISION_m4_before_run.md

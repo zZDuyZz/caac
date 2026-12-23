@@ -10,7 +10,7 @@ S_GRID is actually -0.50..0.98 (range(-25, 50) x 0.02). Simulation and real run 
 no real certified saving is above 0.68. The audit.py docstring is left as is (audit code unchanged).
 Note: sim_ua.py imports ../relative/sim_rel.py; this copy differs from the one that ran ONLY in that import path line (the run used cpu1126/rel).
 
-## v3-7: S* in every v3 report (approved by the user 26/11 20:10)
+## v3-7: S* in every v3 report (approved 26/11 20:10)
 - report.py: R1_verdict.certified_saving {value, policy, saving_hat_of_policy, n_risk_pass, note} and one markdown line;
   v2 reports unchanged. Lock v3 (draft): amendment v3-7 and reporting.certified_saving.
 - verify_v37.py -> verify_v37.txt: the official maps were rerun with the new code (relative and absolute on LRB +

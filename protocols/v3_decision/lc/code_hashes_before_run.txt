@@ -1,3 +1,5 @@
 ddb096190081d54c4d8d357739e13945dc50da13b9c32f3039d9968aa7ca0113  lc_run.py
 819c2ae6f76e52333648a694f7e0cb7cda4f05b6b1f3bda581bbae7afd602001  lc_analyze.py
 30e8160b276d1be159130778e3c32d3755e358d6ffc90434e9cf3ee8be7633c4  DECISION_lc_before_run.md
+# 2026-12-23: DECISION_lc_before_run.md edited for anonymous review (wording only, see deviations.md); the hashes above are those of earlier versions, the file now has:
+c2c0a77f2d09cd830a8f5f86b4647ed3b0151bc48185a4f0672d7bf9f6c51088  DECISION_lc_before_run.md

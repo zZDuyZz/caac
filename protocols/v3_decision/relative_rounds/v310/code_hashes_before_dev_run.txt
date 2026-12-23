@@ -5,3 +5,5 @@ fe9429603059b2c02ecc59f1f991033dbdd48140921d5105f1b49dd96ebf2cfc  v310_methods.p
 d4ca10c4a88030bfd6f1a0f0bbf159d345f3c2a35f15dd1992bb3510a61e50ad  v39_w2.py
 00030d3a28cf4199efc5a5a5b2351ec70799b36f61dfb9fce0452bcbc7df6ea2  v39_methods.py
 5fd0dae0498619e52a4a4895feea86fffbfef95812429c812ab71e736a730af4  v39_ref.py
+# 2026-12-23: DECISION_v310_before_run.md edited for anonymous review (wording only, see deviations.md); the hashes above are those of earlier versions, the file now has:
+7e74356acb01c187da4a0e385296c9773f45e59892ff87c057a13eefe6e8fde5  DECISION_v310_before_run.md

@@ -1,12 +1,12 @@
 id,verdict,final_answer_read,reference_looks_wrong,note
 B005,Right,12,False,
 B008,Right,10,False,
-B011,Wrong,186,False,"Đúng phải là 36: mỗi ngựa cần 4 móng, model tính 1 móng."
+B011,Wrong,186,False,"Correct is 36: each horse needs 4 shoes, the model counted 1."
 B024,Right,135,False,
-B033,Wrong,120,True,Reference có vẻ sai: đề ghi mua 'at 20% of the initial price' = $120. 480 chỉ đúng nếu là giảm 20%. Verdict vẫn so với reference.
+B033,Wrong,120,True,Reference looks wrong: the problem says 'at 20% of the initial price' = $120. 480 is right only for a 20% discount. Verdict still against the reference.
 B039,Right,558,False,
 B043,Right,8,False,
-B047,Wrong,56,False,"Cộng sai tổng: phải là 80, không phải 70."
+B047,Wrong,56,False,"Wrong sum: 80 not 70."
 B065,Right,35,False,
 B078,Right,5,False,
 B088,Right,105,False,
@@ -28,20 +28,20 @@ B190,Right,7,False,
 B197,Right,15,False,
 B229,Right,42,False,
 B231,Right,26,False,
-B232,Wrong,900,False,Đề mơ hồ: 'twice as much tuna' so với cá hồi (ra 1100) hay cá trout (ra 900).
+B232,Wrong,900,False,Ambiguous problem: 'twice as much tuna' as the salmon (gives 1100) or the trout (gives 900).
 B241,Right,3000,False,
 B249,Right,40,False,
 B267,Right,140,False,
 B270,Right,210,False,
 B275,Right,10,False,
 B307,Right,6,False,
-B311,Wrong,193,False,Bỏ qua số vé đỏ và vé vàng đã có khi quy đổi; đúng là 163.
+B311,Wrong,193,False,Ignores the red and yellow tickets already held when converting; correct is 163.
 B324,Right,1050,False,
 B327,Right,6,False,
 B329,Right,55,False,
 B330,Right,12,False,
 B349,Right,18,False,
-B356,Wrong,72,False,"'12 feet higher' nghĩa là nông hơn: 60 − 12, model lại cộng."
+B356,Wrong,72,False,"'12 feet higher' means shallower: 60 − 12; the model added."
 B359,Right,72,False,
 B361,Right,325,False,
 B368,Right,4,False,

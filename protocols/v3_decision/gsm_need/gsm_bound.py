@@ -1,12 +1,12 @@
 import sys,json,numpy as np
-sys.path.insert(0,'/home/claude/gh/caac/src')
+sys.path.insert(0,'/path/to/work/gh/caac/src')
 from caac.pool_v1.io import load_pool_v1
 from caac.pool_v1.replay import replay
 from caac.pool_v1.config import config_from_dict
 import glob
 d=sys.argv[1]
 rows,re_,meta,me_=load_pool_v1(d);assert not re_ and not me_
-cfgd=json.load(open('/home/claude/plat4/out_full/reports/phi_gsm8k__Phi-4-mini-instruct__Phi-4__tokens_params.json'))['config']
+cfgd=json.load(open('/path/to/work/plat4/out_full/reports/phi_gsm8k__Phi-4-mini-instruct__Phi-4__tokens_params.json'))['config']
 cfgd['cost']={'measure':'tokens','lambda':cfgd['cost']['lambda']}
 cfg=config_from_dict(cfgd)
 q=set(r.qid for r in rows if r.model==cfg.small)&set(r.qid for r in rows if r.model==cfg.big)

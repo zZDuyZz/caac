@@ -1,19 +1,19 @@
 import sys,json,ctypes as C,numpy as np
-sys.path.insert(0,'/home/claude/gh/caac/src')
+sys.path.insert(0,'/path/to/work/gh/caac/src')
 from caac.pool_v1.io import load_pool_v1
 from caac.pool_v1.replay import replay
 from caac.pool_v1.config import config_from_dict
 from caac.pool_v1 import crossmap as X, audit as A
 from caac.pool_v1.lock import load_lock
-L=C.CDLL('/home/claude/a2/bet.so');dp=np.ctypeslib.ndpointer(float)
+L=C.CDLL('/path/to/work/a2/bet.so');dp=np.ctypeslib.ndpointer(float)
 L.bet.argtypes=[dp,C.c_int,C.c_double,C.c_double,C.c_double];L.bet.restype=C.c_double
-G='/home/claude/gh/caac/protocols/'
+G='/path/to/work/gh/caac/protocols/'
 conf=[]
 for l in open('/tmp/m4x/map_rel38.jsonl'):
     r=json.loads(l)
     if r['pool']=='lurume_mmlu_pro' and r['verdict']=='GO':conf.append(('/tmp/m4x/pools_m4/lurume_mmlu_pro',G+'audit_lock_v3.json',r['small'],r['big'],r['measure']))
 for r in json.load(open(G+'v3_decision/rb/n4a_rows.json')):
-    if r['pool'] in('mmlu','hellaswag') and r['verdict']=='GO':conf.append(('/home/claude/n4/pools/rb_'+r['pool'],G+'v3_decision/rb/audit_lock_v3_n4rb.json',r['small'],r['big'],'usd'))
+    if r['pool'] in('mmlu','hellaswag') and r['verdict']=='GO':conf.append(('/path/to/work/n4/pools/rb_'+r['pool'],G+'v3_decision/rb/audit_lock_v3_n4rb.json',r['small'],r['big'],'usd'))
 print(len(conf),'configs');NS=[250,500,1000,2000,4000,8000];REPS=200;eps,s,de=.02,.20,.10
 rng=np.random.default_rng(20261222);cache={};out=[]
 def ok(D,d,lo,hi,lv):

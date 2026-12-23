@@ -1,0 +1,10 @@
+{
+ "passed_read": 350,
+ "passed_wrong": 0,
+ "ucb95_wrong_share_of_passed": 0.008522709100561965,
+ "failed_read": 54,
+ "failed_right": 2,
+ "bound_a": 0.21317077248830882,
+ "second_agree": 50,
+ "second_n": 50
+}

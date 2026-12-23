@@ -57,7 +57,7 @@
   "expr": "max(v['max_opposite'] for v in d['by_full_verdict'].values())",
   "fmt": "{}",
   "expect": "0.0",
-  "sha256": "221c1e184948d42b62a6a553e8541a41fb7374e0bc0bce2625038b4a53761dd1"
+  "sha256": "f4ce2c41ddcac690be7218e0219cf6421aec055ff832631e3040badd0335e2cf"
  },
  {
   "id": "b3_nogo",
@@ -67,7 +67,7 @@
   "expr": "(d['by_full_verdict']['NO-GO']['configs'],d['by_full_verdict']['NO-GO']['min_same'])",
   "fmt": "{}",
   "expect": "(6, 1.0)",
-  "sha256": "221c1e184948d42b62a6a553e8541a41fb7374e0bc0bce2625038b4a53761dd1"
+  "sha256": "f4ce2c41ddcac690be7218e0219cf6421aec055ff832631e3040badd0335e2cf"
  },
  {
   "id": "b3_inc",
@@ -77,7 +77,7 @@
   "expr": "100*max(p['GO'] for p in d['per_config'].values() if p['full']=='INCONCLUSIVE')",
   "fmt": "{:.0f}",
   "expect": "42",
-  "sha256": "221c1e184948d42b62a6a553e8541a41fb7374e0bc0bce2625038b4a53761dd1"
+  "sha256": "f4ce2c41ddcac690be7218e0219cf6421aec055ff832631e3040badd0335e2cf"
  },
  {
   "id": "r4_conf_inc",
@@ -407,7 +407,7 @@
   "expr": "'%.0f/%.1f'%(100*d['by_full_verdict']['GO']['min_same'],100*d['by_full_verdict']['GO']['mean_same'])",
   "fmt": "{}",
   "expect": "78/93.5",
-  "sha256": "221c1e184948d42b62a6a553e8541a41fb7374e0bc0bce2625038b4a53761dd1"
+  "sha256": "f4ce2c41ddcac690be7218e0219cf6421aec055ff832631e3040badd0335e2cf"
  },
  {
   "id": "m4_E1_ci_m",

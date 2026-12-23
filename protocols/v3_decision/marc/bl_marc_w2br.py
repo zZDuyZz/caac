@@ -2,10 +2,10 @@
 import sys, os, json, time
 from multiprocessing import Pool
 import numpy as np
-RR = "/home/claude/gh/caac/protocols/v3_decision/relative_rounds"
+RR = "/path/to/work/gh/caac/protocols/v3_decision/relative_rounds"
 for p in ("v311", "v39", "bl"):
     sys.path.insert(0, os.path.join(RR, p))
-sys.path.insert(0, "/home/claude/gh/caac/protocols/v3_decision/baselines")
+sys.path.insert(0, "/path/to/work/gh/caac/protocols/v3_decision/baselines")
 import v311_methods as C
 import v39_w2 as X
 import bl_w2 as W2

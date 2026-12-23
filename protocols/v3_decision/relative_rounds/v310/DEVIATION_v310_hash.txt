@@ -1,1 +1,4 @@
 fe863afd1273bad79678faa9f85fd3d730fdeeda33728d7e68bca6b39e00fa41  DEVIATION_v310_dev_selection.md
+# 2026-12-23: the name of the assistant on one line was replaced by a neutral word for anonymous review; nothing else changed.
+# The first line above is the hash as registered; the file now has:
+a6db252c67ba07b37b4e1e75c1f4dccd0cf79cddac8e0671d1ec74c71baadaf4  DEVIATION_v310_dev_selection.md

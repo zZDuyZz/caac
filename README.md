@@ -74,9 +74,16 @@ Paper section to folder (under `protocols/v3_decision/`):
 | Registered voting cascade on MMLU-Pro (tags `lock6-freeze`, `lock6-freeze-2`) | `lock6`, `lock6_analysis` |
 | RouterBench, trained router | `rb`, `rb_router` |
 | Qwen3.5-2B to 9B | `qwen` |
+| Live run of R1's policy on 3,973 new GSM8K questions (R4) | `live1` |
+| Live run in GPU time, small model asked once (R5) | `live2` |
+| Qwen3.6 MoE to dense on MMLU-Pro, GPU time (R6, registered) | `lock7_pilot`, `lock7`, `lock7_esc` |
+| Staged live run (live run 3) | `live3` |
+| Saving ceiling, tolerance of each GO, other values of delta and eps (Figure 9) | `ceiling` |
+| Blind re-grading of R1 (404 answers) | `blind_r1` |
+| Label reading, LLM judges, checks of 22 December | `reader_check_1222`, `label_checks_1222`, `llm_judge_1222`, `checks_1222` |
 
-Decision files are kept as written, including predictions that failed; `deviations.md` lists what changed after a registration. Some analysis scripts keep
-the paths of the machine they ran on; set them at the top of the file.
+Decision files are kept as written, including predictions that failed (three one-word edits for anonymous review are listed in `deviations.md`, with the old and new hashes); `deviations.md` lists what changed after a registration. Some analysis scripts read
+data from a working folder written as `/path/to/work` or `CAAC_WORK`; set it at the top of the file.
 
 ## Earlier study
 

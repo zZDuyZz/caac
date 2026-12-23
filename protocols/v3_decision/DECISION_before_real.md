@@ -1,6 +1,6 @@
 # Decision recorded BEFORE running the candidate on real data (26/11/2026, CPU day)
 
-Status: candidate only. Not a lock. Lock v2 stays in force until the user approves a v3.
+Status: candidate only. Not a lock. Lock v2 stays in force until the authors approve a v3.
 Revision 2: the simulation was corrected to the replay's semantics (on_unsure = escalate: every
 question is served and the big model's errors on escalated questions count in the risk). The first
 simulation (sim_u2_1000) treated escalated questions as unserved. No real-data result had been seen
@@ -34,7 +34,7 @@ Candidate = U1 + U2 ("bonf+U2"), with the two-leg evidence gap (power .8) as the
 certified frontier as a supplementary report.
 alpha, delta, s, salt, Pi, pairs, measures, cost test (betting), NO-GO rule: UNCHANGED.
 Run it ONCE on the real public pools (LRB + Lurume, primary + secondary), next to v2, and report every
-configuration whose verdict changes, in both directions. Then the user decides (v3 amendment or keep v2).
+configuration whose verdict changes, in both directions. Then the authors decide (v3 amendment or keep v2).
 
 ## Known limits stated before the run
 - The structural range needs: escalated cost = small part + the big-only cost of the same question. True by

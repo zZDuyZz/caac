@@ -1,7 +1,7 @@
 """Lock 4 label reading: list of generations whose final value equals the gold but was graded wrong (A),
 and answers that give the right parts without the requested total (B). Then questions where both models agree on one non-gold answer (C)."""
 import gzip,json,re,collections
-B='/home/claude/l4/lock4_out/gsm8k_train_%s.jsonl.gz'
+B='/path/to/work/l4/lock4_out/gsm8k_train_%s.jsonl.gz'
 def plain(s):
     s=str(s).replace('{,}',',')
     s=re.sub(r'\\text\s*\{([^}]*)\}',r' \1 ',s);s=re.sub(r'\\[ ,;:!]',' ',s).replace('\\','')

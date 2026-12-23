@@ -1,2 +1,6 @@
 34924abf71771e1e956cbebde65a8a539d90a8c6e85d0062f1bb8f9c4c44fe43  DECISION_gpu_extra_before_rent.md
 d7cef3d675b8a10c0e59ed9879a6092141502c790220639d382f6e26706c61b3  DECISION_gpu_extra_rev0_superseded.md
+# 2026-12-23: DECISION_gpu_extra_before_rent.md edited for anonymous review (wording only, see deviations.md); the hashes above are those of earlier versions, the file now has:
+7248399a85c019289a6d5e11e588edc81d8b5723223ef4c91a66a1e73524f919  DECISION_gpu_extra_before_rent.md
+# 2026-12-23: DECISION_gpu_extra_rev0_superseded.md edited for anonymous review (wording only, see deviations.md); the hashes above are those of earlier versions, the file now has:
+d7cea2c85f1206db0eb941f64613b6eb5051191ff2ee7d8ada2d57b575abe8ed  DECISION_gpu_extra_rev0_superseded.md

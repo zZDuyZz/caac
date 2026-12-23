@@ -1,4 +1,4 @@
-"""All data figures of the paper, one style. Usage: python support/figures/figs.py OUT_DIR (needs numpy, matplotlib and the font Liberation Serif). F1_pipeline.tex is compiled with pdflatex."""
+"""All data figures of the paper, one style. Usage: python support/figures/figs.py OUT_DIR (needs numpy, matplotlib and the font Liberation Serif). Figure 1 (support/figures/F1_pipeline.pdf) is a drawing, not a data figure; Figure 9 is drawn by protocols/v3_decision/ceiling/fig_frontier.py."""
 import json,sys,glob
 from math import sqrt
 import numpy as np, matplotlib; matplotlib.use('Agg')

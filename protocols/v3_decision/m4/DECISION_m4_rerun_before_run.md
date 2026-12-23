@@ -19,7 +19,7 @@ R = 10, seeds, follow-ups, E1–E4, readings and limits. Only the code and the m
 - C1 (new): the subsample verdicts and the GO/NO-GO follow-ups do not depend on R4, so E3 and E4 must equal the earlier
   run exactly (E3 clear violations 1 of 4,842; E3 point violations 43 of 4,842; E4 0 of 34,860; verdict transitions of
   GO and NO-GO unchanged). Any difference stops the analysis and is reported.
-- C2: after the run Claude re-runs 30 random jobs with `--verify` and requires identical report hashes.
+- C2: after the run a check re-runs 30 random jobs with `--verify` and requires identical report hashes.
 
 ## What is reported (whatever it shows)
 
@@ -31,7 +31,7 @@ R = 10, seeds, follow-ups, E1–E4, readings and limits. Only the code and the m
   (0.93 on confirmation); it may still stay below 0.8 near the boundary (Appendix on M4 failures: 12% within one standard error).
   We do not predict that it reaches 0.8.
 - Reading fixed now (same as before): >= 0.7 "usable as written"; 0.5–0.7 "optimistic, report with a correction";
-  < 0.5 "not usable as a planning number" (the report wording would change, as a deviation with the user's approval).
+  < 0.5 "not usable as a planning number" (the report wording would change, as a deviation with the authors' approval).
   The adoption of v3-13 stands on the confirmation run; this rerun is a check on real follow-up and cannot undo it,
   but its number is what the paper states.
 

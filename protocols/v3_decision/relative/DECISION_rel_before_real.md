@@ -1,6 +1,6 @@
 # Relative claim (R) and two-direction fixed-sequence (M1): design and criteria, written BEFORE any run
 Written 26/11/2026 ~17:20 (+07). Status: candidate. Lock v3 is a draft (not tagged); nothing here changes
-it until the user approves.
+it until the authors approve.
 
 ## What had been seen before this was written (disclosure)
 - v1, v2 and v3 verdicts of the ABSOLUTE claim on the public pools (LRB, Lurume).
@@ -73,7 +73,7 @@ Criteria:
  (a) VALIDITY: wrong-GO rate (claim false, verdict GO) and wrong-NO-GO rate (claim true, verdict NO-GO)
      <= delta = 0.10 in every cell, for every variant. If a cell is above 0.10 but within 2 Monte Carlo
      SE (0.019), rerun that cell with 5000 reps; the 5000-rep estimate decides.
- (b) M1 is ADOPTED (proposed to the user) only if (a) holds AND fs2 GO power >= bonf - 0.02 in every
+ (b) M1 is ADOPTED (proposed to the authors) only if (a) holds AND fs2 GO power >= bonf - 0.02 in every
      claim-true cell of S9 and S11 AND fs2 > bonf + 0.05 in at least 3 of the 5 n of S9. Otherwise it
      is reported as a negative result and not used.
  (c) The relative claim is PROPOSED for lock v3 if (a) holds for bonf in S1-S11. Power is reported,

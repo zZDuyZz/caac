@@ -1,5 +1,5 @@
 import gzip,json,collections
-B='/home/claude/l4/lock4_out/gsm8k_train_%s.jsonl.gz'
+B='/path/to/work/l4/lock4_out/gsm8k_train_%s.jsonl.gz'
 for m in('qs','qb'):
     W=collections.Counter();A=collections.Counter();n=0;fin=collections.Counter();nw=0;ex={}
     for l in gzip.open(B%m,'rt'):

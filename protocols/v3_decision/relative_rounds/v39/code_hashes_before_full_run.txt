@@ -3,3 +3,5 @@ d8ecdbc13f73f6dcaa50dd1dcca6691b07e8209dc2cec0a2062b495cb700589c  DECISION_v39_b
 5fd0dae0498619e52a4a4895feea86fffbfef95812429c812ab71e736a730af4  v39_ref.py
 31fde0f29ecd671a127242b04806f0383e14739f2d077a9e99e767275eee42df  v39_w1.py
 d4ca10c4a88030bfd6f1a0f0bbf159d345f3c2a35f15dd1992bb3510a61e50ad  v39_w2.py
+# 2026-12-23: DECISION_v39_before_run.md edited for anonymous review (wording only, see deviations.md); the hashes above are those of earlier versions, the file now has:
+8bd51054ae63924ddc8ece69011f1fed416f521527b67f3f97ac5329c61d6079  DECISION_v39_before_run.md

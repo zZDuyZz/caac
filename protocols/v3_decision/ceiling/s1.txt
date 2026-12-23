@@ -1,0 +1,5 @@
+R1 delta 0.1 ('GO', 0.32)
+R1 delta 0.05 ('GO', 0.32)
+R1 delta 0.01 ('GO', 0.32)
+R1 eps 0.0 [(0.1, 'INCONCLUSIVE'), (0.2, 'INCONCLUSIVE'), (0.3, 'INCONCLUSIVE'), (0.4, 'INCONCLUSIVE')]
+R1 eps 0.005 [(0.1, 'INCONCLUSIVE'), (0.2, 'INCONCLUSIVE'), (0.3, 'INCONCLUSIVE'), (0.4, 'INCONCLUSIVE')]

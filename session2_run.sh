@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 # =============================================================================
-# PHIÊN GPU 2 — chạy tất cả (gọi từ session2_all.sh; có thể chạy riêng sau setup).
-# - Smoke tự động (smoke_check.py) thay cho soát mắt: sai thì DỪNG trước khi tốn giờ.
-# - Mỗi chặng có file mốc /workspace/.s2_done_<tên>: chạy lại script sẽ BỎ QUA chặng đã xong
-#   (build_pool vốn đã resume theo câu). Xóa mốc để ép chạy lại: rm /workspace/.s2_done_*
-# - Cuối cùng: s2_summary.md (GỬI FILE NÀY cho mình), gom outputs/s2, tạo tar.
+# GPU SESSION 2: run everything (called by session2_all.sh; can run alone after setup).
+# - Automatic smoke test (smoke_check.py) instead of eyeballing: STOP on failure before spending hours.
+# - Each stage writes a marker /workspace/.s2_done_<name>: a rerun SKIPS finished stages
+#   (build_pool already resumes per question). Delete the markers to force a rerun: rm /workspace/.s2_done_*
+# - At the end: s2_summary.md (the short summary to read), collect outputs/s2, make the tarball.
 # =============================================================================
 set -uo pipefail
 export HF_HOME=/workspace/hf_cache HF_HUB_OFFLINE=1 HF_DATASETS_OFFLINE=1
@@ -13,23 +13,23 @@ export CUDA_VISIBLE_DEVICES=0 PYTHONPATH=src:.
 # OFF for every pool so all pools share one configuration. Recorded in each manifest (env_flags).
 export VLLM_USE_FLASHINFER_SAMPLER=${VLLM_USE_FLASHINFER_SAMPLER:-0}
 # shellcheck disable=SC1091
-set +u; source /workspace/venv/bin/activate; set -u     # dựng bởi session2_setup.sh (Python 3.12 + vLLM 0.32.0, V1); +u: script activate có thể đọc biến chưa đặt
+set +u; source /workspace/venv/bin/activate; set -u     # built by session2_setup.sh (Python 3.12 + vLLM 0.32.0, V1); +u: the activate script may read unset variables
 cd /workspace/caac
-# 2026-11-06: cặp chính mới (CAAC_MASTER §13.10). Tên file: qs = model nhỏ, qb = model lớn.
+# 2026-11-06: new main pair (CAAC_MASTER §13.10). File names: qs = small model, qb = large model.
 # 2026-11-20: the pair can be overridden for the second model family (CAAC_MASTER §12.7t), always
 # under its OWN TAG, e.g. TAG=v4g QS=google/gemma-4-E2B-it QB=google/gemma-4-12B-it PLAN=pair2.
 # The pair is locked per TAG (models.lock), like the caps.
 QS=${QS:-Qwen/Qwen3.5-2B}; QB=${QB:-Qwen/Qwen3.5-9B}
 # PLAN: "" = the Qwen run (2a test pools, then 2b A3 + hidden); "pair2" = second family, test-set pools only.
 PLAN=${PLAN:-}
-case "$PLAN" in ""|pair2) ;; *) echo "PLAN không hợp lệ: '$PLAN' (để trống hoặc pair2)"; exit 1;; esac
+case "$PLAN" in ""|pair2) ;; *) echo "invalid PLAN: '$PLAN' (leave empty or pair2)"; exit 1;; esac
 # Protocol tag + token caps. TAG=v2 = day-1 protocol (cap 1024 MATH / 512 GSM8K, max_model_len 2048),
 # kept for the appendix ("tight token budget"). A new TAG gets its own pools_<TAG>/, outputs/s2_<TAG>/
 # and marker files, so it never touches day-1 data. Caps for the new protocol come from the cap probe
 # (STOP_AFTER=capprobe -> cap_curve.py prints "RECOMMEND: MT_M=.. MT_G=.. MML=.."):
 #   TAG=v3 MT_M=<..> MT_G=<..> MML=<..> bash session2_all.sh
 TAG=${TAG:-v2}; MT_M=${MT_M:-1024}; MT_G=${MT_G:-512}
-case "${STOP_AFTER:-}" in ""|card|capprobe|test_pools|smoke) ;; *) echo "STOP_AFTER không hợp lệ: '$STOP_AFTER' (dùng card, capprobe, smoke hoặc test_pools)"; exit 1;; esac
+case "${STOP_AFTER:-}" in ""|card|capprobe|test_pools|smoke) ;; *) echo "invalid STOP_AFTER: '$STOP_AFTER' (use card, capprobe, smoke or test_pools)"; exit 1;; esac
 # Decoding per model (2026-11-16). Empty = the old protocol (temperature 0.7 only, no top-k, no
 # penalty), which reproduces v2/v3 exactly. A new TAG sets both to the vendor profile read from
 # the model card (STOP_AFTER=card prints it from the local cache), e.g.
@@ -37,7 +37,7 @@ case "${STOP_AFTER:-}" in ""|card|capprobe|test_pools|smoke) ;; *) echo "STOP_AF
 # The strings go into protocol.lock, every manifest and every record.
 DEC_QS=${DEC_QS:-}; DEC_QB=${DEC_QB:-}
 if { [ -n "$DEC_QS" ] && [ -z "$DEC_QB" ]; } || { [ -z "$DEC_QS" ] && [ -n "$DEC_QB" ]; }; then
-  echo "DEC_QS và DEC_QB phải cùng đặt hoặc cùng để trống (hai model một giao thức)"; exit 1
+  echo "DEC_QS and DEC_QB must both be set or both empty (two models, one protocol)"; exit 1
 fi
 dec() { if [ "$1" = "$QS" ]; then echo "$DEC_QS"; else echo "$DEC_QB"; fi; }
 # Every set the run generates, with its cap. preflight_prompts.py checks each prompt against
@@ -50,12 +50,12 @@ P=/workspace/pools_$TAG; H=/workspace/hidden; M=/workspace
 if [ "$TAG" = v2 ]; then OUT=outputs/s2; MK=".s2_done_"; BULK=$M/s2_bulk.tar; OUTTAR=$M/s2_outputs.tar.gz
 else OUT=outputs/s2_$TAG; MK=".s2_done_${TAG}_"; BULK=$M/s2_bulk_$TAG.tar; OUTTAR=$M/s2_outputs_$TAG.tar.gz; fi
 mkdir -p "$P" "$H" "$OUT"
-if [ "${STOP_AFTER:-}" = card ]; then   # in lời khuyên giải mã CHÍNH THỨC từ model card trong cache, rồi dừng
+if [ "${STOP_AFTER:-}" = card ]; then   # print the OFFICIAL decoding advice from the cached model card, then stop
   python print_model_card.py $QS $QB | tee "$OUT/model_card_sampling.txt"
-  echo; echo ">>> Gửi mình đoạn trên ($OUT/model_card_sampling.txt). Chưa tốn giờ GPU."; exit 0
+  echo; echo ">>> Read the lines above ($OUT/model_card_sampling.txt). No GPU time spent yet."; exit 0
 fi
 if [ "${STOP_AFTER:-}" != capprobe ] && [ -z "${MML:-}" ]; then
-  MML=$(python preflight_prompts.py --model $QS --model $QB $SETS) || { echo "preflight lỗi"; exit 1; }
+  MML=$(python preflight_prompts.py --model $QS --model $QB $SETS) || { echo "preflight failed"; exit 1; }
 fi
 MML=${MML:-2048}
 # One protocol per TAG: every pool of a tag shares the caps, the context length and the GPU
@@ -66,10 +66,10 @@ GPU_NAME=$(nvidia-smi --query-gpu=name --format=csv,noheader 2>/dev/null | head 
 LOCK="$OUT/protocol.lock"; NOW="MT_M=$MT_M MT_G=$MT_G MML=$MML GPU=$GPU_NAME DEC_QS=[$DEC_QS] DEC_QB=[$DEC_QB] MNS=${MAX_NUM_SEQS:-default}"
 if [ "${STOP_AFTER:-}" != capprobe ]; then
   if [ -f "$LOCK" ] && [ "$(cat "$LOCK")" != "$NOW" ]; then
-    echo "!!!!!! GIAO THỨC KHÁC với các pool đã có của TAG=$TAG:"
-    echo "   đã khóa : $(cat "$LOCK")"
-    echo "   lần này : $NOW"
-    echo "   Chạy lại với ĐÚNG MT_M/MT_G và cùng loại GPU như lần trước. Muốn đổi cap: dùng TAG mới."
+    echo "!!!!!! PROTOCOL DIFFERS from the existing pools of TAG=$TAG:"
+    echo "   locked   : $(cat "$LOCK")"
+    echo "   this run : $NOW"
+    echo "   Rerun with the SAME MT_M/MT_G and the same GPU type as before. To change the cap, use a new TAG."
     [ "${ALLOW_PROTOCOL_CHANGE:-0}" = 1 ] || exit 1
   fi
   [ -f "$LOCK" ] || echo "$NOW" > "$LOCK"
@@ -77,7 +77,7 @@ if [ "${STOP_AFTER:-}" != capprobe ]; then
   # protocol.lock of existing tags (v4) stays byte-identical; created on the first run that has it.
   MLOCK="$OUT/models.lock"; MNOW="QS=$QS QB=$QB PLAN=${PLAN:-qwen}"
   if [ -f "$MLOCK" ] && [ "$(cat "$MLOCK")" != "$MNOW" ]; then
-    echo "!!!!!! CẶP MODEL KHÁC với TAG=$TAG: đã khóa [$(cat "$MLOCK")], lần này [$MNOW]. Cặp mới cần TAG mới."; exit 1
+    echo "!!!!!! MODEL PAIR DIFFERS from TAG=$TAG: locked [$(cat "$MLOCK")], this run [$MNOW]. A new pair needs a new TAG."; exit 1
   fi
   [ -f "$MLOCK" ] || echo "$MNOW" > "$MLOCK"
 fi
@@ -86,17 +86,17 @@ else echo "PROTOCOL: TAG=$TAG  max_tokens MATH=$MT_M GSM8K=$MT_G  max_model_len=
 echo "DECODING: small [${DEC_QS:-temperature 0.7 only}]  big [${DEC_QB:-temperature 0.7 only}]"
 T0=$(date +%s)
 FREE_GB=$(df -BG --output=avail "$M" 2>/dev/null | tail -1 | tr -dc '0-9')
-echo "Dung lượng trống tại $M: ${FREE_GB:-?} GB$([ "${FREE_GB:-99}" -lt 10 ] && echo '   !!!!!! DƯỚI 10 GB — pool + tarball có thể không đủ chỗ')"
+echo "Free space at $M: ${FREE_GB:-?} GB$([ "${FREE_GB:-99}" -lt 10 ] && echo '   !!!!!! BELOW 10 GB: pool + tarball may not fit')"
 # MAX_NUM_SEQS (optional, 2026-11-20): vLLM's number of concurrent sequences; unset = vLLM default (256).
 # A pool-level protocol setting like the caps: it goes into protocol.lock, so every later session of this TAG
 # must use the same value, and into every manifest. Set it only for a NEW TAG/pool, never to resume an old one.
-BP="python build_pool.py --max-model-len $MML${MAX_NUM_SEQS:+ --max-num-seqs $MAX_NUM_SEQS}"   # cấu hình MẶC ĐỊNH (batch 150, max_num_seqs mặc định của vLLM), thinking TẮT
+BP="python build_pool.py --max-model-len $MML${MAX_NUM_SEQS:+ --max-num-seqs $MAX_NUM_SEQS}"   # DEFAULT configuration (batch 150, vLLM default max_num_seqs), thinking OFF
 
 # Elapsed time only. The old VND figure used a default rate ~3.7x below the real price (Day 2a:
 # script ~52.6k VND/h vs 194,830 VND/h on the rental page), so no cost is printed unless the
 # real hourly rate is given: RATE_VND_H=194830. Counts from this script's start, not from rental.
 tick() { local e=$(( $(date +%s) - T0 )); printf '[%02dh%02dm' $((e/3600)) $(((e%3600)/60))
-  [ -n "${RATE_VND_H:-}" ] && printf ' | ~%d VND từ lúc script chạy' $((e*RATE_VND_H/3600)); printf '] '; }
+  [ -n "${RATE_VND_H:-}" ] && printf ' | ~%d VND since the script started' $((e*RATE_VND_H/3600)); printf '] '; }
 # runpool <label> <build_pool args...>: one pool, timed, checked right after it is written
 # (truncation, thinking leaks, tokens/s -> $OUT/pool_times.tsv). The check never stops the run.
 runpool() {
@@ -107,14 +107,14 @@ runpool() {
   python pool_check.py "$out" --label "$label" --seconds $(( $(date +%s) - t1 )) --times "$OUT/pool_times.tsv"
   return 0
 }
-stage() {  # stage <tên> <hàm>
-  if [ -f "$M/$MK$1" ]; then echo "$(tick)#### $1: đã xong trước đó — bỏ qua"; return 0; fi
-  echo "$(tick)#### $1: BẮT ĐẦU"
+stage() {  # stage <name> <function>
+  if [ -f "$M/$MK$1" ]; then echo "$(tick)#### $1: already done, skipped"; return 0; fi
+  echo "$(tick)#### $1: START"
   if "$2"; then touch "$M/$MK$1"; echo "$(tick)#### $1: XONG"; else echo "$(tick)#### $1: LỖI"; return 1; fi
 }
-die() { echo; echo "!!!!!! DỪNG: $* !!!!!!  (máy VẪN ĐANG TÍNH TIỀN — gửi mình log rồi tắt máy nếu chưa sửa được)"; exit 1; }
+die() { echo; echo "!!!!!! STOP: $* !!!!!!  (the machine is STILL BILLING: save the log, and shut the machine down if it cannot be fixed)"; exit 1; }
 
-# ---------------------------------------------------------------- chặng
+# ---------------------------------------------------------------- stages
 s0_capprobe() {
   # The cap is a protocol hyperparameter, so it is chosen on TRAIN questions (no test item is
   # touched) drawn stratified with seed 1 -- the loaders' first N follow file order, which is
@@ -144,19 +144,19 @@ s0_smoke() {
   rm -f "$P"/smoke_*
   $BP $(dec $QS) --model $QS --dataset gsm8k   --n-questions 5 --n-samples 4 --max-tokens 2048 --out "$P/smoke_gsm8k.jsonl.gz" || return 1
   $BP $(dec $QS) --model $QS --dataset math500 --n-questions 5 --n-samples 4 --max-tokens 4096 --out "$P/smoke_math.jsonl.gz" || return 1
-  # model lớn cũng phải nạp + sinh được TRƯỚC khi tốn ~1 giờ cho pool model nhỏ
+  # the large model must also load and generate BEFORE ~1 hour is spent on the small-model pool
   $BP $(dec $QB) --model $QB --dataset gsm8k   --n-questions 3 --n-samples 2 --max-tokens 2048 --out "$P/smoke_gsm8k_qb.jsonl.gz" || return 1
   python smoke_check.py "$P/smoke_gsm8k.jsonl.gz"    --min-correct 3 || return 1
   python smoke_check.py "$P/smoke_math.jsonl.gz"     --min-correct 1 || return 1
   python smoke_check.py "$P/smoke_gsm8k_qb.jsonl.gz" --min-correct 2 || return 1
   # A4 reads hidden states through transformers, a different code path from vLLM. Try it on
   # 5 questions now so that a failure is known hours before s5_hidden. Never fatal.
-  if [ "$PLAN" = pair2 ]; then echo "HIDDEN SMOKE: bỏ qua (pair2 không trích hidden state)"
+  if [ "$PLAN" = pair2 ]; then echo "HIDDEN SMOKE: skipped (pair2 extracts no hidden state)"
   elif timeout 900 python extract_hidden.py --model $QS --dataset gsm8k --n-questions 5 \
        --out "$H/smoke_hidden.npz" > "$M/smoke_hidden_$TAG.log" 2>&1; then
     echo "HIDDEN SMOKE OK"
   else
-    echo "!!!!!! HIDDEN SMOKE FAIL — các pool KHÔNG bị ảnh hưởng và vẫn chạy tiếp. Gửi mình $M/smoke_hidden_$TAG.log:"
+    echo "!!!!!! HIDDEN SMOKE FAIL: the pools are NOT affected and continue. See $M/smoke_hidden_$TAG.log:"
     tail -8 "$M/smoke_hidden_$TAG.log"
   fi
   rm -f "$H"/smoke_hidden.npz*
@@ -179,9 +179,9 @@ s1_test_pools() {
   runpool gsm8k_qb   $(dec $QB) --model $QB --dataset gsm8k   --n-samples 8 --max-tokens $MT_G  --out "$P/gsm8k_qb.jsonl.gz"   || return 1
 }
 s2_compare() {
-  # Pool A2 là Qwen2.5 -> không còn đối chiếu tái lập với A2. Thay bằng KIỂM TÍNH XÁC ĐỊNH:
-  # sinh lại 30 câu GSM8K đầu (cùng model, cùng seed, batch khác) rồi so với pool chính.
-  # V1 không bất biến theo batch, nên có thể lệch nhẹ: CHỈ BÁO CÁO, không chặn.
+  # Pool A2 is Qwen2.5 -> no reproduction check against A2 any more. Replaced by a DETERMINISM CHECK:
+  # regenerate the first 30 GSM8K questions (same model, same seed, other batch) and compare with the main pool.
+  # V1 is not batch-invariant, so small differences are possible: REPORT ONLY, do not block.
   rm -f "$P"/det_gsm8k_qs*
   # (a) SAME batch composition as the main pool's first batch (150 questions, 16 samples,
   #     batch-size 150). Nothing about the generate() call differs, so this is the run-to-run
@@ -201,8 +201,8 @@ s3_cross() {
   # Arm (a) of s2_compare again -- same slice, seeds and batch composition -- on THIS machine,
   # when the test pools were generated on another one (session2_restore.sh leaves the flag).
   # It measures whether two machines of the same GPU type produce the same pool. Report only.
-  [ "${SKIP_CROSS:-0}" = 1 ] && { echo "so chéo máy: bỏ qua (SKIP_CROSS=1)"; return 0; }   # ~7.4 min of GPU (Day 2a det_same: 443 s)
-  [ -f "$M/.s2_restored_$TAG" ] && [ -f "$P/gsm8k_qs.jsonl.gz" ] || { echo "pool test sinh tại máy này — không cần so chéo máy"; return 0; }
+  [ "${SKIP_CROSS:-0}" = 1 ] && { echo "cross-machine check: skipped (SKIP_CROSS=1)"; return 0; }   # ~7.4 min of GPU (Day 2a det_same: 443 s)
+  [ -f "$M/.s2_restored_$TAG" ] && [ -f "$P/gsm8k_qs.jsonl.gz" ] || { echo "test pool generated on this machine: no cross-machine check needed"; return 0; }
   rm -f "$P"/det_cross_gsm8k_qs*
   $BP $(dec $QS) --model $QS --dataset gsm8k --n-questions 150 --n-samples 16 --batch-size 150 \
       --max-tokens $MT_G --out "$P/det_cross_gsm8k_qs.jsonl.gz" || return 0
@@ -231,7 +231,7 @@ Q_GSM_TRAIN=${Q_GSM_TRAIN:-qids/a3_gsm8k_train.txt}
 # the calib pool when no train pool exists). Each pool resumes by batches, so a rerun continues where it stopped.
 s4_a3() {
   local f
-  for f in "$Q_MATH_CAL" "$Q_MATH_TRAIN" "$Q_GSM_TRAIN"; do [ -s "$f" ] || { echo "thiếu qids $f"; return 1; }; done
+  for f in "$Q_MATH_CAL" "$Q_MATH_TRAIN" "$Q_GSM_TRAIN"; do [ -s "$f" ] || { echo "missing qids $f"; return 1; }; done
   runpool a3_math_test_ex500_qs $(dec $QS) --model $QS --dataset math_test_ex500 --split test --qids-file "$Q_MATH_CAL" --n-samples $NS_A3 --max-tokens $MT_M --out "$P/a3_math_test_ex500_qs.jsonl.gz" || return 1
   runpool a3_math_test_ex500_qb $(dec $QB) --model $QB --dataset math_test_ex500 --split test --qids-file "$Q_MATH_CAL" --n-samples $NB_A3 --max-tokens $MT_M --out "$P/a3_math_test_ex500_qb.jsonl.gz" || return 1
   runpool a3_gsm8k_train_qs $(dec $QS) --model $QS --dataset gsm8k --split train --qids-file "$Q_GSM_TRAIN" --n-samples $NS_A3 --max-tokens $MT_G --out "$P/a3_gsm8k_train_qs.jsonl.gz" || return 1
@@ -270,7 +270,7 @@ s6_collect() {
     echo "tag=$TAG max_tokens_math=$MT_M max_tokens_gsm8k=$MT_G max_model_len=$MML"
     echo "VLLM_USE_FLASHINFER_SAMPLER=$VLLM_USE_FLASHINFER_SAMPLER"; nvidia-smi --query-gpu=name,driver_version --format=csv,noheader; } >> "$OUT/protocol.txt"
   cp "$H"/*.manifest.json "$OUT"/ 2>/dev/null
-  for f in "$P"/*.jsonl.gz; do   # bảng bất đồng grader (ghi vào log, không giữ file)
+  for f in "$P"/*.jsonl.gz; do   # grader disagreement table (written to the log, no file kept)
     case "$f" in *.text.*|*.tok.*|*.regraded.*|*/det_*) continue;; esac
     python regrade_pool.py "$f" --show 15 --out /tmp/rg.jsonl.gz
   done > "$OUT/grader_disagreement.log" 2>&1
@@ -278,44 +278,44 @@ s6_collect() {
   python s2_summary.py --pools "$P" --out "$OUT/s2_summary.md" > /dev/null
   echo "Hidden-state files: $(ls "$H"/*.npz 2>/dev/null | wc -l) (5 after a full run; 0 after part 2a)" >> "$OUT/s2_summary.md"
   if [ "$PLAN" = pair2 ]; then tar -cf "$BULK" -C "$M" "pools_$TAG"   # pair2 has no hidden states (the dir holds the Qwen tag's)
-  else tar -cf "$BULK" -C "$M" "pools_$TAG" hidden; fi                # sidecar + hidden: KHÔNG vào git
+  else tar -cf "$BULK" -C "$M" "pools_$TAG" hidden; fi                # sidecar + hidden: NOT in git
 }
 
-# ---------------------------------------------------------------- chạy
-if [ "${STOP_AFTER:-}" = "capprobe" ]; then   # chỉ đo độ cắt rồi dừng (không chạy pool nào)
-  stage capprobe s0_capprobe || die "cap probe lỗi"
-  echo; echo "$(tick)>>> CAP PROBE XONG. Gửi mình toàn bộ phần 'cap_curve' ở trên (hoặc $OUT/cap_curve.txt)."
+# ---------------------------------------------------------------- run
+if [ "${STOP_AFTER:-}" = "capprobe" ]; then   # only measure truncation, then stop (no pool is run)
+  stage capprobe s0_capprobe || die "cap probe failed"
+  echo; echo "$(tick)>>> CAP PROBE DONE. See the 'cap_curve' part above (or $OUT/cap_curve.txt)."
   exit 0
 fi
-python preflight_prompts.py --model $QS --model $QB $SETS --max-model-len $MML || die "prompt không vừa max_model_len=$MML"
-stage s0_smoke s0_smoke      || die "smoke test lỗi (xem 'SMOKE FAIL' ở trên). Chưa tốn giờ GPU đáng kể."
+python preflight_prompts.py --model $QS --model $QB $SETS --max-model-len $MML || die "prompt does not fit max_model_len=$MML"
+stage s0_smoke s0_smoke      || die "smoke test failed (see 'SMOKE FAIL' above). Little GPU time spent."
 stage s0_params s0_params
 if [ "${STOP_AFTER:-}" = smoke ]; then   # 2026-11-20: check a new pair loads and generates, then stop
   rm -f "$M/${MK}s0_smoke"               # smoke is rerun anyway on every machine; keep params
-  echo "$(tick)>>> SMOKE XONG cho QS=$QS QB=$QB (đã dừng theo STOP_AFTER=smoke). Xem các dòng 'BOS at prompt start', 'wrote', 'SMOKE' ở trên."
+  echo "$(tick)>>> SMOKE DONE for QS=$QS QB=$QB (stopped by STOP_AFTER=smoke). See the lines 'BOS at prompt start', 'wrote', 'SMOKE' above."
   exit 0
 fi
 if [ "$PLAN" = pair2 ]; then
-  stage s7_pair2 s7_pair2    || die "pool pair2 lỗi"
-  stage s6_collect s6_collect || die "gom kết quả lỗi"
+  stage s7_pair2 s7_pair2    || die "pool pair2 failed"
+  stage s6_collect s6_collect || die "collecting results failed"
 else
-stage s1_test_pools s1_test_pools || die "sinh pool test lỗi"
+stage s1_test_pools s1_test_pools || die "test pool generation failed"
 stage s2_compare s2_compare
 # STOP_AFTER=test_pools -> stop after the test pools + determinism check and collect for download (2a);
 # the next machine restores them with session2_restore.sh and re-runs this command without STOP_AFTER (2b).
 if [ "${STOP_AFTER:-}" = "test_pools" ]; then
-  stage s6_part1 s6_collect  || die "gom kết quả lỗi"
-  echo "$(tick)>>> PHẦN 2a XONG (đã dừng sau pool test theo STOP_AFTER). Chưa chạy A3/A4."
+  stage s6_part1 s6_collect  || die "collecting results failed"
+  echo "$(tick)>>> PART 2a DONE (stopped after the test pools by STOP_AFTER). A3/A4 not run yet."
 else
   stage s3_cross s3_cross
-  stage s4_a3 s4_a3            || die "A3 lỗi"
+  stage s4_a3 s4_a3            || die "A3 failed"
   # Hidden states feed one optional ablation; the pools are the deliverable. A failure here
   # must not stop the run before the pools are collected and packed.
   HID_BEFORE=0; [ -f "$M/${MK}s5_hidden" ] && HID_BEFORE=1
-  stage s5_hidden s5_hidden    || echo "$(tick)!!!!!! A4 hidden state LỖI — BỎ QUA, các pool không bị ảnh hưởng. Gửi mình đoạn log ở trên. Tiếp tục gom kết quả."
+  stage s5_hidden s5_hidden    || echo "$(tick)!!!!!! A4 hidden state FAILED: SKIPPED, the pools are not affected. See the log above. Collecting results."
   # hidden states that arrive on a later attempt must still reach the tarball
   [ "$HID_BEFORE" = 0 ] && [ -f "$M/${MK}s5_hidden" ] && rm -f "$M/${MK}s6_collect"
-  stage s6_collect s6_collect  || die "gom kết quả lỗi"
+  stage s6_collect s6_collect  || die "collecting results failed"
 fi
 fi
 cp "$M"/s2*.log "$OUT"/ 2>/dev/null || true
@@ -326,13 +326,13 @@ tar -czf "$OUTTAR" -C . "$OUT" qids
 echo; cat "$OUT/s2_summary.md"
 echo
 echo "============================================================================"
-echo " $(tick)PHIÊN 2 HOÀN TẤT.  Tải về máy bạn (từ PowerShell trên máy bạn):"
-echo "   scp -P <PORT> root@<IP>:$BULK .          # sidecar + hidden (bắt buộc)"
+echo " $(tick)SESSION 2 COMPLETE.  Download to your machine (from PowerShell on your machine):"
+echo "   scp -P <PORT> root@<IP>:$BULK .          # sidecar + hidden (required)"
 echo "   scp -P <PORT> root@<IP>:$OUTTAR .    # pool + summary"
 [ -f "$M/probe_$TAG.tar.gz" ] && echo "   scp -P <PORT> root@<IP>:$M/probe_$TAG.tar.gz .   # cap probe"
-echo " Gửi mình: $OUT/s2_summary.md  (trong tar) hoặc dán đoạn trên."
+echo " Summary: $OUT/s2_summary.md  (in the tarball) or the lines above."
 if [ "${STOP_AFTER:-}" = "test_pools" ]; then
-  echo " >>> TẢI 2 FILE TRÊN VỀ, rồi xóa máy. Phần sau (A3 + hidden) chạy ở máy mới: scp 2 file lên /workspace, bash session2_restore.sh $TAG, chạy lại ĐÚNG lệnh này nhưng bỏ STOP_AFTER. <<<"
+  echo " >>> DOWNLOAD THE 2 FILES ABOVE, then delete the machine. The rest (A3 + hidden) runs on a new machine: scp the 2 files to /workspace, bash session2_restore.sh $TAG, rerun THIS command without STOP_AFTER. <<<"
 else
   echo " >>> SAU KHI TẢI XONG: DỪNG VÀ XÓA MÁY. <<<"
 fi

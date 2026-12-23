@@ -1,1 +1,3 @@
-71f82fbe4126209ca58d8d4cf8df3a8c1ed019c14b8003b460aea96f39b09ffa  /tmp/claude-0/-home-claude/ea3093a1-4783-5016-9a13-3026a74f11f9/scratchpad/cpu1126/ua/DECISION_ua_before_run.md
+71f82fbe4126209ca58d8d4cf8df3a8c1ed019c14b8003b460aea96f39b09ffa  scratch/cpu1126/ua/DECISION_ua_before_run.md
+# 2026-12-23: DECISION_ua_before_run.md edited for anonymous review (wording only, see deviations.md); the hashes above are those of earlier versions, the file now has:
+cd0dee9399ad7cdb9355ab85001b91023d9112badf924652dfe245eefdd50d9a  DECISION_ua_before_run.md

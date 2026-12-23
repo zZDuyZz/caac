@@ -1,2 +1,4 @@
 fa4c42281ebdb12db21179e2530b017946e2f76ece2185d58a5680e1a9b73720  DECISION_bl_before_run.md
 Fri Nov 27 04:14:54 UTC 2026
+# 2026-12-23: DECISION_bl_before_run.md edited for anonymous review (wording only, see deviations.md); the hashes above are those of earlier versions, the file now has:
+79a877809742bf742db10c38d3b697c0e36103342fea639da9096c921e845dde  DECISION_bl_before_run.md

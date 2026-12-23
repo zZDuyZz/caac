@@ -47,7 +47,7 @@ duplicates add; reported, not judged).
 ## Reporting
 
 Everything is reported, passes and failures, with counts. A failure in Part A or C or a crash in B is a finding about the tool and is shown
-to the user before anything is changed. No change of `src/` or the lock without the user's approval and a deviations entry.
+to the authors before anything is changed. No change of `src/` or the lock without the authors' approval and a deviations entry.
 Limits: synthetic pools are ours; Part B shows no crash and the right direction at clear cases, not calibration (calibration is in the
 simulation of Section 6).
 

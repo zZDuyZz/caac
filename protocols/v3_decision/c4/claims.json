@@ -107,7 +107,7 @@
   "expr": "d['lin|all|easy']['configs']",
   "fmt": "{}",
   "expect": "206",
-  "sha256": "4c7360525364d0d14e32f7de81c89ed426559363c6d506ad79f3e479ea9bc508"
+  "sha256": "c86fbf6eb72aa4f606a2fcb6e2fb2ea0f54c6c74235f8be8462c4f7a3f49f71b"
  },
  {
   "id": "b4_easy_go",
@@ -117,7 +117,7 @@
   "expr": "d['lin|all|easy']['GO']",
   "fmt": "{}",
   "expect": "0",
-  "sha256": "4c7360525364d0d14e32f7de81c89ed426559363c6d506ad79f3e479ea9bc508"
+  "sha256": "c86fbf6eb72aa4f606a2fcb6e2fb2ea0f54c6c74235f8be8462c4f7a3f49f71b"
  },
  {
   "id": "b4_hard_go",
@@ -127,7 +127,7 @@
   "expr": "100*d['lin|all|hard']['GO']/d['lin|all|hard']['configs']",
   "fmt": "{:.0f}",
   "expect": "15",
-  "sha256": "4c7360525364d0d14e32f7de81c89ed426559363c6d506ad79f3e479ea9bc508"
+  "sha256": "c86fbf6eb72aa4f606a2fcb6e2fb2ea0f54c6c74235f8be8462c4f7a3f49f71b"
  },
  {
   "id": "b4_lin_same",
@@ -137,7 +137,7 @@
   "expr": "100*d['lin|same|all']['GO']/d['lin|same|all']['configs']",
   "fmt": "{:.0f}",
   "expect": "17",
-  "sha256": "4c7360525364d0d14e32f7de81c89ed426559363c6d506ad79f3e479ea9bc508"
+  "sha256": "c86fbf6eb72aa4f606a2fcb6e2fb2ea0f54c6c74235f8be8462c4f7a3f49f71b"
  },
  {
   "id": "b4_lin_diff",
@@ -147,7 +147,7 @@
   "expr": "100*d['lin|different|all']['GO']/d['lin|different|all']['configs']",
   "fmt": "{:.0f}",
   "expect": "10",
-  "sha256": "4c7360525364d0d14e32f7de81c89ed426559363c6d506ad79f3e479ea9bc508"
+  "sha256": "c86fbf6eb72aa4f606a2fcb6e2fb2ea0f54c6c74235f8be8462c4f7a3f49f71b"
  },
  {
   "id": "b4_ven_same",
@@ -157,7 +157,7 @@
   "expr": "100*d['ven|same|all']['GO']/d['ven|same|all']['configs']",
   "fmt": "{:.0f}",
   "expect": "8",
-  "sha256": "4c7360525364d0d14e32f7de81c89ed426559363c6d506ad79f3e479ea9bc508"
+  "sha256": "c86fbf6eb72aa4f606a2fcb6e2fb2ea0f54c6c74235f8be8462c4f7a3f49f71b"
  },
  {
   "id": "b4_ven_diff",
@@ -167,7 +167,7 @@
   "expr": "100*d['ven|different|all']['GO']/d['ven|different|all']['configs']",
   "fmt": "{:.0f}",
   "expect": "12",
-  "sha256": "4c7360525364d0d14e32f7de81c89ed426559363c6d506ad79f3e479ea9bc508"
+  "sha256": "c86fbf6eb72aa4f606a2fcb6e2fb2ea0f54c6c74235f8be8462c4f7a3f49f71b"
  },
  {
   "id": "b4_no_reversal",
@@ -177,7 +177,7 @@
   "expr": "d['lin|all|all']['m4_sub_go_full_nogo']+d['lin|all|all']['m4_sub_nogo_full_go']",
   "fmt": "{}",
   "expect": "0",
-  "sha256": "4c7360525364d0d14e32f7de81c89ed426559363c6d506ad79f3e479ea9bc508"
+  "sha256": "c86fbf6eb72aa4f606a2fcb6e2fb2ea0f54c6c74235f8be8462c4f7a3f49f71b"
  },
  {
   "id": "b4_total",
@@ -187,7 +187,7 @@
   "expr": "d['lin|all|all']['configs']",
   "fmt": "{}",
   "expect": "6031",
-  "sha256": "4c7360525364d0d14e32f7de81c89ed426559363c6d506ad79f3e479ea9bc508"
+  "sha256": "c86fbf6eb72aa4f606a2fcb6e2fb2ea0f54c6c74235f8be8462c4f7a3f49f71b"
  },
  {
   "id": "g6_lim",
@@ -337,7 +337,7 @@
   "expr": "'%.0f/%.1f'%(100*d['by_full_verdict']['GO']['min_same'],100*d['by_full_verdict']['GO']['mean_same'])",
   "fmt": "{}",
   "expect": "78/93.5",
-  "sha256": "221c1e184948d42b62a6a553e8541a41fb7374e0bc0bce2625038b4a53761dd1"
+  "sha256": "f4ce2c41ddcac690be7218e0219cf6421aec055ff832631e3040badd0335e2cf"
  },
  {
   "id": "b3_opp",
@@ -347,7 +347,7 @@
   "expr": "max(v['max_opposite'] for v in d['by_full_verdict'].values())",
   "fmt": "{}",
   "expect": "0.0",
-  "sha256": "221c1e184948d42b62a6a553e8541a41fb7374e0bc0bce2625038b4a53761dd1"
+  "sha256": "f4ce2c41ddcac690be7218e0219cf6421aec055ff832631e3040badd0335e2cf"
  },
  {
   "id": "b3_nogo",
@@ -357,7 +357,7 @@
   "expr": "(d['by_full_verdict']['NO-GO']['configs'],d['by_full_verdict']['NO-GO']['min_same'])",
   "fmt": "{}",
   "expect": "(6, 1.0)",
-  "sha256": "221c1e184948d42b62a6a553e8541a41fb7374e0bc0bce2625038b4a53761dd1"
+  "sha256": "f4ce2c41ddcac690be7218e0219cf6421aec055ff832631e3040badd0335e2cf"
  },
  {
   "id": "b3_inc",
@@ -367,7 +367,7 @@
   "expr": "100*max(p['GO'] for p in d['per_config'].values() if p['full']=='INCONCLUSIVE')",
   "fmt": "{:.0f}",
   "expect": "42",
-  "sha256": "221c1e184948d42b62a6a553e8541a41fb7374e0bc0bce2625038b4a53761dd1"
+  "sha256": "f4ce2c41ddcac690be7218e0219cf6421aec055ff832631e3040badd0335e2cf"
  },
  {
   "id": "r4_conf_js10",

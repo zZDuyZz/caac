@@ -1,6 +1,6 @@
 # Amendment v3-10 (candidate round 2): choose the relative-claim tests on a DEVELOPMENT set, confirm on fresh data — written BEFORE any run
 
-Date: 2026-11-27. Follows v3-9 (DECISION_v39_before_run.md rev.1, d8ecdbc1...; its results are in MASTER 12.82). The user asked (13:49)
+Date: 2026-11-27. Follows v3-9 (DECISION_v39_before_run.md rev.1, d8ecdbc1...; its results are in MASTER 12.82). The authors asked (13:49)
 for the best way for the paper: iterating on the method is allowed; what is fixed here is how the choice is made and reported.
 Nothing below has been run when this file is hashed.
 

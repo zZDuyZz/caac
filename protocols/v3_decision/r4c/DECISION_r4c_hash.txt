@@ -1,1 +1,3 @@
 23ceb6a92365546914872e018902f2232854fda5cbe92c1102de2b9259ef135a  DECISION_r4c_before_run.md
+# 2026-12-23: DECISION_r4c_before_run.md edited for anonymous review (wording only, see deviations.md); the hashes above are those of earlier versions, the file now has:
+e4b095eff8c1e6d612fddde51ac0d832d53bded79cebd4e4adee2dd70b3998a5  DECISION_r4c_before_run.md

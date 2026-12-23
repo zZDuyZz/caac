@@ -1,4 +1,4 @@
-"""One-file summary of Session 2 -- send THIS to the assistant instead of the log.
+"""One-file summary of Session 2 -- read THIS instead of the full log.
 
   python s2_summary.py --pools /workspace/pools_v2 --out outputs/s2/s2_summary.md
 

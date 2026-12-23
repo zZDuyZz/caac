@@ -10,3 +10,5 @@ e2cc7442a335d664a179fd8ca1cbfa0ce0b0d09d57e9b5f3be442ef3549ea212  protocols/v3_d
 e83642c17ab196aacf15f6b2fb45118ea227849a0570b7b00540c3bded822367  build_pool.py
 642018e12bc5c858181a07e3973143edb2f04438eaa1fd75240ddc8f0cba8366  src/caac/pool_v1/audit.py
 8e2c86b2c874355f099e69ac0c99a41b9106e87160ddb62506f53efc1e20b2f3  src/caac/pool_v1/ceiling.py
+# 2026-12-23: build_pool.py edited for anonymous review (wording only, see deviations.md); the hashes above are those of earlier versions, the file now has:
+b4b9adc13e885f1fe16565abd7bef9833887a8bea80caded7a8ed5fb80f8c85b  build_pool.py

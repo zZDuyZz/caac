@@ -1,6 +1,6 @@
 # Amendment v3-13 candidates: a calibrated evidence gap (R4) — written BEFORE any run
 
-Date: 2026-11-30. User decision (30/11): fix R4 rather than only reword it. Known before: G6 (bootstrap worlds from
+Date: 2026-11-30. Decision (30/11): fix R4 rather than only reword it. Known before: G6 (bootstrap worlds from
 the first 300 configurations in the order sha256("g6|" + config_id)): extending a reachable INCONCLUSIVE pilot to
 the stated size gave GO in 116/204 = 0.57, target 0.8; 0.92 when the true margin at that size is >= 3 SE, 0.39 at
 [1, 3), 0.06 at (-1, 1). Wrong GO 0/272. The verdict tests are not touched: R4 is a planning output.

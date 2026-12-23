@@ -1,5 +1,5 @@
 import sys,json,hashlib,numpy as np,pandas as pd
-sys.path.insert(0,'/home/claude/gh/caac/src')
+sys.path.insert(0,'/path/to/work/gh/caac/src')
 from caac.pool_v1.audit import audit3,AuditInput,PolicyData
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression

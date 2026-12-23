@@ -42,7 +42,7 @@ Let S be the subsample, F the configuration's questions, H = F \ S (held out, ne
   (sha16 equal). Any mismatch stops the analysis.
 - C0b: run header records git commit, sha256 of `src/caac/pool_v1/*.py`, lock hash, sha256 of each pool's
   `meta.json` and `rows.jsonl.gz`.
-- After the user's run: Claude re-runs 30 random (configuration, n_sub, rep) jobs in the container and requires
+- After the authors' run: a check re-runs 30 random (configuration, n_sub, rep) jobs in the container and requires
   identical sub and follow-up report hashes; file hashes and job counts must match the plan.
 
 ## What is reported (whatever it shows), relative claim, by n_sub and overall
@@ -52,7 +52,7 @@ Let S be the subsample, F the configuration's questions, H = F \ S (held out, ne
   Prediction written now: the estimate is a plug-in power at the observed effect, selected for looking
   promising, so it is expected to be OPTIMISTIC (realised fraction below 0.8).
   Reading fixed now: >= 0.7 "usable as written"; 0.5-0.7 "optimistic, report with a correction";
-  < 0.5 "not usable as a planning number" -> the report wording must change (deviation, user approval).
+  < 0.5 "not usable as a planning number" -> the report wording must change (deviation, authors' approval).
 - E2 unreachable: fraction whose full-pool verdict is GO (a missed GO). Reading: <= 0.10 "the stop advice is sound".
 - E3 GO on held-out data: point-violation rate and clear-violation rate among subsample GO runs.
   Reading: clear-violation rate <= delta = 0.10 is consistent with the guarantee; point violations are reported

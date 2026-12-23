@@ -6,6 +6,8 @@ __pycache__/
 build/
 dist/
 *.json.gz
+!protocols/v3_decision/lock7/results/*.json.gz
+!protocols/v3_decision/lock7_esc/results/*.json.gz
 outputs/
 .venv/
 # preliminary figures/results; add the final ones with git add -f

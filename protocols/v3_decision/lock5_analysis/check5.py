@@ -1,8 +1,8 @@
 """After the opening: does the last-number rule fail right answers? Reads the text of every response graded wrong. Exploratory; the verdict of the lock is not changed."""
 import pandas as pd,json,re,collections,random,sys
-sys.path.insert(0,'/home/claude/lock5');from parse5 import *
+sys.path.insert(0,'/path/to/work/lock5');from parse5 import *
 ws=lambda s:re.sub(r'\s+',' ',s).strip()
-d=pd.read_pickle('/home/claude/rb/routerbench/routerbench_0shot.pkl');g=d[d.eval_name=='grade-school-math']
+d=pd.read_pickle('/path/to/work/rb/routerbench/routerbench_0shot.pkl');g=d[d.eval_name=='grade-school-math']
 Q={ws(json.loads(l)['question']):float(json.loads(l)['answer'].split('####')[-1].replace(',','').replace('$','')) for l in open('train.jsonl')}
 def nums(s):
     o=[]

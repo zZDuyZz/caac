@@ -23,8 +23,8 @@
   }
  },
  "inputs": {
-  "/tmp/claude-0/-home-claude/ea3093a1-4783-5016-9a13-3026a74f11f9/scratchpad/s3out/g1_real_b12.json": "7f89947c48c084381906303b4f8d2c37853bcb1442e50f256a79baff1a78400b",
-  "/tmp/claude-0/-home-claude/ea3093a1-4783-5016-9a13-3026a74f11f9/scratchpad/s3out/g1_real_b3.jsonl": "bb4a2e724d342ffa1ba7b288eae0513760223e541ccbfd863c50fa3c34ff7938"
+  "scratch/s3out/g1_real_b12.json": "7f89947c48c084381906303b4f8d2c37853bcb1442e50f256a79baff1a78400b",
+  "scratch/s3out/g1_real_b3.jsonl": "bb4a2e724d342ffa1ba7b288eae0513760223e541ccbfd863c50fa3c34ff7938"
  },
  "per_config": {
   "lurume_mmlu_pro|deepseek-v4-flash|deepseek-v4-pro|tokens_lambda1": {
