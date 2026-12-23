@@ -36,6 +36,8 @@ python support/check_claims.py
 
 recomputes each number listed in `support/claims_main.json` from a result file of this repository (standard library only).
 
+The submitted paper has a shortened appendix; `support/extended/caac_extended.pdf` is the version with the full appendix, and 90 of the 378 numbers appear only there.
+
 ## Audit your own data
 
 `examples/README.md` describes the input: one row per generation with `qid, model, draw, correct`; more columns unlock more analyses. Then

@@ -1,0 +1,943 @@
+\documentclass[11pt]{article}
+\usepackage[review]{acl}
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{capt-of}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{listings}
+\lstset{basicstyle=\scriptsize\ttfamily,breaklines=true,columns=fullflexible,breakindent=1em,frame=single,keepspaces=true}
+\newcommand{\CAAC}{\textsc{CAAC}}
+\newcommand{\Audit}{\textsc{CAAC-Audit}}
+\newcommand{\Pool}{\textsc{CAAC-Pool}}
+\newcommand{\Pbb}{\mathbb{P}}
+\newcommand{\E}{\mathbb{E}}
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}{Lemma}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\dbltopfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.85}
+\renewcommand{\dblfloatpagefraction}{0.85}
+\setcounter{topnumber}{3}
+\setcounter{dbltopnumber}{3}
+\setcounter{totalnumber}{5}
+
+\title{\CAAC: Certifying Cost-Aware Adaptive Computation\\
+for Efficient LLM Reasoning\\[4pt]
+  \large\normalfont\itshape Is small-model-first worth deploying? A standard audit input and a certified\\
+  GO, NO-GO or INCONCLUSIVE verdict}
+\author{Anonymous ACL submission}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+Letting a small language model answer first and a large one only when needed is a common way to cut cost, yet whether to deploy it is still decided by point estimates. \Audit\ replays declared policies on graded generations and tests one claim: at most $\varepsilon$ more error than the large model and at least a fraction $s$ of its cost saved. It returns GO, NO-GO or INCONCLUSIVE; a false GO and a false NO-GO each have probability at most $\delta$ in finite samples. After a NO-GO, a further test can certify that the pair of models itself cannot meet the claim: the most any router between their recorded answers can save, even one that knows which are right, is the dual of a linear programme. A GO states how many wrong answers the grader may pass before it fails.
+On public data a point estimate says GO 1{,}270 times and the audit confirms 690, and about a third of its NO-GO are certified to lie beyond every such router. Of six registered runs, five end in GO and one in NO-GO. In one of them a certified policy ran live: it kept its quality and saved 40\% of the tokens weighted by parameters, but used 34\% more GPU time. A saving holds in the cost that was declared, so that cost must be the one the team pays. Code and results: \url{https://anonymous.4open.science/r/caac-2843}.
+\end{abstract}
+
+\section{Introduction}
+A common way to cut the cost of LLM reasoning is to let a small model answer first and to pass a question to a large model only when the small one seems unsure. We call this cost-aware adaptive computation (\CAAC). It belongs with early exit \citep{graves2016act,schuster2022calm}, more samples on harder inputs \citep{wang2023selfconsistency,snell2025scaling,damani2025hard} and cascades \citep{chen2023frugalgpt,ong2025routellm}, and published savings are large: up to 98.3\% lower cost (FrugalGPT), over 50\% (AutoMix) \citep{chen2023frugalgpt,ding2024hybrid,aggarwal2024automix}.
+\begin{table*}[t]\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+ & & Finite & Quality \emph{and} saving, & Certified & Data still \\
+Method & What it certifies & sample & same policy & ``none qualifies'' & needed \\ \midrule
+Cascades and routers & nothing: point estimates & no & no & no & no\\
+Learn-then-Test, CRC & one chosen risk & yes & no$^\dagger$ & no & no\\
+Conformal Cascade, CompCRC & risk or coverage of answers & yes & quality only & no & no\\
+C3PO & cost stays within a budget & yes & cost only & no & no\\
+CTD & accuracy \emph{or} expert calls & yes & one of the two & no & no\\
+SMART, CascadeFilter, & agreement with large model & yes & quality only & no & no$^\ddagger$\\
+\quad Task Cascades\\
+MARC & risk and coverage of a router & asymptotic & quality only & no & no\\
+RouteAudit & gain over fixed choices & asymptotic & not vs.\ large$^\P$ & bootstrap$^\P$ & no\\
+BABR, One Audit & risk and coverage of a router & yes & quality only & no & no\\
+RouteGuard & accuracy gain of a router & yes & quality only & no & yes\\
+Feasibility audit & risk, abstention of a model & yes & quality only & yes$^\S$ & no\\ \midrule
+\textbf{\Audit\ (ours)} & \textbf{error within $\varepsilon$, saving $\ge s$} & \textbf{yes} & \textbf{both} & \textbf{yes} & \textbf{yes}\\ \bottomrule
+\end{tabular}
+\caption{No other method listed certifies both sides of the decision in finite samples (Section~\ref{sec:related}, Appendix~\ref{app:related}). $^\dagger$It can test several risks at once, and our GO step uses it so. $^\ddagger$SMART adapts how much it profiles but reports no missing amount. $^\S$For every way of abstaining, given one model's answers \citep{kotte2026feasibility}. $^\P$Against the best fixed set of verifiers; bootstrap coverage unverified.}\label{tab:position}
+\end{table*}
+A team has a narrower question: on \emph{its} questions and with \emph{its} two models, does one policy lose no more quality than it accepts and save at least what it needs? Language models add two twists: an answer costs what the model writes, so a small model that reasons at length can cost more than a large one (on MATH-500 our 2B model writes 2.5 times the tokens of the 9B), and ``correct'' is a grader's judgement. The tools at hand leave three gaps (Table~\ref{tab:position}).
+\begin{itemize}[leftmargin=*,itemsep=1pt,topsep=2pt]
+\item \emph{No error bound on the answer.} The usual shortcut is a point estimate, often read after several settings were tried on the same questions. With 20 candidate policies of which none qualifies, picking the best this way says GO in 87.6\% of runs at $n=128$ questions and still in 23.2\% at $n=500$ (Section~\ref{sec:trust}).
+\item \emph{Half of the question.} Methods with a finite-sample guarantee certify quality or a budget and leave the other to a point estimate, yet a policy that misses either should not be deployed.
+\item \emph{A ``no'' without a reason.} When nothing is certified, the team cannot tell whether the data are too few, the declared policies are poor, or the pair of models leaves no router anything to gain.
+\end{itemize}
+
+\textbf{A running example.} A team holds graded answers of Phi-4-mini and phi-4 on 659 GSM8K questions \citep{cobbe2021gsm8k}. Phi-4 alone errs on 4.6\% of the questions and Phi-4-mini on 11.8\%. One of 50 candidate policies asks the small model twice and serves the answer only if both agree. It errs 0.8 points more than phi-4 and costs 38\% less, so a point estimate says GO. The audit says INCONCLUSIVE: 659 questions cannot show that 0.8 points stays below the allowed 2. Its cautious plan asks for about 36{,}000; even if the 0.8 points were exact, about 5{,}600 would be needed.
+\begin{figure*}[t]\centering
+\includegraphics[width=\textwidth]{figures/F1_pipeline.pdf}
+\caption{One claim, three answers: \Audit\ from input to verdict, with the running example below. The lock fixes $\varepsilon$, $s$, $\delta$ and $\Pi$ in advance; each policy is replayed on all $n$ questions and takes both tests, at level $\delta/|\Pi|$ for GO and $\delta/2$ for NO-GO. The ceiling is the most any router between the two recorded answers can save (Theorem~\ref{thm:ceiling}).}
+\label{fig:design}
+\end{figure*}
+
+\Audit\ closes these gaps for any declared set of policies (Figure~\ref{fig:design}). It is not a new cascade or router, and the tests inside it are standard. What is new is the question they are put to and the decision built from them.
+\begin{enumerate}[leftmargin=*,itemsep=1pt]
+\item \textbf{Deployment as one testable claim.} Quality and cost are certified together, for the same policy and at the same error level: at most $\varepsilon$ worse than the large model and at least a fraction $s$ cheaper, in the cost the team pays (Section~\ref{sec:audit}).
+\item \textbf{A ``no'' or a ``not yet'' that says why.} NO-GO certifies that no declared policy qualifies. One further test can certify that the pair itself cannot: the most any router between the two recorded answers can save, even one that knows which are right, is the dual of a linear programme (Theorem~\ref{thm:ceiling}). Below this ceiling a better policy may exist, but none is certified to. An INCONCLUSIVE comes with an estimate of the questions still needed.
+\item \textbf{A stated tolerance to grading errors.} Every GO reports how many wrong answers of the small model the grader may pass before the verdict no longer holds (Section~\ref{sec:audit}).
+\end{enumerate}
+We test these claims where the truth is known, against seven standard rules and the closest rival MARC (Section~\ref{sec:trust}), then on public data and in six registered runs, four of them on answers we generated on an H200 GPU (Section~\ref{sec:map}).
+
+\section{Related Work}
+\label{sec:related}
+\textbf{Cascades and routers} report point estimates \citep{chen2023frugalgpt,ding2024hybrid,aggarwal2024automix,ong2025routellm,gupta2024cascades}, and cascade routing adds bootstrap intervals \citep{dekoninck2025unified}.
+\paragraph{Guarantees on one side.} Learn-then-Test turns risk control into multiple testing over a finite grid \citep{bates2021rcps,angelopoulos2021ltt}; conformal risk control, early exit, Conformal Cascade and CompCRC bound a risk of the answers \citep{angelopoulos2024crc,dong2026,conformalcascade2026,sun2026compcrc}. SMART, CascadeFilter and Task Cascades certify agreement with the large model \citep{jo2024smart,he2026cascadefilter,shankar2026taskcascades}, C3PO bounds the probability of exceeding a cost budget \citep{valkanas2025c3po}, and Calibrate-Then-Delegate guarantees accuracy or the number of expert calls and only estimates the other \citep{pona2026}. RouteGuard certifies that a router beats the best single model, without cost \citep{sun2026routeguard}, and a release test non-inferiority to an old model \citep{zhang2026upgrades}.
+\paragraph{The nearest audits.} MARC decides whether to retain, replace or defer a routing menu from its risk and coverage, and its follow-up checks several error and coverage targets against one audit \citep{hu2026marc,hu2026oneaudit}; BABR certifies the risk and coverage of one policy while it minimises cost \citep{li2026babr}. None of the three certifies a saving or bounds what a router outside the menu could reach; Section~\ref{sec:trust} runs MARC on our claim. RouteAudit does: with bootstrap bounds it separates no headroom for any router, limits of the tested policies and inconclusive evidence, against the best fixed set of verifiers \citep{hu2026routeaudit}. We test against the large model, at a declared margin and saving and in finite samples. The closest ``no'' is a feasibility audit for selective prediction, which certifies that no confidence score meets a risk target within an abstention budget, for one model that may abstain \citep{kotte2026feasibility}; selection-valid intervals certify that an oracle router would gain accuracy \citep{shihab2026opportunity}.
+\paragraph{Which cost, which test.} On an operator's own hardware cost is compute time under load: CRE-Router finds that the best routing changes with the cost term and the hardware \citep{moslem2026cre}, and UCCI reports a saving in measured latency \citep{kotte2026ucci}; neither certifies it. Significance tests ask whether two systems differ \citep{bergkirkpatrick2012,dror2018hitchhiker,card2020power,miller2024errorbars}; deployment asks whether a loss stays within a margin. Our GO step is Learn-then-Test with two risks per policy and betting tests; with the usual Hoeffding--Bentkus p-values it certifies neither of our registered cascades under fair grading (Appendix~\ref{app:lock6}).
+
+\section{The Question and the Input}
+\label{sec:problem}\label{sec:input}
+A \emph{pool} holds one or more graded generations for every question $q$ and model $m$, optionally with token counts, a finish reason and a cost.
+A policy $\pi$ is a deterministic function of the pool. It \emph{serves} an answer, possibly after drawing more samples or stopping early, or it escalates to the large model. For question $q$ let $E_\pi\in\{0,1\}$ indicate that the answer the policy returns, its own or the large model's, is wrong, and let $C_\pi=A_\pi+\mathbf 1[\text{escalated}]\,B$ be the cost: the small-model part plus, if escalated, the cost $B$ of the large model. $B$ is also the cost of answering with the large model only. $E_{\mathrm{big}}$ is the error of the large model's first answer to the same question, which is also the answer an escalated question receives.
+\paragraph{Input.} A pool has one row per generation with four required columns (\texttt{qid}, \texttt{model}, \texttt{draw}, \texttt{correct}); optional ones unlock further analyses (Appendix Table~\ref{tab:levels}).
+\begin{definition}[Claim]
+For a finite set $\Pi$ of candidate policies fixed \emph{before} the audit data are read, the \emph{relative} claim (the main one) is
+\begin{align*}
+&\exists\,\pi\in\Pi:\ \Delta_\pi=R_\pi-R_{\mathrm{big}}\le\varepsilon\\
+&\hphantom{\exists\,\pi\in\Pi:\ }\text{and}\ \ \sigma_\pi=1-\E[C_\pi]/\E[B]\ge s,
+\end{align*}
+with $R_\pi=\Pbb(E_\pi=1)$ and $R_{\mathrm{big}}=\Pbb(E_{\mathrm{big}}=1)$. The \emph{absolute} claim replaces the first part by $\rho_\pi=\Pbb(E_\pi=1\mid U_\pi=1)\le\alpha$, where $U_\pi$ indicates that the policy returned an answer (always, unless it may abstain), and is reported beside it.
+\end{definition}
+Both conditions are used in linear form, without a ratio of estimates: $\E[\varepsilon-D_\pi]\ge0$ with the paired difference $D_\pi=E_\pi-E_{\mathrm{big}}$, and $\E[d_\pi]\ge 0$ with $d_\pi=(1-s)B-C_\pi$.
+\paragraph{Candidate policies.} In every experiment $\Pi$ is the grid declared in the lock file. A policy draws $k\in\{1,2,4,8\}$ answers of the small model and serves the plurality answer if its vote share is at least $\tau\in\{0.5,0.75,1\}$; otherwise it escalates. It may also cut the small model's generation at a token budget and escalate there. With one answer per model the candidates are ``always small'' and the token cuts.
+\paragraph{Cost.} Three measures are computed side by side: dollars, output tokens ($\lambda=1$), and tokens weighted by $\lambda$, the ratio of activated parameters of the large to the small model.
+\paragraph{What a pool must satisfy.} The guarantee needs four conditions; the validator checks the last. (C1) Questions are independent draws from the workload the verdict is meant for; clusters count as one unit. (C2) Grades and costs are recorded as in deployment. (C3) $\Pi$, the mode and, in the fixed-$n$ mode, $n$ are fixed before the audit data are read. (C4) Costs respect caps fixed before the data.
+
+\section{The Verdict: \Audit}
+\label{sec:audit}
+The audit maps a pool and a policy set to one of three verdicts and says what evidence is missing.
+\paragraph{GO.} Every policy $\pi\in\Pi$ is tested on \emph{all} questions with two tests, each at level $\delta/|\Pi|$. The first tests $H_0^{\mathrm{risk}}$: the exact binomial test \citep{clopper1934} for the absolute claim, a bet on $\varepsilon-D_\pi$ for the relative one. The second is a bet on $H_0^{\mathrm{save}}:\E[d_\pi]\le0$ with predictable stakes and Ville's inequality \citep{ville1939,waudbysmith2024betting}. A policy \emph{passes} when both tests reject. The verdict is GO if some policy passes, and the report names the cheapest one.
+\paragraph{Two modes.} In the \emph{fixed-$n$} mode, used throughout this paper, the $n$ rows are audited once with betting tests tuned to $n$; in the \emph{anytime} mode the team may stop at any look \citep{howard2021timeuniform,ramdas2023game} (Appendix Table~\ref{tab:tests}).
+\paragraph{NO-GO and INCONCLUSIVE.} A policy satisfies the claim only if both its risk and its saving condition hold, so it is ruled out as soon as \emph{either} test rejects (an intersection-union test). NO-GO means this happens for \emph{every} $\pi\in\Pi$, with each test at level $\delta/2$. No correction over $\Pi$ is needed: if some policy does satisfy the claim, NO-GO requires rejecting that one policy, whichever it is, and its two true nulls are rejected with probability at most $\delta/2+\delta/2$. Every other outcome is INCONCLUSIVE, including GO and NO-GO firing together (anytime mode, probability at most $\delta$).
+\paragraph{Evidence gap.} An INCONCLUSIVE verdict comes with the number of questions still needed for GO on \emph{both} legs, planned for the best-looking candidate at power $\sqrt{0.8}\approx0.89$ per leg on a pilot moved one standard error against the claim. If no candidate looks feasible, the plan says \emph{unreachable with these candidates}. Both are pilot estimates, not verdicts. In bootstrap worlds with known truth, collecting the stated number of questions gave GO in 93\% of 129 cases (95\% interval 87 to 97\%).
+\paragraph{Certified saving $S^\ast$.} For every policy that passes the risk leg, the report tests $H_0(s'):\text{saving}<s'$ along a fixed sequence of $s'$ at level $\delta/|\Pi|$ and gives the largest bound $S^\ast$. GO at threshold $s$ and $S^\ast\ge s$ agreed in all 12{,}062 configuration-claim pairs we ran.
+\paragraph{Grading errors.} The audit reads grades, and a grader that passes wrong answers of the small model flatters every policy. Suppose it passes at most a share $a$ of the wrong small-model answers that a policy serves. Then a quality test at the tighter tolerance $\varepsilon'=\varepsilon(1-a)-aR_{\mathrm{big}}$ on the observed grades certifies the claim at $\varepsilon$ for the true ones (Appendix~\ref{app:noise}, with the case of right answers marked wrong). We call the largest $a$ at which a GO still holds its \emph{grading tolerance} and report it with the verdict.
+\begin{theorem}[Error control]\label{thm:audit}
+Under C1 to C4, with the questions read in an order that does not depend on their outcomes,
+(i) the probability of a GO whose reported policy $\hat\pi$ violates the claim is at most $\delta$;
+(ii) if some $\pi^\ast\in\Pi$ satisfies the claim, the probability of a NO-GO is at most $\delta$;
+(iii) the probability that the policy reported with $S^\ast$ violates its risk claim or saves less than $S^\ast$ is at most $\delta$.
+\end{theorem}
+\emph{Proof idea.} Each p-value is valid on its own: a union bound over $\Pi$ gives (i), the two true nulls of a satisfying policy give (ii), and the nesting of $H_0(s')$ gives (iii). These are probabilities over repeated audits; with probability at least $1-3\delta$ neither the verdict nor $S^\ast$ is wrong (Appendix~\ref{app:proof}).
+\paragraph{Can any router do it?} A NO-GO rules out the declared policies; would a better router pass? Call a \emph{router} any rule that returns, for each question and possibly at random, the recorded answer of the small model, paying at least its cost $A$, or that of the large one, paying at least $B$. It may decide before, during or after the small model's answer, may be trained on anything, and may even know which answers are right. Let $D=E_{\mathrm{small}}-E_{\mathrm{big}}$.
+\begin{proposition}[No router]\label{prop:ceiling}
+If some router has excess error at most $\varepsilon$ and saves at least $s$, then for every $\kappa\ge0$
+\[\E\big[\min(B,\,A+\kappa D)-(1-s)B-\kappa\varepsilon\big]\le0 .\]
+\end{proposition}
+\emph{Proof.} On each question the router's cost plus $\kappa$ times its excess error is at least $B$ if it returns the large answer and at least $A+\kappa D$ if it returns the small one, so at least the minimum. On average it is at most $(1-s)\E[B]+\kappa\varepsilon$.\qed
+
+The condition is also sufficient, so the bound loses nothing before sampling error.
+\begin{theorem}[Exact ceiling]\label{thm:ceiling}
+Let a router pay exactly $A$ or $B$ and let $\varepsilon>0$. The largest saving of a router with excess error at most $\varepsilon$ is
+\[S_{\mathrm{or}}(\varepsilon)=1-\max_{\kappa\ge0}\frac{\E[\min(B,A+\kappa D)]-\kappa\varepsilon}{\E[B]},\]
+so some router meets the claim if and only if $s\le S_{\mathrm{or}}(\varepsilon)$, that is, if and only if the condition of Proposition~\ref{prop:ceiling} holds for every $\kappa\ge0$.
+\end{theorem}
+The cost and excess error of a router that may randomise are linear in its probability of returning the small answer, so the best router solves a linear programme with one constraint, and $S_{\mathrm{or}}$ is its dual (proof in Appendix~\ref{app:ceiling}). Paying more than $A$ or $B$ only lowers the ceiling. $S_{\mathrm{or}}$ belongs to the pair and its recorded answers, not to any router: above it no router is worth building, below it one may exist.
+\begin{figure}[t]\centering
+\includegraphics[width=\columnwidth]{figures/F9_ceiling.pdf}
+\caption{What any router between two recorded answers could save is a property of the pair. Lines: $S_{\mathrm{or}}(\varepsilon)$ of Theorem~\ref{thm:ceiling} on the recorded answers of the registered pairs (point values). Dots: $S^\ast$ certified for a declared policy; the gap to its line is the most a better router could still win. With raw tokens no router on the Phi pair reaches $s=20\%$ (certified, Appendix~\ref{app:ceiling}).}\label{fig:ceiling}
+\end{figure}
+
+
+One bet against this mean, with $\kappa$ and the stake chosen from earlier questions only, therefore rules out every router at level $\delta$, with no correction for how many were imagined. The smallest $s$ from which on it rejects is a certified \emph{ceiling}: no router saves that much (Appendix~\ref{app:ceiling}).
+\paragraph{Worked example.} Table~\ref{tab:worked} follows the pair of the introduction, on the 659 questions of one half of its pool, with tokens as cost at $\lambda=3.9$. With 50 policies every GO leg runs at level $0.10/50=0.002$. The policy of the introduction (row 2) passes the saving leg ($p<10^{-5}$) but not the risk leg ($p=0.71$). In all, 40 of the 50 policies are rejected and none passes, hence INCONCLUSIVE (report in Appendix~\ref{app:report}).
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{1.9pt}
+\begin{tabular}{@{}rrrrrlrl@{}}
+\toprule
+\multicolumn{3}{c}{Policy} & \multicolumn{2}{c}{Point estimate} & \multicolumn{2}{c}{Deciding test} & \\ \cmidrule(r){1-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+ & Vote & Token & Excess & Saving & & & \\
+$k$ & share & cut & (points) & (\%) & Leg & $p$ & Outcome\\ \midrule
+1 & 1 & none & $7.1$ & $76$ & quality & 0.0007 & rejected\\
+2 & 0.75 & 1{,}024 & $0.8$ & $38$ & quality & 0.71 & undecided\\
+4 & 1 & 512 & $-0.8$ & $-21$ & saving & 0.0026 & rejected\\
+8 & 1 & none & $-0.8$ & $-135$ & saving & $<0.001$ & rejected\\ \bottomrule
+\end{tabular}
+\caption{The policy that looks best is the one the data cannot decide. Four of 50 policies, Phi-4-mini and phi-4 on GSM8K ($n=659$, $\lambda=3.9$, $\varepsilon=0.02$, $s=0.20$, $\delta=0.10$). $k$: answers drawn from the small model. Excess: above phi-4 alone, which errs on 30 questions (4.6\%). 40 policies are rejected at level $\delta/2=0.05$ and none passes both GO legs at 0.002. Verdict: INCONCLUSIVE, about 36{,}000 questions needed.}
+\label{tab:worked}
+\end{table}
+
+\section{Why Trust the Verdict, and Why Not a Simpler Rule}
+\label{sec:trust}\label{sec:compare}
+In \emph{synthetic worlds} we set the error and cost of every policy; in \emph{bootstrap worlds} a real pool is the whole population; on \emph{held-out questions} the truth is estimated by a larger sample of the same pool. In every real pool ``correct'' is a grader's word, which Section~\ref{sec:labels} examines.
+\paragraph{Synthetic worlds.} In 10 scenarios ($n$ from 150 to 2{,}400, 1{,}000 repetitions each) the wrong-GO rate stays at or below 0.9\% and the wrong-NO-GO rate at or below 3.1\%, against $\delta=0.10$ (Appendix Table~\ref{tab:robust}a).
+\paragraph{Bootstrap worlds: every verdict was right.} On 300 configurations and 3{,}000 pilots (250 or 500 questions) all 272 GO and all 1{,}905 NO-GO verdicts were right (Appendix Table~\ref{tab:robust}b; wrong-GO at most 1.3\% at 95\% confidence).
+\paragraph{Held-out questions agree.} We audited subsamples of 250 and 500 questions of 2{,}807 real configurations and replayed each GO policy on the rest of its pool. Of 4{,}842 GO runs, 4{,}750 (98.1\%) were GO on the full pool as well, and 1 (0.02\%; 95\% interval over configurations 0 to 0.07\%) clearly violated the claim on the held-out part ($p\le0.05$). This shows consistency within each pool, not an independent validation.
+\paragraph{Where it breaks.} Three stresses break an assumption, and the bound fails (Appendix Table~\ref{tab:robust}a): a grader lenient to the small model only (10.7\% wrong GO if 5\% of its wrong answers are graded correct, 32.0\% at 10\%), clustered questions (20\% at clusters of 20 and correlation 0.1), and a free choice among labellings of the same ids (150 against 115 GO when 20 salts are tried and any GO is kept).
+\paragraph{Picking the best policy says GO when none qualifies.} Take $K=20$ policies that each err 5 points more than the large model, so that none qualifies, and pick the best by point estimate: GO in 87.6\% of runs at $n=128$ and 23.2\% at $n=500$. A per-policy normal interval that ignores the selection gives 16.8 and 0.8\%, the audit 0.1 and 0.0\% (Appendix Figure~\ref{fig:sel}).
+\paragraph{A GO at 2 points takes thousands of questions.} Let a policy err $\varepsilon/2$ more than the large model and disagree with it on 10\% of the questions (Appendix Figure~\ref{fig:sens}). The quality test then needs 9{,}290 questions at $\varepsilon=0.02$ for one policy and 20{,}900 for fifty, against 1{,}590 and 3{,}460 at $\varepsilon=0.05$. The need grows like $1/\varepsilon^2$. Most of this is the problem itself: for one policy no valid test can do with fewer than 6{,}263 questions at $\varepsilon=0.02$ (875 at $\varepsilon=0.05$; Appendix~\ref{app:n2}).
+\paragraph{Against standard rules.} Seven standard rules (Learn-then-Test with Hoeffding--Bentkus p-values \citep{bentkus2004}) ran on 14 synthetic scenarios and a plasmode simulation \citep{franklin2014plasmode} of the 2{,}807 public configurations, with the design hashed first (Table~\ref{tab:rules5}). Rules without a finite-sample guarantee are more powerful, and they do fail: on one real configuration (LLMRouterBench ARC-Challenge, tokens, heavy-tailed costs) the normal interval with Bonferroni says GO in 30\% of the samples at $n=250$ and 20\% at $n=500$, and \CAAC\ never. The existing rules with a guarantee rest on Hoeffding bounds and reach power 0.19 where \CAAC\ reaches 0.60.
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{2.2pt}
+\begin{tabular}{@{}lcrrrr@{}}
+\toprule
+ & Finite & \multicolumn{2}{c}{Wrong GO (\%)} & \multicolumn{2}{c}{Power (\%)}\\ \cmidrule(lr){3-4}\cmidrule(l){5-6}
+Rule & sample & synth. & real & $n{=}500$ & 1{,}000\\ \midrule
+Point estimate & no & 100.0 & 68.0 & 87.3 & 90.5\\
+Normal, Bonferroni & no & 3.6 & 29.5 & 56.5 & 66.7\\
+Learn-then-Test & yes & 0.0 & 0.0 & 10.5 & 18.9\\
+\Audit & yes & 1.4 & 3.5 & 48.5 & 60.4\\ \bottomrule
+\end{tabular}
+\caption{Only rules with a finite-sample guarantee keep the largest wrong-GO rate below $\delta=10\%$, and of these \Audit\ (fixed $n$) has the most power. Same claim and draws for all; real: plasmode of 2{,}807 public configurations, power over the 579 deployable ones. All seven rules: Appendix Table~\ref{tab:rules}.}\label{tab:rules5}
+\end{table} Against the normal interval \CAAC\ pays about a factor of two in sample size (49\% against 57\% power at $n=500$); in return it certifies NO-GO (wrong at most 0.1\%) and reaches a decision in 66 to 83\% of samples against 9 to 14\%.
+\paragraph{The closest rival.} MARC, adapted to this claim (Appendix~\ref{app:marc}), has more power in its simultaneous version on 300 real configurations (0.40 against 0.32 at $n=250$) and no false-GO rate clearly above $\delta$. Its guarantee is asymptotic: on 42 configurations picked beforehand as hard for normal approximations it says GO wrongly in up to 41\% of samples, against at most 2.8\% for \CAAC. It certifies no NO-GO and does not say what is missing.
+\paragraph{Protocol and its limits.} A hashed lock file fixes what could be tuned before the data are read. For the public map and our first two pairs the lock stayed a draft and the relative claim came after the absolute results; R1 to R6 were frozen first (Appendix~\ref{app:dev}).
+
+\section{Evidence on Real Data}
+\label{sec:map}
+\subsection{Point estimates say GO almost twice as often as the audit}
+\paragraph{Sources and pairs.} The same pipeline and lock run on public graded generations: LLMRouterBench \citep{llmrouterbench2026} (31 pools, 60 to 4{,}326 questions, up to 37 models, one answer each), the Lurume response bank (4 pools, 22 to 11{,}904 questions, 5 models, billed cost) and the 64 samples per question of Large Language Monkeys \citep{brown2024monkeys} (4 pools, reported apart, Appendix~\ref{app:data}). Every price-ordered pair from one source and benchmark with at least 100 shared questions is audited, so no pair is chosen by outcome; 10 declared same-family pairs are primary. A configuration is a pool, a pair and a cost measure, so counts are tallies, not independent experiments.
+\begin{table*}[!t]\centering\footnotesize\setlength{\tabcolsep}{7pt}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+ & & Point estimate & \multicolumn{3}{c}{Audit} & \multicolumn{3}{c}{Why NO-GO}\\ \cmidrule(lr){3-3}\cmidrule(lr){4-6}\cmidrule(l){7-9}
+Configurations & All & GO & GO & INC. & NO-GO & pair & policies & unresolved\\ \midrule
+Primary & 64 & 18 & 6 & 22 & 36 & 15 & 17 & 4\\
+Secondary & 5{,}791 & 1{,}252 & 684 & 1{,}414 & 3{,}693 & 1{,}194 & 2{,}183 & 316\\ \midrule
+Together & 5{,}855 & 1{,}270 & 690 & 1{,}436 & 3{,}729 & 1{,}209 & 2{,}200 & 320\\ \bottomrule
+\end{tabular}
+\caption{The audit confirms about half of the GO of a point estimate, and a third of its NO-GO lie beyond every router. Public data, $\varepsilon=0.02$, $s=0.20$, $\delta=0.10$; INC.: INCONCLUSIVE. Each count is one audit at its own $\delta$, uncorrected across the map. Pair: no router between the two answers can pass, certified (Theorem~\ref{thm:ceiling}). Policies: the ceiling lies above the claim by point estimate, without a certificate. Criteria: Appendix Table~\ref{tab:results}.}\label{tab:map}
+\end{table*}
+\paragraph{Most GO certify a price, not a cascade.} The audit confirms 690 of the 1{,}270 GO of the point-estimate rule (Table~\ref{tab:map}). At eleven other thresholds it confirms at most 58\% (primary tier, Appendix~\ref{app:sens}). The cost measure changes the verdict in 12 of 32 primary and 318 of 993 secondary pairs that have several. Of the 690 GO, 495 hold with raw tokens as cost, 158 in dollars and only 37 on the ratio of parameter counts. In most GO no cascade is needed: the cheaper model alone is \emph{more} accurate in 94.2\% of the secondary GO and in 3 of the 6 primary GO, and within the margin in the other three (Appendix~\ref{app:gotype}). On RouterBench, a source we had not used, 39 of 275 configurations are GO and 38 of them are price facts. A router trained on half of its prompts changes this: in 13 of its 45 GO (165 configurations on three overlapping workloads, exploratory) the small model alone is 2.6 to 36 points worse (Appendix~\ref{app:rb}).
+\paragraph{Why NO-GO: the policies or the pair?} A third of the NO-GO are certified to lie above the ceiling of Theorem~\ref{thm:ceiling}: the pair cannot deliver the claim, so the team should change the pair and not the policy. In most others the estimated ceiling lies above the claim: a better router is not ruled out, but none is certified to exist; 320 stay unresolved (Table~\ref{tab:map}). At $s=0.20$ the certified ones are a matter of cost: in all of them the small model costs about 90\% of the large one or more. We devised this test after seeing the map, so these counts are exploratory.
+\paragraph{What INCONCLUSIVE asks for.} Of the 22 primary INCONCLUSIVE configurations, 4 are predicted \emph{reachable}, at a median of 2{,}350 questions, and 18 are not. On the 2{,}807 real configurations, collecting the stated number after a ``reachable'' estimate gave GO in 90\% of the checkable cases (95\% CI 84 to 94\%; target 80\%), and after ``unreachable'' the full pool gave GO in 4.7\%.
+
+\subsection{A GO can be reached and holds live, in its own cost unit}\label{sec:own}
+\begin{table*}[t]\centering\footnotesize\setlength{\tabcolsep}{1.7pt}
+\begin{tabular}{@{}lllrlrrrrl@{}}
+\toprule
+ & & & & & Margin & Excess & Saving & Grading & \\
+Run & Question & Models, benchmark & $n$ & Cost & (pts) & (pts) & $S^\ast$ (\%) & tol.\ (\%) & Verdict\\ \midrule
+\multicolumn{10}{@{}l}{\emph{Stored answers}}\\
+R1 & Can it say GO? & Phi-4-mini, phi-4; GSM8K & 2{,}000 & parameters & 5 & 0.5 & 32 & $\ge30$ & GO\\
+R2 & At 2 points? & 2 cheap, GPT-4; GSM8K & 7{,}450 & dollars & 2 & 1.4 & 50 & 2 & GO\\
+R3 & Beyond mathematics? & 3 cheap, GPT-4o; MMLU-Pro & 10{,}077 & dollars & 2 & 0.5 & 40 & 4 & GO\\ \midrule
+\multicolumn{10}{@{}l}{\emph{Live or on our GPU}}\\
+R4 & Does it hold live? & R1's policy; GSM8K & 3{,}973 & parameters & 2 & 0.7 & 32 & 10 & GO\\
+R4 & In GPU time? & same answers & 3{,}973 & GPU time & 2 & 0.7 & $-34^\dagger$ & n/a & not tested\\
+R5 & GPU time saved? & Phi, asked once; GSM8K & 3{,}973 & GPU time & 2 & 1.3 & $-10^\dagger$ & n/a & NO-GO\\
+R6 & Newer models? & Qwen3.6 (two sizes); MMLU-Pro & 9{,}077 & GPU time & 2 & $-0.7$ & 30 & 9 & GO\\ \bottomrule
+\end{tabular}
+\caption{The audit says yes and no, in the declared cost: R1 to R4 and R6 are GO, R5 is NO-GO in GPU time. The runs used tagged designs ($\delta=0.10$, $s=0.20$); Appendix Table~\ref{tab:status} says when each choice was made. Excess: over the large model. $S^\ast$: certified saving. $^\dagger$Measured, not certified (R5: better of two). Grading tol.: share of wrong small-model answers the grader may pass before the GO fails. R2: grades corrected by reading.}\label{tab:runs}
+\end{table*}
+\paragraph{Before them: no GO.} On Qwen3.5-2B to 9B and Phi-4-mini to phi-4 \citep{abouelenin2025phi4mini,abdin2024phi4} with GSM8K, MATH-500 and ARC-Challenge \citep{cobbe2021gsm8k,lightman2024verify,clark2018arc}, the four Qwen configurations are NO-GO at 2 points, and of the six Phi ones one is NO-GO and five INCONCLUSIVE; the point estimate says GO in two (Appendix~\ref{app:qwen}, \ref{app:studyb}).
+\paragraph{The audit says GO when it should (R1 to R3).} R1 repeats the most promising Phi cell on fresh questions at 5 points, chosen after the first look: GO, with a policy that asks the small model twice and escalates on disagreement. With raw tokens as cost the same run is NO-GO. R2 and R3 keep 2 points and let cheap models of different families vote, with grading rule and predictions tagged before any grading. In R2 the registered rule (last number of a response) turned out to fail 833 right answers of GPT-4; a fairer one, checked by reading, gives the same verdict. In R3 the cascade errs 0.5 points more than GPT-4o ($p<10^{-9}$ against a level of 0.014), while Gemini 1.5 Flash alone errs 9.5 points more (Appendix Figure~\ref{fig:cascade}). All 15 predictions of R1 to R3 held, R1 to R4 stay GO at $\delta=0.01$, and the GO of R2 and R3 survive cheap-model prices up to 3.25 and 3 times the list price (Appendix~\ref{app:sens}).
+\paragraph{A GO keeps its quality live, not its saving in another unit (R4).} We let R1's policy answer 3{,}973 questions that no earlier step had used, on two vLLM servers sharing one H200, beside phi-4 alone (Appendix~\ref{app:live}). It errs on 215 questions and phi-4 on 188, and saves 40\% of the tokens weighted by parameters: GO, now at 2 points. But with 64 questions in flight it used 34\% more GPU time. The verdict was right for its cost, which is the wrong cost for a team that pays for GPU time.
+\paragraph{Auditing GPU time (R5, R6).} In R5 the small model answers once and its token probabilities decide whether phi-4 is asked. By parameters this saves 43 to 44\%, and we registered the test in GPU time, expecting a GO if a phi-4 token took at least 2.2 times as long as a Phi-4-mini token. It took 2.6 times as long, and the audit still says NO-GO in both repetitions: the policy used 19\% and 10\% more GPU time than phi-4 alone (Appendix~\ref{app:live2}). The server logs show each model at less than half of its own speed while both share the GPU, which no token count shows, so cost has to be measured in the set-up that will be used. In a registered follow-up, a check and not a new claim, the two models ran one after the other: the policy saved 28 to 51\% of the GPU time in three repetitions, but its quality test passed in only one (Appendix~\ref{app:live2}). R6 audits GPU time on a newer pair, Qwen3.6-35B-A3B and Qwen3.6-27B, on 9{,}077 unused MMLU-Pro questions, with prices measured in the same run and the pair, policy and six predictions fixed in a pilot. The policy asks the small model once and escalates 7.0\% of the questions. It errs 0.67 points less than the large model and saves 33\% of the GPU time: GO at $s=0.10$ and $s=0.20$, with 30\% certified and every prediction met; priced at their own measured cost, the escalated questions leave 30\% saved (Appendix~\ref{app:pilot}). The small model alone also passes, erring 1.1 points more than the large model and saving 54\%, so this GO certifies mostly a price, as the registration said it would: the cascade buys 1.8 points of quality for about 20 points of saving. With raw tokens as cost the run is NO-GO, since the small model writes longer answers.
+
+\subsection{Wrong grades move a verdict one way more than the other}\label{sec:labels}
+The audit certifies against the grade it is given, so we read every answer that Math-Verify rejected in the four Phi math pools and the accepted ones that differ in form from the reference. The grader is too strict on 7 to 19 generations per pool and too lenient on 0 to 3, which moves accuracy by at most 0.18 points (0.4 in the Qwen pools). Correcting them changes none of the ten verdicts, nor the GO of the confirmation pool (58 of 36{,}000 generations graded too strictly, none too leniently). The authors graded 188 flagged or decisive items without seeing the LLM assistant's labels, and agreed with them on 93.6\% (Appendix~\ref{app:labels}). For R1 they also read, blind, a random sample of 350 answers that the grader passed and found none wrong: with 95\% confidence the grader passes at most 21\% of the wrong answers that R1's policy serves, inside the 30\% that R1 tolerates (Appendix~\ref{app:labels}). Bounding R2's 2\% this way would take about 3{,}400 reads. Of the public GO, 75\% would survive a grader that passes 5\% of the small model's wrong answers. Corrupting 10\% of the grades leaves 91 to 94\% of 2{,}807 real verdicts unchanged. A grader lenient to the small model is the exposure: at 10\%, 7.6\% of near-boundary runs without a feasible policy end in a wrong GO (Appendix~\ref{app:noise}).
+
+\section{Conclusion}
+\Audit\ puts evidence behind the decision to let a small model answer first. On public data a point estimate says GO almost twice as often as it certifies (1{,}270 against 690), and a third of the certified ``no'' lie beyond every router between the two models, so there the pair has to change. A GO holds only in the cost it was given. Use \Audit\ when a wrong GO is costly and the policies can be declared in advance; for a cheap, reversible deployment a normal interval may do.
+
+\section*{Limitations}
+Some limits hold for any verdict drawn from graded data.
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+\item \textbf{Certainty costs questions.} At 2 points a GO takes thousands of questions, mostly because the question is hard: in the world of Figure~\ref{fig:sens} no valid test for one policy can do with fewer than 6{,}263, and ours needs 9{,}290. The rest is the price of a finite-sample guarantee. On our plasmode data \CAAC\ certifies about eight points fewer deployable configurations than a normal interval with Bonferroni at the same $n$; the configurations on which such rules fail (Appendix~\ref{app:marc}) are the reason to pay. Graded generations of both models must also be collected for every audited question (Appendix~\ref{app:repro} says when this repays).
+\item \textbf{A verdict is relative to its grader.} A good small model and a lenient grader can produce the same grades, so no method that reads only grades can tell them apart. A grader lenient to the small model only is the dangerous case (32\% wrong GO at 10\% in our worlds). If bounds on the grader's errors are known, auditing at a corrected tolerance restores the guarantee (Appendix~\ref{app:noise}).
+\item \textbf{A verdict is about the sampled questions.} The audit should be repeated when the workload drifts, and it certifies the mix of subjects it saw, not each subject (Appendix~\ref{app:g1}). Three of the five registered GO (R1, R2, R4) use GSM8K training questions, part of which was used to train GPT-4 \citep{openai2023gpt4}, and many MMLU-Pro questions of R3 and R6 come from the older MMLU. They show what the audit certifies on these questions, not how the models do on unseen ones.
+\item \textbf{The ceiling is generous.} It is set by a router that knows the answers, which no real one does. Where it leaves room, that shows that a better router could exist and not that one can be built. It covers rules that choose between the two recorded answers, not a third model or new samples, and it was devised after the public results were seen.
+\item \textbf{Questions are assumed independent and costs capped.} With clusters of 20 and intra-cluster correlation 0.1, the wrong-GO rate reached 20\% in our worlds. Auditing clusters as units restores the bound but needs many clusters, and the validator does not detect the same question under different ids. Cost caps must be fixed before the data, and a heavier tail than declared voids the certificate. A cap far above the mean cost leaves the cost leg little power.
+\item \textbf{A GO may rest on price alone.} In 94.2\% of secondary GO the cheaper model is also more accurate, and in only 3 of the 6 primary GO is it less accurate. With a trained router among the candidates 13 of 45 GO need the routing (Appendix~\ref{app:rb}), but that router is ours and simple.
+\end{itemize}
+The other limits come from this study.
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+\item \textbf{Three runs on one GPU, on benchmark questions.} All other evidence is replay of graded generations. R4, R5 and live run 3 use one pair and the same 3{,}973 questions, and R6 one MMLU-Pro split, all from benchmarks that the models may have seen in training, not from users; drift is untested. R4 and R5 serve the two models from one GPU at once, as a team with one GPU would; R6 and live run 3 run them one after the other. With a GPU for each model the large one waits for most questions, and its idle time is a cost that our runs do not measure. Our token costs did not carry over to GPU time there, so every saving we report at a parameter ratio is a saving in that unit only. Latency is outside the verdict, and all errors count the same.
+\item \textbf{Scope.} The experiments cover cascades of language models on single-turn questions with 0/1 grades. LLMRouterBench, Lurume, RouterBench and the MMLU-Pro outputs hold one answer per model, so a NO-GO there concerns ``small model alone, possibly cut''; cascades that vote are tested only on our own pools, on the Monkey pools and in the two cascades of different models. Some public sources use old models. In our public data small pools often end INCONCLUSIVE.
+\item \textbf{Registration is partial.} Two own pairs, one with a registered design, are too few for a claim about model pairs in general. The relative tests were chosen on development data. Lock v3 was amended after the v2 results were seen and was never frozen, so the Qwen audit is not pre-registered and the public-data results are retrospective. The lock for $\varepsilon=0.05$ sets a tolerance chosen after H1. The models of the two voting cascades were chosen on agreement and cost; for the first, the registered grading rule proved unfair to GPT-4, so the fairer grade is post hoc. Each registered run answers its own question with its own guarantee, and no correction is applied across runs; every run is reported, the NO-GO of R5 included.
+\item \textbf{Label reading is ours.} It covers the math pools of two pairs and the GSM8K-train confirmation, graded by the authors blind to the LLM assistant's labels, but by no one outside the authors (Appendix~\ref{app:labels}). ARC answers without a letter and the cut generations are not read.
+\item \textbf{Order and counts.} The test order is a salted hash of the question ids, and another salt can move a verdict to or from INCONCLUSIVE (Appendix~\ref{app:repro}), so the salt is fixed in the lock. A team that looks while data arrive must declare the anytime mode, which is less powerful. Pairs share models and benchmarks, so counts of configurations are tallies, never pair-level claims.
+\item \textbf{Licences.} Some public data licences are unconfirmed; we release code, the lock, hashes and aggregate numbers, not the data.
+\end{itemize}
+
+\bibliography{refs}
+\appendix
+This is the extended version of the paper: its main text is that of the submitted paper, and its appendix keeps every table and check that the submitted appendix shortens.
+Table~\ref{tab:guide} gives the answer to each question in one line and the place of the evidence. The sections follow the order of the paper.
+\begin{table*}[!t]\centering\footnotesize\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{4.7cm}>{\raggedright\arraybackslash}p{7.5cm}l@{}}
+\toprule
+Supports & Question & Answer & See\\ \midrule
+Section~\ref{sec:input} & What must a team supply and check? & One row per generation, a lock file written first, and grades and costs as in deployment. & \ref{app:use}\\
+Section~\ref{sec:audit} & Why is each verdict valid? & Bets and exact tests with a finite-sample bound; one bet covers every router between the two recorded answers. & \ref{app:proof}, \ref{app:ceiling}\\
+ & Could a better test do with fewer questions? & For one policy, no valid test needs fewer than 55 to 67\% as many. & \ref{app:n2}\\
+Section~\ref{sec:trust} & Does the bound hold at its edge? & Yes at the boundary and with 100 candidates; no for strongly clustered questions. & \ref{app:g2345}, \ref{app:g1}\\
+ & Does the closest rival do better? & More power on real pools, but wrong GO in up to 41\% of runs on a hard one. & \ref{app:marc}\\
+Section~\ref{sec:map} & Do the public GO show that cascades work? & Mostly not: in 675 of 684 the cheaper model alone is within the margin. & \ref{app:gotype}\\
+ & Do the conclusions depend on the thresholds? & R1 to R4 stay GO at $\delta=0.01$; the public pattern holds at 11 other settings. & \ref{app:sens}\\
+ & Is there a case where routing matters? & Yes, 13 of 45 GO of a router that we trained. & \ref{app:rb}\\
+Section~\ref{sec:own} & What did the registered runs predict and find? & R1 to R4 and R6 are GO and R5 is NO-GO; their predictions held, one written expectation of R5 did not. & \ref{app:qwen} to \ref{app:pilot}\\
+Section~\ref{sec:labels} & What if the grader is wrong? & A GO can be corrected for a bounded leniency; no label that we corrected changes a verdict on our own pairs. & \ref{app:noise}, \ref{app:labels}\\
+Section~\ref{sec:related} & What do the nearest methods return instead? & They certify quality, or a gain over fixed choices; none states how many more questions would decide. & \ref{app:near}\\
+All & What was fixed in advance, and how can it be rerun? & A status for every result, and models, prompts, data and compute. & \ref{app:protocol}\\ \bottomrule
+\end{tabular}
+\caption{What the appendix answers.}\label{tab:guide}
+\end{table*}
+\section{Using the Audit}\label{app:use}
+This section supports Section~\ref{sec:input}: what goes in, what a team should check first, and what comes out.
+\subsection{Input and replay rules}\label{app:spec}
+A pool is a directory with one table of generations and a \texttt{meta.json} that names the source, the grader and the generation caps; Table~\ref{tab:inputrows} shows three rows. Table~\ref{tab:levels} lists what each optional column unlocks; the full field list and the validator's codes are in the supplement.
+\begin{table}[!htb]\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{3.2cm}>{\raggedright\arraybackslash}p{2.3cm}@{}}
+\toprule
+Level & Extra columns & Unlocks\\ \midrule
+L0 & \texttt{correct} only & selective risk\\
+L1 & + \texttt{out\_tokens} or \texttt{cost\_usd} & \Audit, early stop\\
+L2 & + $\ge2$ draws with \texttt{answer\_key} & SAMPLE MORE\\
+L3 & + \texttt{finish} & truncation checks\\
+L4 & + \texttt{gpu\_s} / \texttt{cost\_usd} & measured cost\\ \bottomrule
+\end{tabular}
+\caption{More columns unlock more checks; \Audit\ needs level L1. Input levels of \Pool.}
+\label{tab:levels}
+\end{table}
+\begin{table}[!htb]\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lllcrl@{}}
+\toprule
+qid & model & draw & correct & tokens & finish\\ \midrule
+gsm8k\_1 & small & 0 (greedy) & 1 & 176 & stop\\
+gsm8k\_1 & small & 1 & 1 & 186 & stop\\
+gsm8k\_1 & large & 0 (greedy) & 1 & 216 & stop\\ \bottomrule
+\end{tabular}
+\caption{One row per generation is all the audit reads. Rows of the first question in the worked example (Table~\ref{tab:worked}).}\label{tab:inputrows}
+\end{table}
+\paragraph{Replay.} A policy (samples $k$, vote share $\tau$, token cut) is replayed question by question on draws $0,\dots,k-1$ of the small model; in our pools draw~0 is the greedy answer. A draw has an answer unless its output exceeds the cut or its generation stopped at the cap, and a cut draw is charged the cut. With $k=1$ the small model is confident when draw~0 has an answer. With $k\ge2$ it is confident when at least $\tau k$ draws hold the most frequent answer (ties go to the earliest draw), and the first draw with that answer is served. Otherwise the large model's draw~0 is served and charged.
+\paragraph{Cost.}\label{app:cost} The cost of a question is the output of every small-model draw used, plus one prefill of the prompt, plus, after escalation, the large model's first answer and its prompt. \emph{Dollars} use billed cost or a price table. \emph{Tokens} count output tokens ($\lambda=1$) or charge a large-model token $\lambda$ small-model tokens, with $\lambda$ the ratio of the parameter counts. \emph{GPU-seconds} are used only when a source measured them. A report also gives the break-even $\lambda$, at which a policy saves nothing.
+\subsection{Checklist before an audit}\label{app:check}
+Each item is a condition of Theorem~\ref{thm:audit} or of its use.
+\begin{itemize}[leftmargin=*,itemsep=0pt]
+\item \emph{The audited questions come from the deployment workload (C1).} Compare topics, difficulty and length with a sample of live traffic. The validator cannot check this.
+\item \emph{Questions are independent (C1).} Group paraphrases, multi-turn threads and questions from one document, and audit the groups as units.
+\item \emph{Grades and costs match deployment (C2).} Cost is what the team pays: billed dollars, or GPU time measured at the expected load (Appendix~\ref{app:live} shows a case where tokens mislead). Use the production grader and read a sample of its grades for both models. If its errors can be bounded, audit at the corrected tolerance of Appendix~\ref{app:noise}.
+\item \emph{Policies, mode and $n$ are fixed first (C3).} Write and hash the lock file before reading outcomes. Do not try several salts or grids and keep the best.
+\item \emph{Costs respect declared caps (C4).} Set the cap above the longest possible output, and keep generations that hit the token limit in the pool.
+\item \emph{Enough questions.} The validator reports a floor, and the report gives the size that would decide an INCONCLUSIVE case.
+\end{itemize}
+\subsection{A report}\label{app:report}
+Every report has five parts and is byte-identical for the same input: the verdict with its guarantee, $S^\ast$ and an action; every candidate with intervals and p-values; the cost under every available measure; the break-even $\lambda$ and the evidence gap; and the quality of the data. Figure~\ref{fig:reporttext} gives the report of the worked example of Section~\ref{sec:audit} in the tool's words. The 50 policies are one sample with five token cuts, and 2, 4 or 8 samples with three vote thresholds and five cuts. Of these, 40 are rejected, and the ten that are not sit together inside the claim's region, too close to its border for 659 questions (Figure~\ref{fig:report}).
+\begin{figure}[!htb]\centering
+\includegraphics[width=\columnwidth]{figures/F8_report.pdf}
+\caption{The 50 policies of the worked example by estimated excess error and saving. Dotted lines: $\varepsilon=2$ points and $s=20\%$; the claim holds in the shaded region. Colour and shape: which NO-GO test rejects the policy at $\delta/2$. Many points overlap.}\label{fig:report}
+\end{figure}
+\begin{figure}[!t]
+\begin{lstlisting}
+**Verdict: INCONCLUSIVE**
+- claim: relative, error within 0.02 of big-only [...]; big-only error 0.0455235
+- certified saving: cost at most 32% above big-only (no saving certified) [...]
+- questions: 659 (all questions test every policy; design v3)
+- candidate policies: 50; each leg at level 0.002; chosen (cheapest passing): None
+
+## What to do
+- Not decided yet. About 35341 more questions of the same kind (36000 in total) would likely give GO with k2_tau0.75_cutnone_escalate (planning estimate); the risk leg needs them.
+- Collect them, then run the whole audit once on all questions under the same lock.
+
+## Data quality
+- cost bound / mean big-model cost: 86.877
+- note: cost bound c_max is 87x the mean big-model cost: the cost leg has little power at this sample size (a lower cap, or a per-question bound, would help)
+[...]
+\end{lstlisting}
+\caption{The report of the worked example of Section~\ref{sec:audit}, cut where marked.}\label{fig:reporttext}
+\end{figure}
+\section{Why the Verdicts Are Valid}\label{app:valid}
+This section proves Theorem~\ref{thm:audit}, gives the test behind Proposition~\ref{prop:ceiling}, and compares the number of questions with the least that any valid test needs.
+\subsection{Proof of Theorem~\ref{thm:audit}}\label{app:proof}
+The proof has two parts: each p-value is valid on its own (Lemmas~\ref{lem:bet} and \ref{lem:exact}), and a union bound over policies joins them.
+\paragraph{Conditions.} Question $i$ carries a record $Z_i$: every generation of both models for it, their grades and their costs. Generations of the same question may depend on each other in any way.
+(A1) $Z_1,\dots,Z_n$ are independent draws from the workload distribution $P$.
+(A2) The tests read the questions in an order that is independent of $(Z_i)$: in the fixed-$n$ mode the order of a salted hash of the question id, with the salt fixed in the lock (we treat the hash as independent of the outcomes); in the anytime mode the order of arrival. Under (A1) to (A2) the records, in the order read, are again independent draws from $P$, and we index them in that order.
+(A3) $\Pi$ is a finite set of maps, each sending a question's own record to (served or not, error or not, cost $C$); $\Pi$, the claim, $\varepsilon,s,\delta$, the mode and, in the fixed-$n$ mode, $n$ are fixed before any $Z_i$ is read.
+(A4) Costs are recorded as the structural model says: $C_{\pi,i}=A_{\pi,i}+\mathbf 1\{\text{escalated}\}B_i$ with $A_{\pi,i}\in[0,a_\pi]$ and $B_i\in[0,b_{\max}]$, so that $d_{\pi,i}=(1-s)B_i-C_{\pi,i}\in[lo_\pi,(1-s)b_{\max}]$ with $lo_\pi=-(a_\pi+\max(s,0)\,b_{\max})$. The replay stops if an observed row violates this.
+These restate the conditions of Section~\ref{sec:input}: (A1) is C1, (A3) is C3, (A4) is C4 with the costs of C2, whose grades define $E$, and (A2) is the reading order that the theorem asks for.
+Under (A3) every per-question quantity below is a fixed function of $Z_i$, so for each $\pi$ the sequences $D_{\pi,i}$ and $d_{\pi,i}$ are i.i.d.\ with means $\Delta_\pi$ and $\E[d_\pi]$, and the claims concern these population means.
+\begin{lemma}[Betting]\label{lem:bet}
+Let $x_1,\dots,x_n$ satisfy $\E[x_t\mid\text{past}]\le0$ and $x_t\ge lo_t$, where $lo_t<0$ and the stake $\eta_t\in[0,c/|lo_t|]$, $c<1$, depend only on the questions read before $t$. Then $K_t=\prod_{i\le t}(1+\eta_ix_i)$ satisfies $\Pbb(\max_{t\le n}K_t\ge1/u)\le u$ for every $u\in(0,1]$, and the same holds for $\sup_{t}K_t$ when the sequence is unbounded.
+\end{lemma}
+\emph{Proof.} $1+\eta_tx_t\ge1-c>0$, so $K_t>0$, and $\E[K_t\mid\text{past}]=K_{t-1}(1+\eta_t\E[x_t\mid\text{past}])\le K_{t-1}$ because $\eta_t\ge0$. $K$ is a nonnegative supermartingale with $K_0=1$, and Ville's inequality \citep{ville1939} gives the bound.\qed
+
+Every bet of \Audit\ is of this form, with i.i.d.\ $x_t$, a fixed $lo$ and $p=\min\{1,1/\max_tK_t\}$, so $\Pbb(p\le u)\le u$ under the stated null. The fixed-$n$ bet uses $\eta_t=\min\{0.9/|lo|,\sqrt{2\ln(1/u)/(n\,v_{t-1})}\}$, with $u$ the level of the leg and $v_{t-1}$ a variance estimate from $x_{<t}$; the plug-in bets use $\eta_t=0$ if the running mean is $\le0$ and otherwise $\min\{c/|lo|,\hat\mu/(\hat v+\hat\mu^2)\}$, from the running mean $\hat\mu$ and variance $\hat v$, with $c\in\{0.5,0.9\}$. The upper end of the range enters only $v_{t-1}$ and changes power, not validity. The nulls and ranges are: GO quality, $x=\varepsilon-D_\pi\ge\varepsilon-1$, null $\Delta_\pi>\varepsilon$; GO cost, $x=d_\pi\ge lo_\pi$ by (A4), null $\E[d_\pi]\le0$; NO-GO quality, $x=D_\pi-\varepsilon\ge-1-\varepsilon$, null $\Delta_\pi\le\varepsilon$; NO-GO cost, $x=-d_\pi\ge-(1-s)b_{\max}$ because $C\ge0$, null $\E[d_\pi]\ge0$; certified saving, $x=d_{s'}\ge lo_\pi(s')$, null ``saving $<s'$''. A gate that sets $p=1$ (the GO cost leg when the observed $\bar D>\varepsilon$ or the observed risk exceeds $\alpha$) only enlarges $p$.
+\begin{lemma}[Exact tests]\label{lem:exact}
+(a) Absolute claim. Given the served indicators, the errors of $\pi$ on the $N$ served questions are i.i.d.\ Bernoulli with mean $\rho_\pi=\Pbb(\text{error}\mid\text{served})$, so $p=\Pbb(\mathrm{Bin}(N,\alpha)\le X)$, with $X$ the number of errors, satisfies $\Pbb(p\le u\mid N)\le u$ when $\rho_\pi>\alpha$; symmetrically for the NO-GO direction. (b) Relative NO-GO quality in the fixed-$n$ mode. Let $\theta=\Pbb(D\ne0)$ and $\varpi=\Pbb(D=1\mid D\ne0)$, so $\Delta=\theta(2\varpi-1)$. Given the $m$ discordant questions, the harm count is $H\sim\mathrm{Bin}(m,\varpi)$. Let $\theta_L(m)$ be the exact lower bound with $\Pbb(\theta_L>\theta)\le\gamma$ and $\varpi_{\max}=\min\{1,\tfrac12+\varepsilon/(2\theta_L)\}$ ($=1$ if $\theta_L\le\varepsilon$). Under $\Delta\le\varepsilon$, $p=\Pbb(\mathrm{Bin}(m,\varpi_{\max})\ge H)+\gamma$ satisfies $\Pbb(p\le u)\le u$.
+\end{lemma}
+\emph{Proof.} (a) is the exact binomial test applied conditionally on $N$; $\mathrm{Bin}(N,\rho_\pi)$ is stochastically larger than $\mathrm{Bin}(N,\alpha)$. (b) On $\{\theta_L\le\theta\}$, $\Delta\le\varepsilon$ gives $\varpi\le\tfrac12+\varepsilon/(2\theta)\le\varpi_{\max}$, so the binomial tail at $\varpi_{\max}$ is at least the tail at $\varpi$. Since $\theta_L$ depends on $m$ only, conditioning on $m$ gives $\Pbb(p\le u,\theta_L\le\theta)\le u-\gamma$ for $u\ge\gamma$ (and $p\ge\gamma$ always), and $\Pbb(\theta_L>\theta)\le\gamma$ \citep{berger1994pvalues}.\qed
+
+The fixed-$n$ NO-GO quality p-value $\min\{1,2\min(p_{\text{bet}},p_{\text{exact}})\}$ is valid by the union bound $\Pbb(p_{\text{bet}}\le u/2)+\Pbb(p_{\text{exact}}\le u/2)\le u$.
+\paragraph{Proof of the theorem.} (i) Let $V\subseteq\Pi$ be the policies that violate the claim. For $\pi\in V$ at least one of its two GO nulls is true, and that leg rejects at level $\delta/|\Pi|$ with probability at most $\delta/|\Pi|$ (Lemmas~\ref{lem:bet} and \ref{lem:exact}a). Hence $\Pbb(\exists\pi\in V\text{ passes})\le|V|\,\delta/|\Pi|\le\delta$. GO with a violating $\hat\pi$ is contained in this event, and so is the stronger event that some passing policy violates the claim. (ii) If $\pi^\ast$ meets the claim, both of its NO-GO nulls are true; NO-GO requires one of them to be rejected at $\delta/2$, so $\Pbb(\text{NO-GO})\le\delta/2+\delta/2$. (iii) Fix $\pi$. Its risk claim is either false, and then $\pi$ passes the risk leg with probability $\le\delta/|\Pi|$; or true, and then its bound exceeds its saving only if the sequence rejects $H_0(s'_0)$ for the smallest grid value $s'_0$ above the true saving, a true null, which has probability $\le\delta/|\Pi|$ by Lemma~\ref{lem:bet}. Nested nulls need no correction along the sequence. A union bound over $\Pi$ gives $\delta$ for every policy at once, and hence for the reported one. A verdict on which GO and NO-GO both fire is reported as INCONCLUSIVE, so (i) and (ii) cover the verdicts as reported. By a union bound over (i) to (iii), with probability at least $1-3\delta$ neither the verdict nor $S^\ast$ is wrong.
+\paragraph{Anytime mode.} This mode is offered for the relative claim and uses bets only, read in arrival order. Lemma~\ref{lem:bet} bounds $\sup_tK_t$, so each p-value is valid at any data-dependent stopping time, and the three statements hold at every look.
+\paragraph{Scope.} The guarantee is per audit: one pool, one pair, one cost measure. The map of Section~\ref{sec:map} runs thousands of audits and applies no correction across them.
+\paragraph{Tests behind each leg.} Table~\ref{tab:tests} lists the test used for each claim and mode.
+\begin{table}[ht]\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{2.8cm}>{\raggedright\arraybackslash}p{2.15cm}@{}}
+\toprule
+Claim, mode & GO risk leg & NO-GO quality leg\\ \midrule
+Absolute & exact binomial & exact binomial\\
+Relative, fixed-$n$ & bet on $\varepsilon-D$ & bet and exact test$^\ast$\\
+Relative, anytime & bet on $\varepsilon-D$ & bet on $D-\varepsilon$\\ \bottomrule
+\end{tabular}
+\caption{Test behind each leg of \Audit, $D=E_\pi-E_{\mathrm{big}}$. GO legs run at level $\delta/|\Pi|$, NO-GO legs at $\delta/2$. The saving legs are bets on $d$ (GO) and $-d$ (NO-GO). GO: both tests of a policy reject. NO-GO: for every policy one test rejects. Otherwise INCONCLUSIVE. $^\ast\min\{1,2\min(p_{\mathrm{bet}},p_{\mathrm{exact}})\}$; the exact test uses the discordant questions \citep{tango1998} with a Berger--Boos bound \citep{berger1994pvalues}.}
+\label{tab:tests}
+\end{table}
+\subsection{The test against every router}\label{app:ceiling}
+\paragraph{Test.} Let $w_\kappa=\min(B,A+\kappa D)-(1-s)B-\kappa\varepsilon$. If some router meets the claim, Proposition~\ref{prop:ceiling} gives $\E[w_\kappa]\le0$ for every $\kappa\ge0$, hence also for a $\kappa_t$ that depends on earlier questions only. With $w_\kappa\ge-(\kappa(1+\varepsilon)+(1-s)b_{\max})$ and a stake of at most 0.9 divided by that bound, Lemma~\ref{lem:bet} applies and the p-value $1/\max_tK_t$ is valid. After the first 20 questions and at 14 later points we choose, on the questions read so far, the $\kappa$ (ten multiples of the mean of $B$, from 0 to 64) and the stake with the largest expected growth. The nulls are nested in $s$. We test $s$ from high to low in steps of one point and report the last value rejected before the first that is not, so the ceiling needs no correction. If the small model has several recorded answers, $D$ uses the best of them and $A$ the cheapest.
+\paragraph{Proof of Theorem~\ref{thm:ceiling}.} A router that may randomise is a map $r$ from a question, and anything known about it including its answers, to $[0,1]$, the probability of returning the small answer. Its cost is $\E[rA+(1-r)B]$ and its excess error $\E[rD]$, so the cheapest router solves $\min_r\E[rA+(1-r)B]$ subject to $\E[rD]\le\varepsilon$. For $\kappa\ge0$ the Lagrangian $\E[rA+(1-r)B]+\kappa(\E[rD]-\varepsilon)$ is smallest at $r=\mathbf 1\{A+\kappa D<B\}$, where it equals $g(\kappa)=\E[\min(B,A+\kappa D)]-\kappa\varepsilon$, and weak duality gives Proposition~\ref{prop:ceiling}. On a pool the expectation is an average over $n$ questions, so the problem is a finite linear programme; $r\equiv0$ is feasible, and linear programming duality gives that the least cost equals $\max_{\kappa\ge0}g(\kappa)$. For a general distribution the same holds by Lagrangian duality, since $r\equiv0$ meets the constraint strictly when $\varepsilon>0$ \citep{boyd2004convex}. The maximum is attained because $g$ is concave and tends to $-\infty$, and the least cost because the maps $r$ form a weakly compact set. Dividing by $\E[B]$ gives $S_{\mathrm{or}}$.\qed
+\paragraph{Is the bound tight in finite samples?} In 100 worlds drawn from the public pools in which a perfect router just meets the claim, the test wrongly excluded it in at most 8.5\% of 200 runs (2.0\% on average) at $\delta=0.10$. With $s$ set 15 points above what a perfect router can save, it rejected in 96\% of runs on average.
+\paragraph{Ceilings of the registered pairs.} For the Phi pair of R1 at $\varepsilon=0.02$ no router saves 77\% or more of the parameter-weighted cost, against 32\% certified for the declared policy at $\varepsilon=0.05$; with raw tokens the ceiling is 20\%, so $s=0.20$ is ruled out. For R2, on the grades corrected by reading, it is 93\%. For R3 the test excludes nothing, since the cheapest of the three models costs about 1\% of GPT-4o and a router may serve its answer; the three together cost about 9\%.
+\subsection{A lower bound on the sample size}\label{app:n2}
+How much of the need for questions is ours, and how much is the problem's?
+Take one declared policy, the quality leg only, and $D\in\{-1,0,1\}$ i.i.d.\ with $\Pbb(D\neq0)=\theta$. Let $P_0$ have $\E D=\varepsilon$ (on the boundary of $H_0$) and $P_1$ have $\E D=\varepsilon-g$, with the same $\theta$. By the Neyman--Pearson lemma, any test of level $\delta$ over $H_0$ has power at $P_1$ at most that of the likelihood-ratio test of $P_0$ against $P_1$. The smallest $n$ at which that test reaches a given power is therefore a lower bound on the questions any valid GO needs. We computed it exactly for $\theta=0.10$, $g=\varepsilon/2$, $\delta=0.10$ and power $\sqrt{0.8}$, and ran the audit's quality test in the same world. At $\varepsilon=0.05$ the bound is 875 questions and the audit needs 1{,}590; at $\varepsilon=0.02$ they are 6{,}263 and 9{,}290, so the audit needs about 1.5 to 1.8 times the minimum. The bound holds for one policy. It does not show that the factor paid for 50 policies (20{,}900 against 9{,}290 at $\varepsilon=0.02$) is unavoidable, and it does not cover the saving leg.
+\subsection{Disagreement rate and two-stage selection}\label{app:a2}
+\paragraph{Disagreement rate.} Table~\ref{tab:a2} gives the smallest $n$ at which the quality test reaches power $\sqrt{0.8}$ when the policy errs $\varepsilon/2$ more than the large model, for different rates $\theta$ at which the two disagree in correctness. The need is close to proportional to $\theta$, and fifty policies cost about 2.2 times one.
+\begin{table}[!htb]\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}crrrrr@{}}
+\toprule
+ & & \multicolumn{4}{c}{Disagreement rate $\theta$}\\ \cmidrule(l){3-6}
+$\varepsilon$ & Policies & 0.05 & 0.10 & 0.20 & 0.40\\ \midrule
+0.02 & 1 & 4{,}830 & 9{,}290 & 18{,}500 & 37{,}400\\
+0.02 & 50 & 10{,}800 & 20{,}900 & 41{,}400 & 82{,}600\\ \addlinespace
+0.05 & 1 & 884 & 1{,}590 & 3{,}000 & 5{,}990\\
+0.05 & 50 & 1{,}960 & 3{,}460 & 6{,}720 & 13{,}000\\ \addlinespace
+0.10 & 1 & n/a & 428 & 757 & 1{,}500\\
+0.10 & 50 & n/a & 946 & 1{,}710 & 3{,}340\\ \bottomrule
+\end{tabular}
+\caption{The need grows with disagreement and shrinks fast with the margin. Questions the quality test needs (10{,}000 repetitions per size, bisection to 1\%, three significant digits). With 50 policies the level is $\delta/50$. n/a: no value, since at $\theta=\varepsilon/2$ every disagreement goes against the policy.}\label{tab:a2}
+\end{table}
+\begin{figure}[!htb]\centering
+\includegraphics[width=\columnwidth]{figures/F5_sens.pdf}
+\caption{Questions the quality test needs against the margin $\varepsilon$, for 1, 10, 50 and 200 declared policies (power $\sqrt{0.8}$, 10{,}000 repetitions). The policy errs $\varepsilon/2$ more than the large model and disagrees with it on 10\% of the questions; $\delta=0.10$.}\label{fig:sens}
+\end{figure}
+\paragraph{Whole data or two halves.} A split pays no Bonferroni factor but certifies on half of the questions. We compared the audit on all questions with two splits, on 50 independent policies ($\varepsilon=0.02$, $\theta=0.10$, quality leg only, 1{,}000 repetitions). When one policy qualifies and 49 miss at 3 or 5 points, 80\% GO takes about 17{,}200 to 17{,}900 questions on the whole data against 13{,}900 to 15{,}500 with a split. When all 50 qualify, the whole data need fewer than 2{,}000 and the splits about 14{,}000. On 28 real configurations the share of GO differs by at most 6 points between the designs at any size. Of four predictions one held, one held in part and two failed, among them that a split that takes the cheapest passing policy needs more questions in every world. We keep the whole-data design because it needs no rule for the choice and loses little where a split wins.
+\section{Checks Where the Truth Is Known}\label{app:sim}
+This section supports Section~\ref{sec:trust}. It pushes the audit to the edge of its assumptions, then past them, and ends with the closest rival on the same data.
+\begin{table*}[!t]\centering\footnotesize
+\begin{minipage}[t]{0.46\textwidth}\centering
+\textbf{(a) Is a GO wrong more often than $\delta=10\%$?}\\[2pt]
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lr@{}}
+\toprule
+Stress & Max (\%)\\ \midrule
+\multicolumn{2}{@{}l}{\emph{Assumptions hold}}\\
+10 synthetic scenarios, $n\le2{,}400$ & 0.9\\
+Real pools, known truth, 3{,}000 pilots$^\ast$ & 1.3\\
+Five worst of 456 near-miss worlds & 7.7\\
+Up to 100 candidate policies & 6.4\\
+Symmetric grading noise up to 20\% & 6.3\\
+Grader lenient to large model, up to 20\% & 0.7\\ \midrule
+\multicolumn{2}{@{}l}{\emph{An assumption is broken}}\\
+Grader passes 5\% of small model's errors & 10.7\\
+Grader passes 20\% of them & 79.7\\
+Clusters of 20 questions, correlation 0.1 & 20.0\\ \bottomrule
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.52\textwidth}\centering
+\textbf{(b) Does each statement come true?}\\[2pt]
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Statement and check & Cases & Count & \%\\ \midrule
+\multicolumn{4}{@{}l}{\emph{Should happen}}\\
+GO is true (known truth) & 272 & 272 & 100\\
+NO-GO is true (known truth) & 1{,}905 & 1{,}905 & 100\\
+``Reachable'' reaches GO once collected & 129 & 120 & 93.0\\
+``Unreachable'' does not & 583 & 534 & 91.6\\
+GO is GO again on the full pool & 4{,}842 & 4{,}750 & 98.1\\ \midrule
+\multicolumn{4}{@{}l}{\emph{Should not happen}}\\
+GO, point estimate violates the claim & 4{,}842 & 43 & 0.9\\
+GO, clear violation on held-out part & 4{,}842 & 1 & 0.02\\
+NO-GO, but GO on the full pool & 34{,}860 & 0 & 0\\ \bottomrule
+\end{tabular}
+\end{minipage}
+\caption{The bound holds until an assumption is broken. (a) Largest wrong-GO rate in each stress test; $^\ast$none was wrong, 95\% upper bound. A grader lenient to the large model keeps the bound but loses true GO. (b) The first four rows use worlds drawn from real pools, where the truth is known; the others audit subsamples of 2{,}807 real configurations and check them on the rest of each pool. Notes in Appendix~\ref{app:g6}.}
+\label{tab:robust}\label{tab:g6}
+\end{table*}
+\begin{table*}[!t]\centering\footnotesize\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}lcrrrrrrrr@{}}
+\toprule
+ & & \multicolumn{3}{c}{Synthetic (70 cells)} & \multicolumn{5}{c}{Real (2{,}807 configurations)}\\
+\cmidrule(lr){3-5}\cmidrule(l){6-10}
+ & Finite & Wrong GO & Cells & Power & Wrong GO & Config. & \multicolumn{3}{c}{Power (\%) at $n=$}\\ \cmidrule(l){8-10}
+Rule & sample & max (\%) & failing & (\%) & max (\%) & failing & 250 & 500 & 1{,}000\\ \midrule
+\multicolumn{10}{@{}l}{\emph{Exceeds $\delta$ somewhere}}\\
+Point estimate & no & 100.0 & 34 & 70.9 & 68.0 & 247 & 83.6 & 87.3 & 90.5\\
+Conformal risk control & no & 99.7 & 31 & 67.9 & 57.0 & 182 & 76.5 & 83.0 & 88.0\\
+Normal interval, Bonferroni & no & 3.6 & 0 & 16.1 & 29.5 & 1 & 45.3 & 56.5 & 66.7\\
+Select on half, test on half & no & 8.6 & 0 & 15.1 & 26.0 & 1 & 43.3 & 53.1 & 62.3\\ \midrule
+\multicolumn{10}{@{}l}{\emph{Never exceeds $\delta$}}\\
+Learn-then-Test & yes & 0.0 & 0 & 0.0 & 0.0 & 0 & 4.8 & 10.5 & 18.9\\
+\Audit, anytime & yes & 0.5 & 0 & 6.3 & 2.0 & 0 & 32.7 & 45.4 & 57.1\\
+\Audit, fixed $n$ & yes & 1.4 & 0 & \textbf{10.3} & 3.5 & 0 & \textbf{36.0} & \textbf{48.5} & \textbf{60.4}\\ \bottomrule
+\end{tabular}
+\caption{Among the rules that never exceed $\delta$, \Audit\ has the most power (bold); the more powerful rules exceed it somewhere. Same claim ($\varepsilon=0.02$, $s=0.20$, $\delta=0.10$) and same draws for all. Failing: wrong-GO rate above $\delta$ (exact binomial $p<0.01$); the lower two rules of the first block fail on one heavy-tailed configuration. Power: share of correct GO, over deployable cells (synthetic) or the 579 deployable configurations (real). Two of the seven rules are not shown: the normal interval without correction, and Hoeffding with Bonferroni (power at most 15\%).}
+\label{tab:compare}\label{tab:rules}
+\end{table*}
+\subsection{Worst case, number of candidates and looking first}\label{app:g2345}
+These experiments (Table~\ref{tab:g2345}) use the arithmetic of the synthetic worlds of Section~\ref{sec:trust}: a policy answers a share $q$ of the questions with the small model, and its error difference and saving are set. \emph{Boundary (G3):} one policy misses the claim by $10^{-6}$, on quality or on saving. \emph{Candidates (G4):} $|\Pi|$ boundary policies drawn independently, one boundary policy repeated, or one good policy among boundary ones. Independent near-misses keep the wrong-GO rate near 6\% at every $|\Pi|$, and the cost of a large $\Pi$ falls on power. \emph{Worst case (G2):} a grid of 456 near-miss cells with 2{,}000 repetitions, whose five highest rates were rerun with 20{,}000 fresh ones. \emph{Looking first (G5):} GO if either mode says GO, if any of the two halves or the whole says GO, or if the best-looking policy passes alone at the full $\delta$. The last breaks the bound (up to 27.4\%). Two predictions failed: the wrong-GO rate of independent candidates stays flat instead of falling with $|\Pi|$, and the anytime mode stays below 0.3$\delta$ at the quality boundary.
+\begin{table*}[!t]\centering\footnotesize\setlength{\tabcolsep}{2.4pt}
+\begin{minipage}[t]{0.26\textwidth}\centering
+\textbf{(a) At the boundary}\\[2pt]
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Quality} & \multicolumn{2}{c}{Saving}\\ \cmidrule(lr){2-3}\cmidrule(l){4-5}
+$n$ & fixed & any & fixed & any\\ \midrule
+150 & 5.6 & 0.6 & 1.5 & 0.2\\
+600 & 5.8 & 2.3 & 4.4 & 2.9\\
+2{,}400 & 6.2 & 2.7 & 6.1 & 5.8\\ \bottomrule
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.38\textwidth}\centering
+\textbf{(b) With many candidates}\\[2pt]
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Independent} & \multicolumn{2}{c}{Identical} & \multicolumn{2}{c}{Power}\\ \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+$|\Pi|$ & fixed & any & fixed & any & fixed & any\\ \midrule
+1 & 6.0 & 2.6 & 6.2 & 2.6 & 41.7 & 20.5\\
+10 & 6.4 & 2.3 & 0.5 & 0.1 & 9.8 & 4.3\\
+100 & 5.9 & 2.1 & 0.1 & 0.0 & 2.0 & 0.9\\ \bottomrule
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.33\textwidth}\centering
+\textbf{(c) After looking first}\\[2pt]
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Procedure & Pooled & Max\\ \midrule
+Fixed $n$, as declared & 0.25 & 1.1\\
+Mode picked afterwards & 0.33 & 1.1\\
+Halves and whole & 0.67 & 2.9\\
+Best policy alone & 3.97 & 27.4\\ \bottomrule
+\end{tabular}
+\end{minipage}
+\caption{Wrong GO stays below $\delta=10\%$ at the boundary and with 100 candidates, and passes it when only the best policy is tested. All values in \% ($\varepsilon=0.02$, $s=0.20$; fixed: fixed-$n$ mode; any: anytime mode). (a) G3: one policy that misses the claim by $10^{-6}$ on one leg, 20{,}000 repetitions. (b) G4: wrong GO with independent or identical boundary policies, and correct GO with one good policy among $|\Pi|-1$ boundary policies; $n=1{,}200$, 5{,}000 repetitions. (c) G5: 14 worlds and 5 sizes, 1{,}000 repetitions; the last row is a negative control. The worst of 456 near-miss worlds (G2, five worst rerun, 20{,}000 repetitions) gives 7.7\% (fixed) and 2.9\% (any).}
+\label{tab:g2345}
+\end{table*}
+\paragraph{Selecting on the same data (Figure~\ref{fig:sel}).} $K=20$ identical policies each serve 70\% of the questions with a true excess error of 5 points and a saving of 37\%, so that none qualifies; 1{,}000 runs for each $n$. The rules are the point estimate, a one-sided normal interval per policy at level $\delta$ without correction for $K$, and \Audit\ in the fixed-$n$ mode.
+\begin{figure}[t]\centering
+\includegraphics[width=\columnwidth]{figures/F4_selection.pdf}
+\caption{Best of $K=20$ policies that all err 5 points more than the large model, so that every GO is wrong. Share of 1{,}000 runs per $n$ that say GO.}\label{fig:sel}
+\end{figure}
+\subsection{Bootstrap worlds and the evidence gap}\label{app:g6}
+\paragraph{Notes to Table~\ref{tab:robust}.} (a) Grading noise: one policy, $n=1{,}000$, true excess error $0.025>\varepsilon$, so every GO is wrong; a lenient grader marks a wrong answer correct with the stated probability. Leniency to the large model yields NO-GO instead (11.7\%, 76.3\%). (b) Upper block: ``came true'' means GO with a policy that meets the claim (two-sided 95\% Clopper--Pearson lower bound 98.7\%), or NO-GO when none does. Lower block: 10 subsamples of 250 or 500 questions per configuration; the full pool is a larger sample, not the truth.
+\paragraph{Worlds.} Pilots and later questions are drawn with replacement from the full question set of one real configuration. We used the first 300 of the 2{,}807 configurations in a hash order, with 5 pilots of 250 and 5 of 500 questions each.
+\paragraph{The plan.} A plan that takes the pilot at face value falls short of its 80\% target (57\% GO), because the best-looking candidate is overestimated and the two legs are planned apart. The plan in the report therefore moves the pilot one standard error against the claim and gives each leg power $\sqrt{0.8}\approx0.89$, which is 0.8 for both if they were independent. We chose it among four plans on 200 further configurations, by a rule written beforehand, and checked it on 300 fresh ones. It asks for about 2.7 times the questions and gives fewer plans of at most 20{,}000 questions (129 of 895 INCONCLUSIVE pilots against 259), but collecting the stated size gives GO in 93\% of cases. Figure~\ref{fig:need} shows the plans and the check on real pools.
+\begin{figure*}[t]\centering
+\includegraphics[width=\textwidth]{figures/F7_need.pdf}
+\caption{(a) Questions that the report asks for in the 3{,}158 audits of 250 or 500 questions that end INCONCLUSIVE with a plan, on the 2{,}807 real configurations. (b) Of the 278 audits whose plan did not exceed the pool, the share that reached GO when completed to the stated size, with 95\% Wilson intervals. Dotted line: planning target of 80\%.}\label{fig:need}
+\end{figure*}
+\subsection{Clustered questions and subject shift}\label{app:g1}
+\paragraph{Clusters.} Each question of a cluster is, with probability $\sqrt\varrho$, a copy of the cluster's template question and otherwise a fresh draw, so the truth of the claim is unchanged and any two questions of a cluster have correlation $\varrho$. With clusters of 20 and $\varrho=0.1$ the wrong-GO rate reaches 20\% (fixed $n$). Up to a design effect of about 2 the wrong-GO rate stays below $\delta$; beyond it the bound fails, more for the fixed-$n$ mode than for the anytime mode (Table~\ref{tab:g1}). Auditing cluster means gave no cell above $\delta$, with power near zero for clusters of 20 at these sizes.
+\begin{table*}[!t]\centering\footnotesize\setlength{\tabcolsep}{6pt}
+\begin{tabular}{@{}rrrrrrrrrr@{}}
+\toprule
+\multicolumn{3}{c}{Clusters} & \multicolumn{5}{c}{Questions as units} & \multicolumn{2}{c}{Clusters as units}\\ \cmidrule(r){1-3}\cmidrule(lr){4-8}\cmidrule(l){9-10}
+ & & & \multicolumn{3}{c}{Fixed $n$} & \multicolumn{2}{c}{Anytime} & \multicolumn{2}{c}{Fixed $n$}\\ \cmidrule(lr){4-6}\cmidrule(lr){7-8}\cmidrule(l){9-10}
+$m$ & $\varrho$ & deff & Wrong GO & Cells $>\delta$ & Power & Wrong GO & Cells $>\delta$ & Wrong GO & Power\\ \midrule
+5 & 0 & 1.0 & 1.9 & 0 & 10.7 & 0.6 & 0 & 0.3 & 5.5\\
+5 & 0.1 & 1.4 & 4.0 & 0 & 12.1 & 0.9 & 0 & 0.2 & 4.5\\
+5 & 0.2 & 1.8 & 8.0 & 0 & 13.6 & 2.8 & 0 & 0.4 & 3.9\\ \addlinespace
+20 & 0 & 1.0 & 1.6 & 0 & 10.6 & 0.5 & 0 & 0.0 & 0.0\\
+20 & 0.05 & 2.0 & 8.3 & 0 & 14.0 & 2.0 & 0 & 0.0 & 0.0\\
+20 & 0.1 & 2.9 & 20.0 & 8 & 16.4 & 9.9 & 0 & 0.0 & 0.1\\
+20 & 0.2 & 4.8 & 44.8 & 14 & 20.3 & 31.7 & 10 & 0.0 & 0.1\\ \bottomrule
+\end{tabular}
+\caption{Correlated questions break the bound at clusters of 20; treating clusters as units restores it and costs almost all power. The 14 synthetic worlds of Section~\ref{sec:trust} with clusters of $m$ questions and intra-cluster correlation $\varrho$ (deff $=1+(m-1)\varrho$); 1{,}000 repetitions per world and size, $n$ from 150 to 2{,}400. Wrong GO: largest rate over the 70 cells, in \%. Cells $>\delta$: how many of them exceed 10\%. Power: correct GO where the claim is true, pooled, in \%.}
+\label{tab:g1}
+\end{table*}
+\paragraph{Subjects.} On the Lurume MMLU-Pro pool (14 subjects, 20 configurations) the intra-subject correlation of $D$ is at most 0.004, but the cost difference $d$ depends strongly on the subject (design effect 9 to 75 for the chosen policies, through answer length). For the 7 GO configurations, quality was never worse than $\varepsilon$ by more than two standard errors in any of the 98 subject cases; the saving was below 20\% by that much in 7 of them, in 2 configurations. Resampling the 14 subjects, 200 times per configuration, never turned a GO into a NO-GO or the reverse: the 7 GO stayed GO in 78 to 100\% of the resamples (93.5\% on average), and the 7 INCONCLUSIVE moved to GO in up to 42\%.
+Questions that share a source should therefore be audited as groups, and a team whose mix of subjects changes should audit the saving again before the quality.
+\subsection{MARC as a baseline}\label{app:marc}
+Is there already a method that would do as well?
+\paragraph{Adaptation.} MARC \citep{hu2026marc} is written for a contract on selective risk and coverage. We keep its evidence rules and replace the two margins of a policy by those of our claim: $\varepsilon-\overline{D}$ for quality, and $\overline{d}/\overline{B}$ for the saving. MARC-S bounds the joint margin of the whole menu with one max-deviation bootstrap (1{,}000 resamples, level 0.10); MARC-P bounds each policy alone. Both pick, among eligible policies within 25\% of the cheapest, the one with the largest margin, and defer if none is eligible. The published buffer of 0.05 exceeds $\varepsilon$, so we use buffers 0 and 0.01 for MARC-P and 0 for MARC-S. This is our adaptation, not MARC as published.
+\begin{table*}[t]\centering\footnotesize\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{Synthetic (70 cells)} & \multicolumn{4}{c}{Real (300 configurations)}\\ \cmidrule(lr){2-4}\cmidrule(l){5-8}
+ & Wrong GO & Cells & Power & Wrong GO & Failing & \multicolumn{2}{c}{Power (\%) at $n=$}\\ \cmidrule(l){7-8}
+Rule & max (\%) & $>\delta$ & (\%) & max (\%) & at 250 & 250 & 500\\ \midrule
+MARC-P, buffer 0 & 79.3 & 14 & 41.9 & 15.5 & 1 & 62 & 71\\
+MARC-P, buffer 0.01 & 37.0 & 4 & 15.5 & 10.0 & 0 & 52 & 61\\
+MARC-S & 1.3 & 0 & 4.7 & 10.5 & 0 & 40 & 48\\
+Normal interval, Bonferroni & 3.7 & 0 & 16.4 & 6.5 & 0 & 42 & 55\\ \midrule
+\Audit, anytime & 1.3 & 0 & 6.1 & 2.5 & 0 & 28 & 42\\
+\Audit, fixed $n$ & 2.3 & 0 & 10.1 & 3.0 & 0 & 32 & 45\\ \bottomrule
+\end{tabular}
+\caption{The policywise version of MARC exceeds $\delta$; its simultaneous version stays within sampling error of it here, with more power than \Audit\ on real configurations and less on synthetic ones, and fails on the hard configurations discussed below. MARC-P and MARC-S are adapted to the relative claim ($\varepsilon=0.02$, $s=0.20$, $\delta=0.10$). Synthetic: 14 scenarios, five sample sizes, 300 draws per cell; power over the 40 cells where the claim is true. Real: a seeded subset of the 2{,}807 configurations (150 with a feasible policy, 150 without), 200 draws at each $n$; power over the 150 feasible. Failing: rate above $\delta$ with exact binomial $p<0.01$.}\label{tab:marc}
+\end{table*}
+\paragraph{Reading.} MARC-S stays below $\delta$ in every synthetic cell and MARC-P does not (Table~\ref{tab:marc}); both were predicted. The third prediction failed in part: on synthetic cells MARC-S has less power than the fixed-$n$ audit in 32 of 40 cells, but on real configurations it has more (0.40 against 0.32 at $n=250$), with a largest false-GO rate of 0.105, which with 200 draws does not differ from 0.10.
+\paragraph{Hard configurations.} We then asked where it fails. From the first baseline run we took the 42 of the 2{,}807 configurations on which the normal interval with Bonferroni gave at least 5 wrong GO in 200 draws, and redrew 1{,}000 samples of 250 and of 500 questions from each. MARC-S exceeds $\delta$ in 3 of the 84 cells, on two configurations, with wrong-GO rates of 41.2\%, 23.3\% and 14.8\%. The normal interval with Bonferroni exceeds it in 2 cells (37.5\% and 14.8\%). \Audit\ exceeds it in none, with a maximum of 2.8\% in the fixed-$n$ mode and 1.2\% in the anytime mode. These configurations are adversarial by construction.
+\section{Public Data}\label{app:public}
+This section supports Section~\ref{sec:map}: the criteria that were fixed before the map was run, and what its GO show.
+\subsection{The criteria fixed before the run}\label{app:criteria}
+\begin{table*}[t]\centering\footnotesize\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}llrrrrrrrrrr@{}}
+\toprule
+ & & \multicolumn{4}{c}{(a) Verdicts} & \multicolumn{2}{c}{(b) Naive GO} & \multicolumn{2}{c}{(c) Pairs} & \multicolumn{2}{c}{(d) INC.}\\ \cmidrule(lr){3-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}\cmidrule(l){11-12}
+Claim & Tier & all & GO & INC. & NO-GO & all & unconfirmed & all & changed & all & reachable\\ \midrule
+Relative & primary & 64 & 6 & 22 & 36 & 18 & 12 & 32 & 12 & 22 & 4\\
+ & secondary & 5{,}791 & 684 & 1{,}414 & 3{,}693 & 1{,}252 & 568 & 993 & 318 & 1{,}414 & 281\\ \addlinespace
+Absolute & primary & 64 & 0 & 4 & 60 & 2 & 2 & 32 & 0 & 4 & 2\\
+ & secondary & 5{,}791 & 12 & 88 & 5{,}691 & 53 & 41 & 993 & 8 & 88 & 36\\ \bottomrule
+\end{tabular}
+\caption{Under both claims the audit leaves a large share of the point-estimate GO unconfirmed. The four criteria fixed before the run, at the main cell ($\delta=0.10$, $s=0.20$; relative claim $\varepsilon=0.02$, added after the absolute results were seen; absolute claim $\alpha=0.10$). (b) GO of the point-estimate rule, and those the audit does not confirm. (c) Pairs with several cost measures, and those whose verdict changes with the measure. (d) INCONCLUSIVE configurations, and those for which more questions would decide; the others are unreachable with these candidates.}
+\label{tab:results}\label{tab:sens_s}
+\end{table*}
+Table~\ref{tab:results} reports the four criteria for both claims. The relative claim was added after the absolute results had been seen. Under the absolute claim the audit says NO-GO almost everywhere, because the large model alone misses $\alpha=0.10$ on most pools, so the absolute claim says more about the benchmarks than about a policy.
+\subsection{Other thresholds}\label{app:sens}
+Do the conclusions depend on 2 points, 20\% and $\delta=0.10$?
+\paragraph{Public map.} Table~\ref{tab:sens} repeats the 64 primary configurations at eleven other pairs of thresholds, all declared in the lock. In every cell the point estimate says GO at least 1.7 times as often as the audit, and none of its GO is a NO-GO of the audit. More tolerance gives more GO, as it should.
+\begin{table}[!htb]\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{$s=10\%$} & \multicolumn{2}{c}{$s=20\%$} & \multicolumn{2}{c}{$s=30\%$}\\ \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+$\varepsilon$ (pts) & point & audit & point & audit & point & audit\\ \midrule
+0 & 13 & 3 & 10 & 2 & 10 & 2\\
+1 & 17 & 5 & 12 & 3 & 12 & 3\\
+2 & 22 & 10 & \textbf{18} & \textbf{6} & 17 & 6\\
+5 & 26 & 15 & 22 & 12 & 20 & 11\\ \bottomrule
+\end{tabular}
+\caption{At every threshold the audit confirms at most 58\% of the GO of the point estimate. GO among the 64 primary configurations, $\delta=0.10$. Bold: the main cell.}\label{tab:sens}
+\end{table}
+\paragraph{Registered runs.} R1 to R4 stay GO at $\delta=0.05$ and at $\delta=0.01$, with $S^\ast$ of 32, 48 and 38\% for R1 to R3 at $\delta=0.01$; this check was made after the results. The margin matters more. R1, registered at 5 points, is also GO at 2 and INCONCLUSIVE at 1. R2 is INCONCLUSIVE at 1.5 points, R3 is still GO at 1, and R4 is GO at 1.5 and not at 1. \paragraph{Prices.} R2 and R3 are priced at list prices of 2023 and 2024, with tokens estimated from characters. We multiplied the cost of every cheap-model call, and its cap, by a factor and audited again. R2 stays GO up to a factor of 3.25 ($S^\ast=20\%$) and is INCONCLUSIVE at 3.5; R3 stays GO up to 3 ($S^\ast=22\%$) and is INCONCLUSIVE at 3.5. A lower price for the large model has the same effect as a higher one for the cheap models. This check was made after the results.
+\subsection{What the public GO certify}\label{app:gotype}
+For each GO we take the point estimate of the error difference between the cheaper model served alone and the large model. Among the 684 secondary GO, the cheaper model alone has the lower error in 644, is worse by at most $\varepsilon$ in 31 and worse by more than $\varepsilon$ in 9. Among the 6 primary GO the counts are 3, 3 and 0. Only the nine secondary GO need a policy that escalates for the quality margin to hold. A cheaper model that is as accurate as the large one is worth deploying, and so its saving is real, but it does not show that a cascade works. For the 6 primary GO, $S^\ast$ is 30 to 78\% and the point estimates 49 to 87\%. Under the absolute claim no primary configuration is GO, because the large model alone errs above $\alpha=0.10$ in 31 of 32 pairs.
+\subsection{RouterBench and a trained router}\label{app:rb}
+\paragraph{Public candidates.} RouterBench \citep{hu2024routerbench} holds one graded answer of 11 models to each of 36{,}497 prompts, with an estimate of its cost. We use the five benchmarks whose score is 0 or 1 for every model: ARC-Challenge (1{,}470 questions), HellaSwag (10{,}042), MBPP (427), MMLU (14{,}042) and Winogrande (1{,}267). Of 275 configurations (55 pairs ordered by mean cost), 39 are GO, 50 INCONCLUSIVE and 186 NO-GO, while the point-estimate rule says GO on 60. In 38 of the 39 GO the cheaper model alone has the lower error. Of four predictions two held, one could not be checked, and one held only under a lenient reading of its text.
+\paragraph{A trained router.} These candidates cannot route by question, so we trained a router, deliberately simple: for each model, a logistic regression on TF-IDF features of the prompt predicts whether the model is right, and a pair is scored by the difference of the two predictions. A hash of the question id sends half of the questions to training. The ten policies serve the small model on the 10, 20, \dots, 100\% highest scores. The router's own cost is not counted. On the other half we audited all 55 pairs on MMLU (6{,}898 questions), HellaSwag (5{,}036) and the five benchmarks mixed (13{,}454), which contains the other two. Of 165 configurations 45 are GO, 13 INCONCLUSIVE and 107 NO-GO; the point-estimate rule says GO on 52. In 32 of the 45 GO the small model alone is within $\varepsilon$ of the large one. In the other 13 it is 2.6 to 36 points worse, and the certified policy sends it 30 to 60\% of the questions (Table~\ref{tab:router}). In 8 of the 13, serving the same share at random would break the quality margin in expectation. Three predictions held; the fourth, that the mixed workload has more GO of this kind than the other two together, failed (6 against 7).
+\begin{table*}[t]\centering\footnotesize\setlength{\tabcolsep}{8pt}
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+ & & Alone & Share & Excess & Saving\\
+Small model & Large model & (pts) & (\%) & (pts) & (\%)\\ \midrule
+\multicolumn{6}{@{}l}{\emph{Mixed, $n=13{,}454$}}\\
+Mixtral-8x7B & Claude-v1 & 7.9 & 39 & 1.0 & 31\\
+Mixtral-8x7B & Claude-v2 & 8.1 & 59 & 0.3 & 45\\
+Yi-34B & GPT-4 & 13.1 & 32 & 1.2 & 35\\
+Llama-2-70B & Claude-v1 & 36.0 & 32 & 1.1 & 36\\
+Claude-instant & Claude-v1 & 3.5 & 59 & 0.7 & 59\\
+Claude-instant & Claude-v2 & 3.7 & 48 & 1.0 & 44\\
+\midrule
+\multicolumn{6}{@{}l}{\emph{MMLU, $n=6{,}898$}}\\
+Mixtral-8x7B & Claude-v1 & 2.6 & 59 & 0.7 & 56\\
+Claude-instant & Claude-v1 & 6.9 & 30 & 1.1 & 32\\
+Claude-instant & Claude-v2 & 3.4 & 48 & 0.6 & 50\\
+\midrule
+\multicolumn{6}{@{}l}{\emph{HellaSwag, $n=5{,}036$}}\\
+Yi-34B & GPT-4 & 9.4 & 51 & $-0.3$ & 57\\
+Llama-2-70B & Claude-v1 & 4.5 & 60 & 0.1 & 60\\
+Claude-instant & Claude-v2 & 4.2 & 37 & 0.9 & 29\\
+GPT-3.5 & Claude-v2 & 4.2 & 56 & 0.1 & 42\\
+\bottomrule
+\end{tabular}
+\caption{In 13 GO the router matters: the small model alone misses the margin of 2 points and the routed policy keeps it. Alone: excess error of the small model on all questions. Share: questions the certified policy sends to it. Excess and saving: point estimates of that policy on the audit half.}\label{tab:router}
+\end{table*}
+\subsection{Free-text answers graded by an LLM judge}\label{app:judge}
+In three pools of LLMRouterBench an LLM judge of the source grades free-text answers: SimpleQA (4{,}326 questions, 13 models), HLE (2{,}157, 14 models) and Arena-Hard (749, 33 models). The main lock keeps them out of the map and allows this exploratory run. Of 755 configurations, 118 are GO, 98 INCONCLUSIVE and 539 NO-GO; the point-estimate rule says GO on 163. Another 50 did not run, because the validator found negative token counts or costs in their rows. In 114 of the 118 GO the cheaper model alone has the lower error. We do not check the judge. Instead we ask how much leniency each GO survives: with the correction of Appendix~\ref{app:noise} and $R_{\mathrm{big}}$ taken from the judge's grades, 89, 65 and 52 of the 118 GO pass at $a=0.02$, 0.05 and 0.10. Even a judge that passes one wrong answer in twenty thus puts almost half of these GO in doubt. All four predictions held.
+\section{Registered and Live Runs}\label{app:runs}
+This section supports Section~\ref{sec:own}. It takes the runs in order: two pairs audited before any of them, then R1 to R6. For each it gives the design, what was predicted, the result, and where the result is weak.
+\subsection{Before the registered runs: Qwen3.5-2B to 9B}\label{app:qwen}
+The pair, grid, measures and predictions were hashed before the audit of our own generations on MATH-500 and GSM8K test (Table~\ref{tab:setup}), and the split was opened once, but the lock was still a draft. Three predictions held; the fourth, that at $\lambda=4.5$ at least one pool is GO or reachable INCONCLUSIVE, failed. The 2B alone is 12.7 to 14.2 points worse than the 9B and writes more tokens (Table~\ref{tab:own}). At $\lambda=4.5$ the best candidate within two points of the 9B saves $-2$\% (MATH-500) and $-17$\% (GSM8K). Some generations leak a thinking marker (0.4 to 6.2\% by model and pool), and repeated greedy runs gave identical answers for 89.3\% of the questions.
+\begin{table*}[!t]\centering\footnotesize\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{@{}llrrrrrlll@{}}
+\toprule
+ & & & \multicolumn{2}{c}{Error (\%)} & \multicolumn{2}{c}{Tokens} & Point & Audit & \\ \cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Benchmark & $\lambda$ & $n$ & small & large & small & large & estimate & verdict & What blocks a GO\\ \midrule
+\multicolumn{10}{@{}l}{\emph{Qwen3.5-2B to 9B, not pre-registered (test split)}}\\
+MATH-500 & 4.5 and 1 & 500 & 17.2 & 3.0 & 4{,}578 & 1{,}801 & no & NO-GO & all candidates rejected\\
+GSM8K & 4.5 and 1 & 1{,}319 & 17.4 & 4.6 & 797 & 451 & no & NO-GO & all candidates rejected\\ \midrule
+\multicolumn{10}{@{}l}{\emph{Phi-4-mini to phi-4, registered design (audit half H1)}}\\
+GSM8K & 3.9 & 659 & 11.8 & 4.6 & 268 & 289 & GO & INCONCLUSIVE & quality leg; about 36{,}000 questions\\
+GSM8K & 1 & 659 & 11.8 & 4.6 & 268 & 289 & no & NO-GO & 50 of 50 policies rejected\\
+MATH-500 & 3.9 & 250 & 34.8 & 16.8 & 1{,}508 & 714 & no & INCONCLUSIVE & trade-off\\
+MATH-500 & 1 & 250 & 34.8 & 16.8 & 1{,}508 & 714 & no & INCONCLUSIVE & saving leg\\
+ARC-C & 3.9 & 586 & 11.6 & 5.8 & 253 & 322 & GO & INCONCLUSIVE & power; unreachable\\
+ARC-C & 1 & 586 & 11.6 & 5.8 & 253 & 322 & no & INCONCLUSIVE & trade-off\\ \bottomrule
+\end{tabular}
+\caption{On our own pairs the point estimate says GO twice and the audit never. Relative claim at $\varepsilon=0.02$, $s=0.20$, $\delta=0.10$, draft lock; the two Qwen rows of one pool give the same verdict at both $\lambda$ (four configurations in all). Of the 2B's generations on GSM8K, 5.0\% were cut at the token cap. Errors are those of the greedy answer, tokens the mean per greedy answer. Point estimate: whether that rule says GO on the same candidates. Trade-off: every candidate within $0.02$ of the large model saves less than 20\%. Phi GSM8K at $\lambda=1$: of 50 policies, 5 fail on quality only, 35 on saving only, 10 on both. For MATH-500, $n=250$ is below the sample floor.}
+\label{tab:own}\label{tab:qwen}
+\end{table*}
+\subsection{Before the registered runs: Phi-4-mini to phi-4}\label{app:studyb}
+\paragraph{Design.} The pair, benchmarks, split, claim and predictions were fixed and hashed before any generation. A seeded procedure that did not look at accuracy drew Gemma and Phi, and only Phi was run, for GPU cost, before any outcome. A hashed seed split each pool into an audit half H1 with 659 (GSM8K), 250 (MATH-500) and 586 (ARC-Challenge) questions and a validation half H2 with 660, 250 and 586.
+\paragraph{Predictions.} P1: at least one GO and one NO-GO among the six configurations. P2: the point-estimate rule says GO in more configurations than the audit. P3: no GO of H1 fails on H2. P4: no configuration is GO at $\lambda=1$. P1 failed (one NO-GO, no GO), P2 held (2 against 0), P3 had nothing to test at the main claim, and P4 held only because no configuration was GO. With bounds 20 to 255 times the mean large-model cost (Phi pools), the cost leg has little power at these sizes.
+\paragraph{Why GSM8K is INCONCLUSIVE and MATH-500 cannot save.} On GSM8K at $\lambda=3.9$ the best candidate has an observed excess error of 0.8 points against a margin of 2. The plan moves the pilot one standard error against the claim (0.76 points, as large as the effect itself), and the quality leg then needs about 36{,}000 questions. At the observed 0.8 points the audit's own test needs about 5{,}600, and no valid test at that level can do with fewer than about 3{,}500. On MATH-500 the small model writes about twice the tokens of the large one, so any escalated question pays twice and no candidate within two points of phi-4 saves 20\%.
+\paragraph{Exploratory replay on H2.} We replayed on H2 the policy that the point-estimate rule chose on H1. On GSM8K the excess error is 0.5 points (90\% interval $-1.9$ to $+3.5$) and the saving 34\% (31 to 37\%). On ARC the excess error is 2.6 points (0.4 to 7.0) and the saving 41\% (38 to 44\%). The quality claim at $\varepsilon=0.02$ is neither confirmed nor refuted on either pool, so the audit's refusal was justified.
+\subsection{R1: a GO at five points}\label{app:r1}
+R1 repeats one cell of Table~\ref{tab:own} with a wider tolerance: GSM8K at $\lambda=3.9$ and $\varepsilon=0.05$, which is GO on H1 ($S^\ast=26\%$). The second lock is the same lock with that tolerance. Pair, decoding, cost, question list and predictions were hashed and committed under a tag before generation. The 2{,}000 questions are a seeded draw from the 5{,}973 GSM8K-train ids not reserved for calibration. Five predictions held: GO at the main cell; $S^\ast\ge0.20$; the H1 policy; a GO at some $n$ stays GO at larger $n$; no GO at $\lambda=1$. The policy errs on 96 questions and phi-4 on 87, the saving is 38\%, and $S^\ast=32\%$. On nested prefixes, which are not independent replicates, the verdict is INCONCLUSIVE at $n=250$ and GO at 500 ($S^\ast=24\%$), 1{,}000 (30\%) and 2{,}000 (32\%).
+\subsection{R2: a voting cascade in mathematics}\label{app:lock5}
+\paragraph{Design.} RouterBench holds one answer per model, so we let two cheap models vote: GPT-3.5 (gpt-3.5-turbo-1106) is draw 0 and Claude-instant-v1 draw 1 of a small system, and GPT-4 (gpt-4-1106-preview) is the large model. The four policies are GPT-3.5 alone and the pair at vote shares 0.5, 0.75 and 1. The questions are the 7{,}450 of RouterBench's GSM8K part, which no earlier audit used. Lock, build script, grading rule and five predictions were published under a tag; the reference answers were read afterwards, once. Agreement (67.5\% of the questions) and cost need no reference answer, and we chose the pair on them, so the saving leg is not blind.
+\paragraph{Registered result.} GO, with the agreement policy and $S^\ast=50\%$ (estimate 52\%). The cascade errs on 1{,}034 questions and GPT-4 on 1{,}162. GPT-3.5 alone errs 9.5 points more and is rejected. All five predictions held.
+\paragraph{The registered grade is unfair.} An error of 15.6\% is too high for GPT-4 on this benchmark. The rule compares the last number of a response with the reference, and GPT-4 often repeats a number of the question at the end (``needs 52 more gallons of gas to travel 600 miles''). In 833 of its 1{,}162 failures the reference is in the last sentence. The registered GO alone would therefore prove little.
+\paragraph{Fairer grades (after the opening).} We regraded all three models by whether the reference appears in the last sentence, and left the votes as they were. GPT-4 then errs on 329 questions (4.4\%) and the cascade on 412 (5.5\%), an excess of 1.1 points; the audit says GO with $S^\ast=50\%$. The authors read the 83 served answers that only this rule accepts and the 46 questions on which the cascade beats GPT-4. Of the 83, 81 are right. On 10 of the 46, GPT-4 is right after all: the grader missed its value on 3, and on 7 the reference itself appears to be wrong; 3 more are ambiguous. With these corrected the excess is 1.4 points and $p=0.002$, still GO at the level of $0.10/4=0.025$, and $p=0.006$ if the 3 ambiguous questions also count against the cascade.
+\paragraph{What was not read.} On the 131 questions where GPT-4 beats the cascade a correction could only lower the excess. On 79 served questions both answers are graded wrong; 68 times they give the same value, and if GPT-4 were right on all of the other 11 the test would still pass ($p=0.020$). Only with the 3 ambiguous questions on top does it just miss ($p=0.026$). Requiring the source's own rating to be at least 0.75 gives INCONCLUSIVE at an excess of 1.0 points; that rating fails 32\% of GPT-4's answers, among them right ones. If the registered rule is kept for the cheap answer and the fairer one is used for GPT-4 alone, there is no GO, and our reading says that this combination is wrong on 81 of 83 answers.
+\paragraph{Limits.} The regrading is post hoc, the models are from 2023, and the costs are the source's estimates. GPT-4's developers mixed part of the GSM8K training set into its training data \citep{openai2023gpt4}. If this lowers GPT-4's error here, it makes the quality margin harder to meet, but we cannot measure the effect on any of the three models.
+\subsection{R3: a voting cascade in thirteen other subjects}\label{app:lock6}
+\begin{figure}[t]\centering
+\includegraphics[width=\columnwidth]{figures/F2_cascade.pdf}
+\caption{The point estimate picks a cheaper cascade than the data certify (R3, 10{,}077 MMLU-Pro questions). Each point is one way to use three cheap models before GPT-4o is asked. Shaded: excess error within $\varepsilon=2$ points. The point estimate would deploy two agreeing models; the audit certifies only all three.}\label{fig:cascade}
+\end{figure}
+\paragraph{Design.} From the published responses on MMLU-Pro \citep{wang2024mmlupro} we take three cheap models, Gemini 1.5 Flash (002) as draw 0, GPT-4o-mini as draw 1 and DeepSeek-V2.5 as draw 2, and GPT-4o (2024-08-06) as the large model. Of the 12{,}032 questions we drop those missing in a file (20) or with a differing text (6), the subject mathematics (1{,}347) and all but one of the questions that share an opening of 120 characters (582). This leaves 10{,}077 questions in 13 subjects. The seven policies are Flash alone and two or three models at vote shares 0.5, 0.75 and 1. The grade is the last ``answer is (X)'' of the response. Cost is an estimate: a quarter of the characters as tokens, at list prices of autumn 2024.
+\paragraph{What was known.} The three models agree on 56\% of the questions, and on 3.7\% of all questions they agree on a letter other than GPT-4o's, which bounds the excess error in advance. We chose the models on such numbers and on price, so the saving leg is not blind. Lock, builder, five predictions and four secondary runs were published under a tag. The first opening stopped before it wrote any label, because on 6 questions the oldest file holds another reference letter than the later ones. We published the change (use the later letter) under a second tag and only then computed the outcome; without these 6 questions the result is the same.
+\paragraph{Result.} GO, with the unanimous policy (Table~\ref{tab:lock6}). It errs on 2{,}656 questions and GPT-4o on 2{,}601, an excess of 0.5 points, and $S^\ast=40\%$ (estimate 42\%). It is also GO at $\varepsilon=0.01$. The five predictions held. The pair of two agreeing models saves 54\% at an excess of 1.7 points; the point-estimate rule picks it, and the audit leaves it undecided ($p=0.054$).
+\begin{table}[!htb]\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrl@{}}
+\toprule
+ & Excess & \multicolumn{2}{c}{Saving (\%)} & \\ \cmidrule(lr){3-4}
+Policy or run & (pts) & est. & $S^\ast$ & Outcome\\ \midrule
+\multicolumn{5}{@{}l}{\emph{Registered run, 10{,}077 questions}}\\
+Flash alone & 9.5 & 99 & n/a & rejected\\
+Two of three agree & 3.5 & 75 & n/a & rejected\\
+Two models agree & 1.7 & 54 & n/a & undecided\\
+\textbf{Three agree} & \textbf{0.5} & \textbf{42} & \textbf{40} & \textbf{GO}\\ \midrule
+\multicolumn{5}{@{}l}{\emph{Three agree, secondary runs}}\\
+GPT-4o right if no letter & 0.8 & 42 & 40 & GO\\
+Benchmark's extraction & 0.6 & 42 & 40 & GO\\
+2{,}000 more input tokens & 0.5 & 42 & 40 & GO\\
+All 12{,}006 questions & 0.5 & 41 & 38 & GO\\ \bottomrule
+\end{tabular}
+\caption{Only the unanimous cascade is certified, and the GO survives four changes of set-up. MMLU-Pro; excess: error above GPT-4o. Bold: the policy the audit certifies. Est.: point estimate; $S^\ast$: certified; n/a: no saving is certified without a GO. Three of the seven policies repeat another or serve always and are not shown.}\label{tab:lock6}
+\end{table}
+\paragraph{Would a simpler rule agree?} We applied the rules of Table~\ref{tab:rules} to the two voting cascades after their openings. On MMLU-Pro the point estimate, a normal interval without correction and conformal risk control all choose the pair of two agreeing models, which the audit leaves undecided. The normal interval with Bonferroni chooses the unanimous policy, as the audit does, but without a finite-sample guarantee. Learn-then-Test with Hoeffding--Bentkus p-values and the Hoeffding interval, the rules that have one, certify nothing, and neither do they on the mathematics cascade under the fairer grade.
+\paragraph{Where it holds less well.} By subject the excess runs from $-1.4$ points (physics) to 2.1 (law, 954 questions) and 2.3 (``other'', 920), so two of the 13 estimates lie above the tolerance. It is 1.5 points on the 5{,}522 questions taken from MMLU and $-0.6$ on the 4{,}555 new ones. These splits are descriptive. The responses are stored ones from 2024, and questions from MMLU may be in the models' training data.
+\subsection{R4: the certified policy as a live system}\label{app:live}
+\paragraph{Design.} The policy of the GO at $\varepsilon=0.05$ ran unchanged: a greedy answer and one sample from Phi-4-mini, each stopped at 1{,}024 tokens; if both finish and agree the greedy answer is served, otherwise phi-4 answers. The questions are all 3{,}973 GSM8K-train questions that are in neither the certificate's 2{,}000 nor the calibration set. Phi-4 alone answered the same questions in its own calls, so an escalated question was generated twice. Both models ran in vLLM 0.32.0 on one H200, with 64 questions in flight, in four blocks whose arm order alternated. Before the first question the servers had to reproduce 200 stored answers of the certificate, and did. Policy, questions, tests and four predictions were tagged first.
+\paragraph{Tests.} The claims were tested in a fixed order with the audit's own tests at $\delta=0.10$, each only after a GO on the one before (Table~\ref{tab:live}). All are GO and all four predictions held. On 76 questions only the policy is wrong and on 49 only phi-4. The small model served 87.9\% of the questions.
+\paragraph{Time.} One question at a time, the policy answered in 1.4\,s on average against 2.8\,s. With 64 in flight it needed 287\,s of GPU time against 214\,s, more in every block (29 to 40\%), and its 95th percentile of response time was 11.5\,s against 5.0\,s, since an escalated question waits for both models. The wall times and token counts give a ratio of 1.5 between the time of a phi-4 token and a Phi-4-mini token, at which a policy that writes 1.9 times the tokens of phi-4 alone cannot save. That ratio describes the shared GPU, not the models: measured alone in R5, on the same GPU and servers at the same load, the ratio is 2.5, at which these tokens would have saved about 14\%. The time was lost because both models worked at once (Appendix~\ref{app:live2}). The power readings give 9\% more energy. These figures describe one server set-up at one load; they do not say that small models save no GPU time in general.
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{2.4pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Measured & Policy & phi-4 alone & Change\\ \midrule
+Errors (of 3{,}973) & 215 & 188 & $+0.7$ pts\\
+Tokens (K), $\lambda=3.9$ & 695 & 1{,}152 & $-40\%$\\
+Tokens (K), $\lambda=1$ & 2{,}197 & 1{,}152 & $+91\%$\\
+GPU time (s) & 287 & 214 & $+34\%$\\
+Energy (kJ) & 134 & 123 & $+9\%$\\ \addlinespace
+\multicolumn{4}{@{}l}{\emph{Response time (s)}}\\
+64 in flight, mean & 4.2 & 3.3 & $+30\%$\\
+64 in flight, 95th pct. & 11.5 & 5.0 & $+131\%$\\
+one at a time, mean & 1.4 & 2.8 & $-51\%$\\ \midrule
+Claim & Quality $p$ & Saving $p$ & Verdict\\ \midrule
+$\varepsilon=0.05$, $s=0.20$ & $1.5\times10^{-14}$ & $3.1\times10^{-10}$ & GO\\
+$\varepsilon=0.02$, $s=0.20$ & $2.9\times10^{-4}$ & $3.1\times10^{-10}$ & GO\\
+$\varepsilon=0.02$, $s=0.32$ & $2.9\times10^{-4}$ & $2.1\times10^{-4}$ & GO\\ \bottomrule
+\end{tabular}
+\caption{Live, the policy kept its quality and its saving in tokens weighted by parameters, and used more GPU time. 90\% intervals: excess error 0.2 to 1.2 points, saving at $\lambda=3.9$ 38.6 to 40.9\%. The three claims were tested in this order. Response one at a time: 100 questions of the certificate.}\label{tab:live}
+\end{table}
+\subsection{R5: one answer, audited in GPU time}\label{app:live2}
+\paragraph{Design.} Phi-4-mini answers greedily, at most 1{,}024 tokens. The answer is served if it is complete and the log-probabilities of its tokens sum to more than $-32$; otherwise phi-4 answers. Score and threshold were chosen on 3{,}319 other questions. Questions, servers and GPU are those of R4. Five arms ran at 16, 64 and 256 questions in flight, twice: phi-4 alone, Phi-4-mini alone, this policy, and the policy of R4 with and without a seed for its sample. The registered test uses 256 in flight. A question costs its tokens times the measured seconds per token, scaled so that the total is the wall time of the policy. The claim is GO only if both repetitions are GO.
+\paragraph{Result.} NO-GO for a saving of 10\%, in both repetitions ($p<10^{-6}$), so the test for 20\% was not opened. The policy errs on 237 and 239 questions and phi-4 on 184 and 186, an excess of 1.3 points both times; the quality test alone would have passed once ($p=0.07$ and 0.12). It escalates 27\% of the questions. The three predictions (excess, escalation, saving by parameters) held. The expectation written beside them did not: at a token-time ratio of at least 2.2 we had expected a GO in about 90\% of runs, and the ratio was 2.6.
+\begin{table}[!htb]\centering\footnotesize\setlength{\tabcolsep}{2.2pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & & \multicolumn{3}{c}{Saving in GPU time (\%)} & \multicolumn{2}{c}{95th pct.\ (s)}\\ \cmidrule(lr){3-5}\cmidrule(l){6-7}
+Policy & In flight & expected & 1st & 2nd & policy & phi-4\\ \midrule
+Once (R5) & 16 & 37 & $-42$ & $-41$ & 11.7 & 4.2\\
+ & 64 & 33 & $-44$ & $-44$ & 12.5 & 5.0\\
+ & 256 & 32 & $\mathbf{-19}$ & $\mathbf{-10}$ & 18.2 & 11.4\\ \addlinespace
+Twice (R4) & 16 & 26 & $-8$ & $-12$ & 9.3 & 4.2\\
+ & 64 & 15 & $-33$ & $-34$ & 11.6 & 5.0\\
+ & 256 & 18 & $-45$ & $-45$ & 20.8 & 11.4\\ \bottomrule
+\end{tabular}
+\caption{At every load both policies use more GPU time than phi-4 alone, although their tokens should cost less. Expected: from the token counts and the seconds per token of each model alone (first repetition). Bold: the registered cells. 95th percentile of the response time, first repetition.}\label{tab:live2}
+\end{table}
+\paragraph{Where the time goes.} Table~\ref{tab:live2} shows that the GPU time exceeds what the token counts predict at every load. The logs of the servers give the speed of each model. At 16 in flight, Phi-4-mini alone writes about 270 tokens per second for each running question and phi-4 about 100. When both are at work under either policy, each question gets less than half of that. At 256 in flight phi-4 has about 75 escalated questions at a time and writes 3{,}200 tokens per second; alone it writes 5{,}700 with 64 questions. The two models take turns on one GPU, and the large one works on small batches. The machine has 128 processor cores, so the servers do not wait for the processor. This reading was made after the result, and live run 3 tests it. Reading the token probabilities is not the main cause, since the policy of R4, which does not use them, slows down as much.
+\paragraph{Live run 3: the same policy, one model at a time.} The same policy ran on the same 3{,}973 questions in two passes, the small model on all of them first and phi-4 on the escalated ones after it, never both at once, against phi-4 alone, in three repetitions of alternating order. It was registered before the run as a check of the reading above, not as a new claim, with the prediction of a saving between 20 and 35\% in each repetition. The staged policy took 87.0, 85.4 and 91.2\,s against 121.2, 133.1 and 187.2\,s for phi-4 alone: 28.2, 35.9 and 51.3\% saved. The prediction held in the first repetition only, and missed on the side of a larger saving. The spread comes from single long generations at the end of a batch: in the third repetition one answer of phi-4 ran to the cap of 8{,}192 tokens alone for about 70\,s, in the second one ran to 2{,}895 tokens. The policy erred on 239 to 241 questions against 185 or 186 for phi-4, an excess of about 1.3 points as in R5, and the quality test gave GO in the first repetition ($p=0.096$) and INCONCLUSIVE in the other two ($p=0.15$ and 0.14). The NO-GO of R5 stands; live run 3 shows that its GPU time was lost to the two models sharing the GPU.
+\subsection{R6: choosing the pair in a pilot}\label{app:pilot}
+\paragraph{Design.} To choose the pair of R6 we split the 10{,}077 questions of R3 by a seed into 1{,}000 for a pilot and 9{,}077 that stay unused. Three pairs, the policies and the rule for choosing were written down before any generation. Thinking was off and replies were stopped at 4{,}096 tokens; a reply that is stopped or names no letter counts as wrong and is escalated. The rule asks for an estimated chance of GO of at least 0.90 on 9{,}077 questions with cost by parameters, and then prefers a pair that also saves 20\% of the GPU time.
+\begin{table*}[t]\centering\footnotesize\setlength{\tabcolsep}{5.2pt}
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{Gemma 26B-A4B, 31B} & \multicolumn{3}{c}{Qwen 35B-A3B, 27B} & \multicolumn{3}{c}{Gemma E4B, 31B}\\ \cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(l){8-10}
+ & small & large & ratio & small & large & ratio & small & large & ratio\\ \midrule
+Right answers (\%) & 82.7 & 86.2 & & 80.8 & 82.3 & & 70.7 & 86.2 & \\
+Replies cut (\%) & 1.1 & 0.0 & & 6.9 & 4.9 & & 0.8 & 0.0 & \\
+Cost per token, parameters & & & 8.1 & & & 9.0 & & & 6.8\\
+Cost per token, GPU time & & & 3.7 & & & 2.1 & & & 7.5\\ \midrule
+Policy & \multicolumn{2}{r}{Excess (pts)} & Saving (\%) & \multicolumn{2}{r}{Excess (pts)} & Saving (\%) & \multicolumn{2}{r}{Excess (pts)} & Saving (\%)\\ \midrule
+Ask once & \multicolumn{2}{r}{$2.5$} & $62$ & \multicolumn{2}{r}{$-0.8$} & $29$ & \multicolumn{2}{r}{$14.7$} & $74$\\
+Ask twice, both agree & \multicolumn{2}{r}{$1.4$} & $19$ & \multicolumn{2}{r}{$-1.0$} & $-35$ & \multicolumn{2}{r}{$7.5$} & $27$\\
+Ask four times, all agree & \multicolumn{2}{r}{$1.0$} & $-58$ & \multicolumn{2}{r}{$-0.9$} & $-146$ & \multicolumn{2}{r}{$4.1$} & $-35$\\ \bottomrule
+\end{tabular}
+\caption{In GPU time, only one pair both stays within 2 points and saves 20\%: Qwen, asked once. Pilot on 1{,}000 MMLU-Pro questions (exploratory, point estimates). Ratio: large over small. Saving is in GPU time, from seconds per output token in the greedy pass of each model, one pass on one H200.}\label{tab:pilot}
+\end{table*}
+\paragraph{Result.} Only the Qwen pair meets the rule (Table~\ref{tab:pilot}), with the policy that asks once. Its small model is almost as good as its large one, so a GO there will say more about the price of the small model than about a cascade. Stopped replies flatter it: without the 82 questions on which either model was stopped the excess is $+0.1$ points, and if every stopped reply of the large model had been right it would be $+0.5$.
+\paragraph{Registered result (R6).} On the 9{,}077 questions the policy errs on 1{,}683, the large model on 1{,}744 and the small model alone on 1{,}842; 632 replies of the small model and 541 of the large one were cut at 4{,}096 tokens. The four blocks of each model took $1.14\times10^{-4}$ and $2.60\times10^{-4}$ seconds per output token, a ratio of 2.28, so the registered prices differ little from the mean ones (saving 33.3\% at mean prices). T1 and T2 are GO, with 30\% certified. With every cut reply of the large model counted as right the excess is 1.26 points and both tests stay GO. The grading tolerance is 9\%. No router can save 56\% or more of the GPU time on this pair (a router that knows the answers: 55\%). By parameters the policy saves 68\%; by raw tokens it costs 26\% more, NO-GO. A further registered pass timed the large model on exactly the 632 escalated questions, twice. These replies average about 3{,}300 tokens and run in a batch of 632, and a token took 1.13 times as long as in the fastest block of the full pass; priced so, the saving is 30.4\% and T1 and T2 stay GO. The times hold for full offline batches with one model on the GPU at a time, not for serving both at once as in R4 and R5, and the memory taken by keeping both models loaded is not priced.
+\section{Grading Errors}\label{app:grading}
+This section supports Section~\ref{sec:labels}: how wrong grades move a verdict, how to correct for them, and what we found when we read the labels.
+\subsection{What grading errors do to a verdict}\label{app:noise}
+\paragraph{Synthetic worlds.} We corrupted the grades of worlds with one policy, a large-model error of 0.2 and ample saving, in which the claim is false and every GO is wrong (Table~\ref{tab:noise}). (i) Symmetric noise shrinks the observed excess error to $(1-2f)\Delta$, yet wrong GO stays at or below 6.3\% in our worlds for $f$ up to 0.20; the price is power, since the share of correct NO-GO at $\Delta=4$ points falls from 24.3\% to 4.3\%. (ii) Leniency to the large model makes the policy look worse: wrong GO is at most 0.7\%. (iii) Leniency to the small model alone is the exposed case, because the observed excess error falls by about $a$ times the small model's error rate: wrong GO is 10.7\%, 32.0\% and 79.7\% at $a=0.05$, 0.10 and 0.20 for $\Delta=2.5$. Both models should therefore be graded by the same procedure and a sample of grades checked by hand for each. Two of six expectations missed, both on the safe side.
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{2.8pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{$\Delta=0.025$} & \multicolumn{2}{c}{$\Delta=0.030$} & \multicolumn{2}{c}{$\Delta=0.040$}\\ \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+Error rate & GO & NO-GO & GO & NO-GO & GO & NO-GO\\ \midrule
+\multicolumn{7}{@{}l}{\emph{Either grade flipped}}\\
+0 & 2.0 & 2.7 & 1.3 & 8.7 & 0.0 & 24.3\\
+0.02 & 2.0 & 3.3 & 1.7 & 5.0 & 0.3 & 17.7\\
+0.05 & 4.0 & 3.0 & 1.7 & 3.7 & 0.7 & 12.3\\
+0.10 & 4.0 & 1.7 & 4.3 & 3.3 & 1.7 & 8.7\\
+0.20 & 6.3 & 2.0 & 4.3 & 1.7 & 6.0 & 4.3\\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Wrong small-model answer passed}}\\
+0.02 & 3.3 & 0.7 & 2.3 & 5.3 & 0.3 & 16.0\\
+0.05 & 10.7 & 0.3 & 5.0 & 2.7 & 1.0 & 6.7\\
+0.10 & 32.0 & 0.0 & 14.3 & 0.7 & 9.0 & 1.3\\
+0.20 & 79.7 & 0.0 & 68.3 & 0.0 & 45.7 & 0.0\\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Wrong large-model answer passed}}\\
+0.05 & 0.7 & 11.7 & 0.3 & 19.7 & 0.0 & 45.0\\
+0.20 & 0.0 & 76.3 & 0.0 & 86.7 & 0.0 & 95.3\\
+\bottomrule
+\end{tabular}
+\caption{Only leniency towards the small model pushes wrong GO above $\delta=10\%$. Share (\%) of 300 audits that say GO or NO-GO when the grades contain errors, in worlds where the claim is false: the true excess error $\Delta$ of the policy is above $\varepsilon=0.02$, so every GO is wrong. One policy, $n=1{,}000$, large-model error 0.2, $s=0.20$, $\delta=0.10$, fixed-$n$ mode. Error rate: the probability that a grade of either model is flipped (first block, $f$ in the text) or that a wrong answer of the named model is graded correct ($a$).}
+\label{tab:noise}
+\end{table}
+\paragraph{A correction for GO.} Two errors of the grader flatter a policy: passing a wrong answer of the small model, and failing a right answer of the large one. Let the first happen to at most a share $a$ of the wrong small-model answers that the policy serves, and the second to at most a share $c$ of the large model's right answers. Escalated questions carry the same grade on both sides, and every other grading error raises $D^{\mathrm{obs}}$. Hence $\E[D^{\mathrm{obs}}]\ge\Delta-aR_\pi-c(1-R_{\mathrm{big}})$ with $R_\pi=R_{\mathrm{big}}+\Delta$, and a GO of the quality test at $\varepsilon'=\varepsilon(1-a)-aR_{\mathrm{big}}-c(1-R_{\mathrm{big}})$ on the observed grades certifies $\Delta\le\varepsilon$ at the same $\delta$. $R_{\mathrm{big}}$ is the true error, which a lenient grader understates, so an upper bound on it must be used in the first term and a lower bound in the second. In a world with $\Delta=0.025$ and large-model error 0.05, wrong GO at $\varepsilon=0.02$ reaches 26.1\% at $n=1{,}000$ and 51.1\% at $n=3{,}000$ for $a=0.20$; at $\varepsilon'$ it is 2.5\% and 1.8\%.
+\paragraph{The same correction for NO-GO.} Failing a right answer of the small model and passing a wrong answer of the large one work against a policy. Let them happen to at most a share $b$ of the policy's right answers and a share $a'$ of the large model's wrong ones. If $\Delta\le\varepsilon$, the observed mean is at most $\varepsilon''=\varepsilon(1-b)+b(1-R_{\mathrm{big}})+a'R_{\mathrm{big}}$, so a NO-GO whose quality leg is tested at $\varepsilon''$ keeps its error level. In 24 simulated cells with $\Delta=0.015$ the leg at $\varepsilon$, whose level is 5\%, rejects wrongly in up to 95.5\% of runs; at $\varepsilon''$ the largest rate is 0.55\%. With a true $\Delta$ of 0.08 the corrected leg still rejects in 83 to 100\% of runs.
+\paragraph{How much leniency the public GO survive.} We repeated the quality test of each GO of the public map at $\varepsilon'$ with $c=0$ and $R_{\mathrm{big}}$ taken from the grades. At $a=0.02$, 0.05 and 0.10, 612, 517 and 395 of the 690 still pass, that is 89, 75 and 57\%.
+\paragraph{The grading tolerance of the registered GO.} We raised $a$ in steps of 0.5 points until the GO failed, with $c=0$ and $R_{\mathrm{big}}$ replaced by its one-sided 95\% upper bound from the grades. R1 still holds at 30\%, the largest value tried, because its margin is 5 points. R2 holds to 2\% once its grades are corrected by reading, where the excess error is already 1.4 points (7.5\% before that correction, 10.5\% under the registered rule), R3 to 4\% and R4 to 10\%. A GO is fragile when its excess error is close to the margin (R2) or when the large model errs often (R3, 26\%), since the correction grows with $aR_{\mathrm{big}}$. The certified saving does not shrink on the way: the same policy carries the GO until its quality test fails. What grows is the number of questions, which scales with $1/(\varepsilon'-\Delta)^2$: for R4 about 1.9 times as many at $a=5\%$ and 5 times at 10\%.
+\paragraph{Noise on real pools.} We corrupted the grades of the 2{,}807 real configurations at rates 0.02, 0.05 and 0.10 (three seeds). At rate 0.02 the verdict is unchanged in 98.0\% (symmetric), 98.2\% (small-lenient) and 98.9\% (large-lenient) of runs, and at 0.10 in 94.2, 91.2 and 91.7\%. Small-lenient noise at 0.10 gave 54 wrong GO: 7.6\% of the 711 runs on configurations within three standard errors of the boundary and 0.8\% of all runs with no feasible policy. Of four predictions three held; we had expected more than 10\% near the boundary. Real pools have little mass near the boundary, which does not make a lenient grader harmless.
+\paragraph{Corrected benchmarks.} GSM8K-Platinum \citep{vendrow2025largelanguagemodelbenchmarks} keeps 1{,}209 of the 1{,}319 GSM8K test questions. On the 1{,}199 that we could align, Qwen3.5-2B to 9B stays NO-GO at both $\lambda$. On the 604 aligned questions of H1, Phi-4-mini to phi-4 stays NO-GO at $\lambda=1$ and INCONCLUSIVE at $\lambda=3.9$, now unreachable with these candidates; the two GO cells at $\varepsilon=0.05$ stay GO. MMLU-Redux \citep{gema2025mmlu} holds 5{,}700 MMLU questions that people checked for errors. We matched 5{,}648 of them to RouterBench and audited its 55 pairs. Dropping the 326 flagged questions leaves 54 of the 55 verdicts as they were, and so does regrading the 98 that have one corrected letter. The one change matters: GPT-3.5 to Claude-v1, the only GO on MMLU in the full run that is not a price fact, becomes INCONCLUSIVE.
+\subsection{Reading the labels}\label{app:labels}
+\paragraph{Test pools.} For the four Phi math pools we read every distinct pair of gold and extracted answer that Math-Verify judged wrong, except pairs of plain numbers far apart: 764 pairs, plus 108 near-equal numeric pairs and the 155 accepted pairs that differ in form. Out of 11{,}871 generations per GSM8K pool and 4{,}500 per MATH-500 pool, the grader is too strict on 19 (Phi-4-mini) and 9 (phi-4) generations of GSM8K and on 7 and 8 of MATH-500, and too lenient on 0, 1, 3 and 0. Typical strict cases are a unit after the right number (``4 dollars'') and ``12th'' for 12. The net effect on accuracy is at most 0.18 points. The same reading of the Qwen pools flags 57 generations (6, 9, 32 and 10), at most 0.4 points per pool. Correcting every flagged label leaves all six Phi verdicts and all four Qwen verdicts unchanged.
+\paragraph{The confirmation pool.} An LLM assistant read the 2{,}000-question GSM8K-train pool in the same way and flagged 59 generations as graded too strictly and none as too lenient. The authors read the 59 and confirmed 58: 45 of Phi-4-mini's 18{,}000 generations (0.25\%) and 13 of phi-4's (0.07\%). Another 15 and 22 give the right parts without the total that the reference wants. Correcting the first group, or both, leaves GO at $\lambda=3.9$ with the same policy (94 errors against 85, and 91 against 82) and $S^\ast=32\%$, and NO-GO at $\lambda=1$. On 22 questions both models settle on the same answer and it is not the reference. Dropping them as well leaves the GO ($n=1{,}978$, 69 errors against 60, $S^\ast=34\%$).
+\paragraph{The authors' reading.} The authors graded 188 items: the 59 flags above and the 129 items of Appendix~\ref{app:lock5}. Each item showed the question, the reference and the end of the answer, and the authors graded it without seeing the LLM assistant's label; the two sets of labels were compared only afterwards. They agreed on 93.6\% (Cohen's $\kappa=0.83$): 57 of 59 flags, all 83 cheap answers and 36 of the 46 GPT-4 items, where the reference itself is often in doubt. Disagreements were settled by discussion.
+\paragraph{A random check for R1.} From the answers that R1's certified policy serves from the small model, we drew 350 of the 1{,}653 that Math-Verify passed (seed 20261223) and added all 54 that it failed, in a shuffled order. The authors graded all 404 from the question, the reference and the answer, without the grader's label, and a random 50 of them were graded a second time, independently. All 350 passed answers were right, so with 95\% confidence at most 0.85\% of the passed answers are wrong (Clopper--Pearson), that is at most 14 of 1{,}653 against at least 52 wrong ones: a share $a\le0.21$ of the wrong answers served, below the tolerance of 0.30. This bound holds at level 0.05, which adds to the $\delta$ of the audit. Two of the 54 failed answers were right (a compound answer such as ``4 pens and 18 pencils''), which only makes the audit more cautious. The two gradings agreed on all 50. A sample bounds the grader only where the tolerance is wide: with no wrong answer found, it takes about $3/q$ reads to bound a rate $q$, about 220 for R1 and about 3{,}400 for R2.
+\paragraph{ARC-Challenge.} On ARC, 3.7\% of the small model's answers and 1.0\% of the large model's carry no extractable letter and count as wrong. Counting all of them as correct, which no reading supports, removes the point-estimate GO on ARC but changes no verdict.
+\paragraph{LLM judges.} Three LLM judges, Mistral-7B-Instruct-v0.3, Phi-3.5-mini-instruct and granite-3.3-8b-instruct, rated 3{,}431 distinct Qwen pairs on 6 December 2026. Of the 89 pairs where their majority differs from Math-Verify, 12 show Math-Verify too strict, 1 too lenient, 32 concern a unit, a percent sign or a dropped base subscript that Math-Verify accepts by design, and 44 are judge errors, so the judges are too lenient to serve as a reference. The first judge, given the full solution, disagreed with Math-Verify on 47 of 400 sampled generations; 44 were judge errors, 2 grader errors and 1 could not be settled. The prompts are in Appendix~\ref{app:prompts}. No judge produced a label used in any verdict.
+\section{The Nearest Methods in Detail}\label{app:near}
+This section adds to Section~\ref{sec:related} and Table~\ref{tab:position} what the nearest methods do when evidence is short (Table~\ref{tab:related}), and how they treat wrong labels.
+\label{app:related}\begin{table*}[t]\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{1.9cm}>{\raggedright\arraybackslash}p{3.8cm}>{\raggedright\arraybackslash}p{3.2cm}>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{3.3cm}@{}}
+\toprule
+ & What is certified & Validity & Saving or cost & When evidence is short \\ \midrule
+MARC \citep{hu2026marc} & Accepted-query risk and coverage of a routing menu against a fixed contract, from cached benchmark labels (Sec.~4, App.~C) & Bootstrap, asymptotic for a fixed finite menu; policywise bounds carry no familywise guarantee & None; cost only ranks policies within a tolerance of the cheapest & Defer; retain and replace are the other outputs; no estimate of the data still needed \\
+One Audit \citep{hu2026oneaudit} & Accepted error and coverage of every frozen policy, for any targets chosen later (Prop.~1) & Finite sample, exact bounds, Bonferroni over policies & None; expenditure only ranks supported choices & Weaker target, other policy or deferral; ``unsupported'' is not a no \\
+RouteAudit \citep{hu2026routeaudit} & Gain in utility of a router over the best fixed set of verifiers; headroom of any router (Sec.~3.9) & Simultaneous bootstrap bounds; their coverage for the envelopes is left unverified & Saving over the best fixed policy as an extra tag, with a quality margin of 0.01 & Four diagnoses or inconclusive; no estimate of the data still needed \\
+CascadeFilter \citep{he2026cascadefilter} & Agreement with the oracle's labels at least $\tau$ for one cascade (Thm.~3, Sec.~IV-C) & Finite sample, fixed grid, Bonferroni over tracks & Least modeled cost among certified candidates; no bound on the saving & Falls back to the oracle \\
+Task Cascades \citep{shankar2026taskcascades} & Accuracy at least $\alpha$ with respect to the oracle (Thm.~3.2) & Finite sample, two i.i.d. halves, failure budget spent over the adjustment loop & None certified; savings are measured & Returns the oracle-only cascade \\ \bottomrule
+\end{tabular}
+\caption{Closest published methods, from their full texts. Of these, only RouteAudit separates a clear no from missing data, with bootstrap bounds. None jointly certifies non-inferiority to the large model and a declared saving for one policy, and none states how many more questions would decide.}\label{tab:related}
+\end{table*}
+\paragraph{Calibrate-Then-Delegate.} CTD solves two separate problems: control the delegation rate and optimise performance, or control the error and optimise the delegation rate. In its words, ``one risk is guaranteed and the other is minimised empirically'' \citep{pona2026}.
+\paragraph{What a certified no is worth.} On the 5{,}791 secondary configurations 5{,}107 get no GO. A method that certifies only GO falls back on all of them; the audit separates 3{,}693 certified NO-GO (72\%) from 1{,}414 INCONCLUSIVE.
+\paragraph{Grading errors.} We searched the full text of the works in Table~\ref{tab:position} for any treatment of wrong evaluation labels. Most take correctness from the reference answer or the reference model as given. AutoMix models noise in the small model's self-verification, RouteLLM debiases the GPT-4 judge that supplies training labels, and Dekoninck et al.\ add noise to their quality and cost estimators; none of these concerns the grades used for evaluation. CascadeFilter is the one that raises the point: it certifies agreement with an oracle and states that a ground-truth guarantee needs an upper bound on the oracle's errors. \Audit\ covers the true labels only under such a bound as well (Appendix~\ref{app:noise}).
+\section{Protocol, Set-up and Reproducibility}\label{app:protocol}
+\subsection{What was fixed before the data}\label{app:dev}
+Three versions of the main lock exist, all in the repository with their hashes. The first was registered (SHA-256 \texttt{373638e2\dots}); the second (\texttt{5a542f87\dots}) and the third (\texttt{57cb9bb5\dots}) were written after results had been seen, and the third was never frozen. These changes can alter a verdict or a claim:
+\begin{itemize}[leftmargin=*,itemsep=0pt]
+\item After the first results: cost measures, cost caps and token cuts were corrected for defects of the data, and agent benchmarks were moved to the secondary tier.
+\item After the second: the split into a choosing and a testing half was dropped, so that every policy is tested on all questions, and the evidence gap now counts both legs.
+\item Because the large model alone errs above $\alpha=0.10$ in 31 of 32 primary pairs, the relative claim became the main one, with the absolute claim reported beside it.
+\item After the relative map: the betting tests were chosen among 16 candidates on development data and confirmed on fresh draws, and the plan was hedged (Appendix~\ref{app:g6}).
+\end{itemize}
+Thresholds ($\alpha,\delta,s,\varepsilon$), the salt, the candidate grid and the primary pairs never changed. The repository log gives date, reason and effect of every change. Table~\ref{tab:status} lists the status of every result.
+\begin{table*}[!t]\centering\footnotesize
+\begin{tabular}{@{}p{4.9cm}p{10.4cm}@{}}
+\toprule
+Result & What was fixed before the data, and what was not\\ \midrule
+\multicolumn{2}{@{}l}{\emph{Locked under a public tag}}\\
+R1 & Lock and five predictions before generation; the tolerance was chosen after H1 was seen.\\
+R2 & Lock, grading rule and five predictions before the reference answers were read; the pair was chosen on agreement and cost, and the fairer regrading is post hoc.\\
+R3 & As above, with four secondary runs; one line of the builder was changed under a second tag before any outcome was computed.\\
+R4 & Policy, questions, gate, three tests and four predictions before the first question; the token-time ratio and the energy are post hoc.\\
+R5 & Policy, threshold, questions, tests and three predictions before the run; the questions had been used in R4.\\
+R6 & Policy, prices, questions, two tests and six predictions before the run; the pair was chosen in a pilot.\\ \midrule
+\multicolumn{2}{@{}l}{\emph{Design hashed, draft lock}}\\
+Public map & Pairs, grid and criteria before the run; the relative claim and its test came after the absolute results.\\
+Phi-4-mini to phi-4, six configurations & Pair, benchmarks, split, claim and four predictions before generation; P1 failed.\\
+Qwen3.5-2B to 9B & Pair, grid and predictions before the audit; not pre-registered; one prediction failed.\\ \midrule
+\multicolumn{2}{@{}l}{\emph{Design and predictions hashed, supporting or exploratory}}\\
+Bootstrap worlds, held-out questions, stress tests, seven rules & One decision file per study.\\
+MARC baseline & Adaptation, margins and buffers; the prediction on power failed in part. The hard configurations were picked on earlier draws.\\
+Noise on real pools & A first stage on 200 configurations, then all 2{,}807; one prediction failed.\\
+NO-GO correction, leniency, MMLU-Redux; LLM-judged pools & All nine predictions held.\\
+RouterBench; trained router & On RouterBench one prediction could not be checked and one holds only under a lenient reading; for the router one failed.\\
+Disagreement rate, two-stage selection & Two of four predictions failed.\\ \midrule
+\multicolumn{2}{@{}l}{\emph{Post hoc}}\\
+Test against every router, grading tolerance of the registered GO, choice of the relative test, replay on H2, label reading, lower bound on $n$ & Not specified beforehand.\\ \bottomrule
+\end{tabular}
+\caption{What was fixed in advance for every result, from the strictest to the loosest. R1 to R6: the registered runs of Table~\ref{tab:runs}.}\label{tab:status}
+\end{table*}
+\subsection{Models and decoding}\label{app:setup}
+Table~\ref{tab:setup} lists every generation that is ours; R2, R3 and the public map use stored answers. Small and large models get the same prompt and no system message, and thinking is off. For the Qwen3.5 pools we also set a presence penalty of 2.0 and top-$k$ to 20 (2B) and 40 (9B). Every sample has its own seed, derived from the model, the question and the draw. All runs use vLLM 0.32.0 \citep{kwon2023vllm}. GSM8K and MATH-500 are graded by Math-Verify 0.9.0 on the final answer, ARC-Challenge and MMLU-Pro by the option letter.
+\begin{table*}[!t]\centering\footnotesize\setlength{\tabcolsep}{2.6pt}
+\begin{tabular}{@{}lllllll@{}}
+\toprule
+Used in & Small model & Large model & Answers & Token cap & GPU & Date (2026)\\ \midrule
+App.~\ref{app:qwen} & Qwen3.5-2B & Qwen3.5-9B & greedy, 16 and 8 samples & 24{,}576; 8{,}192 & H200 & 20 Nov\\
+App.~\ref{app:studyb} & Phi-4-mini & phi-4 & greedy, 8 samples & 8{,}192; 16{,}384; 2{,}048 & A100 & 6 Dec\\
+R1 & Phi-4-mini & phi-4 & greedy, 8 samples & 8{,}192 & H200 & 21 Dec\\
+R4 & Phi-4-mini & phi-4 & greedy, 1 sample; greedy & 1{,}024; 8{,}192 & H200 & 23 Dec\\
+R5 & Phi-4-mini & phi-4 & greedy; greedy & 1{,}024; 8{,}192 & H200 & 23 Dec\\
+Pilot & three (Table~\ref{tab:pilot}) & two & greedy, 3 samples; greedy & 4{,}096 & H200 & 23 Dec\\
+R6 & Qwen3.6-35B-A3B & Qwen3.6-27B & greedy; greedy & 4{,}096 & H200 & 23 Dec\\ \bottomrule
+\end{tabular}
+\caption{Every generation that is ours. Samples are drawn at temperature 1.0 and top-$p$ 1.0 (0.95 in the pilot). Two entries: small; large. Caps in the first row: MATH-500; GSM8K; in the second: GSM8K; MATH-500; ARC-Challenge. Revisions: Phi-4-mini \texttt{cfbefacb}, phi-4 \texttt{2db69c1c}, Qwen3.6-35B-A3B \texttt{345d467b}, Qwen3.6-27B \texttt{1cda14dd}, MMLU-Pro \texttt{b189ec76}. The Phi and Qwen3.5 repositories last changed before our first use of them (July 2026 or earlier), so every run used the same weights of a model.}\label{tab:setup}
+\end{table*}
+\subsection{Use of AI assistants}\label{app:ai}
+An LLM assistant provided partial support in checking, error correction, writing, code and label reading (Appendix~\ref{app:labels}). The authors are responsible for all content. The three LLM judges of Appendix~\ref{app:labels} never produced a verdict.
+\subsection{Prompts}\label{app:prompts}
+Each prompt is one user message in the model's own chat template. Braces mark what is filled in; for ARC-Challenge the question is followed by one line per option (\texttt{A.\ \dots}). Figure~\ref{fig:prompts} gives the prompts.
+
+\begin{figure}[!t]
+\small
+\begin{minipage}{\columnwidth}
+GSM8K, MATH-500 and ARC-Challenge:
+\vspace{-2pt}
+\begin{lstlisting}
+{question}
+
+Please reason step by step, and put your final answer within \boxed{}.
+\end{lstlisting}
+\end{minipage}
+\par\medskip
+\begin{minipage}{\columnwidth}
+MMLU-Pro (pilot and R6):
+\vspace{-2pt}
+\begin{lstlisting}
+{question}
+
+Options:
+A. {option}
+B. {option}
+...
+
+Think step by step, then finish your reply with one line of the form "The answer is (X)", where X is the letter of the correct option.
+\end{lstlisting}
+\end{minipage}
+\caption{Generation prompts. Braces mark what is filled in.}\label{fig:prompts}
+\end{figure}
+The LLM judges of Appendix~\ref{app:labels}. Their verdict compares the largest YES and NO logits at the first generated position, without sampling. The pair prompt is: \emph{``You are checking a final answer against a reference answer. Decide whether the two are mathematically equivalent (same value or same set; units, degree signs, percent signs, ordinal suffixes, formatting and order of factors do not matter; a different number or expression does matter). Reference answer: \{gold\} Submitted answer: \{raw\} Reply with exactly one word: YES or NO.''} The full-solution prompt, on the solution cut to its last 3{,}500 tokens, is: \emph{``Below is a reference answer and a model's full solution to a math problem. Read the solution and decide whether the FINAL answer it arrives at is mathematically equivalent to the reference (same rules as above). If the solution never reaches a final answer, reply NO. Reference answer: \{gold\} Solution: \{text\} Does the final answer of the solution match the reference answer? Reply with exactly one word: YES or NO.''}
+\subsection{Datasets and licences}\label{app:datasets}\label{app:data}
+Table~\ref{tab:datasets} summarises the pools of the three public sources. Monkey Business (127 to 140 questions, below the sample floor) has no primary GO and 2 GO among 164 secondary configurations. On xRouteBench, a third-party source (12 pools) that is exploratory and outside the lock, the audit certifies 799 GO against 1{,}254 for the point-estimate rule.
+\paragraph{Licences, as each source states them.} MIT: Monkey Business, GSM8K and GSM8K-Platinum (Hub cards), RouterBench (file with the code, none on the Hub card) and LLMRouterBench (badge on the code, no terms for the data). Lurume: ODC-BY-4.0 planned (file; Hub tag ``other''), with upstream terms per family (MMLU-Pro MIT; GPQA hash-only). MMLU-Redux 2.0: CC-BY-4.0. MMLU-Pro outputs: Apache-2.0 (file with the code).
+
+
+\begin{table}[!htb]\centering\footnotesize\setlength{\tabcolsep}{1.4pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & Pools & & Models & Configs\\
+Source & (audited) & Questions & (max) & prim./sec.\\ \midrule
+LLMRouterBench & 31 (21) & 60 to 4{,}326 & 37 & 52/5{,}743\\
+Lurume & 4 (3) & 22 to 11{,}904 & 5 & 12/48\\
+Monkey Business & 4 (4) & 127 to 140 & 13 & 12/164\\ \midrule
+All & 39 (28) & & & 76/5{,}955\\ \bottomrule
+\end{tabular}
+\caption{Most public pools hold one answer per question. Monkey Business has 64 answers per question and model. A pair uses the questions both models answered (at least 100). Nine pools graded by an LLM judge are not audited (Appendix~\ref{app:judge}), nor two with fewer than 100 questions. The main map leaves out Monkey Business. Each pool, its grader and the large model's error: \texttt{support/pools.csv} in the repository.}\label{tab:datasets}
+\end{table}
+
+\subsection{Rerunning, compute and order}\label{app:repro}
+Every verdict is a deterministic function of the pool, the lock and the salt (\texttt{caac-audit-v1}). A script in the repository recomputes 378 numbers of this paper from the result files, and everything except generation runs on CPU. In our data the cost of generating the audited answers is recovered after a median of about $2n$ deployed queries.
+\paragraph{Compute.} The Phi pools (about 20.8 million output tokens in all) took 3.1 GPU hours on NVIDIA A100 40GB GPUs, and the 2{,}000-question confirmation 22 minutes on one NVIDIA H200. On the same type of GPU, generation took 34 minutes in the pilot, and the two arms of R4 took 8 minutes. The Qwen pools took one H200 about 3.5 hours including setup, estimated from throughput.
+\paragraph{Order of the questions.} Over 20 labellings of the ids the verdict stayed the same in 60 of 64 primary configurations and 892 of 1{,}000 secondary ones drawn at random; every change involved INCONCLUSIVE, never GO against NO-GO.
+
+\end{document}

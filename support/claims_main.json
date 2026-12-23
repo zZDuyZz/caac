@@ -2402,7 +2402,7 @@
  {
   "id": "l6_abs",
   "tex": "main.tex",
-  "text": "certified savings of 50\\% and 40\\% in dollars",
+  "text": "MMLU-Pro & 10{,}077 & dollars & 2 & 0.5 & 40 &",
   "source": "protocols/v3_decision/lock6_analysis/lock6_summary.json",
   "expr": "(d['main']['S_star'],d['main']['n'])",
   "fmt": "{}",
@@ -3352,7 +3352,7 @@
  {
   "id": "abs_nogo",
   "tex": "main.tex",
-  "text": "of its 3{,}729 NO-GO, 1{,}209 are certified to lie beyond every such router",
+  "text": "& 3{,}729 & 1{,}209 &",
   "source": "protocols/v3_decision/ceiling/map_ceiling.json",
   "expr": "(lambda N:(len(N),sum(r['p_no_router']<=0.10 for r in N)))([r for r in d if r['verdict']=='NO-GO'])",
   "fmt": "{}",
@@ -3492,7 +3492,7 @@
  {
   "id": "abs_r6",
   "tex": "main.tex",
-  "text": "a newer pair is GO, with 30\\% certified",
+  "text": "with 30\\% certified and every prediction met",
   "source": "protocols/v3_decision/lock7/results/lock7_result.json",
   "expr": "(round(d['certified_saving_gpu_time']*100), d['registered']['T1'], d['registered']['T2'])",
   "fmt": "{}",
