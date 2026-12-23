@@ -3,3 +3,7 @@
 # Decision files, results and hashes under protocols/ are checked byte for byte (sha256 in the READMEs):
 # never convert their line endings, on any platform.
 protocols/** -text
+
+# Result files that support/check_claims.py hashes: keep them byte for byte on every platform.
+support/*.json -text
+support/*.txt -text

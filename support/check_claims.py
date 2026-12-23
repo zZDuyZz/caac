@@ -18,7 +18,10 @@ def load(rel):
         else:
             try: d = json.loads(s)
             except ValueError: d = s
-        memo[rel] = (d, hashlib.sha256(raw).hexdigest())
+        # a checkout that turned LF into CRLF (Windows, autocrlf) must not count as a changed file
+        h = hashlib.sha256(raw).hexdigest()
+        alt = hashlib.sha256(raw.replace(b"\r\n", b"\n")).hexdigest() if not rel.endswith(".gz") else h
+        memo[rel] = (d, (h, alt))
     return memo[rel]
 ok, bad = 0, []
 for c in claims:
@@ -28,7 +31,7 @@ for c in claims:
         seen = {str(v)}
         try: seen.add(c.get("fmt", "{}").format(v))
         except Exception: pass
-        good = str(c["expect"]) in seen and h == c["sha256"]
+        good = str(c["expect"]) in seen and c["sha256"] in h
         why = f"got {str(v)[:120]}, expected {c['expect']}" if str(c["expect"]) not in seen else "file hash differs"
         if good and tex is not None and c["text"] not in tex: good, why = False, "text not in main.tex"
     except Exception as e:
