@@ -2898,5 +2898,85 @@
   "fmt": "{}",
   "expect": "50",
   "sha256": "7a6d3fba287e1c38a3b94e9623ed9a9592b82c805231e40f73ba8881cff094c0"
+ },
+ {
+  "id": "lc_ng",
+  "tex": "main.tex",
+  "text": "rejects wrongly more often than that in 10 cells and in up to 95.5\\% of runs",
+  "source": "protocols/v3_decision/label_checks_1222/check1_nogo.json",
+  "expr": "(lambda F:'%d/%d/%.1f'%(len(F),sum(c['reject_at_eps']>.05 for c in F),100*d['max_wrong_at_eps']))([c for c in d['cells'] if c['true_delta']<.02])",
+  "fmt": "{}",
+  "expect": "24/10/95.5",
+  "sha256": "6704c2495726fddb338bfc19065ad20865077ea45610c3aec7e0f916bb306dda"
+ },
+ {
+  "id": "lc_ng2",
+  "tex": "main.tex",
+  "text": "the largest rate is 0.55\\%",
+  "source": "protocols/v3_decision/label_checks_1222/check1_nogo.json",
+  "expr": "'%.2f'%(100*d['max_wrong_at_eps2'])",
+  "fmt": "{}",
+  "expect": "0.55",
+  "sha256": "6704c2495726fddb338bfc19065ad20865077ea45610c3aec7e0f916bb306dda"
+ },
+ {
+  "id": "lc_pow",
+  "tex": "main.tex",
+  "text": "the corrected leg still rejects in 83 to 100\\% of runs",
+  "source": "protocols/v3_decision/label_checks_1222/check1_nogo.json",
+  "expr": "(lambda P:'%.0f/%.0f'%(100*min(P),100*max(P)))([c['reject_at_eps2'] for c in d['cells'] if c['true_delta']>.02])",
+  "fmt": "{}",
+  "expect": "83/100",
+  "sha256": "6704c2495726fddb338bfc19065ad20865077ea45610c3aec7e0f916bb306dda"
+ },
+ {
+  "id": "lc_map",
+  "tex": "main.tex",
+  "text": "612, 517 and 395 of the 690 still pass, that is 89, 75 and 57\\%",
+  "source": "protocols/v3_decision/label_checks_1222/check2_map.json",
+  "expr": "'/'.join('%d'%d[k] for k in('pass_a0.02','pass_a0.05','pass_a0.1','go'))+'/'+'/'.join('%.0f'%(100*d[k]/d['go']) for k in('pass_a0.02','pass_a0.05','pass_a0.1'))",
+  "fmt": "{}",
+  "expect": "612/517/395/690/89/75/57",
+  "sha256": "cf74e8c708e191f81994acdd4a83c759b69e121ae77e3f6dbd3822a86d2d40f4"
+ },
+ {
+  "id": "lc_mapb",
+  "tex": "main.tex",
+  "text": "75\\% would survive a grader that passes 5\\%",
+  "source": "protocols/v3_decision/label_checks_1222/check2_map.json",
+  "expr": "'%.0f'%(100*d['pass_a0.05']/d['go'])",
+  "fmt": "{}",
+  "expect": "75",
+  "sha256": "cf74e8c708e191f81994acdd4a83c759b69e121ae77e3f6dbd3822a86d2d40f4"
+ },
+ {
+  "id": "lc_rx",
+  "tex": "main.tex",
+  "text": "With the original labels 12 pairs are GO, 5 INCONCLUSIVE and 38 NO-GO",
+  "source": "protocols/v3_decision/label_checks_1222/check3_redux.json",
+  "expr": "'/'.join(str(d['original']['verdicts'][k]) for k in('GO','INCONCLUSIVE','NO-GO'))",
+  "fmt": "{}",
+  "expect": "12/5/38",
+  "sha256": "b18425c814ff0991f0f00908636c2d591d13fca97f8bf2a5d346a9b310df0233"
+ },
+ {
+  "id": "lc_rx2",
+  "tex": "main.tex",
+  "text": "leaves 54 of the 55 verdicts as they were",
+  "source": "protocols/v3_decision/label_checks_1222/check3_redux.json",
+  "expr": "'%d/%d/%d/%d'%(d['dropped']['same'],d['regraded']['same'],d['build']['matched'],d['build']['relabelled'])",
+  "fmt": "{}",
+  "expect": "54/54/5648/98",
+  "sha256": "b18425c814ff0991f0f00908636c2d591d13fca97f8bf2a5d346a9b310df0233"
+ },
+ {
+  "id": "lc_rx3",
+  "tex": "main.tex",
+  "text": "by up to 2.0 points for a single pair",
+  "source": "protocols/v3_decision/label_checks_1222/check3_redux.json",
+  "expr": "'%.1f'%d['dropped']['max_shift_excess_pts']",
+  "fmt": "{}",
+  "expect": "2.0",
+  "sha256": "b18425c814ff0991f0f00908636c2d591d13fca97f8bf2a5d346a9b310df0233"
  }
 ]

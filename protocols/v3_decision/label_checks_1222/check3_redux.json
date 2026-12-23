@@ -1,0 +1,67 @@
+{
+ "build": {
+  "matched": 5648,
+  "ambiguous": 99,
+  "types": {
+   "ok": 5290,
+   "wrong_groundtruth": 101,
+   "bad_question_clarity": 130,
+   "expert": 32,
+   "no_correct_answer": 35,
+   "bad_options_clarity": 25,
+   "multiple_correct_answers": 35
+  },
+  "relabelled": 98,
+  "parser_agreement": {
+   "WizardLM-13B-V1.2": 1.0,
+   "claude-instant-v1": 0.9998229461756374,
+   "claude-v1": 1.0,
+   "claude-v2": 1.0,
+   "gpt-3.5-turbo-1106": 1.0,
+   "gpt-4-1106-preview": 1.0,
+   "code-llama-instruct-34b-chat": 1.0,
+   "llama-2-70b-chat": 1.0,
+   "mistral-7b-chat": 1.0,
+   "mixtral-8x7b-chat": 1.0,
+   "Yi-34B-Chat": 1.0
+  }
+ },
+ "pairs": 55,
+ "original": {
+  "n": 5648,
+  "verdicts": {
+   "NO-GO": 38,
+   "GO": 12,
+   "INCONCLUSIVE": 5
+  },
+  "big_error_gpt4": 0.189448
+ },
+ "dropped": {
+  "n": 5322,
+  "verdicts": {
+   "NO-GO": 38,
+   "GO": 11,
+   "INCONCLUSIVE": 6
+  },
+  "moves": {
+   "GO -> INCONCLUSIVE: gpt-3.5-turbo-1106|claude-v1": 1
+  },
+  "same": 54,
+  "max_shift_excess_pts": 1.967999999999992,
+  "big_error_gpt4": 0.169485
+ },
+ "regraded": {
+  "n": 5420,
+  "verdicts": {
+   "NO-GO": 38,
+   "GO": 11,
+   "INCONCLUSIVE": 6
+  },
+  "moves": {
+   "GO -> INCONCLUSIVE: gpt-3.5-turbo-1106|claude-v1": 1
+  },
+  "same": 54,
+  "max_shift_excess_pts": 1.674500000000001,
+  "big_error_gpt4": 0.172325
+ }
+}
