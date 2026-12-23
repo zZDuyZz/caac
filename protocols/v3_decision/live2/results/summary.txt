@@ -1,0 +1,35 @@
+rep load arm              n  wall s  served%  saving% in: time  params  energy   p50 s   p95 s
+  1   16 big_only        500    93.5      0.0                 -       -       -    2.68    4.19
+  1   16 one_answer      500   132.9     74.4             -42.2    46.3   -13.7    2.07   11.66
+  1   16 policy          500   100.5     91.2              -7.5    43.8     9.9    2.25    9.25
+  1   16 policy_noseed   500   101.5     90.2              -8.6    43.3     9.1    2.25    9.40
+  1   16 small_only      500    29.3    100.0              68.6    77.5    74.6    0.88    1.43
+  1   64 big_only       2000   103.7      0.0                 -       -       -    3.12    4.98
+  1   64 one_answer     2000   149.7     73.7             -44.3    45.6    -9.2    2.79   12.54
+  1   64 policy         2000   138.2     88.4             -33.2    40.7    -7.8    3.30   11.60
+  1   64 policy_noseed  2000   141.5     87.1             -36.4    39.0   -10.5    3.30   11.96
+  1   64 small_only     2000    36.3    100.0              65.0    77.6    70.7    1.07    1.85
+  1  256 big_only       3973   121.1      0.0                 -       -       -    7.09   11.37
+  1  256 one_answer     3973   144.5     72.7             -19.3    43.4   -10.5    5.12   18.15
+  1  256 policy         3973   175.6     89.1             -45.0    41.0   -30.4    9.29   20.80
+  1  256 policy_noseed  3973   244.2     87.8            -101.8    38.6   -76.2    9.33   21.17
+  1  256 small_only     3973    40.8    100.0              66.3    77.4    67.4    2.33    4.09
+  2   16 big_only        500    92.4      0.0                 -       -       -    2.67    4.22
+  2   16 one_answer      500   129.9     74.8             -40.5    46.2   -12.4    2.08   11.67
+  2   16 policy          500   103.1     89.2             -11.5    41.8     7.4    2.22   10.10
+  2   16 policy_noseed   500   104.5     89.2             -13.0    41.3     5.9    2.26   10.39
+  2   16 small_only      500    29.3    100.0              68.3    77.5    74.5    0.87    1.47
+  2   64 big_only       2000   103.9      0.0                 -       -       -    3.11    4.97
+  2   64 one_answer     2000   149.5     74.2             -44.0    46.2    -8.9    2.82   12.45
+  2   64 policy         2000   139.6     87.8             -34.4    40.4    -9.0    3.32   11.51
+  2   64 policy_noseed  2000   137.1     89.3             -32.0    41.7    -7.0    3.29   11.00
+  2   64 small_only     2000    36.4    100.0              65.0    77.5    70.5    1.06    1.88
+  2  256 big_only       3973   121.3      0.0                 -       -       -    7.13   11.40
+  2  256 one_answer     3973   133.8     72.9             -10.3    44.4    -3.0    5.09   18.01
+  2  256 policy         3973   175.4     89.1             -44.6    41.1   -30.0    9.28   20.74
+  2  256 policy_noseed  3973   238.3     88.2             -96.5    39.0   -72.2    9.29   20.67
+  2  256 small_only     3973    40.7    100.0              66.5    77.5    67.2    2.32    4.07
+time of a phi-4 token / a Phi-4-mini token: {'rep0_load16': 2.77, 'rep0_load64': 2.48, 'rep0_load256': 2.59, 'rep1_load16': 2.74, 'rep1_load64': 2.48, 'rep1_load256': 2.6}
+rep 1: one_answer errs on 237, phi-4 on 184, the small model alone on 366 of 3973; saving in GPU time -19.3%
+rep 2: one_answer errs on 239, phi-4 on 186, the small model alone on 364 of 3973; saving in GPU time -10.3%
+registered: {"T1": {"by_repetition": ["NO-GO", "NO-GO"], "verdict": "NO-GO"}, "T2": {"by_repetition": ["NO-GO", "NO-GO"], "verdict": "not tested"}}
