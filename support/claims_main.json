@@ -10,19 +10,9 @@
   "sha256": "4a78f462b5d1f51bfe2c320952bab08f1f285c3c1bfe5086a30a4ce66f0a37b4"
  },
  {
-  "id": "g1_b_verdicts",
-  "tex": "main.tex",
-  "text": "the 20 configurations reproduce their map verdicts",
-  "source": "protocols/v3_decision/g1/g1_summary.json",
-  "expr": "(d['B_lurume_mmlu_pro']['configs'],d['B_lurume_mmlu_pro']['verdict_equals_map'])",
-  "fmt": "{}",
-  "expect": "(20, 20)",
-  "sha256": "721ea2b55a149a33a01291087b0ef3faa678c3c6f0298d39f28f50c521ac63c6"
- },
- {
   "id": "g1_b_saving",
   "tex": "main.tex",
-  "text": "by more than two standard errors in 7 of them, in 2 configurations",
+  "text": "the saving was below 20\\% by that much in 7 of them, in 2 configurations",
   "source": "protocols/v3_decision/g1/g1_summary.json",
   "expr": "(sum(x.get('subjects_saving_fail_2se',0) for x in d['B_lurume_mmlu_pro']['by_config']), sum(1 for x in d['B_lurume_mmlu_pro']['by_config'] if x.get('subjects_saving_fail_2se',0)>0))",
   "fmt": "{}",
@@ -37,16 +27,6 @@
   "expr": "max(v['max_opposite'] for v in d['by_full_verdict'].values())",
   "fmt": "{}",
   "expect": "0.0",
-  "sha256": "221c1e184948d42b62a6a553e8541a41fb7374e0bc0bce2625038b4a53761dd1"
- },
- {
-  "id": "b3_nogo",
-  "tex": "main.tex",
-  "text": "the 6 NO-GO in all of them",
-  "source": "protocols/v3_decision/g1/g1_b3_summary.json",
-  "expr": "(d['by_full_verdict']['NO-GO']['configs'],d['by_full_verdict']['NO-GO']['min_same'])",
-  "fmt": "{}",
-  "expect": "(6, 1.0)",
   "sha256": "221c1e184948d42b62a6a553e8541a41fb7374e0bc0bce2625038b4a53761dd1"
  },
  {
@@ -150,16 +130,6 @@
   "sha256": "a420436ddd02ce8a6fe33a3524a613799cb85ec28972f039619888e4404d3758"
  },
  {
-  "id": "noise_none_go",
-  "tex": "main.tex",
-  "text": "(2.0\\% wrong GO without noise",
-  "source": "protocols/v3_decision/noise/noise_results.json",
-  "expr": "'%.1f'%(100*next(x for x in d if x['kind']=='S' and x['delta']==0.025 and x['a']==0.0)['GO']/300)",
-  "fmt": "{}",
-  "expect": "2.0",
-  "sha256": "a420436ddd02ce8a6fe33a3524a613799cb85ec28972f039619888e4404d3758"
- },
- {
   "id": "noise_nogo_d4_0",
   "tex": "main.tex",
   "text": "falls from 24.3\\% to 4.3\\%",
@@ -220,19 +190,9 @@
   "sha256": "a420436ddd02ce8a6fe33a3524a613799cb85ec28972f039619888e4404d3758"
  },
  {
-  "id": "noise_ls_d4",
-  "tex": "main.tex",
-  "text": "still 45.7\\% at $a=0.20$",
-  "source": "protocols/v3_decision/noise/noise_results.json",
-  "expr": "'%.1f'%(100*next(x for x in d if x['kind']=='Ls' and x['delta']==0.04 and x['a']==0.2)['GO']/300)",
-  "fmt": "{}",
-  "expect": "45.7",
-  "sha256": "a420436ddd02ce8a6fe33a3524a613799cb85ec28972f039619888e4404d3758"
- },
- {
   "id": "g6_go_m",
   "tex": "main.tex",
-  "text": "every one of the 272 GO and 1{,}905 NO-GO verdicts was right",
+  "text": "all 272 GO and all 1{,}905 NO-GO verdicts were right",
   "source": "protocols/v3_decision/g6/g6_summary.json",
   "expr": "(d['both']['GO'],d['both']['NO-GO'],d['both']['wrong_go'],d['both']['wrong_nogo'])",
   "fmt": "{}",
@@ -242,7 +202,7 @@
  {
   "id": "g2_cells_m",
   "tex": "main.tex",
-  "text": "A search over 456 near-miss worlds",
+  "text": "a grid of 456 near-miss cells",
   "source": "protocols/v3_decision/g2345/g2345_summary.json",
   "expr": "d['G2_stage1']['cells']",
   "fmt": "{}",
@@ -252,7 +212,7 @@
  {
   "id": "g2_f2_m",
   "tex": "main.tex",
-  "text": "found at most 7.7\\% wrong GO",
+  "text": "& $\\le7.7\\%$ & yes",
   "source": "protocols/v3_decision/g2345/g2345_summary.json",
   "expr": "100*d['G2_worst']['F2']['rate']",
   "fmt": "{:.1f}",
@@ -262,7 +222,7 @@
  {
   "id": "g4_maxwrong_m",
   "tex": "main.tex",
-  "text": "with up to 100 candidates the rate stays below",
+  "text": "Up to 100 candidates & $<\\delta$",
   "source": "protocols/v3_decision/g2345/g2345_summary.json",
   "expr": "max(r[m]['rate'] for r in d['G4'] if r['measure']=='wrong' for m in ('F2','H1'))<0.10",
   "fmt": "{}",
@@ -530,26 +490,6 @@
   "sha256": "a420436ddd02ce8a6fe33a3524a613799cb85ec28972f039619888e4404d3758"
  },
  {
-  "id": "noise_lb_nogo_lo_m",
-  "tex": "main.tex",
-  "text": "rises to 76 to 95\\% at $a=0.20$",
-  "source": "protocols/v3_decision/noise/noise_results.json",
-  "expr": "str(round(100*min(x['NOGO'] for x in d if x['kind']=='Lb' and x['a']==0.2)/300))",
-  "fmt": "{}",
-  "expect": "76",
-  "sha256": "a420436ddd02ce8a6fe33a3524a613799cb85ec28972f039619888e4404d3758"
- },
- {
-  "id": "noise_lb_nogo_hi_m",
-  "tex": "main.tex",
-  "text": "rises to 76 to 95\\% at $a=0.20$",
-  "source": "protocols/v3_decision/noise/noise_results.json",
-  "expr": "str(round(100*max(x['NOGO'] for x in d if x['kind']=='Lb' and x['a']==0.2)/300))",
-  "fmt": "{}",
-  "expect": "95",
-  "sha256": "a420436ddd02ce8a6fe33a3524a613799cb85ec28972f039619888e4404d3758"
- },
- {
   "id": "r4_conf_js10_m",
   "tex": "main.tex",
   "text": "93\\% of 129 cases (95\\% interval 87 to 97\\%)",
@@ -612,7 +552,7 @@
  {
   "id": "m4n_E3_pt",
   "tex": "main.tex",
-  "text": "in 43 runs (0.9\\%)",
+  "text": "& 43 (0.9\\%)",
   "source": "protocols/v3_decision/m4/results/m4_summary_v313.json",
   "expr": "d['all']['E3_GO_point_violation']['num']",
   "fmt": "{}",
@@ -812,7 +752,7 @@
  {
   "id": "w_need",
   "tex": "main.tex",
-  "text": "asks for 36{,}000 questions",
+  "text": "plan asks for about 36{,}000",
   "source": "protocols/v3_decision/checks_1222/phi_h1_gsm8k_lambda3.9_report.json",
   "expr": "d['R4_break_even']['certification']['questions_needed']",
   "fmt": "{}",
@@ -822,7 +762,7 @@
  {
   "id": "w_sstar",
   "tex": "main.tex",
-  "text": "cost up to 32\\% above phi-4 alone",
+  "text": "cost at most 32% above big-only",
   "source": "protocols/v3_decision/checks_1222/phi_h1_gsm8k_lambda3.9_report.json",
   "expr": "round(-100*d['R1_verdict']['certified_saving']['value'])",
   "fmt": "{}",
@@ -832,7 +772,7 @@
  {
   "id": "w_cap",
   "tex": "main.tex",
-  "text": "87 times the mean large-model cost",
+  "text": "c_max is 87x the mean",
   "source": "protocols/v3_decision/checks_1222/phi_h1_gsm8k_lambda3.9_report.json",
   "expr": "round(d['R5_data_quality']['cost_bound_ratio'])",
   "fmt": "{}",
@@ -868,16 +808,6 @@
   "fmt": "{}",
   "expect": "INCONCLUSIVE",
   "sha256": "c1e2633cf0a7bebd8bd89595d1760e59afdfefb09a17cbea224553419639a964"
- },
- {
-  "id": "w_rows",
-  "tex": "main.tex",
-  "text": "The pool holds 11{,}862 generations",
-  "source": "examples/pools/phi_gsm8k/rows.jsonl.gz",
-  "expr": "len(d)",
-  "fmt": "{}",
-  "expect": "11862",
-  "sha256": "a4f53071853b9684001aedde0990892f636254a90ae1d2b9b69623ae12733dbf"
  },
  {
   "id": "w_small_err",
@@ -1052,7 +982,7 @@
  {
   "id": "ab_g6",
   "tex": "main.tex",
-  "text": "every one of the 272 GO and 1{,}905 NO-GO verdicts was right",
+  "text": "all 272 GO and all 1{,}905 NO-GO verdicts were right",
   "source": "protocols/v3_decision/g6/g6_summary.json",
   "expr": "(d['both']['GO'],d['both']['NO-GO'],d['both']['wrong_go'],d['both']['wrong_nogo'])",
   "fmt": "{}",
@@ -1062,7 +992,7 @@
  {
   "id": "lim_g6",
   "tex": "main.tex",
-  "text": "every one of the 272 GO and 1{,}905 NO-GO verdicts was right",
+  "text": "all 272 GO and all 1{,}905 NO-GO verdicts were right",
   "source": "protocols/v3_decision/g6/g6_summary.json",
   "expr": "(d['both']['GO'],d['both']['NO-GO'],d['both']['wrong_go'],d['both']['wrong_nogo'])",
   "fmt": "{}",
@@ -1082,7 +1012,7 @@
  {
   "id": "co_m4",
   "tex": "main.tex",
-  "text": "clearly wrong once in 4{,}842 held-out GO runs",
+  "text": "GO, clear violation held out & 4{,}842 & 1 (0.02\\%)",
   "source": "protocols/v3_decision/m4/results/m4_summary_v313.json",
   "expr": "(d['all']['E3_GO_clear_violation']['num'],d['all']['E3_GO_clear_violation']['den'])",
   "fmt": "{}",
@@ -1370,26 +1300,6 @@
   "sha256": "e3391c644359e410677eaf181d964e9e4eaa88cd00f24a3c89e40d8566484552"
  },
  {
-  "id": "w_r1_ex2",
-  "tex": "main.tex",
-  "text": "Asking the small model once (row 1) saves 76\\% but errs 7.1 points more",
-  "source": "protocols/v3_decision/checks_1222/phi_h1_gsm8k_lambda3.9_report.json",
-  "expr": "round(100*[p for p in d['R2_estimates']['all_policies'] if p['policy']=='k1_tau1_cutnone_escalate'][0]['delta_hat'],1)",
-  "fmt": "{}",
-  "expect": "7.1",
-  "sha256": "c1e2633cf0a7bebd8bd89595d1760e59afdfefb09a17cbea224553419639a964"
- },
- {
-  "id": "w_r1_sv2",
-  "tex": "main.tex",
-  "text": "Asking the small model once (row 1) saves 76\\% but errs 7.1 points more",
-  "source": "protocols/v3_decision/checks_1222/phi_h1_gsm8k_lambda3.9_report.json",
-  "expr": "round(100*[p for p in d['R2_estimates']['all_policies'] if p['policy']=='k1_tau1_cutnone_escalate'][0]['saving'])",
-  "fmt": "{}",
-  "expect": "76",
-  "sha256": "c1e2633cf0a7bebd8bd89595d1760e59afdfefb09a17cbea224553419639a964"
- },
- {
   "id": "w_r2_ex2",
   "tex": "main.tex",
   "text": "It errs 0.8 points more than phi-4 and costs 38\\% less, so a point estimate says GO",
@@ -1452,7 +1362,7 @@
  {
   "id": "w_n2",
   "tex": "main.tex",
-  "text": "to be certified on 659 questions",
+  "text": "on the 659 questions of one half",
   "source": "protocols/v3_decision/checks_1222/phi_h1_gsm8k_lambda3.9_report.json",
   "expr": "d['R1_verdict']['n_questions']",
   "fmt": "{}",
@@ -1552,31 +1462,31 @@
  {
   "id": "sel_pt",
   "tex": "main.tex",
-  "text": "GO in 87.6\\% of runs at $n=128$, 68.5\\% at $n=250$, 23.2\\% at $n=500$ and 1.9\\% at $n=1{,}000$",
+  "text": "GO in 87.6\\% of runs at $n=128$ and 23.2\\% at $n=500$",
   "source": "support/sel_sim_result.json",
-  "expr": "'%.1f, %.1f, %.1f, %.1f' % tuple(100*d['results'][n]['point'] for n in ('128','250','500','1000'))",
+  "expr": "'%.1f, %.1f' % tuple(100*d['results'][n]['point'] for n in ('128','500'))",
   "fmt": "{}",
-  "expect": "87.6, 68.5, 23.2, 1.9",
+  "expect": "87.6, 23.2",
   "sha256": "26abfd32d3868d2956f19286b60dcc8ef87c350729355a8af8486a722792f991"
  },
  {
   "id": "sel_int",
   "tex": "main.tex",
-  "text": "gives 16.8, 5.1, 0.8 and 0.0\\%",
+  "text": "gives 16.8 and 0.8\\%",
   "source": "support/sel_sim_result.json",
-  "expr": "'%.1f, %.1f, %.1f, %.1f' % tuple(100*d['results'][n]['interval'] for n in ('128','250','500','1000'))",
+  "expr": "'%.1f, %.1f' % tuple(100*d['results'][n]['interval'] for n in ('128','500'))",
   "fmt": "{}",
-  "expect": "16.8, 5.1, 0.8, 0.0",
+  "expect": "16.8, 0.8",
   "sha256": "26abfd32d3868d2956f19286b60dcc8ef87c350729355a8af8486a722792f991"
  },
  {
   "id": "sel_aud",
   "tex": "main.tex",
-  "text": "the audit gives 0.1, 0.1, 0.0 and 0.0\\%",
+  "text": "the audit 0.1 and 0.0\\%",
   "source": "support/sel_sim_result.json",
-  "expr": "'%.1f, %.1f, %.1f, %.1f' % tuple(100*d['results'][n]['audit'] for n in ('128','250','500','1000'))",
+  "expr": "'%.1f, %.1f' % tuple(100*d['results'][n]['audit'] for n in ('128','500'))",
   "fmt": "{}",
-  "expect": "0.1, 0.1, 0.0, 0.0",
+  "expect": "0.1, 0.0",
   "sha256": "26abfd32d3868d2956f19286b60dcc8ef87c350729355a8af8486a722792f991"
  },
  {
@@ -1692,7 +1602,7 @@
  {
   "id": "cb_20_255",
   "tex": "main.tex",
-  "text": "With cost bounds 20 to 255 times the mean large-model cost (Phi pools)",
+  "text": "With bounds 20 to 255 times the mean large-model cost (Phi pools)",
   "source": "protocols/v3_decision/checks_1222/phi_h1_map.jsonl",
   "expr": "(round(min(r['cost_bound_ratio'] for r in d)),round(max(r['cost_bound_ratio'] for r in d)))",
   "fmt": "{}",
@@ -1712,7 +1622,7 @@
  {
   "id": "w_need4",
   "tex": "main.tex",
-  "text": "needs about 36{,}000 questions at",
+  "text": "the quality leg then needs about 36{,}000 questions",
   "source": "protocols/v3_decision/checks_1222/phi_h1_gsm8k_lambda3.9_report.json",
   "expr": "d['R4_break_even']['certification']['questions_needed']",
   "fmt": "{}",
@@ -1787,16 +1697,6 @@
   "expr": "d['R1_verdict']['verdict']",
   "fmt": "{}",
   "expect": "INCONCLUSIVE",
-  "sha256": "c4e4aaa4861b9aea008eeab5627cb8b05112d1e3e8db838ac4bbb607b71741f1"
- },
- {
-  "id": "l4_n250need",
-  "tex": "main.tex",
-  "text": "(the planning estimate was 1{,}100 questions)",
-  "source": "protocols/v3_decision/confirm_c_analysis_mv/map_250/reports/phi_gsm8k__Phi-4-mini-instruct__Phi-4__tokens_params.json",
-  "expr": "d['R4_break_even']['certification']['questions_needed']",
-  "fmt": "{}",
-  "expect": "1100",
   "sha256": "c4e4aaa4861b9aea008eeab5627cb8b05112d1e3e8db838ac4bbb607b71741f1"
  },
  {
@@ -1920,16 +1820,6 @@
   "sha256": "ee0bd399c45725f1fdf0af707fa68b6d44d02435a965d553e08950ca5b4c438b"
  },
  {
-  "id": "marc_x2",
-  "tex": "main.tex",
-  "text": "covered the true margins in 88\\% of 300 runs",
-  "source": "protocols/v3_decision/marc/marc_checks.json",
-  "expr": "'%d' % round(d['X2_simultaneous_coverage']*100)",
-  "fmt": "{}",
-  "expect": "88",
-  "sha256": "7d2b19ee8dd99706ed43b2c8b44b2e0d55ba55159c8d143d8c7f7e0afb9a1950"
- },
- {
   "id": "marc_f2_025",
   "tex": "main.tex",
   "text": "(0.40 against 0.32 at $n=250$)",
@@ -1960,16 +1850,6 @@
   "sha256": "e8960b5ba6152a118e352c223a78d9ffe51862f835a038b30a2346015a9f7ecb"
  },
  {
-  "id": "n2_mc",
-  "tex": "main.tex",
-  "text": "gave power 0.893",
-  "source": "protocols/v3_decision/n2/n2_summary.json",
-  "expr": "d['mc_check_power_at_875']",
-  "fmt": "{}",
-  "expect": "0.8932",
-  "sha256": "e8960b5ba6152a118e352c223a78d9ffe51862f835a038b30a2346015a9f7ecb"
- },
- {
   "id": "a1e_nogo_share",
   "tex": "main.tex",
   "text": "On the 5{,}791 secondary configurations 5{,}107 get no GO. A method that certifies only GO falls back on all of them; the audit separates 3{,}693 certified NO-GO (72\\%) from 1{,}414 INCONCLUSIVE.",
@@ -1992,7 +1872,7 @@
  {
   "id": "n5_wg",
   "tex": "main.tex",
-  "text": "symmetric noise gave one wrong GO in 6{,}684 runs and large-lenient noise none. Small-lenient noise gave 0, 2 and 54 wrong GO",
+  "text": "Small-lenient noise at 0.10 gave 54 wrong GO",
   "source": "protocols/v3_decision/n5/n5d1_all_summary.json",
   "expr": "(d['S|0.1']['wrongGO'],d['Lb|0.1']['wrongGO'],d['Ls|0.02']['wrongGO'][0],d['Ls|0.05']['wrongGO'][0],d['Ls|0.1']['wrongGO'][0])",
   "fmt": "{}",
@@ -2010,19 +1890,9 @@
   "sha256": "f05630b5fd658b2e958be5a60afd8c15d37e8c2fdb6389aa510ac1daf71f043d"
  },
  {
-  "id": "n5_lost",
-  "tex": "main.tex",
-  "text": "157 (symmetric) and 374 (large-lenient) lose the GO at rate 0.10, and none does under small-lenient noise",
-  "source": "protocols/v3_decision/n5/n5d1_all_summary.json",
-  "expr": "(d['S|0.1']['lostGO'],d['Lb|0.1']['lostGO'],d['Ls|0.1']['lostGO'])",
-  "fmt": "{}",
-  "expect": "([157, 1107], [374, 1107], [0, 1107])",
-  "sha256": "f05630b5fd658b2e958be5a60afd8c15d37e8c2fdb6389aa510ac1daf71f043d"
- },
- {
   "id": "n5a1_plain",
   "tex": "main.tex",
-  "text": "wrong GO at $\\varepsilon=0.02$ is 8.7\\% and 26.1\\% for $a=0.10$ and $0.20$ at $n=1{,}000$ (12.3\\% and 51.1\\% at $n=3{,}000$)",
+  "text": "reaches 26.1\\% at $n=1{,}000$ and 51.1\\% at $n=3{,}000$",
   "source": "protocols/v3_decision/n5/n5a1_result.json",
   "expr": "tuple('%.1f'%(100*x['wrongGO_plain']) for x in d if x['a'] in (0.1,0.2))",
   "fmt": "{}",
@@ -2032,32 +1902,12 @@
  {
   "id": "n5a1_adj",
   "tex": "main.tex",
-  "text": "at $\\varepsilon'$ it is 3.2\\% and 2.5\\% (1.3\\% and 1.8\\%)",
+  "text": "at $\\varepsilon'$ it is 2.5\\% and 1.8\\%",
   "source": "protocols/v3_decision/n5/n5a1_result.json",
   "expr": "tuple('%.1f'%(100*x['wrongGO_adj']) for x in d if x['a'] in (0.1,0.2))",
   "fmt": "{}",
   "expect": "('3.2', '2.5', '1.3', '1.8')",
   "sha256": "efe04ec75cf929e3686af197543c59f0e6cc7b7aa995131d6ef27d568700529f"
- },
- {
-  "id": "n5_cfg",
-  "tex": "main.tex",
-  "text": "from 27 configurations, 10 of which were wrong in all three seeds",
-  "source": "protocols/v3_decision/n5/n5_extra.json",
-  "expr": "(d['ls10_configs_wrong'],d['ls10_configs_all3'])",
-  "fmt": "{}",
-  "expect": "(27, 10)",
-  "sha256": "f2b67003d506c0443a1ee6acf719417a83afc99e31b9ee30e8d69b9e62ea771c"
- },
- {
-  "id": "n5_inf",
-  "tex": "main.tex",
-  "text": "Among the 2{,}228 configurations with no feasible policy",
-  "source": "protocols/v3_decision/n5/n5_extra.json",
-  "expr": "d['infeasible_configs']",
-  "fmt": "{}",
-  "expect": "2228",
-  "sha256": "f2b67003d506c0443a1ee6acf719417a83afc99e31b9ee30e8d69b9e62ea771c"
  },
  {
   "id": "fig_need_cap",
@@ -2100,19 +1950,9 @@
   "sha256": "f05630b5fd658b2e958be5a60afd8c15d37e8c2fdb6389aa510ac1daf71f043d"
  },
  {
-  "id": "plat_q",
-  "tex": "main.tex",
-  "text": "the 9B errs 2.0\\% against 4.6\\% on all 1{,}319 and the 2B 14.2\\% against 17.4\\%, so the gap is 12.2 points against 12.7",
-  "source": "protocols/v3_decision/platinum/frontier_plat.json",
-  "expr": "('%.1f'%(100*d['qwen_gsm8k__tokens_params']['big_only_error']),'%.1f'%(100*d['qwen_gsm8k__tokens_params']['small_only']['risk']),round(100*d['qwen_gsm8k__tokens_params']['small_only']['delta_hat'],1))",
-  "fmt": "{}",
-  "expect": "('2.0', '14.2', 12.2)",
-  "sha256": "5dfb57bd59d095d8f10d839b2243d4c6ef0e54665e6d3ad5c811a94d43e1a84b"
- },
- {
   "id": "plat_phi",
   "tex": "main.tex",
-  "text": "Phi-4-mini to phi-4 on the audit half H1 (604 of 659 questions): NO-GO at $\\lambda=1$ as before, and INCONCLUSIVE at $\\lambda=3.9$ as before, but now unreachable with these candidates, where it had asked for about 36{,}000 questions; phi-4 errs 2.0\\% instead of 4.6\\%",
+  "text": "stays NO-GO at $\\lambda=1$ and INCONCLUSIVE at $\\lambda=3.9$, now unreachable",
   "source": "protocols/v3_decision/platinum/audit_summary.json",
   "expr": "(d['phi_plat_tokens_params']['n'],d['phi_full_tokens_params']['n'],d['phi_plat_tokens_lambda1']['verdict'],d['phi_plat_tokens_params']['verdict'],d['phi_plat_tokens_params']['reachable'],d['phi_full_tokens_params']['needed'],'%.1f'%d['phi_plat_tokens_params']['big_err'],'%.1f'%d['phi_full_tokens_params']['big_err'])",
   "fmt": "{}",
@@ -2122,7 +1962,7 @@
  {
   "id": "plat_qwen",
   "tex": "main.tex",
-  "text": "stays NO-GO at both $\\lambda$ (1{,}199 questions)",
+  "text": "On the 1{,}199 that we could align, Qwen3.5-2B to 9B stays NO-GO at both",
   "source": "protocols/v3_decision/platinum/audit_summary.json",
   "expr": "(d['qwen_plat_tokens_params']['verdict'],d['qwen_plat_tokens_lambda1']['verdict'],d['qwen_plat_tokens_params']['n'])",
   "fmt": "{}",
@@ -2132,22 +1972,12 @@
  {
   "id": "plat_eps05",
   "tex": "main.tex",
-  "text": "The two cells at $\\varepsilon=0.05$ with $s=0.1$ and $0.2$ stay GO",
+  "text": "the two GO cells at $\\varepsilon=0.05$ stay GO",
   "source": "protocols/v3_decision/platinum/audit_summary.json",
   "expr": "(d['phi_plat_tokens_params']['s']['eps=0.05,s=0.1'],d['phi_plat_tokens_params']['s']['eps=0.05,s=0.2'])",
   "fmt": "{}",
   "expect": "('GO', 'GO')",
   "sha256": "0bde88ed38e4b766c71d9ba76b5ebc62f35e286d7b4c58673f205c7f646ddaf5"
- },
- {
-  "id": "plat_q_all",
-  "tex": "main.tex",
-  "text": "against 4.6\\% on all 1{,}319 and the 2B 14.2\\% against 17.4\\%, so the gap is 12.2 points against 12.7",
-  "source": "protocols/v3_decision/qwen/frontier_rel.json",
-  "expr": "('%.1f'%(100*d['qwen_gsm8k__tokens_params']['big_only_error']),'%.1f'%(100*d['qwen_gsm8k__tokens_params']['small_only']['risk']),round(100*d['qwen_gsm8k__tokens_params']['small_only']['delta_hat'],1))",
-  "fmt": "{}",
-  "expect": "('4.6', '17.4', 12.7)",
-  "sha256": "f3633ede719da3346112b75c72c457e02743f892261f3372e956abf5d0038d01"
  },
  {
   "id": "gotype_split",
@@ -2170,16 +2000,6 @@
   "sha256": "adc6a22999007daa0e8da46ef88930b7755949b9148a9e9a5f4c12cb32f96022"
  },
  {
-  "id": "gsm_need_5600",
-  "tex": "main.tex",
-  "text": "needs about 5{,}600 questions for the same power",
-  "source": "protocols/v3_decision/gsm_need/gsm_summary.json",
-  "expr": "'needs about %s questions for the same power' % ('{:,}'.format(round(d['audit_quality_test_at_observed']['level_0.002'],-2)).replace(',','{,}'))",
-  "fmt": "{}",
-  "expect": "needs about 5{,}600 questions for the same power",
-  "sha256": "90cbc52248a6dd35c22ad417ccc9bc5b72860753b81925302ae5b5158c8ac389"
- },
- {
   "id": "gsm_need_3500",
   "tex": "main.tex",
   "text": "fewer than about 3{,}500",
@@ -2187,16 +2007,6 @@
   "expr": "'fewer than about %s' % ('{:,}'.format(round(d['np_lower_bound']['level_0.002'],-2)).replace(',','{,}'))",
   "fmt": "{}",
   "expect": "fewer than about 3{,}500",
-  "sha256": "90cbc52248a6dd35c22ad417ccc9bc5b72860753b81925302ae5b5158c8ac389"
- },
- {
-  "id": "gsm_need_1400",
-  "tex": "main.tex",
-  "text": "is about 1{,}400)",
-  "source": "protocols/v3_decision/gsm_need/gsm_summary.json",
-  "expr": "'is about %s)' % ('{:,}'.format(round(d['np_lower_bound']['single_policy_level_0.10'],-2)).replace(',','{,}'))",
-  "fmt": "{}",
-  "expect": "is about 1{,}400)",
   "sha256": "90cbc52248a6dd35c22ad417ccc9bc5b72860753b81925302ae5b5158c8ac389"
  },
  {
@@ -2240,36 +2050,6 @@
   "sha256": "1ea4554f1289d6f85d06221f9f22c4e11473a0a58830c0db3e8fbeda1646d5af"
  },
  {
-  "id": "rb_reach",
-  "tex": "main.tex",
-  "text": "11 are predicted reachable, at a median of 13{,}000 questions, and 39 are not",
-  "source": "protocols/v3_decision/rb/n4a_summary.json",
-  "expr": "'%d are predicted reachable, at a median of %s questions, and %d are not' % (d['inconclusive_reachable'],'{:,}'.format(int(d['inconclusive_median_need'])).replace(',','{,}'),d['verdicts']['INCONCLUSIVE']-d['inconclusive_reachable'])",
-  "fmt": "{}",
-  "expect": "11 are predicted reachable, at a median of 13{,}000 questions, and 39 are not",
-  "sha256": "1ea4554f1289d6f85d06221f9f22c4e11473a0a58830c0db3e8fbeda1646d5af"
- },
- {
-  "id": "rb_p4",
-  "tex": "main.tex",
-  "text": "this held (236 of 275, 86\\%)",
-  "source": "protocols/v3_decision/rb/n4a_summary.json",
-  "expr": "'this held (%d of %d, %d\\\\%%)' % (d['verdicts']['NO-GO']+d['verdicts']['INCONCLUSIVE'],d['configs'],round(100*(d['verdicts']['NO-GO']+d['verdicts']['INCONCLUSIVE'])/d['configs']))",
-  "fmt": "{}",
-  "expect": "this held (236 of 275, 86\\%)",
-  "sha256": "1ea4554f1289d6f85d06221f9f22c4e11473a0a58830c0db3e8fbeda1646d5af"
- },
- {
-  "id": "rb_p3",
-  "tex": "main.tex",
-  "text": "60 against 39",
-  "source": "protocols/v3_decision/rb/n4a_summary.json",
-  "expr": "'%d against %d' % (d['naive_go'],d['verdicts']['GO'])",
-  "fmt": "{}",
-  "expect": "60 against 39",
-  "sha256": "1ea4554f1289d6f85d06221f9f22c4e11473a0a58830c0db3e8fbeda1646d5af"
- },
- {
   "id": "mm_any",
   "tex": "main.tex",
   "text": "\\Audit, anytime & 0.013 & 0 & 0.061 & 0.025 & 0 & .28/.42",
@@ -2292,7 +2072,7 @@
  {
   "id": "mm_32",
   "tex": "main.tex",
-  "text": "less power than the fixed-$n$ audit in 32 of 40 cells, and more in 5",
+  "text": "in 32 of 40 cells, but on",
   "source": "protocols/v3_decision/marc/marc_modes_summary.json",
   "expr": "'%d/%d'%(d['fixed']['marcs_less'],d['fixed']['marcs_more'])",
   "fmt": "{}",
@@ -2302,7 +2082,7 @@
  {
   "id": "l4_h1_26",
   "tex": "main.tex",
-  "text": "$S^\\ast=26\\%$). The certificate",
+  "text": "is GO on H1 ($S^\\ast=26\\%$)",
   "source": "protocols/v3_decision/checks_1222/phi_h1_gsm8k_lambda3.9_eps0.05_report.json",
   "expr": "(round(d['R1_verdict']['certified_saving']['value']*100),d['R2_estimates']['errors'],round(d['R2_estimates']['saving']*100))",
   "fmt": "{}",
@@ -2322,7 +2102,7 @@
  {
   "id": "n22_rt_split",
   "tex": "main.tex",
-  "text": "Of 165 configurations 45 are GO, 13 INCONCLUSIVE and 107 NO-GO; the point-estimate rule says GO on 52, those 45 and seven more.",
+  "text": "45 are GO, 13 INCONCLUSIVE and 107 NO-GO; the point-estimate rule says GO on 52",
   "source": "protocols/v3_decision/rb_router/n4b_summary.json",
   "expr": "'%d/%d/%d/%d/%d/%d'%tuple(d['total'][k] for k in('GO','INC','NOGO','naive','naive_not_go','go_not_naive'))",
   "fmt": "{}",
@@ -2380,16 +2160,6 @@
   "sha256": "8eb9d4e5274182ab257e1fac02d27ccca679583a5d283fad7e31ebf4f32ea831"
  },
  {
-  "id": "n22_a2_all",
-  "tex": "main.tex",
-  "text": "fewer than 2{,}000 (84\\% GO there)",
-  "source": "protocols/v3_decision/a2_need_sim/e12.json",
-  "expr": "[round(100*r['whole']) for r in d['E2'] if r['world']=='all' and r['n']==2000][0]",
-  "fmt": "{}",
-  "expect": "84",
-  "sha256": "5379a38afca588cc6f48c26ab36cfd77185165ccddf2a8f6fa314b7f9d13d42f"
- },
- {
   "id": "n22_a2_all2",
   "tex": "main.tex",
   "text": "the splits about 14{,}000",
@@ -2400,39 +2170,9 @@
   "sha256": "8eb9d4e5274182ab257e1fac02d27ccca679583a5d283fad7e31ebf4f32ea831"
  },
  {
-  "id": "n22_a2_wrong",
-  "tex": "main.tex",
-  "text": "at or below 0.6\\% for every rule",
-  "source": "protocols/v3_decision/a2_need_sim/e12.json",
-  "expr": "'%.1f'%(100*max(max(r['whole_w'],r['margin_w'],r['cheap_w']) for r in d['E2']))",
-  "fmt": "{}",
-  "expect": "0.6",
-  "sha256": "5379a38afca588cc6f48c26ab36cfd77185165ccddf2a8f6fa314b7f9d13d42f"
- },
- {
-  "id": "n22_a2_real",
-  "tex": "main.tex",
-  "text": "41, 55, 76, 88 and 95\\%",
-  "source": "protocols/v3_decision/a2_need_sim/a2_summary.json",
-  "expr": "'/'.join('%d'%(100*d['real_mean'][k][0]+.5) for k in('500','1000','2000','4000','8000'))",
-  "fmt": "{}",
-  "expect": "41/55/76/88/95",
-  "sha256": "8eb9d4e5274182ab257e1fac02d27ccca679583a5d283fad7e31ebf4f32ea831"
- },
- {
-  "id": "n22_a2_real2",
-  "tex": "main.tex",
-  "text": "42, 51 to 53, 70 to 72, 83 to 85 and 91 to 93\\%",
-  "source": "protocols/v3_decision/a2_need_sim/a2_summary.json",
-  "expr": "'/'.join('%.0f-%.0f'%tuple(sorted((100*d['real_mean'][k][1],100*d['real_mean'][k][2]))) for k in('500','1000','2000','4000','8000'))",
-  "fmt": "{}",
-  "expect": "42-42/51-53/70-72/83-85/91-93",
-  "sha256": "8eb9d4e5274182ab257e1fac02d27ccca679583a5d283fad7e31ebf4f32ea831"
- },
- {
   "id": "n22_l4_lab",
   "tex": "main.tex",
-  "text": "on 45 of Phi-4-mini's 18{,}000 generations (0.25\\%) and 13 of phi-4's (0.07\\%)",
+  "text": "45 of Phi-4-mini's 18{,}000 generations (0.25\\%) and 13 of phi-4's (0.07\\%)",
   "source": "protocols/v3_decision/lock4_labels/lock4_labels_summary.json",
   "expr": "'%d/%d'%(d['strict_small'],d['strict_big'])",
   "fmt": "{}",
@@ -2442,7 +2182,7 @@
  {
   "id": "n22_l4_lab2",
   "tex": "main.tex",
-  "text": "Another 15 and 22 generations give the right parts",
+  "text": "Another 15 and 22 give",
   "source": "protocols/v3_decision/lock4_labels/lock4_labels_summary.json",
   "expr": "'%d/%d'%(d['parts_small'],d['parts_big'])",
   "fmt": "{}",
@@ -2488,16 +2228,6 @@
   "fmt": "{}",
   "expect": "1978/69/60/0.34",
   "sha256": "034d1e3694b1c588b7abecd28079bcdeb774fa4375e4962233cc8282d0817aa1"
- },
- {
-  "id": "n22_st_1",
-  "tex": "main.tex",
-  "text": "gives 12.4\\% wrong GO at $n=1{,}000$ and 19.5\\% at $n=3{,}000$, and including it 3.3\\% and 1.6\\%",
-  "source": "protocols/v3_decision/noise_strict/n5a1_strict.json",
-  "expr": "'/'.join('%.1f'%(100*r[k]) for k in('plain','adj_ac') for r in d if r['a']==0)",
-  "fmt": "{}",
-  "expect": "12.4/19.5/3.3/1.6",
-  "sha256": "ddf3cc90e9f2204934ee9f2e3d8e1e0dbfd76e4aa65088bab38537a2c11877e0"
  },
  {
   "id": "n22_f8",
@@ -2660,16 +2390,6 @@
   "sha256": "e80b1b7bfc1f3131a834985e1afa39e65a1d9bb004936159ca8501947ee5d720"
  },
  {
-  "id": "l5_pow",
-  "tex": "main.tex",
-  "text": "(6.0 and 4.6 against 4.4\\%)",
-  "source": "protocols/v3_decision/marc/marc_risk_summary.json",
-  "expr": "[round(100*d['rules'][k]['power'][1],1) for k in ('F2','H1','marc_s0')]",
-  "fmt": "{}",
-  "expect": "[6.0, 4.6, 4.4]",
-  "sha256": "e80b1b7bfc1f3131a834985e1afa39e65a1d9bb004936159ca8501947ee5d720"
- },
- {
   "id": "l6_main",
   "tex": "main.tex",
   "text": "It errs on 2{,}656 questions and GPT-4o on 2{,}601",
@@ -2772,7 +2492,7 @@
  {
   "id": "l6_rules5",
   "tex": "main.tex",
-  "text": "under the fairer grade they certify nothing either",
+  "text": "neither do they on the mathematics cascade",
   "source": "protocols/v3_decision/lock6_analysis/rules56.json",
   "expr": "[d['l5sent']['rules'][m]['go'] for m in('hoeff_bonf','ltt_hb','naive','clt','clt_bonf','crc','holdout')]",
   "fmt": "{}",
@@ -2842,7 +2562,7 @@
  {
   "id": "ju_body",
   "tex": "main.tex",
-  "text": "gives 118 GO in 755 configurations, where the point estimate says 163",
+  "text": "gives 118 GO in 755 configurations",
   "source": "protocols/v3_decision/llm_judge_1222/llm_judge_summary.json",
   "expr": "'%d/%d/%d'%(d['verdicts']['GO'],d['configurations'],d['naive_go'])",
   "fmt": "{}",
@@ -2852,7 +2572,7 @@
  {
   "id": "ju_a5",
   "tex": "main.tex",
-  "text": "65 of the 118 would remain",
+  "text": "65 would remain if the judge passed 5\\%",
   "source": "protocols/v3_decision/llm_judge_1222/llm_judge_summary.json",
   "expr": "'%d'%d['go_pass_a0.05']",
   "fmt": "{}",
@@ -2862,7 +2582,7 @@
  {
   "id": "ju_v",
   "tex": "main.tex",
-  "text": "118 are GO, 98 INCONCLUSIVE and 539 NO-GO: 46, 10 and 83 on SimpleQA, 28, 30 and 105 on HLE, and 44, 58 and 351 on Arena-Hard",
+  "text": "118 are GO, 98 INCONCLUSIVE and 539 NO-GO",
   "source": "protocols/v3_decision/llm_judge_1222/llm_judge_summary.json",
   "expr": "'/'.join(str(v[k]) for v in(d['verdicts'],*[d['by_pool'][p] for p in('lrb_simpleqa_test','lrb_hle_test','lrb_arenahard')]) for k in('GO','INCONCLUSIVE','NO-GO'))",
   "fmt": "{}",
@@ -2882,7 +2602,7 @@
  {
   "id": "ju_alone",
   "tex": "main.tex",
-  "text": "in 114 of the 118 the cheaper model alone has the lower error, and in 2",
+  "text": "In 114 of the 118 GO",
   "source": "protocols/v3_decision/llm_judge_1222/llm_judge_summary.json",
   "expr": "'%d/%d'%(d['go_small_alone_more_accurate'],d['go_small_alone_worse_than_eps'])",
   "fmt": "{}",
@@ -2892,7 +2612,7 @@
  {
   "id": "ju_nr",
   "tex": "main.tex",
-  "text": "Another 50 configurations did not run",
+  "text": "Another 50 did not run",
   "source": "protocols/v3_decision/llm_judge_1222/llm_judge_summary.json",
   "expr": "'%d'%d['not_run']",
   "fmt": "{}",
@@ -2902,7 +2622,7 @@
  {
   "id": "lc_ng",
   "tex": "main.tex",
-  "text": "rejects wrongly more often than that in 10 cells and in up to 95.5\\% of runs",
+  "text": "rejects wrongly in up to 95.5\\%",
   "source": "protocols/v3_decision/label_checks_1222/check1_nogo.json",
   "expr": "(lambda F:'%d/%d/%.1f'%(len(F),sum(c['reject_at_eps']>.05 for c in F),100*d['max_wrong_at_eps']))([c for c in d['cells'] if c['true_delta']<.02])",
   "fmt": "{}",
@@ -2950,16 +2670,6 @@
   "sha256": "cf74e8c708e191f81994acdd4a83c759b69e121ae77e3f6dbd3822a86d2d40f4"
  },
  {
-  "id": "lc_rx",
-  "tex": "main.tex",
-  "text": "With the original labels 12 pairs are GO, 5 INCONCLUSIVE and 38 NO-GO",
-  "source": "protocols/v3_decision/label_checks_1222/check3_redux.json",
-  "expr": "'/'.join(str(d['original']['verdicts'][k]) for k in('GO','INCONCLUSIVE','NO-GO'))",
-  "fmt": "{}",
-  "expect": "12/5/38",
-  "sha256": "b18425c814ff0991f0f00908636c2d591d13fca97f8bf2a5d346a9b310df0233"
- },
- {
   "id": "lc_rx2",
   "tex": "main.tex",
   "text": "leaves 54 of the 55 verdicts as they were",
@@ -2970,13 +2680,13 @@
   "sha256": "b18425c814ff0991f0f00908636c2d591d13fca97f8bf2a5d346a9b310df0233"
  },
  {
-  "id": "lc_rx3",
+  "id": "gsm_need_5600",
   "tex": "main.tex",
-  "text": "by up to 2.0 points for a single pair",
-  "source": "protocols/v3_decision/label_checks_1222/check3_redux.json",
-  "expr": "'%.1f'%d['dropped']['max_shift_excess_pts']",
+  "text": "the audit's own test needs about 5{,}600",
+  "source": "protocols/v3_decision/gsm_need/gsm_summary.json",
+  "expr": "'{:,}'.format(round(d['audit_quality_test_at_observed']['level_0.002'],-2))",
   "fmt": "{}",
-  "expect": "2.0",
-  "sha256": "b18425c814ff0991f0f00908636c2d591d13fca97f8bf2a5d346a9b310df0233"
+  "expect": "5,600",
+  "sha256": "90cbc52248a6dd35c22ad417ccc9bc5b72860753b81925302ae5b5158c8ac389"
  }
 ]
