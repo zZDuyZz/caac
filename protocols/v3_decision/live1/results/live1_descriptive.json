@@ -1,0 +1,15 @@
+{
+ "small_tokens": 2026428,
+ "big_tokens_policy": 170744,
+ "big_tokens_big_only": 1152266,
+ "params_ratio": 3.8684210526315788,
+ "measured_token_time_ratio": 1.4736012644918703,
+ "break_even_ratio": 2.064577258584117,
+ "ratio_needed_for_20_percent": 2.698059085931941,
+ "energy_kj": {
+  "policy": 134.2083347827018,
+  "big_only": 123.48313817122508
+ },
+ "energy_saving": -0.08685555591083927,
+ "gpu_time_saving": -0.3416151679488795
+}

@@ -402,7 +402,7 @@
  {
   "id": "q_dpt_m_m",
   "tex": "main.tex",
-  "text": "The 2B errs 14 and 13 points more",
+  "text": "the 2B errs 14 and 13 points more",
   "source": "protocols/v3_decision/qwen/frontier_rel.json",
   "expr": "d['qwen_math500__tokens_params']['small_only']['delta_hat']*100",
   "fmt": "{:.0f}",
@@ -412,7 +412,7 @@
  {
   "id": "q_dpt_g_m",
   "tex": "main.tex",
-  "text": "The 2B errs 14 and 13 points more",
+  "text": "the 2B errs 14 and 13 points more",
   "source": "protocols/v3_decision/qwen/frontier_rel.json",
   "expr": "d['qwen_gsm8k__tokens_params']['small_only']['delta_hat']*100",
   "fmt": "{:.0f}",
@@ -922,7 +922,7 @@
  {
   "id": "map_tot2",
   "tex": "main.tex",
-  "text": "(1{,}270 against 690 of 5{,}855)",
+  "text": "(1{,}270 against 690)",
   "source": "protocols/v3_decision/s5/map_rel313.jsonl",
   "expr": "(lambda P:(len(P),sum(bool(r['naive_go']) for r in P),sum(r['verdict']=='GO' for r in P)))([r for r in d if r['source']!='monkey'])",
   "fmt": "{}",
@@ -1122,7 +1122,7 @@
  {
   "id": "qwen_main_nogo",
   "tex": "main.tex",
-  "text": "The relative claim is NO-GO in all four configurations",
+  "text": "All four configurations are NO-GO",
   "source": "protocols/v3_decision/qwen/out_legacy_abs/summary.json",
   "expr": "(d['primary']['verdicts'].get('GO',0),d['primary']['verdicts']['NO-GO'])",
   "fmt": "{}",
@@ -1932,7 +1932,7 @@
  {
   "id": "n5_body_same",
   "tex": "main.tex",
-  "text": "leaves the verdict unchanged in 98\\% of runs at 2\\% flipped and 91 to 94\\% at 10\\%",
+  "text": "Corrupting 10\\% of the grades leaves 91 to 94\\% of 2{,}807 real verdicts unchanged",
   "source": "protocols/v3_decision/n5/n5d1_all_summary.json",
   "expr": "(round(100*min(d[k]['same'] for k in ('S|0.02','Ls|0.02','Lb|0.02'))),round(100*min(d[k]['same'] for k in ('S|0.1','Ls|0.1','Lb|0.1'))),round(100*max(d[k]['same'] for k in ('S|0.1','Ls|0.1','Lb|0.1'))))",
   "fmt": "{}",
@@ -2202,7 +2202,7 @@
  {
   "id": "n22_l4_body",
   "tex": "main.tex",
-  "text": "58 of 36{,}000 generations are graded too strictly",
+  "text": "58 of 36{,}000 generations graded too strictly",
   "source": "protocols/v3_decision/lock4_labels/lock4_labels_summary.json",
   "expr": "d['strict_small']+d['strict_big']",
   "fmt": "{}",
@@ -2322,7 +2322,7 @@
  {
   "id": "l5_go",
   "tex": "main.tex",
-  "text": "The verdict is GO with $S^\\ast=50\\%$",
+  "text": "GO with $S^\\ast=50\\%$.",
   "source": "protocols/v3_decision/lock5_analysis/registered/reports/rbg_gsm8k__cheap-duo__gpt-4-1106-preview__usd.json",
   "expr": "(d['R1_verdict']['verdict'],round(100*d['R1_verdict']['certified_saving']['value']))",
   "fmt": "{}",
@@ -2552,7 +2552,7 @@
  {
   "id": "rd_body",
   "tex": "main.tex",
-  "text": "188 flagged or decisive items of two registered runs (93.6\\% first-pass agreement)",
+  "text": "188 flagged or decisive items (93.6\\% first-pass agreement",
   "source": "protocols/v3_decision/reader_check_1222/agreement.json",
   "expr": "'%d/%.1f'%(d['all']['n'],d['all']['percent'])",
   "fmt": "{}",
@@ -2562,7 +2562,7 @@
  {
   "id": "ju_body",
   "tex": "main.tex",
-  "text": "gives 118 GO in 755 configurations",
+  "text": "118 are GO, 98 INCONCLUSIVE and 539 NO-GO; the point-estimate rule says GO on 163",
   "source": "protocols/v3_decision/llm_judge_1222/llm_judge_summary.json",
   "expr": "'%d/%d/%d'%(d['verdicts']['GO'],d['configurations'],d['naive_go'])",
   "fmt": "{}",
@@ -2572,7 +2572,7 @@
  {
   "id": "ju_a5",
   "tex": "main.tex",
-  "text": "65 would remain if the judge passed 5\\%",
+  "text": "89, 65 and 52 of the 118 GO pass at",
   "source": "protocols/v3_decision/llm_judge_1222/llm_judge_summary.json",
   "expr": "'%d'%d['go_pass_a0.05']",
   "fmt": "{}",
@@ -2688,5 +2688,165 @@
   "fmt": "{}",
   "expect": "5,600",
   "sha256": "90cbc52248a6dd35c22ad417ccc9bc5b72860753b81925302ae5b5158c8ac389"
+ },
+ {
+  "id": "live_err",
+  "tex": "main.tex",
+  "text": "It errs on 215 questions and phi-4 on 188 (0.7 points), and saves 40\\% at $\\lambda=3.9$",
+  "source": "protocols/v3_decision/live1/results/live1_result.json",
+  "expr": "(d['errors_policy'],d['errors_big_only'],round(100*d['excess'],1),round(100*d['saving_tokens_params']))",
+  "fmt": "{}",
+  "expect": "(215, 188, 0.7, 40)",
+  "sha256": "f007a92a5c192b255bf4f767fa09f9304fc13f7a42bb4e7cc097a31fbd494ba0"
+ },
+ {
+  "id": "live_n",
+  "tex": "main.tex",
+  "text": "answered the 3{,}973 GSM8K-train questions",
+  "source": "protocols/v3_decision/live1/results/live1_result.json",
+  "expr": "d['n']",
+  "fmt": "{}",
+  "expect": "3973",
+  "sha256": "f007a92a5c192b255bf4f767fa09f9304fc13f7a42bb4e7cc097a31fbd494ba0"
+ },
+ {
+  "id": "live_go",
+  "tex": "main.tex",
+  "text": "GO at $\\varepsilon=0.02$, even with $s=0.32$",
+  "source": "protocols/v3_decision/live1/results/live1_result.json",
+  "expr": "[(t['eps'],t['s'],t['verdict']) for t in d['tests']]",
+  "fmt": "{}",
+  "expect": "[(0.05, 0.2, 'GO'), (0.02, 0.2, 'GO'), (0.02, 0.32, 'GO')]",
+  "sha256": "f007a92a5c192b255bf4f767fa09f9304fc13f7a42bb4e7cc097a31fbd494ba0"
+ },
+ {
+  "id": "live_p",
+  "tex": "main.tex",
+  "text": "$p\\le2.9\\times10^{-4}$",
+  "source": "protocols/v3_decision/live1/results/live1_result.json",
+  "expr": "['%.1e'%max(t['p_quality'],t['p_saving']) for t in d['tests']]",
+  "fmt": "{}",
+  "expect": "['3.1e-10', '2.9e-04', '2.9e-04']",
+  "sha256": "f007a92a5c192b255bf4f767fa09f9304fc13f7a42bb4e7cc097a31fbd494ba0"
+ },
+ {
+  "id": "live_gpu",
+  "tex": "main.tex",
+  "text": "it used 34\\% \\emph{more} GPU time",
+  "source": "protocols/v3_decision/live1/results/live1_result.json",
+  "expr": "round(-100*d['gpu_time']['saving'])",
+  "fmt": "{}",
+  "expect": "34",
+  "sha256": "f007a92a5c192b255bf4f767fa09f9304fc13f7a42bb4e7cc097a31fbd494ba0"
+ },
+ {
+  "id": "live_blocks",
+  "tex": "main.tex",
+  "text": "more in every block (29 to 40\\%)",
+  "source": "protocols/v3_decision/live1/results/live1_result.json",
+  "expr": "(round(-100*max(d['gpu_time']['saving_by_block'].values())),round(-100*min(d['gpu_time']['saving_by_block'].values())))",
+  "fmt": "{}",
+  "expect": "(29, 40)",
+  "sha256": "f007a92a5c192b255bf4f767fa09f9304fc13f7a42bb4e7cc097a31fbd494ba0"
+ },
+ {
+  "id": "live_wall",
+  "tex": "main.tex",
+  "text": "it needed 287\\,s of GPU time against 214\\,s",
+  "source": "protocols/v3_decision/live1/results/live1_result.json",
+  "expr": "(round(d['gpu_time']['seconds_policy']),round(d['gpu_time']['seconds_big_only']))",
+  "fmt": "{}",
+  "expect": "(287, 214)",
+  "sha256": "f007a92a5c192b255bf4f767fa09f9304fc13f7a42bb4e7cc097a31fbd494ba0"
+ },
+ {
+  "id": "live_ratio",
+  "tex": "main.tex",
+  "text": "took 1.5 times as long as a Phi-4-mini token, not 3.9, and the policy breaks even at 2.1",
+  "source": "protocols/v3_decision/live1/results/live1_descriptive.json",
+  "expr": "(round(d['measured_token_time_ratio'],1),round(d['params_ratio'],1),round(d['break_even_ratio'],1))",
+  "fmt": "{}",
+  "expect": "(1.5, 3.9, 2.1)",
+  "sha256": "1db9f929001b2fe35039439ea3ea4697dce2784a1a2e65195823b8052488df9a"
+ },
+ {
+  "id": "live_need",
+  "tex": "main.tex",
+  "text": "a ratio of 2.1 to break even and 2.7 to save 20\\%",
+  "source": "protocols/v3_decision/live1/results/live1_descriptive.json",
+  "expr": "(round(d['break_even_ratio'],1),round(d['ratio_needed_for_20_percent'],1))",
+  "fmt": "{}",
+  "expect": "(2.1, 2.7)",
+  "sha256": "1db9f929001b2fe35039439ea3ea4697dce2784a1a2e65195823b8052488df9a"
+ },
+ {
+  "id": "live_energy",
+  "tex": "main.tex",
+  "text": "give 9\\% more energy",
+  "source": "protocols/v3_decision/live1/results/live1_descriptive.json",
+  "expr": "round(-100*d['energy_saving'])",
+  "fmt": "{}",
+  "expect": "9",
+  "sha256": "1db9f929001b2fe35039439ea3ea4697dce2784a1a2e65195823b8052488df9a"
+ },
+ {
+  "id": "live_disc",
+  "tex": "main.tex",
+  "text": "On 76 questions only the policy is wrong and on 49 only phi-4. The small model served 87.9\\%",
+  "source": "protocols/v3_decision/live1/results/live1_result.json",
+  "expr": "(d['policy_wrong_big_right'],d['policy_right_big_wrong'],round(100*d['served_by_small'],1))",
+  "fmt": "{}",
+  "expect": "(76, 49, 87.9)",
+  "sha256": "f007a92a5c192b255bf4f767fa09f9304fc13f7a42bb4e7cc097a31fbd494ba0"
+ },
+ {
+  "id": "live_lat1",
+  "tex": "main.tex",
+  "text": "answered in 1.4\\,s on average against 2.8\\,s",
+  "source": "protocols/v3_decision/live1/results/live1_result.json",
+  "expr": "(round(d['latency_alone_s']['policy']['mean'],1),round(d['latency_alone_s']['big_only']['mean'],1))",
+  "fmt": "{}",
+  "expect": "(1.4, 2.8)",
+  "sha256": "f007a92a5c192b255bf4f767fa09f9304fc13f7a42bb4e7cc097a31fbd494ba0"
+ },
+ {
+  "id": "live_p95",
+  "tex": "main.tex",
+  "text": "was 11.5\\,s against 5.0\\,s",
+  "source": "protocols/v3_decision/live1/results/live1_result.json",
+  "expr": "(round(d['latency_under_load_s']['policy']['p95'],1),round(d['latency_under_load_s']['big_only']['p95'],1))",
+  "fmt": "{}",
+  "expect": "(11.5, 5.0)",
+  "sha256": "f007a92a5c192b255bf4f767fa09f9304fc13f7a42bb4e7cc097a31fbd494ba0"
+ },
+ {
+  "id": "live_ci",
+  "tex": "main.tex",
+  "text": "39.7\\% (38.6 to 40.9)",
+  "source": "protocols/v3_decision/live1/results/live1_result.json",
+  "expr": "[round(100*x,1) for x in [d['saving_tokens_params']]+d['saving_ci90']]",
+  "fmt": "{}",
+  "expect": "[39.7, 38.6, 40.9]",
+  "sha256": "f007a92a5c192b255bf4f767fa09f9304fc13f7a42bb4e7cc097a31fbd494ba0"
+ },
+ {
+  "id": "live_raw",
+  "tex": "main.tex",
+  "text": "writes 1.9 times the tokens of phi-4 alone",
+  "source": "protocols/v3_decision/live1/results/live1_result.json",
+  "expr": "round(1-d['saving_raw_tokens'],1)",
+  "fmt": "{}",
+  "expect": "1.9",
+  "sha256": "f007a92a5c192b255bf4f767fa09f9304fc13f7a42bb4e7cc097a31fbd494ba0"
+ },
+ {
+  "id": "live_lat64",
+  "tex": "main.tex",
+  "text": "Response time, 64 in flight & 4.2\\,s & 3.3\\,s",
+  "source": "protocols/v3_decision/live1/results/live1_result.json",
+  "expr": "(round(d['latency_under_load_s']['policy']['mean'],1),round(d['latency_under_load_s']['big_only']['mean'],1))",
+  "fmt": "{}",
+  "expect": "(4.2, 3.3)",
+  "sha256": "f007a92a5c192b255bf4f767fa09f9304fc13f7a42bb4e7cc097a31fbd494ba0"
  }
 ]

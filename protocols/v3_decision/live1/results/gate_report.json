@@ -1,0 +1,22 @@
+{
+ "n": 200,
+ "small_greedy": {
+  "same_answer": 0.985,
+  "token_ratio": 0.999,
+  "prompt_length_differs": 0,
+  "pass": true
+ },
+ "small_sample": {
+  "same_answer": 0.885,
+  "token_ratio": 1.021,
+  "prompt_length_differs": 0,
+  "pass": true
+ },
+ "big_greedy": {
+  "same_answer": 0.995,
+  "token_ratio": 0.9981,
+  "prompt_length_differs": 0,
+  "pass": true
+ },
+ "pass": true
+}

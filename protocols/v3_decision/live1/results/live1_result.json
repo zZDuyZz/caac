@@ -1,0 +1,143 @@
+{
+ "n": 3973,
+ "errors_policy": 215,
+ "errors_big_only": 188,
+ "excess": 0.006796,
+ "excess_ci90": [
+  0.00227,
+  0.01158
+ ],
+ "policy_wrong_big_right": 76,
+ "policy_right_big_wrong": 49,
+ "served_by_small": 0.879436,
+ "saving_tokens_params": 0.397203,
+ "saving_ci90": [
+  0.38587,
+  0.40878
+ ],
+ "saving_raw_tokens": -0.906827,
+ "saving_raw_ci90": [
+  -0.92332,
+  -0.89007
+ ],
+ "escalated": 479,
+ "escalated_same_length_as_big_only": 324,
+ "escalated_grade_differs_from_big_only": 13,
+ "small_draws_cut": 18,
+ "big_only_at_cap": 0,
+ "retried_requests": 2,
+ "tests": [
+  {
+   "name": "H1",
+   "eps": 0.05,
+   "s": 0.2,
+   "p_quality": 1.4679289586222594e-14,
+   "p_saving": 3.1040691463937683e-10,
+   "p_quality_above": 1.0,
+   "p_saving_below": 1.0,
+   "verdict": "GO",
+   "verdict_if_tested_alone": "GO"
+  },
+  {
+   "name": "H2",
+   "eps": 0.02,
+   "s": 0.2,
+   "p_quality": 0.0002866561187028215,
+   "p_saving": 3.1040691463937683e-10,
+   "p_quality_above": 1.0,
+   "p_saving_below": 1.0,
+   "verdict": "GO",
+   "verdict_if_tested_alone": "GO"
+  },
+  {
+   "name": "H3",
+   "eps": 0.02,
+   "s": 0.32,
+   "p_quality": 0.0002866561187028215,
+   "p_saving": 0.00021329361753470358,
+   "p_quality_above": 1.0,
+   "p_saving_below": 0.9726808162726599,
+   "verdict": "GO",
+   "verdict_if_tested_alone": "GO"
+  }
+ ],
+ "gpu_time": {
+  "blocks_used": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "seconds_policy": 287.2,
+  "seconds_big_only": 214.1,
+  "saving": -0.3416,
+  "saving_by_block": {
+   "0": -0.2941,
+   "1": -0.3522,
+   "2": -0.3179,
+   "3": -0.401
+  }
+ },
+ "latency_under_load_s": {
+  "policy": {
+   "mean": 4.232,
+   "p50": 3.275,
+   "p95": 11.478
+  },
+  "big_only": {
+   "mean": 3.256,
+   "p50": 3.115,
+   "p95": 4.973
+  }
+ },
+ "latency_alone_s": {
+  "policy": {
+   "mean": 1.361,
+   "p50": 0.946,
+   "p95": 4.565
+  },
+  "big_only": {
+   "mean": 2.777,
+   "p50": 2.653,
+   "p95": 4.233
+  }
+ },
+ "served_counts": {
+  "small": 3494,
+  "big": 479
+ },
+ "predictions": {
+  "excess": {
+   "interval": [
+    -0.002,
+    0.0108
+   ],
+   "value": 0.006796,
+   "held": true
+  },
+  "served_by_small": {
+   "interval": [
+    0.8548,
+    0.8837
+   ],
+   "value": 0.879436,
+   "held": true
+  },
+  "saving_tokens_params": {
+   "interval": [
+    0.3634,
+    0.4045
+   ],
+   "value": 0.397203,
+   "held": true
+  },
+  "saving_raw_tokens": {
+   "interval": [
+    -0.9576,
+    -0.8982
+   ],
+   "value": -0.906827,
+   "held": true
+  }
+ }
+}
